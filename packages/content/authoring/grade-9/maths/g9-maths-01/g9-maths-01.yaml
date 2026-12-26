@@ -1,0 +1,225 @@
+# yaml-language-server: $schema=../../schemas/lesson.schema.json
+format: 1
+id: g9-maths-01
+chapterId: g9-maths-01
+grade: 9
+subject: maths
+title:
+  en: Two lists, one lunch each
+  ne: दुई सूची, जनही एक खाजा
+goal:
+  en: List every member of the union of two sets exactly once.
+  ne: दुई समूहको संयोजनमा पर्ने हरेक सदस्य एक पटक मात्र लेख्नुहोस्।
+minutes: 12
+listStatus: official
+review: draft
+lines: {}
+steps:
+
+  - id: fair
+    type: tell
+    help: show
+    say:
+      - en: At the school fair, each volunteer gets one lunch. Some work at two stalls. How can you make one
+          lunch list?
+        ne: विद्यालयको मेलामा हरेक स्वयंसेवकले एक पोका खाजा पाउँछन्। केहीले दुईवटा स्टलमा काम गर्छन्। तपाईं कसरी
+          खाजाको एउटै सूची बनाउनुहुन्छ?
+      - en: Each volunteer has a different badge number. A set is a well-defined collection. Each badge number on
+          a stall’s list is a member of that set.
+        ne: हरेक स्वयंसेवकको ब्याज नम्बर फरक छ। समूह (set) भनेको स्पष्ट रूपमा परिभाषित सङ्ग्रह हो। कुनै स्टलको
+          सूचीमा भएको हरेक ब्याज नम्बर त्यस समूहको सदस्य हो।
+
+  - id: both
+    type: choose
+    help: together
+    ask:
+      en: The book stall has 2, 4, 7. The games stall has 4, 9. Which badge appears on both lists?
+      ne: पुस्तक स्टलमा २, ४, ७ र खेल स्टलमा ४, ९ छन्। दुवै सूचीमा कुन नम्बर छ?
+    options:
+      - id: books
+        text:
+          en: "7"
+          ne: ७
+        reply:
+          en: 7 is on Books. Look for it among 4 and 9 on Games.
+          ne: ७ पुस्तकको सूचीमा छ। खेलको सूचीमा ४ र ९ छन्। त्यहाँ ७ छ त?
+      - id: shared
+        text:
+          en: "4"
+          ne: ४
+        right: true
+      - id: games
+        text:
+          en: "9"
+          ne: ९
+        reply:
+          en: 9 is on Games. Check each number on Books for a match.
+          ne: ९ खेलको सूचीमा छ। पुस्तकको सूचीमा पनि ९ छ कि हेर्नुहोस्।
+
+  - id: combine
+    type: example
+    help: show
+    ask:
+      en: Who gets lunch from Books (A) or Games (B), including both?
+      ne: पुस्तक (A) वा खेल (B) वा दुवै स्टलमा काम गर्नेमध्ये कसले खाजा पाउँछन्?
+    lines:
+      - text:
+          en: A · 2, 4, 7
+          ne: A · २, ४, ७
+        say:
+          en: Start with A. Write 2, 4, 7.
+          ne: पहिले A का २, ४, ७ लेख्नुहोस्।
+      - text:
+          en: B · 4, 9
+          ne: B · ४, ९
+        say:
+          en: B has 4 and 9. Keep 4 where it is. Add only 9.
+          ne: B मा ४ र ९ छन्। ४ पहिल्यै छ। ९ मात्र थप्नुहोस्।
+      - text:
+          en: A ∪ B · 2, 4, 7, 9
+          ne: A ∪ B · २, ४, ७, ९
+        say:
+          en: The union A ∪ B contains everyone in at least one set. The badges are 2, 4, 7, 9.
+          ne: संयोजन (union) A ∪ B मा कम्तीमा एउटा समूहमा पर्ने सबै सदस्य पर्छन्। ती हुन् २, ४, ७, ९।
+
+  - id: finish
+    type: choose
+    help: together
+    ask:
+      en: You wrote 3, 5, 8 from A. B lists 5, 6, 8, 10. Which numbers still need adding to form A ∪ B?
+      ne: तपाईंले A बाट ३, ५, ८ लेख्नुभयो। B मा ५, ६, ८, १० छन्। A ∪ B बनाउन अब कुन नम्बर थप्नुपर्छ?
+    options:
+      - id: all
+        text:
+          en: 5, 6, 8, 10
+          ne: ५, ६, ८, १०
+        reply:
+          en: 5 and 8 are already written. Cross them off the second list only.
+          ne: ५ र ८ लेखिसक्नुभयो। दोस्रो सूचीबाट मात्र ती दुई नम्बर काट्नुहोस्।
+      - id: both
+        text:
+          en: 5, 8
+          ne: ५, ८
+        reply:
+          en: Those are the badges already on both lists. Which ones are new?
+          ne: यी दुवै सूचीमा भएका नम्बर हुन्। नयाँ नम्बर कुन हुन्?
+      - id: new
+        text:
+          en: 6, 10
+          ne: ६, १०
+        right: true
+
+  - id: overlap
+    type: choose
+    help: alone
+    check: true
+    ask:
+      en: A contains 1, 6, 8. B contains 6, 7. Which list gives A ∪ B?
+      ne: A मा १, ६, ८ र B मा ६, ७ छन्। A ∪ B कुन हो?
+    options:
+      - id: union
+        text:
+          en: 1, 6, 7, 8
+          ne: १, ६, ७, ८
+        right: true
+      - id: only
+        text:
+          en: 1, 7, 8
+          ne: १, ७, ८
+        reply:
+          en: 6 belongs to both sets. Remove the extra copy, but keep one 6.
+          ne: ६ दुवै समूहमा छ। दोहोरिएको ६ हटाउँदा एउटा ६ राख्नुहोस्।
+      - id: common
+        text:
+          en: "6"
+          ne: ६
+        reply:
+          en: 6 is shared. Members of just one set also belong in the union.
+          ne: ६ साझा सदस्य हो। एउटा मात्र समूहमा भएका सदस्य पनि संयोजनमा पर्छन्।
+
+  - id: disjoint
+    type: choose
+    help: alone
+    check: true
+    ask:
+      en: One shelf holds books numbered 11 and 15. Another holds 12 and 14. Which list is the union of the two
+        sets of book numbers?
+      ne: एउटा तखतामा ११ र १५ नम्बरका किताब छन्। अर्कोमा १२ र १४ नम्बरका छन्। यी दुई समूहको संयोजनमा कुन नम्बर
+        पर्छन्?
+    options:
+      - id: none
+        text:
+          en: None
+          ne: कुनै पनि छैन
+        reply:
+          en: No number is shared. Each book is still on a shelf, so include it.
+          ne: साझा नम्बर छैन। तर हरेक किताब कुनै न कुनै तखतामा छ। त्यसको नम्बर राख्नुहोस्।
+      - id: union
+        text:
+          en: 11, 12, 14, 15
+          ne: ११, १२, १४, १५
+        right: true
+      - id: range
+        text:
+          en: 11, 12, 13, 14, 15
+          ne: ११, १२, १३, १४, १५
+        reply:
+          en: Which shelf holds 13? A number must appear in at least one list.
+          ne: १३ नम्बरको किताब कुन तखतामा छ? नम्बर कम्तीमा एउटा सूचीमा हुनुपर्छ।
+
+  - id: contained
+    type: choose
+    help: alone
+    check: true
+    ask:
+      en: For the afternoon shift, A lists 3, 7 and B lists 3, 5, 7. Which lunch list gives one lunch per
+        volunteer?
+      ne: दिउँसोको पालोमा A मा ३, ७ र B मा ३, ५, ७ छन्। कुन सूचीअनुसार बाँड्दा हरेक स्वयंसेवकले एक पोका खाजा
+        पाउँछन्?
+    options:
+      - id: repeat
+        text:
+          en: 3, 7, 3, 5, 7
+          ne: ३, ७, ३, ५, ७
+        reply:
+          en: 3 and 7 would each get two lunches. Keep one entry for each badge.
+          ne: ३ र ७ ले दुई दुई पोका पाउँछन्। हरेक नम्बर एक पटक मात्र राख्नुहोस्।
+      - id: new
+        text:
+          en: "5"
+          ne: ५
+        reply:
+          en: 5 works only at B. People working at both stalls need lunch too.
+          ne: ५ ले B मा मात्र काम गर्छन्। दुवैमा काम गर्नेलाई पनि खाजा चाहिन्छ।
+      - id: union
+        text:
+          en: 3, 5, 7
+          ne: ३, ५, ७
+        right: true
+
+  - id: paper
+    type: do
+    help: alone
+    say:
+      - en: Draw two overlapping circles. Put 2 and 6 in the first and 6 and 9 in the second. Write 6 just once
+          where the circles overlap. Read the union aloud and explain why 6 stays.
+        ne: दुईवटा खप्टिएका वृत्त बनाउनुहोस्। पहिलोमा २ र ६ अनि दोस्रोमा ६ र ९ राख्नुहोस्। ६ लाई खप्टिएको भागमा
+          एक पटक मात्र लेख्नुहोस्। संयोजन पढ्नुहोस् र ६ किन राख्नुभयो भन्नुहोस्।
+
+  - id: end
+    type: end
+    say:
+      - en: Three lunches for badges 3, 5 and 7. Nobody went hungry and nobody was counted twice.
+        ne: ३, ५ र ७ का लागि तीन पोका खाजा। कोही छुटेनन् र कसैलाई दुई पटक गनिएन।
+grownups:
+  idea:
+    en: A union keeps each member of either set once, including shared members.
+    ne: संयोजनमा साझा सदस्यसहित दुवै समूहका सबै सदस्य एक एक पटक पर्छन्।
+  tryIt:
+    en: Each write three foods. Make one shopping list and explain how you handled repeats.
+    ne: दुवै जनाले तीन तीन खानेकुराका नाम लेख्नुहोस्। किनमेलको एउटै सूची बनाउनुहोस्। दोहोरिएका नामलाई के
+      गर्नुभयो, छलफल गर्नुहोस्।
+notes:
+  - CDC Ganit 9, 2081 BS, section 1.1.1. Original two-set introduction. Check terminology and duration
+    with a teacher.
+  - "Next lessons: intersection, difference, complement, combined operations and cardinality."

@@ -1,5 +1,7 @@
 # How to write a lesson
 
+**Class 9** uses [YAML authoring](../../docs/lesson-writing/grade-9/README.md). Run `npm run progress` to generate the app JSON. The direct JSON workflow below applies to other grades.
+
 One JSON file is one lesson, saved as `packages/content/lessons/grade-N/<subject>/<id>.json`. No code is needed.
 
 - A real lesson that plays today: `lessons/grade-1/maths/g1-maths-07-doko.json`

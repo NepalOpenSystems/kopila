@@ -1,4 +1,7 @@
 # Brief for a lesson writer
+
+**Class 9** uses [YAML authoring](grade-9/README.md). Run `npm run progress` to generate the app JSON.
+
 For people, and for AI assistants, writing lessons for this project. Paths are from the top of the repository.
 
 1. Read `docs/lesson-writing/teaching-guide.md` and `packages/content/FORMAT.md` in full. Look at `packages/content/lessons/examples/g6-science-01-example.json` for every step type and `packages/content/lessons/grade-1/maths/g1-maths-07-doko.json` for tone.

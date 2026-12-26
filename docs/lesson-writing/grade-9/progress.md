@@ -19,16 +19,16 @@
 
 ## Lesson production
 
-| Lesson | Goal | Interactive | Video | QA |
-|---|---|---|---|---|
-| g9-maths-01 | List the union without repeating or dropping shared members | draft | scripted | pending |
-| g9-maths-01-intersection | Select members that satisfy both conditions | to write | planned | pending |
-| g9-maths-01-difference | Find a directed difference and explain why order matters | to write | planned | pending |
-| g9-maths-01-complement | Find what is outside a set within a stated universe | to write | planned | pending |
-| g9-maths-01-combined | Evaluate a grouped expression on three sets | to write | planned | pending |
-| g9-maths-01-count | Count a two-set union and justify subtracting the overlap | to write | planned | pending |
-| g9-maths-01-survey | Recover a missing region and check a survey total | to write | planned | pending |
-| g9-maths-01-regions | Read a three-set diagram and justify a count | to write | planned | pending |
+| Lesson | Goal | Interactive | Assessment | Video | QA |
+|---|---|---|---|---|---|
+| g9-maths-01 | List the union without repeating or dropping shared members | draft | draft | scripted | pending |
+| g9-maths-01-intersection | Select members that satisfy both conditions | to write | pending | planned | pending |
+| g9-maths-01-difference | Find a directed difference and explain why order matters | to write | pending | planned | pending |
+| g9-maths-01-complement | Find what is outside a set within a stated universe | to write | pending | planned | pending |
+| g9-maths-01-combined | Evaluate a grouped expression on three sets | to write | pending | planned | pending |
+| g9-maths-01-count | Count a two-set union and justify subtracting the overlap | to write | pending | planned | pending |
+| g9-maths-01-survey | Recover a missing region and check a survey total | to write | pending | planned | pending |
+| g9-maths-01-regions | Read a three-set diagram and justify a count | to write | pending | planned | pending |
 
 ## Chapter backlog
 

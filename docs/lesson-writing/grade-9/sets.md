@@ -6,7 +6,7 @@ Teacher key: 12 only at books, 6 shared, 8 only at games, 4 elsewhere. Send 26 l
 
 ## Check the foundation first
 
-Use these oral or paper prompts before the [interactive pilot](../../../packages/content/lessons/grade-9/maths/g9-maths-01.json). The pilot itself checks shared membership. The other probes and adaptive routes are for a facilitated trial.
+Use these oral or paper prompts before the [interactive pilot](../../../packages/content/authoring/grade-9/maths/g9-maths-01/g9-maths-01.yaml). The pilot itself checks shared membership. The other probes and adaptive routes are for a facilitated trial.
 
 | Ask | Look for | If missing, teach and retry |
 |---|---|---|
