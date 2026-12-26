@@ -19,3 +19,21 @@ Everything is TypeScript. The README says what each package holds.
 - Keep one job to a file, and share what two packages need through `packages/core`.
 - The tools run in Node without a build step, so imports there end in `.ts`, and `enum` and `namespace` are not allowed.
 - Run `npm run check` before you send a change. It checks the lessons, packs the player and checks the types of every package.
+
+# Open a pull request
+
+Titles follow [Conventional Commits](https://www.conventionalcommits.org), such as `feat(lessons): add counting to 20` or `fix(player): keep the voice on after a language change`.
+
+| Type | Use it for |
+|---|---|
+| `feat` | something new, including a lesson |
+| `fix` | something that was wrong |
+| `docs` | guides only |
+| `refactor`, `perf`, `test` | code that behaves the same, is faster, or is tested better |
+| `build`, `ci`, `chore` | packages, automation and upkeep |
+
+The scope is optional: `lessons`, `content`, `learn`, `player`, `core`, `tools` or `curriculum`. Add `!` before the colon when a change breaks something others rely on.
+
+GitHub fills in the description from [the template](.github/PULL_REQUEST_TEMPLATE.md). Keep each pull request to one change. It is squashed when merged, so its title becomes the commit on `main`.
+
+Do not put links to AI chat sessions in pull requests or commit messages.
