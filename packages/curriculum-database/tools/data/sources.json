@@ -1,0 +1,641 @@
+{
+  "np1": {
+    "title": "Mero Nepali, Grade 1",
+    "url": "https://moecdc.gov.np/content/8/my-nepali-class-1--2076-/",
+    "edition": "2076 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 1-3 (2076 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A5%8B%20%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A5%80%20%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20%E0%A5%A7-%E0%A5%A8%E0%A5%A6%E0%A5%AD%E0%A5%AC%20-%20Copy_vkavvsb.pdf"
+  },
+  "ma1": {
+    "title": "Mero Ganit, Grade 1",
+    "url": "https://moecdc.gov.np/content/149/my-maths-class-1--2076-/",
+    "edition": "2076 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 1-3 (2076 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A5%8B%20%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20%E0%A5%A7-%E0%A5%A8%E0%A5%A6%E0%A5%AD%E0%A5%AC_elizyir.pdf"
+  },
+  "se1": {
+    "title": "Hamro Serophero, Grade 1",
+    "url": "https://moecdc.gov.np/content/146/our-sefofero-class-1--2076-/",
+    "edition": "2076 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 1-3 (2076 BS)",
+    "note": "The book prints one flat list. The split into 10 themes follows the page numbers and the Grade 2 themes.",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B9%E0%A4%BE%E0%A4%AE%E0%A5%8D%E0%A4%B0%E0%A5%8B%20%E0%A4%B8%E0%A5%87%E0%A4%AB%E0%A5%8B%E0%A4%AB%E0%A5%87%E0%A4%B0%E0%A5%8B%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20%E0%A5%A7_nafsu84.pdf"
+  },
+  "en1": {
+    "title": "My English, Grade 1",
+    "url": "https://moecdc.gov.np/content/150/my-english-class-1--/",
+    "edition": "2078 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 1-3 (2076 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/My%20English%20Grade%201-2078_rxsqekn.pdf"
+  },
+  "np2": {
+    "title": "Mero Nepali, Grade 2",
+    "url": "https://moecdc.gov.np/content/145/my-nepali-class-2--2078-/",
+    "edition": "2078 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 1-3 (2076 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A5%8B%20%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20%E0%A5%A8-%E0%A5%A8%E0%A5%A6%E0%A5%AD%E0%A5%AE_mmqokgx.pdf"
+  },
+  "ma2": {
+    "title": "Mero Ganit, Grade 2",
+    "url": "https://moecdc.gov.np/content/143/my-math-class-2/",
+    "edition": "2078 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 1-3 (2076 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/0002_MyMathematics2NepaliEdition_ma2mzgd.pdf"
+  },
+  "se2": {
+    "title": "Hamro Serophero, Grade 2",
+    "url": "https://moecdc.gov.np/content/140/our-safofero-class-2--2080-/",
+    "edition": "2080 BS listing",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 1-3 (2076 BS)",
+    "note": "The printed page ranges of themes 5 and 6 overlap in the book's own contents list.",
+    "file": null
+  },
+  "en2": {
+    "title": "My English, Grade 2",
+    "url": "https://moecdc.gov.np/content/144/my-english-class-2--2078-/",
+    "edition": "2078 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 1-3 (2076 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/My%20English%20Grade%202-2021_pypxs5t.pdf"
+  },
+  "np3": {
+    "title": "Mero Nepali, Grade 3",
+    "url": "https://moecdc.gov.np/content/698/my-nepali-class-3--2078-/",
+    "edition": "2078 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 1-3 (2076 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A5%8B%20%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20%E0%A5%A9-%E0%A5%A8%E0%A5%A6%E0%A5%AD%E0%A5%AE_jfxs4bm.pdf"
+  },
+  "ma3": {
+    "title": "Mero Ganit, Grade 3",
+    "url": "https://moecdc.gov.np/content/696/my-math-class-3--2078--/",
+    "edition": "2078 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 1-3 (2076 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A5%8B%20%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20%E0%A5%A9-%E0%A5%A8%E0%A5%A6%E0%A5%AD%E0%A5%AE_imbltzd.pdf"
+  },
+  "en3": {
+    "title": "My English, Grade 3",
+    "url": "https://moecdc.gov.np/content/697/my-english-class-3--2078-/",
+    "edition": "2078 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 1-3 (2076 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/My%20English%20Grade%203-2021_zuaeyhr.pdf"
+  },
+  "se3": {
+    "title": "Hamro Serophero, Grade 3",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=4",
+    "edition": "2078 BS",
+    "level": "check",
+    "curriculum": "Basic level curriculum, Grades 1-3 (2076 BS)",
+    "note": "No contents list was readable. Themes come from headings inside the book. The first theme and most lessons are missing.",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B9%E0%A4%BE%E0%A4%AE%E0%A5%8D%E0%A4%B0%E0%A5%8B%20%E0%A4%B8%E0%A5%87%E0%A4%AB%E0%A5%8B%E0%A4%AB%E0%A5%87%E0%A4%B0%E0%A5%8B%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20%E0%A5%A9_gbzlusp.pdf"
+  },
+  "np4": {
+    "title": "Nepali, Grade 4",
+    "url": "https://giwmscdnone.gov.np/media/pdf_upload/my%20nepali%204_hmvu8hd.pdf",
+    "edition": "2079 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 4-5 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/my%20nepali%204_hmvu8hd.pdf"
+  },
+  "ma4": {
+    "title": "Ganit, Grade 4",
+    "url": "https://giwmscdnone.gov.np/media/pdf_upload/my%20math%204_oxm1wxn.pdf",
+    "edition": "2079 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 4-5 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/my%20math%204_oxm1wxn.pdf"
+  },
+  "sc4": {
+    "title": "Science and Technology, Grade 4",
+    "url": "https://giwmscdnone.gov.np/media/pdf_upload/science%204_qczmo4f.pdf",
+    "edition": "2079 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 4-5 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/science%204_qczmo4f.pdf"
+  },
+  "so4": {
+    "title": "Social Studies and Human Values, Grade 4",
+    "url": "https://media.edusanjal.com/u/grade-4-social-studies.pdf",
+    "edition": "2079 BS",
+    "level": "mirror",
+    "curriculum": "Basic level curriculum, Grades 4-5 (2078 BS)",
+    "note": "",
+    "file": "https://media.edusanjal.com/u/grade-4-social-studies.pdf"
+  },
+  "hp4": {
+    "title": "Health, Physical and Creative Arts, Grade 4",
+    "url": "https://giwmscdnone.gov.np/media/pdf_upload/hpc4%20-%20Copy_apuzafd.pdf",
+    "edition": "2082 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 4-5 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/hpc4%20-%20Copy_apuzafd.pdf"
+  },
+  "np5": {
+    "title": "Nepali, Grade 5",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=5",
+    "edition": "2080 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 4-5 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20%E0%A5%AB_etjdqfw.pdf"
+  },
+  "ma5e": {
+    "title": "Mathematics, Grade 5 (CDC English edition)",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=6",
+    "edition": "2023 AD",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 4-5 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20%E0%A5%AB%20(%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%9C%E0%A5%80%20%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B5%E0%A4%BE%E0%A4%A6)_agnb8n4.pdf"
+  },
+  "sc5": {
+    "title": "Science and Technology, Grade 5",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=6",
+    "edition": "2080 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 4-5 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%20%E0%A4%A4%E0%A4%A5%E0%A4%BE%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20%E0%A5%AB%20(%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%B0%E0%A4%A3)_lhcgijf.pdf"
+  },
+  "so5": {
+    "title": "Social Studies and Human Values, Grade 5",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=6",
+    "edition": "2080 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 4-5 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%9C%E0%A4%BF%E0%A4%95%20%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AF%E0%A4%A8%20%E0%A4%A4%E0%A4%A5%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%B5%20%E0%A4%AE%E0%A5%81%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%A4%E0%A4%BE%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20%E0%A5%AB%20(%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%B0%E0%A4%A3)_srmp9sk.pdf"
+  },
+  "hp5": {
+    "title": "Health, Physical and Creative Arts, Grade 5",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=6",
+    "edition": "2082 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 4-5 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/class%205%20health_fyd66vj.pdf"
+  },
+  "np6": {
+    "title": "Nepali, Grade 6",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=7",
+    "edition": "2082 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 6-8 (2077 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20%E0%A5%AC-2082_6evwjnp.pdf"
+  },
+  "ma6": {
+    "title": "Ganit, Grade 6",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=7",
+    "edition": "2078 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 6-8 (2077 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20%E0%A5%AC-2078_h7fxaj7.pdf"
+  },
+  "sc6": {
+    "title": "Science and Technology, Grade 6",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=7",
+    "edition": "2078 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 6-8 (2077 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%20%E0%A4%A4%E0%A4%A5%E0%A4%BE%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20%E0%A5%AC-2078_sviowyj.pdf"
+  },
+  "so6": {
+    "title": "Social Studies and Human Values, Grade 6",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=8",
+    "edition": "2082 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 6-8 (2077 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/5.Reduced-Class%206%20Social%20Final_l9n6lkg.pdf"
+  },
+  "hp6": {
+    "title": "Health, Physical and Creative Arts, Grade 6",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=8",
+    "edition": "2078 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 6-8 (2077 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/hpc6_myg8e4n.pdf"
+  },
+  "np7": {
+    "title": "Nepali, Grade 7",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=9",
+    "edition": "2082 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 6-8 (2077 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/7.Reduced-class%207%20Nepali%20final_lnxtmxf.pdf"
+  },
+  "ma7": {
+    "title": "Ganit, Grade 7",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=9",
+    "edition": "2079 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 6-8 (2077 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/0007_MathsGrade7NepaliEdition_gtyci7i.pdf"
+  },
+  "sc7": {
+    "title": "Science and Technology, Grade 7",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=9",
+    "edition": "2082 BS",
+    "level": "official",
+    "curriculum": "Basic level curriculum, Grades 6-8 (2077 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/9.Reduced-class%207%20science%20final_ypdi9pg.pdf"
+  },
+  "np9": {
+    "title": "Nepali, Grade 9",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=13",
+    "edition": "2082 BS",
+    "level": "official",
+    "curriculum": "Secondary curriculum, Grades 9-10 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/6.Reduced-class%209%20Nepali_1tgrnzq.pdf"
+  },
+  "ma9": {
+    "title": "Ganit, Grade 9",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=13",
+    "edition": "2081 BS",
+    "level": "official",
+    "curriculum": "Secondary curriculum, Grades 9-10 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/Maths%20Grade%20-9%20(Nepali)_ssdrrmo.pdf"
+  },
+  "om9": {
+    "title": "Optional Mathematics, Grade 9 (CDC English edition)",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=13",
+    "edition": "2082 BS",
+    "level": "official",
+    "curriculum": "Secondary curriculum, Grades 9-10 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/Optional%20Mathematics%20Grade%209%20(2082)_pktos0d.pdf"
+  },
+  "sc9": {
+    "title": "Science and Technology, Grade 9",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=14",
+    "edition": "2082 BS",
+    "level": "official",
+    "curriculum": "Secondary curriculum, Grades 9-10 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/class%209%20Science%20final%202082_4echm3f.pdf"
+  },
+  "cs9": {
+    "title": "Computer Science, Grade 9",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=14",
+    "edition": "2081 BS",
+    "level": "official",
+    "curriculum": "Secondary curriculum, Grades 9-10 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/Computer%20Science%20Grade%209_r12pxcl.pdf"
+  },
+  "ac9": {
+    "title": "Office Management and Accountancy, Grade 9",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=14",
+    "edition": "2082 BS",
+    "level": "official",
+    "curriculum": "Secondary curriculum, Grades 9-10 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/4.%20Reduced-class%209%20account%20final_9sk9qfx.pdf"
+  },
+  "ec9": {
+    "title": "Economics, Grade 9",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=14",
+    "edition": "2081 BS",
+    "level": "official",
+    "curriculum": "Secondary curriculum, Grades 9-10 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%85%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20%E0%A5%AF_ddbtrjm.pdf"
+  },
+  "np10": {
+    "title": "Nepali, Grade 10",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=16",
+    "edition": "2082 BS",
+    "level": "official",
+    "curriculum": "Secondary curriculum, Grades 9-10 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/class%2010%20Nepali%20Final_kjvwvtg.pdf"
+  },
+  "ma10": {
+    "title": "Ganit, Grade 10",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=17",
+    "edition": "2081 BS",
+    "level": "official",
+    "curriculum": "Secondary curriculum, Grades 9-10 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20-%20%E0%A5%A7%E0%A5%A6_ncrmipa.pdf"
+  },
+  "sc10": {
+    "title": "Science and Technology, Grade 10",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=17",
+    "edition": "2082 BS",
+    "level": "official",
+    "curriculum": "Secondary curriculum, Grades 9-10 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/2.%20Reduced-class%2010%20science%20Final%2011.2.2025_zbgnya7.pdf"
+  },
+  "so10": {
+    "title": "Social Studies, Grade 10",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=17",
+    "edition": "2082 BS",
+    "level": "official",
+    "curriculum": "Secondary curriculum, Grades 9-10 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/1.%20Reduced-class%2010%20Samajik%20Final%202082.5.5_uymulzg.pdf"
+  },
+  "cs10": {
+    "title": "Computer Science, Grade 10",
+    "url": "https://moecdc.gov.np/category/textbook--g-/?page=17",
+    "edition": "2082 BS",
+    "level": "official",
+    "curriculum": "Secondary curriculum, Grades 9-10 (2078 BS)",
+    "note": "",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/CSGrade%2010_rs8obhn.pdf"
+  },
+  "so9": {
+    "title": "Social Studies, Grade 9",
+    "url": "https://moecdc.gov.np/content/708/social-studies-class-9/",
+    "edition": "as listed in 2026",
+    "level": "official",
+    "curriculum": "Secondary curriculum, Grades 9-10 (2078 BS)",
+    "note": "",
+    "file": null
+  },
+  "so7": {
+    "title": "Social Studies and Human Values, Grade 7",
+    "url": "https://media.edusanjal.com/u/grade-7-social-studies.pdf",
+    "edition": "2079 BS",
+    "level": "mirror",
+    "curriculum": "Basic level curriculum, Grades 6-8 (2077 BS)",
+    "note": "",
+    "file": "https://media.edusanjal.com/u/grade-7-social-studies.pdf"
+  },
+  "hp7": {
+    "title": "Health, Physical and Creative Arts, Grade 7",
+    "url": "https://media.edusanjal.com/u/grade-7-health-and-physical-nepali-version.pdf",
+    "edition": "2079 BS",
+    "level": "mirror",
+    "curriculum": "Basic level curriculum, Grades 6-8 (2077 BS)",
+    "note": "",
+    "file": "https://media.edusanjal.com/u/grade-7-health-and-physical-nepali-version.pdf"
+  },
+  "ma8": {
+    "title": "Ganit, Grade 8",
+    "url": "https://media.edusanjal.com/u/grade-8-ganit.pdf",
+    "edition": "2080 BS",
+    "level": "mirror",
+    "curriculum": "Basic level curriculum, Grades 6-8 (2077 BS)",
+    "note": "",
+    "file": "https://media.edusanjal.com/u/grade-8-ganit.pdf"
+  },
+  "sc8": {
+    "title": "Science and Technology, Grade 8",
+    "url": "https://media.edusanjal.com/u/grade-8-bigyan-tatha-prabidhi-part-i.pdf",
+    "edition": "2080 BS",
+    "level": "mirror",
+    "curriculum": "Basic level curriculum, Grades 6-8 (2077 BS)",
+    "note": "The page number printed for chapter 10 looks wrong in the source, so it is left out.",
+    "file": "https://media.edusanjal.com/u/grade-8-bigyan-tatha-prabidhi-part-i.pdf"
+  },
+  "so8": {
+    "title": "Social Studies and Human Values, Grade 8",
+    "url": "https://media.edusanjal.com/u/grade-8-social-studies.pdf",
+    "edition": "2080 BS",
+    "level": "mirror",
+    "curriculum": "Basic level curriculum, Grades 6-8 (2077 BS)",
+    "note": "",
+    "file": "https://media.edusanjal.com/u/grade-8-social-studies.pdf"
+  },
+  "hp8e": {
+    "title": "Health, Physical and Creative Arts, Grade 8 (CDC English edition)",
+    "url": "https://media.edusanjal.com/u/grade-8-health-and-physical-english-version.pdf",
+    "edition": "2080 BS",
+    "level": "mirror",
+    "curriculum": "Basic level curriculum, Grades 6-8 (2077 BS)",
+    "note": "",
+    "file": "https://media.edusanjal.com/u/grade-8-health-and-physical-english-version.pdf"
+  },
+  "cu13": {
+    "title": "CDC Basic Level Curriculum, Grades 1-3",
+    "url": "https://drmathnp.com/wp-content/uploads/2023/11/1675748383-3.pdf",
+    "edition": "2076 BS",
+    "level": "mirror",
+    "curriculum": "Basic level curriculum, Grades 1-3 (2076 BS)",
+    "note": "",
+    "file": "https://drmathnp.com/wp-content/uploads/2023/11/1675748383-3.pdf"
+  },
+  "cu45": {
+    "title": "CDC Basic Level Curriculum, Grades 4-5",
+    "url": "https://drmathnp.com/wp-content/uploads/2025/10/Basic-Education-Curriculum-2078-Grade-4-5-Compulsory-Subjects.pdf",
+    "edition": "2078 BS",
+    "level": "mirror",
+    "curriculum": "Basic level curriculum, Grades 4-5 (2078 BS)",
+    "note": "Units are the language functions listed in the curriculum, not textbook chapters.",
+    "file": "https://drmathnp.com/wp-content/uploads/2025/10/Basic-Education-Curriculum-2078-Grade-4-5-Compulsory-Subjects.pdf"
+  },
+  "cu68": {
+    "title": "CDC English Curriculum, Grades 6-8",
+    "url": "https://drmathnp.com/wp-content/uploads/2023/10/Nepali-1.pdf",
+    "edition": "no year shown",
+    "level": "mirror",
+    "curriculum": "Basic level curriculum, Grades 6-8 (2077 BS)",
+    "note": "Units are the language functions listed in the curriculum. Reading titles for Grades 6 and 7 come from the 2025 CDC textbooks.",
+    "file": "https://drmathnp.com/wp-content/uploads/2023/10/Nepali-1.pdf"
+  },
+  "cu910e": {
+    "title": "CDC English Curriculum, Grades 9-10",
+    "url": "https://drmathnp.com/wp-content/uploads/2026/07/English-Syllabus-Grade-9-and-10-2078.pdf",
+    "edition": "2078 BS",
+    "level": "mirror",
+    "curriculum": "Secondary curriculum, Grades 9-10 (2078 BS)",
+    "note": "",
+    "file": "https://drmathnp.com/wp-content/uploads/2026/07/English-Syllabus-Grade-9-and-10-2078.pdf"
+  },
+  "ph": {
+    "title": "CDC Secondary Curriculum: Physics",
+    "url": "https://cdn.iswori.com.np/pdf/resources/class-11-and-class-12-physics-curriculum-syllabus.pdf",
+    "edition": "2076 BS",
+    "level": "mirror",
+    "curriculum": "Secondary curriculum, Grades 11-12 (2076 BS)",
+    "note": "Topic wording is condensed.",
+    "file": "https://cdn.iswori.com.np/pdf/resources/class-11-and-class-12-physics-curriculum-syllabus.pdf"
+  },
+  "ch": {
+    "title": "CDC Secondary Curriculum: Chemistry",
+    "url": "https://chemistnotes.com/wp-content/uploads/2021/12/Chemistry-Complete-Curriculum-11-12.pdf",
+    "edition": "2076 BS",
+    "level": "mirror",
+    "curriculum": "Secondary curriculum, Grades 11-12 (2076 BS)",
+    "note": "Topic wording is condensed. Hours are left out because the table could not be read reliably.",
+    "file": "https://chemistnotes.com/wp-content/uploads/2021/12/Chemistry-Complete-Curriculum-11-12.pdf"
+  },
+  "p3": {
+    "title": "CDC Secondary Curriculum, Part 3 (optional subjects)",
+    "url": "https://giwmscdnone.gov.np/media/pdf_upload/Secondary%20Education%20Curriculum,2076%20Grade%2011-12%20Part%203%20(Optional%20Subject)_va9njcf.pdf",
+    "edition": "2076 BS",
+    "level": "official",
+    "curriculum": "Secondary curriculum, Grades 11-12 (2076 BS)",
+    "note": "Topic wording is condensed.",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/Secondary%20Education%20Curriculum,2076%20Grade%2011-12%20Part%203%20(Optional%20Subject)_va9njcf.pdf"
+  },
+  "p5": {
+    "title": "CDC Secondary Curriculum, Part 5 (optional subjects)",
+    "url": "https://giwmscdnone.gov.np/media/pdf_upload/Secondary%20Education%20Curriculum,%202076%20Grade%2011-12%20Part%205%20(Optional%20Subject)_txyddsj.pdf",
+    "edition": "2076 BS",
+    "level": "official",
+    "curriculum": "Secondary curriculum, Grades 11-12 (2076 BS)",
+    "note": "Topic wording is condensed.",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/Secondary%20Education%20Curriculum,%202076%20Grade%2011-12%20Part%205%20(Optional%20Subject)_txyddsj.pdf"
+  },
+  "cs1112": {
+    "title": "CDC Computer Science Curriculum, Grades 11-12",
+    "url": "https://giwmscdnone.gov.np/media/pdf_upload/Curriculum_11-12_computer%20sciecne_tajazvk.pdf",
+    "edition": "revised, year not shown",
+    "level": "official",
+    "curriculum": "Secondary curriculum, Grades 11-12 (2076 BS)",
+    "note": "Topic wording is condensed.",
+    "file": "https://giwmscdnone.gov.np/media/pdf_upload/Curriculum_11-12_computer%20sciecne_tajazvk.pdf"
+  },
+  "tvc": {
+    "title": "CDC Technical Stream Curriculum: Computer Engineering, Grades 9-10",
+    "url": "https://www.moecdc.gov.np/storage/gallery/1674640066.pdf",
+    "edition": "2078 BS",
+    "level": "official",
+    "curriculum": "Secondary curriculum, technical stream (2078 BS)",
+    "note": "Each chapter here is a full subject and its topics are the subject's units.",
+    "file": "https://www.moecdc.gov.np/storage/gallery/1674640066.pdf"
+  },
+  "tve": {
+    "title": "CDC Technical Stream Curriculum: Electrical Engineering, Grades 9-10",
+    "url": "https://moecdc.gov.np/storage/gallery/1694337405.pdf",
+    "edition": "2078 BS",
+    "level": "official",
+    "curriculum": "Secondary curriculum, technical stream (2078 BS)",
+    "note": "Each chapter here is a full subject and its topics are the subject's units.",
+    "file": "https://moecdc.gov.np/storage/gallery/1694337405.pdf"
+  },
+  "tpe11": {
+    "title": "Class 11 English notes (education website)",
+    "url": "https://nebplus2notes.com/class-11-english-notes",
+    "edition": "",
+    "level": "check",
+    "curriculum": "Said to follow the 2076 BS curriculum; not checked against it",
+    "note": "",
+    "file": null
+  },
+  "tpe12": {
+    "title": "Class 12 English notes (education website)",
+    "url": "https://nebplus2notes.com/class-12/english/",
+    "edition": "",
+    "level": "check",
+    "curriculum": "Said to follow the 2076 BS curriculum; not checked against it",
+    "note": "",
+    "file": null
+  },
+  "tpn11": {
+    "title": "Class 11 Nepali notes (education website)",
+    "url": "https://www.enotesnepal.com/neb-notes/class-11-nepali-notes/",
+    "edition": "",
+    "level": "check",
+    "curriculum": "Said to follow the 2076 BS curriculum; not checked against it",
+    "note": "",
+    "file": null
+  },
+  "tpn12": {
+    "title": "Class 12 Nepali notes (education website)",
+    "url": "https://nebplus2notes.com/class-12/nepali/",
+    "edition": "",
+    "level": "check",
+    "curriculum": "Said to follow the 2076 BS curriculum; not checked against it",
+    "note": "",
+    "file": null
+  },
+  "tps11": {
+    "title": "Class 11 Social Studies notes (education website)",
+    "url": "https://importantedunotes.com/class-11-social-studies-neb-samajik",
+    "edition": "",
+    "level": "check",
+    "curriculum": "Said to follow the 2076 BS curriculum; not checked against it",
+    "note": "",
+    "file": null
+  },
+  "tps12": {
+    "title": "Class 12 Social syllabus (education website)",
+    "url": "https://www.nebeducation.com/2025/11/class-12-social-syllabus.html",
+    "edition": "",
+    "level": "check",
+    "curriculum": "Said to follow the 2076 BS curriculum; not checked against it",
+    "note": "",
+    "file": null
+  },
+  "tpb11": {
+    "title": "Class 11 Business Studies syllabus (education website)",
+    "url": "https://importantedunotes.com/?p=28172",
+    "edition": "",
+    "level": "check",
+    "curriculum": "Said to follow the 2076 BS curriculum; not checked against it",
+    "note": "",
+    "file": null
+  },
+  "tpb12": {
+    "title": "Class 12 Business Studies syllabus (education website)",
+    "url": "https://iswori.com.np/grade-12-business-studies-syllabus-2080/",
+    "edition": "",
+    "level": "check",
+    "curriculum": "Said to follow the 2076 BS curriculum; not checked against it",
+    "note": "",
+    "file": null
+  },
+  "tpa12": {
+    "title": "Class 12 Accounting syllabus (education website)",
+    "url": "https://iswori.com.np/grade-12-accounting-ii-syllabus-2080/",
+    "edition": "",
+    "level": "check",
+    "curriculum": "Said to follow the 2076 BS curriculum; not checked against it",
+    "note": "",
+    "file": null
+  },
+  "tpc12": {
+    "title": "Class 12 Economics syllabus (education website)",
+    "url": "https://iswori.com.np/class-12-economics-grid-syllabus-2080/",
+    "edition": "",
+    "level": "check",
+    "curriculum": "Said to follow the 2076 BS curriculum; not checked against it",
+    "note": "",
+    "file": null
+  },
+  "ecd": {
+    "title": "Article on the Early Childhood Curriculum 2077",
+    "url": "https://www.acharyaramg.com.np/2026/08/blog-post.html",
+    "edition": "",
+    "level": "check",
+    "curriculum": "Early Childhood Development curriculum (2077 BS, revised 2082 BS)",
+    "note": "Only the learning areas are known. The official PDF is a scan that could not be read.",
+    "file": null
+  }
+}

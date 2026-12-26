@@ -1,12 +1,12 @@
-# School learning platform
+# Kopila
 
-Playful lessons that follow Nepal's school curriculum, in Nepali and English. One codebase makes the Android app, the iPhone and iPad app, and the web app. It is built with Expo (React Native) and TypeScript.
+Playful lessons that follow Nepal's school curriculum, in Nepali and English. One codebase makes the Android app, the iPhone and iPad app, and the web app. It is a monorepo, written in TypeScript and built with Expo (React Native).
 
-**Status:** Grade 1 has a first lesson for every chapter of Nepali, English, Maths and Serofero (54 drafts, waiting for review, not recorded yet), "Everyone under the doko" with recorded voices in both languages, and an earlier sample, "Count with Yak". The chapter lists for all grades are in `content/curriculum`. The app shows only subjects that have something to play.
+**Status:** Grade 1 has a first lesson for every chapter of Nepali, English, Maths and Serofero (54 drafts, waiting for review, not recorded yet), "Everyone under the doko" with recorded voices in both languages, and an earlier sample, "Count with Yak". The chapter lists for all grades are in `packages/content/curriculum`. The app shows only subjects that have something to play.
 
 ## Run it
 
-You need [Node.js](https://nodejs.org) 22 or later.
+You need [Node.js](https://nodejs.org) 22.18 or later, which runs the TypeScript tools without a build step.
 
     git clone https://github.com/NepalOpenSystems/kopila.git
     cd kopila
@@ -20,8 +20,9 @@ You need [Node.js](https://nodejs.org) 22 or later.
 3. Run `npm start` on the computer. It shows a QR code.
 4. On Android, scan the code inside Expo Go. On an iPhone, scan it with the Camera app.
 
-If the phone cannot connect, try `npx expo start --tunnel`. If Expo Go says it does not support this project's SDK version (58), make an installable Android file instead. This needs a free Expo account:
+If the phone cannot connect, try `npm start -- --tunnel`. If Expo Go says it does not support this project's SDK version (58), make an installable Android file instead. This needs a free Expo account:
 
+    cd apps/learn
     npx eas-cli@latest build --platform android --profile preview
 
 An installable iPhone build needs a paid Apple Developer account.
@@ -44,26 +45,28 @@ Everything here has been played in a desktop browser at phone, tablet and comput
 
 | To change | Edit | Then |
 |---|---|---|
-| Who the main character is | `guide` in `content/cast/cast.json` | record their voice (below) |
-| A character's name, look or personality | their folder in `content/cast/` | record again if the name or voice changed |
-| The voice model or service | `content/voice.json` | see "Voices" |
-| Colours in lessons | `content/theme.json` | |
-| Words many lessons share ("How many altogether?") | `content/shared/lines.json` | record again |
-| Buttons and the grown-up page | `content/shared/ui.json` | |
-| The things children count | `content/things/` | |
-| A stand-in picture | add the real drawing to `content/things/`, or change the recipe in `tools/make-stand-ins.js` | `npm run stand-ins` |
-| How long before a nudge, how many tries, which lesson is on the front page | `content/settings.json` | |
-| A lesson | its file in `content/lessons/`, see [FORMAT.md](content/FORMAT.md) | record again if spoken words changed |
+| Who the main character is | `guide` in `packages/content/cast/cast.json` | record their voice (below) |
+| The app's name, identifier and colours | `packages/content/config/app.json` | |
+| The app's own words, outside lessons | `packages/content/shared/app-words.json` | |
+| A character's name, look or personality | their folder in `packages/content/cast/` | record again if the name or voice changed |
+| The voice model or service | `packages/content/config/voice.json` | see "Voices" |
+| Colours in lessons | `packages/content/config/theme.json` | |
+| Words many lessons share ("How many altogether?") | `packages/content/shared/lines.json` | record again |
+| Buttons and the grown-up page in lessons | `packages/content/shared/ui.json` | |
+| The things children count | `packages/content/things/` | |
+| A stand-in picture | add the real drawing to `packages/content/things/`, or change the recipe in `packages/tools/src/stand-ins/recipes.ts` | `npm run stand-ins` |
+| How long before a nudge, how many tries, which lesson is on the front page | `packages/content/config/settings.json` | |
+| A lesson | its file in `packages/content/lessons/`, see [FORMAT.md](packages/content/FORMAT.md) | record again if spoken words changed |
 
-Lessons never name a character. They say `{guide}`, and the cast file decides who that is, in the drawing, the words and the voice. To add a character, copy `content/cast/juna`, keep the class names listed at the top of its `art.js`, and point a role at it.
+Lessons never name a character. They say `{guide}`, and the cast file decides who that is, in the drawing, the words and the voice. To add a character, copy `packages/content/cast/juna`, keep the class names listed at the top of its `art.ts`, and point a role at it.
 
-`npm run check` finds mistakes. `npm run lesson -- g1-maths-07-doko /tmp/try` makes one lesson into a page you can open through any local web server.
+`npm run check` finds mistakes in the lessons and the code. `npm run lesson -- g1-maths-07-doko /tmp/try` makes one lesson into a page you can open through any local web server.
 
 `npm run review -- 1 /tmp/grade-1` makes one page with every Grade 1 lesson except the doko one, for looking through and trying.
 
 ## Voices
 
-Everything needed to record a line again is here: its words and acting note (in the lesson), the personality (`content/cast`), the model (`content/voice.json`) and the script. Beside the clips, `clips.json` records the words, note, model, voice and date behind each one.
+Everything needed to record a line again is here: its words and acting note (in the lesson), the personality (`packages/content/cast`), the model (`packages/content/config/voice.json`) and the script. Beside the clips, `clips.json` records the words, note, model, voice and date behind each one.
 
     npm run voices                                                    what is missing or out of date; records nothing
     npm run voices -- --record --lesson g1-maths-07-doko              record what is missing, or whose words changed
@@ -74,31 +77,40 @@ When a better model comes out, hear it inside the lesson before switching:
     npm run lesson -- g1-maths-07-doko /tmp/listen --voices voice-trials/spring
     npm run voices -- --keep spring
 
-Then set the new model in `content/voice.json` and run `npm run voices -- --record --all --outdated` for the rest. More options are at the top of `tools/make-voices.mjs`. Another service is one more file in `tools/providers/`.
+Then set the new model in `packages/content/config/voice.json` and run `npm run voices -- --record --all --outdated` for the rest. More options are at the top of `packages/tools/src/make-voices.ts`. Another service is one more file in `packages/tools/src/voices/providers/`.
 
-If a line's words change, its old clip is never played: the app uses the device's voice, then soft tones, until the line is recorded again. Recording needs `OPENAI_API_KEY`, Node 22 and ffmpeg, and costs money for each line.
+If a line's words change, its old clip is never played: the app uses the device's voice, then soft tones, until the line is recorded again. Recording needs `OPENAI_API_KEY` and ffmpeg, and costs money for each line.
 
 ## Where things are
 
 | Path | What it holds |
 |---|---|
-| `content/` | Everything people edit: lessons, cast, things, shared words, voices, curriculum, settings |
-| `core/` | Rules shared by the app and the tools: what is said, which clip fits, which steps can play |
-| `player/` | The two lesson players, each one web page used on the web and inside the phone app: `engine.js` for the doko scene, `steps.js` for all other lessons |
-| `src/` | The app around it: home screen, language, the earlier sample's player |
-| `tools/` | Checking, recording voices, packing the player, exporting a lesson |
-| `curriculum-database/` | Every grade's chapters and topics, where each list came from, and what is missing. `content/curriculum` is made from it |
-| `docs/lesson-writing/` | How the lessons teach, a brief for writers, the pictures wanted, and which chapters have a lesson |
+| `apps/learn` | The app for children, on the web, Android and iOS: home screen, language, the frame around the lesson player |
+| `packages/content` | Everything people edit: lessons, cast, things, shared words, voices, curriculum and, in `config/`, the settings |
+| `packages/core` | Types and rules shared by the apps, the players and the tools: what is said, which clip fits, which steps can play |
+| `packages/player` | The two lesson players, `src/doko` for the doko scene and `src/steps` for all other lessons. Each is one web page, used on the web and inside the phone app |
+| `packages/tools` | Checking, recording voices, making pictures and sounds, exporting a lesson |
+| `packages/curriculum-database` | Every grade's chapters and topics, where each list came from, and what is missing. `packages/content/curriculum` is made from it |
+| `docs/lesson-writing` | How the lessons teach, a brief for writers, the pictures wanted, and which chapters have a lesson |
 
-`src/generated` is made by `npm run player`, which runs by itself before the app starts. While the app is running, run it by hand after changing `player/`, a drawing or the theme.
+The code in `apps` uses the code in `packages`, never the other way round. The packages use each other by name, such as `@kopila/core`.
+
+`packages/player/generated` is made by `npm run player`, which runs by itself before the app starts. While the app is running, run it by hand after changing the player, a drawing or the lesson colours.
+
+### Add another app or package
+
+Make a folder in `apps/` or `packages/` with a `package.json` that names it `@kopila/<name>`, and run `npm install` at the top. Nothing else needs to know about it.
+
+- A new Expo app gets all lessons, characters, words and recordings from `@kopila/content/bundled`, the lesson pages from `@kopila/player/pages`, and the rules from `@kopila/core`. `apps/learn/src/lesson` shows how to put a lesson page on the screen.
+- A native module for phones is also a package. The app finds it once it is listed in the app's `package.json`.
 
 ## Put the web app online
 
-`npm run build:web` writes a plain website to `dist/`. The host must send every unknown address to `index.html`. `public/_redirects` does this on Netlify.
+`npm run build:web` writes a plain website to `apps/learn/dist/`. The host must send every unknown address to `index.html`. `apps/learn/public/_redirects` does this on Netlify.
 
 ## Before releasing in the app stores
 
-- Choose the app's name, and replace `com.example.schoollearning` in `app.json`. The identifier cannot change after the first release.
+- Replace the identifier `com.example.kopila` in `packages/content/config/app.json`. The identifier cannot change after the first release.
 - Follow each store's rules for children's apps.
 
 ## Known limits
@@ -114,12 +126,12 @@ If a line's words change, its old clip is never played: the app uses the device'
 ## Licence
 
 - **Code:** [MIT](LICENSE).
-- **Lessons and other content:** [Creative Commons Attribution-ShareAlike 4.0](LICENSE-CONTENT) (CC BY-SA 4.0). This covers `content/`, `docs/` and `curriculum-database/`, except the scripts in them, which are MIT. You may reuse and change the lessons if you credit "Kopila contributors" and share your version under the same licence.
+- **Lessons and other content:** [Creative Commons Attribution-ShareAlike 4.0](packages/content/LICENSE) (CC BY-SA 4.0). This covers `packages/content/`, `packages/curriculum-database/` and `docs/`, except the code in them, which is MIT. You may reuse and change the lessons if you credit "Kopila contributors" and share your version under the same licence.
 
 By contributing, you agree to share your work under these licences.
 
 Some parts belong to others and keep their own licences:
 
-- The Baloo 2 and Anek Devanagari fonts are under the SIL Open Font License. The text for Anek Devanagari, which is embedded in `player/fonts.css`, is in `player/FONTS-LICENSE.txt`.
-- Many stand-in pictures come from Microsoft's Fluent Emoji, under the MIT License, copyright Microsoft Corporation. The licence text is in `content/things/STAND-INS-LICENSE.txt` and must travel with them.
+- The Baloo 2 and Anek Devanagari fonts are under the SIL Open Font License. The text for Anek Devanagari, which is embedded in the lesson player, is in `packages/player/FONTS-LICENSE.txt`.
+- Many stand-in pictures come from Microsoft's Fluent Emoji, under the MIT License, copyright Microsoft Corporation. The licence text is in `packages/content/things/STAND-INS-LICENSE.txt` and must travel with them.
 - The official textbooks and curriculum documents belong to Nepal's Curriculum Development Centre. This repository holds only their chapter and topic titles, and our licences do not cover the books.

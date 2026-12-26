@@ -1,5 +1,5 @@
 # How our lessons teach, by age and subject
-Lessons are drafts until a fluent Nepali speaker and a teacher have read them. The model to follow is "Everyone under the doko", `content/lessons/grade-1/maths/g1-maths-07-doko.json`.
+Lessons are drafts until a fluent Nepali speaker and a teacher have read them. The model to follow is "Everyone under the doko", `packages/content/lessons/grade-1/maths/g1-maths-07-doko.json`.
 
 ## Always
 1. **One lesson, one idea.** Write the goal as something the learner can do. One lesson per curriculum chapter for now; where a chapter is wide, take its first essential idea and list the rest under `next`.

@@ -1,0 +1,38 @@
+{
+  "ne": {
+    "otherLanguage": "English",
+    "play": "खेलौँ",
+    "home": "गृहपृष्ठ",
+    "hear": "फेरि सुन",
+    "next": "अर्को",
+    "done": "भयो",
+    "again": "फेरि खेलौँ",
+    "good": "स्याबास!",
+    "retry": "फेरि सँगै गनौँ।",
+    "more": "अझै चाहिन्छ।",
+    "less": "धेरै भयो।",
+    "step": "{of} मध्ये {step}",
+    "grade": "कक्षा {n}",
+    "missing": "यो पाठ भेटिएन।",
+    "note": "यो अध्याय सूची पाठ्यक्रम विकास केन्द्रको साइटसँग भिडाउन बाँकी छ।",
+    "voice": "यो उपकरणमा नेपाली आवाज भेटिएन। पाठ आवाजविना पनि चल्छ; ठूलो मान्छेले पढेर सुनाउन सक्नुहुन्छ।"
+  },
+  "en": {
+    "otherLanguage": "नेपाली",
+    "play": "Play",
+    "home": "Home",
+    "hear": "Hear it again",
+    "next": "Next",
+    "done": "Done",
+    "again": "Play again",
+    "good": "Well done!",
+    "retry": "Let us count together.",
+    "more": "A few more, please.",
+    "less": "That is too many.",
+    "step": "Step {step} of {of}",
+    "grade": "Grade {n}",
+    "missing": "This lesson was not found.",
+    "note": "This chapter list has not been checked against the Curriculum Development Centre site yet.",
+    "voice": "No English voice was found on this device. The lesson still works without speech, and a grown-up can read it aloud."
+  }
+}

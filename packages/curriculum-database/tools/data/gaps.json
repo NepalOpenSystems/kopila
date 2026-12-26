@@ -1,0 +1,77 @@
+[
+  {
+    "grades": "0",
+    "what": "Early childhood: activities, outcomes and themes",
+    "why": "The official 2077 BS curriculum PDF is a scan with no readable text, and the 2082 BS revision page shows no file. Only the learning areas are listed."
+  },
+  {
+    "grades": "3",
+    "what": "Hamro Serophero: first theme and most lessons",
+    "why": "The contents page of the PDF could not be read. Themes came from headings inside the book."
+  },
+  {
+    "grades": "8",
+    "what": "Nepali",
+    "why": "The only copy found is a scan with no readable text."
+  },
+  {
+    "grades": "1-8",
+    "what": "Mother tongue / local subject",
+    "why": "Books and curricula differ by language and municipality. The CDC lists several mother-tongue books; none were read."
+  },
+  {
+    "grades": "9",
+    "what": "Other optional subjects",
+    "why": "History, geography, population, environment, health, education and others were not read. Optional Mathematics, Computer Science, Accountancy and Economics are in."
+  },
+  {
+    "grades": "10",
+    "what": "Optional Mathematics, Accountancy, Economics and other optional subjects",
+    "why": "Not read. Only Computer Science is in."
+  },
+  {
+    "grades": "9-12",
+    "what": "Other technical streams",
+    "why": "Civil, Plant Science, Animal Science and others are known by name only. Computer and Electrical Engineering are in for Grades 9 and 10."
+  },
+  {
+    "grades": "11",
+    "what": "Accounting",
+    "why": "Only an old, replaced syllabus was found, so it was left out."
+  },
+  {
+    "grades": "11",
+    "what": "Economics",
+    "why": "No readable syllabus found."
+  },
+  {
+    "grades": "11-12",
+    "what": "More than 60 other optional subjects",
+    "why": "Known by name and code only, for example hotel management, law, sociology and music. The list is at https://www.collegenp.com/article/new-curriculum-of-class-11-and-12-all-subjects/"
+  },
+  {
+    "grades": "11-12",
+    "what": "Official check of English, Nepali, Social Studies, Business, Accounting and Economics",
+    "why": "These chapter lists come from education websites, not from the CDC, and are marked To check."
+  },
+  {
+    "grades": "1-12",
+    "what": "Sanskrit, Gumba and Madrasa streams",
+    "why": "Listed on the CDC site, not read."
+  },
+  {
+    "grades": "1-12",
+    "what": "Nepali titles for lists read from English documents",
+    "why": "English at every grade, Computer Science, the technical stream and most Grade 11 and 12 subjects have English titles only."
+  },
+  {
+    "grades": "1-12",
+    "what": "A second read against the printed books",
+    "why": "Titles were copied from the PDFs by software and may hold small spelling errors."
+  },
+  {
+    "grades": "1-12",
+    "what": "Learning outcomes",
+    "why": "This database holds chapter and topic titles only. The curriculum documents also list learning outcomes, which are not in yet."
+  }
+]

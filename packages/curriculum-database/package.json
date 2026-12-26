@@ -1,0 +1,15 @@
+{
+  "name": "@kopila/curriculum-database",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Every subject, chapter and topic from Grade 1 to 12, with its source",
+  "license": "CC-BY-SA-4.0",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/export.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@kopila/tools",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Commands that check lessons, record voices and pack lessons to share",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit && tsc --noEmit -p src/review"
+  },
+  "dependencies": {
+    "@kopila/content": "*",
+    "@kopila/core": "*",
+    "@kopila/player": "*"
+  },
+  "devDependencies": {
+    "@iconify-json/fluent-emoji-flat": "^1.2.6",
+    "@types/node": "^26.6.12"
+  }
+}

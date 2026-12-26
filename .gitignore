@@ -37,12 +37,14 @@ yarn-error.*
 *.tsbuildinfo
 
 # generated native folders
-/ios
-/android
-src/generated/
+apps/*/ios/
+apps/*/android/
+
+# made by npm run player
+packages/player/generated/
+
+# made by npm run voices -- --trial
 voice-trials/
 
-# made by curriculum-database/tools/export.py
-__pycache__/
-curriculum-database/tools/out/
-curriculum-database/tools/site/*.json
+# made by npm run curriculum
+packages/curriculum-database/tools/site/*.json

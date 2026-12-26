@@ -1,54 +1,40 @@
 {
-  "name": "school-learning-platform",
+  "name": "kopila",
   "version": "0.1.0",
-  "main": "expo-router/entry",
-  "dependencies": {
-    "@expo-google-fonts/baloo-2": "^0.4.2",
-    "@expo/metro-runtime": "~58.0.19",
-    "@react-native-async-storage/async-storage": "2.2.0",
-    "expo": "~58.1.5",
-    "expo-asset": "~58.0.21",
-    "expo-audio": "~58.0.12",
-    "expo-constants": "~58.0.16",
-    "expo-file-system": "~58.0.18",
-    "expo-font": "~58.0.12",
-    "expo-linking": "~58.0.18",
-    "expo-router": "~58.1.2",
-    "expo-speech": "~58.0.4",
-    "expo-splash-screen": "~58.0.16",
-    "expo-status-bar": "~58.0.6",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
-    "react-native": "0.88.2",
-    "react-native-safe-area-context": "~5.11.1",
-    "react-native-screens": "~4.31.0",
-    "react-native-svg": "15.16.0",
-    "react-native-web": "~0.21.4",
-    "react-native-webview": "14.0.1"
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "postinstall": "npm run player",
+    "player": "npm run build -w @kopila/player",
+    "prestart": "npm run player",
+    "start": "npm start -w @kopila/learn --",
+    "preandroid": "npm run player",
+    "android": "npm run android -w @kopila/learn --",
+    "preios": "npm run player",
+    "ios": "npm run ios -w @kopila/learn --",
+    "preweb": "npm run player",
+    "web": "npm run web -w @kopila/learn --",
+    "prebuild:web": "npm run player",
+    "build:web": "npm run build:web -w @kopila/learn --",
+    "lesson": "node packages/tools/src/export-lesson.ts",
+    "review": "node packages/tools/src/export-review.ts",
+    "curriculum": "npm run build -w @kopila/curriculum-database && node packages/tools/src/import-curriculum.ts",
+    "voices": "node packages/tools/src/make-voices.ts",
+    "stand-ins": "node packages/tools/src/make-stand-ins.ts",
+    "pictures": "node packages/tools/src/list-pictures.ts",
+    "check:lessons": "node packages/tools/src/check-lessons.ts",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "check": "node packages/tools/src/check.ts && npm run player && npm run typecheck"
   },
   "devDependencies": {
-    "@iconify-json/fluent-emoji-flat": "^1.2.6",
-    "@types/react": "~19.3.0",
-    "typescript": "~6.0.3"
-  },
-  "scripts": {
-    "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
-    "web": "expo start --web",
-    "build:web": "expo export --platform web",
-    "player": "node tools/build-player.js",
-    "postinstall": "node tools/build-player.js",
-    "prestart": "node tools/build-player.js",
-    "preandroid": "node tools/build-player.js",
-    "preios": "node tools/build-player.js",
-    "preweb": "node tools/build-player.js",
-    "prebuild:web": "node tools/build-player.js",
-    "lesson": "node tools/export-lesson.js",
-    "stand-ins": "node tools/make-stand-ins.js",
-    "review": "node tools/export-review.js",
-    "voices": "node tools/make-voices.mjs",
-    "check": "node tools/check.js && node tools/build-player.js && tsc --noEmit"
-  },
-  "private": true
+    "typescript": "~7.1.2"
+  }
 }

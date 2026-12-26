@@ -1,0 +1,82 @@
+{
+  "nepali": {
+    "ne": "नेपाली",
+    "en": "Nepali"
+  },
+  "english": {
+    "ne": "अङ्ग्रेजी",
+    "en": "English"
+  },
+  "maths": {
+    "ne": "गणित",
+    "en": "Mathematics"
+  },
+  "serofero": {
+    "ne": "हाम्रो सेरोफेरो",
+    "en": "Hamro Serophero (Our Surroundings)"
+  },
+  "science": {
+    "ne": "विज्ञान तथा प्रविधि",
+    "en": "Science and Technology"
+  },
+  "social": {
+    "ne": "सामाजिक अध्ययन तथा मानवमूल्य शिक्षा",
+    "en": "Social Studies and Human Values"
+  },
+  "hpca": {
+    "ne": "स्वास्थ्य, शारीरिक तथा सिर्जनात्मक कला",
+    "en": "Health, Physical and Creative Arts"
+  },
+  "opt-maths": {
+    "ne": "ऐच्छिक गणित",
+    "en": "Optional Mathematics"
+  },
+  "computer": {
+    "ne": "कम्प्युटर विज्ञान",
+    "en": "Computer Science"
+  },
+  "accountancy": {
+    "ne": "कार्यालय सञ्चालन तथा लेखा",
+    "en": "Office Management and Accountancy"
+  },
+  "economics": {
+    "ne": "अर्थशास्त्र",
+    "en": "Economics"
+  },
+  "physics": {
+    "ne": "भौतिक विज्ञान",
+    "en": "Physics"
+  },
+  "chemistry": {
+    "ne": "रसायन विज्ञान",
+    "en": "Chemistry"
+  },
+  "biology": {
+    "ne": "जीव विज्ञान",
+    "en": "Biology"
+  },
+  "applied-maths": {
+    "ne": "प्रयोगात्मक गणित",
+    "en": "Applied Mathematics"
+  },
+  "business": {
+    "ne": "व्यवसाय अध्ययन",
+    "en": "Business Studies"
+  },
+  "accounting": {
+    "ne": "लेखाविधि",
+    "en": "Accounting"
+  },
+  "tvet-computer": {
+    "ne": "कम्प्युटर इन्जिनियरिङ (प्राविधिक धार)",
+    "en": "Computer Engineering (technical stream)"
+  },
+  "tvet-electrical": {
+    "ne": "विद्युत् इन्जिनियरिङ (प्राविधिक धार)",
+    "en": "Electrical Engineering (technical stream)"
+  },
+  "ecd": {
+    "ne": "सिकाइका क्षेत्र",
+    "en": "Learning areas"
+  }
+}
