@@ -1,0 +1,132 @@
+{
+ "grade": 10,
+ "subject": "maths",
+ "title": {
+  "en": "Mathematics",
+  "ne": "गणित"
+ },
+ "status": "official",
+ "source": "Ganit, Grade 10, 2081 BS, https://moecdc.gov.np/category/textbook--g-/?page=17",
+ "chapters": [
+  {
+   "id": "g10-maths-01",
+   "title": {
+    "en": "Sets",
+    "ne": "समूह"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-maths-02",
+   "title": {
+    "en": "Compound Interest",
+    "ne": "चक्रीय ब्याज"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-maths-03",
+   "title": {
+    "en": "Growth and Depreciation",
+    "ne": "वृद्धि र ह्रास"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-maths-04",
+   "title": {
+    "en": "Currency and Exchange Rate",
+    "ne": "मुद्रा र विनिमय दर"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-maths-05",
+   "title": {
+    "en": "Area and Volume",
+    "ne": "क्षेत्रफल र आयतन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-maths-06",
+   "title": {
+    "en": "Sequence and Series",
+    "ne": "अनुक्रम र श्रेणी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-maths-07",
+   "title": {
+    "en": "Quadratic Equation",
+    "ne": "वर्ग समीकरण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-maths-08",
+   "title": {
+    "en": "Algebraic Fraction",
+    "ne": "बीजीय भिन्न"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-maths-09",
+   "title": {
+    "en": "Indices",
+    "ne": "घाताङ्क"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-maths-10",
+   "title": {
+    "en": "Triangle and Quadrilaterals",
+    "ne": "त्रिभुज र चतुर्भुजहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-maths-11",
+   "title": {
+    "en": "Construction",
+    "ne": "रचना"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-maths-12",
+   "title": {
+    "en": "Circle",
+    "ne": "वृत्त"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-maths-13",
+   "title": {
+    "en": "Statistics",
+    "ne": "तथ्याङ्क शास्त्र"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-maths-14",
+   "title": {
+    "en": "Probability",
+    "ne": "सम्भाव्यता"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-maths-15",
+   "title": {
+    "en": "Trigonometry",
+    "ne": "त्रिकोणमिति"
+   },
+   "topics": []
+  }
+ ]
+}

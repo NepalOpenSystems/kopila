@@ -1,0 +1,389 @@
+{
+ "grade": 2,
+ "subject": "serofero",
+ "title": {
+  "en": "Hamro Serophero (Our Surroundings)",
+  "ne": "हाम्रो सेरोफेरो"
+ },
+ "status": "official",
+ "source": "Hamro Serophero, Grade 2, 2080 BS listing, https://moecdc.gov.np/content/140/our-safofero-class-2--2080-/",
+ "chapters": [
+  {
+   "id": "g2-serofero-01",
+   "title": {
+    "en": "Me and my family",
+    "ne": "म र मेरो परिवार"
+   },
+   "topics": [
+    {
+     "id": "g2-serofero-01-01",
+     "title": {
+      "en": "My family",
+      "ne": "मेरो परिवार"
+     }
+    },
+    {
+     "id": "g2-serofero-01-02",
+     "title": {
+      "en": "Neighbourhood",
+      "ne": "छरछिमेक"
+     }
+    },
+    {
+     "id": "g2-serofero-01-03",
+     "title": {
+      "en": "Helping and caring",
+      "ne": "सहयोग र हेरचाह"
+     }
+    },
+    {
+     "id": "g2-serofero-01-04",
+     "title": {
+      "en": "Our food",
+      "ne": "हाम्रो खानेकुरा"
+     }
+    },
+    {
+     "id": "g2-serofero-01-05",
+     "title": {
+      "en": "We play",
+      "ne": "हामी खेल्छौँ"
+     }
+    },
+    {
+     "id": "g2-serofero-01-06",
+     "title": {
+      "en": "Our tools",
+      "ne": "हाम्रा उपकरण"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-serofero-02",
+   "title": {
+    "en": "My daily life",
+    "ne": "मेरो दैनिक जीवन"
+   },
+   "topics": [
+    {
+     "id": "g2-serofero-02-01",
+     "title": {
+      "en": "Personal hygiene",
+      "ne": "व्यक्तिगत सरसफाइ"
+     }
+    },
+    {
+     "id": "g2-serofero-02-02",
+     "title": {
+      "en": "Drinking water",
+      "ne": "पिउने पानी"
+     }
+    },
+    {
+     "id": "g2-serofero-02-03",
+     "title": {
+      "en": "Electricity and magnets",
+      "ne": "विद्युत् र चुम्बक"
+     }
+    },
+    {
+     "id": "g2-serofero-02-04",
+     "title": {
+      "en": "Sound",
+      "ne": "ध्वनि"
+     }
+    },
+    {
+     "id": "g2-serofero-02-05",
+     "title": {
+      "en": "Heat and light",
+      "ne": "ताप र प्रकाश"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-serofero-03",
+   "title": {
+    "en": "Our community",
+    "ne": "हाम्रो समुदाय"
+   },
+   "topics": [
+    {
+     "id": "g2-serofero-03-01",
+     "title": {
+      "en": "Cooperation",
+      "ne": "सहयोग"
+     }
+    },
+    {
+     "id": "g2-serofero-03-02",
+     "title": {
+      "en": "Good habits",
+      "ne": "राम्रो बानी"
+     }
+    },
+    {
+     "id": "g2-serofero-03-03",
+     "title": {
+      "en": "Staying safe from disease",
+      "ne": "रोगबाट बचौँ"
+     }
+    },
+    {
+     "id": "g2-serofero-03-04",
+     "title": {
+      "en": "Having fun playing",
+      "ne": "खेल्दै रमाऔँ"
+     }
+    },
+    {
+     "id": "g2-serofero-03-05",
+     "title": {
+      "en": "Animals, plants and us",
+      "ne": "जनावर, बिरुवा र हामी"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-serofero-04",
+   "title": {
+    "en": "My school",
+    "ne": "मेरो विद्यालय"
+   },
+   "topics": [
+    {
+     "id": "g2-serofero-04-01",
+     "title": {
+      "en": "My classroom",
+      "ne": "मेरो कक्षाकोठा"
+     }
+    },
+    {
+     "id": "g2-serofero-04-02",
+     "title": {
+      "en": "Exercise",
+      "ne": "कसरत र व्यायाम"
+     }
+    },
+    {
+     "id": "g2-serofero-04-03",
+     "title": {
+      "en": "Our safety",
+      "ne": "हाम्रो सुरक्षा"
+     }
+    },
+    {
+     "id": "g2-serofero-04-04",
+     "title": {
+      "en": "Garden",
+      "ne": "बगैँचा"
+     }
+    },
+    {
+     "id": "g2-serofero-04-05",
+     "title": {
+      "en": "Disasters",
+      "ne": "प्रकोप"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-serofero-05",
+   "title": {
+    "en": "Living things around us",
+    "ne": "हाम्रो वरपरका सजीवहरू"
+   },
+   "topics": [
+    {
+     "id": "g2-serofero-05-01",
+     "title": {
+      "en": "How animals move",
+      "ne": "जनावरको चाल"
+     }
+    },
+    {
+     "id": "g2-serofero-05-02",
+     "title": {
+      "en": "Plants",
+      "ne": "बिरुवा"
+     }
+    },
+    {
+     "id": "g2-serofero-05-03",
+     "title": {
+      "en": "Different kinds of plants",
+      "ne": "विभिन्न प्रकारका बिरुवाहरू"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-serofero-06",
+   "title": {
+    "en": "Our environment",
+    "ne": "हाम्रो वातावरण"
+   },
+   "topics": [
+    {
+     "id": "g2-serofero-06-01",
+     "title": {
+      "en": "Keeping our surroundings clean",
+      "ne": "हाम्रो वरपरको सरसफाइ"
+     }
+    },
+    {
+     "id": "g2-serofero-06-02",
+     "title": {
+      "en": "Public property",
+      "ne": "सार्वजनिक सम्पत्ति"
+     }
+    },
+    {
+     "id": "g2-serofero-06-03",
+     "title": {
+      "en": "Uses of air, water and soil",
+      "ne": "हावा, पानी र माटाको उपयोगिता"
+     }
+    },
+    {
+     "id": "g2-serofero-06-04",
+     "title": {
+      "en": "Properties of objects",
+      "ne": "वस्तुका गुणहरू"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-serofero-07",
+   "title": {
+    "en": "My creations",
+    "ne": "मेरो सिर्जना"
+   },
+   "topics": [
+    {
+     "id": "g2-serofero-07-01",
+     "title": {
+      "en": "Let us draw pictures",
+      "ne": "चित्र बनाऔँ"
+     }
+    },
+    {
+     "id": "g2-serofero-07-02",
+     "title": {
+      "en": "Printing",
+      "ne": "छपाई कार्य"
+     }
+    },
+    {
+     "id": "g2-serofero-07-03",
+     "title": {
+      "en": "Making things from clay",
+      "ne": "माटाबाट वस्तुहरू बनाऔँ"
+     }
+    },
+    {
+     "id": "g2-serofero-07-04",
+     "title": {
+      "en": "Let us sing",
+      "ne": "गीत गाऔँ"
+     }
+    },
+    {
+     "id": "g2-serofero-07-05",
+     "title": {
+      "en": "Let us dance",
+      "ne": "नाचौँ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-serofero-08",
+   "title": {
+    "en": "Our culture",
+    "ne": "हाम्रा संस्कृति"
+   },
+   "topics": [
+    {
+     "id": "g2-serofero-08-01",
+     "title": {
+      "en": "Our festivals",
+      "ne": "हाम्रा चाडपर्व"
+     }
+    },
+    {
+     "id": "g2-serofero-08-02",
+     "title": {
+      "en": "National symbols",
+      "ne": "राष्ट्रिय चिह्नहरू"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-serofero-09",
+   "title": {
+    "en": "Communication technology and market",
+    "ne": "सञ्चार प्रविधि र बजार"
+   },
+   "topics": [
+    {
+     "id": "g2-serofero-09-01",
+     "title": {
+      "en": "Information and communication",
+      "ne": "सूचना र सञ्चार"
+     }
+    },
+    {
+     "id": "g2-serofero-09-02",
+     "title": {
+      "en": "Our products",
+      "ne": "हाम्रा उत्पादन"
+     }
+    },
+    {
+     "id": "g2-serofero-09-03",
+     "title": {
+      "en": "Income and spending",
+      "ne": "आम्दानी र खर्च"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-serofero-10",
+   "title": {
+    "en": "The world around us",
+    "ne": "हाम्रो वरपरको संसार"
+   },
+   "topics": [
+    {
+     "id": "g2-serofero-10-01",
+     "title": {
+      "en": "Weather",
+      "ne": "मौसम"
+     }
+    },
+    {
+     "id": "g2-serofero-10-02",
+     "title": {
+      "en": "Land",
+      "ne": "जमिन"
+     }
+    },
+    {
+     "id": "g2-serofero-10-03",
+     "title": {
+      "en": "Air and water",
+      "ne": "हावा र पानी"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "grade": 7,
+ "subject": "science",
+ "title": {
+  "en": "Science and Technology",
+  "ne": "विज्ञान तथा प्रविधि"
+ },
+ "status": "official",
+ "source": "Science and Technology, Grade 7, 2082 BS, https://moecdc.gov.np/category/textbook--g-/?page=9",
+ "chapters": [
+  {
+   "id": "g7-science-01",
+   "title": {
+    "en": "Scientific learning",
+    "ne": "वैज्ञानिक सिकाइ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-science-02",
+   "title": {
+    "en": "Information and communication technology",
+    "ne": "सूचना तथा सञ्चार प्रविधि"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-science-03",
+   "title": {
+    "en": "Living beings and their structure",
+    "ne": "जीवहरू र तिनको बनोट"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-science-04",
+   "title": {
+    "en": "Biodiversity and environment",
+    "ne": "जैविक विविधता र वातावरण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-science-05",
+   "title": {
+    "en": "Life processes",
+    "ne": "जीवन प्रक्रिया"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-science-06",
+   "title": {
+    "en": "Force and motion",
+    "ne": "बल र चाल"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-science-07",
+   "title": {
+    "en": "Energy in daily life",
+    "ne": "दैनिक जीवनमा शक्ति"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-science-08",
+   "title": {
+    "en": "Electricity and magnetism",
+    "ne": "विद्युत् र चुम्वकत्व"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-science-09",
+   "title": {
+    "en": "Matter",
+    "ne": "पदार्थ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-science-10",
+   "title": {
+    "en": "Materials used in daily life",
+    "ne": "दैनिक प्रयोगका पदार्थ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-science-11",
+   "title": {
+    "en": "The Earth and space",
+    "ne": "पृथ्वी र अन्तरिक्ष"
+   },
+   "topics": []
+  }
+ ]
+}

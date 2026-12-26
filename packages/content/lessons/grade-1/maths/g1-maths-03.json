@@ -1,0 +1,168 @@
+{
+  "format": 1,
+  "id": "g1-maths-03",
+  "chapterId": "g1-maths-03",
+  "grade": 1,
+  "subject": "maths",
+  "title": { "en": "Three holes in the quilt", "ne": "सिरकका तीन प्वाल" },
+  "goal": { "en": "Tell triangles, four-sided shapes and circles apart by counting corners.", "ne": "कुना गनेर त्रिभुज, चतुर्भुज र वृत्त छुट्याउने।" },
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "quilt": { "en": "Quilt with holes", "ne": "प्वाल परेको सिरक", "describe": "A bright patchwork quilt hanging flat. Three patches are missing and show as plain dark holes: an ordinary triangle, a long thin triangle, and a square standing on one corner. No circle." },
+    "triangle": { "en": "Triangle", "ne": "त्रिभुज", "describe": "One flat triangle of plain cloth with three equal sides, resting on one side." },
+    "square": { "en": "Square", "ne": "वर्ग", "describe": "One flat square of plain cloth, resting on one side." },
+    "circle": { "en": "Circle", "ne": "वृत्त", "describe": "One flat circle of plain cloth." },
+    "rectangle": { "en": "Rectangle", "ne": "आयत", "describe": "One flat rectangle of plain cloth, twice as wide as it is tall." },
+    "moon": { "en": "Moon", "ne": "जून", "describe": "A full moon in a dark blue sky." },
+    "upside-down-triangle": { "en": "Triangle pointing down", "ne": "उल्टो त्रिभुज", "describe": "One flat triangle of plain cloth with one corner pointing straight down." },
+    "thin-triangle": { "en": "Long thin triangle", "ne": "लामो पातलो त्रिभुज", "describe": "One flat, long, narrow triangle of plain cloth lying slightly tilted. Its three corners are easy to see." },
+    "tilted-square": { "en": "Square on its corner", "ne": "कुनामा उभिएको वर्ग", "describe": "One flat square of plain cloth turned so that it stands on one corner." },
+    "samosa": { "en": "Samosa", "ne": "समोसा", "describe": "One golden samosa seen straight from the front, its outline a clear triangle." },
+    "bangle": { "en": "Bangle", "ne": "चुरा", "describe": "One plain red bangle seen straight from the front, so its outline is a perfect circle." },
+    "book": { "en": "Book", "ne": "किताब", "describe": "One closed book with a plain coloured cover, no words or letters." }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{ "thing": "quilt" }],
+      "say": [
+        { "by": "elder", "face": "curious", "act": "Holding the old quilt up to the light, more amused than sad.", "en": "Three holes in my quilt! That's cold.", "ne": "सिरकमा तीन वटा प्वाल! जाडो पो हुन्छ।" },
+        { "face": "glad", "act": "Rolling up sleeves, already reaching for the box of cloth.", "en": "We will find pieces that fit!", "ne": "हामी ठ्याक्कै मिल्ने टुक्रा खोज्छौँ!" }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        { "thing": "triangle", "say": { "face": "warm", "act": "Touching one corner for each number, even and slow.", "en": "Let's count corners. One, two, three.", "ne": "कुना गनौँ। एक, दुई, तीन।" } },
+        { "thing": "triangle", "say": { "face": "glad", "act": "Naming it like a new friend.", "en": "Three corners. This is a triangle.", "ne": "तीन वटा कुना। यो त्रिभुज हो।" } },
+        { "thing": "square", "say": { "face": "warm", "act": "Counting corners under the breath, then clear on the name.", "en": "Four corners. This is a four-sided shape.", "ne": "चार वटा कुना। यो चतुर्भुज हो।" } },
+        { "thing": "circle", "say": { "face": "glad", "act": "Going round and round looking for a corner, tickled to find none.", "en": "It is round. No corners! A circle.", "ne": "यो गोलो छ। कुनै कुना छैन! यो वृत्त हो।" } }
+      ]
+    },
+    {
+      "id": "trace-triangle",
+      "type": "trace",
+      "help": "together",
+      "glyph": { "en": "△", "ne": "△" },
+      "say": [
+        { "face": "warm", "act": "Following the edge, a small stop at every corner.", "en": "Trace the triangle. Stop at each corner.", "ne": "त्रिभुज पछ्याऊ। हरेक कुनामा एकछिन रोक।" }
+      ]
+    },
+    {
+      "id": "pairs",
+      "type": "match",
+      "help": "together",
+      "say": [
+        { "by": "friend", "face": "glad", "act": "Up to the elbows in cloth pieces, then blinking at an odd one.", "en": "So many shapes! Even the moon is here.", "ne": "कति धेरै आकार! जून पनि रहेछ।" }
+      ],
+      "ask": { "face": "curious", "act": "Holding one shape beside another, comparing.", "en": "Which two are the same kind? Match them.", "ne": "कुन दुई एउटै किसिमका हुन्? जोडा मिलाऊ।" },
+      "pairs": [
+        { "id": "four", "a": { "thing": "square" }, "b": { "thing": "rectangle" } },
+        { "id": "round", "a": { "thing": "circle" }, "b": { "thing": "moon" } },
+        { "id": "three", "a": { "thing": "triangle" }, "b": { "thing": "upside-down-triangle" } }
+      ],
+      "reply": { "face": "warm", "act": "Tapping corners on one shape and then the other.", "en": "Count the corners on both. Same number?", "ne": "दुवैका कुना गन। उति नै छन्?" }
+    },
+    {
+      "id": "first-hole",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        { "by": "elder", "face": "curious", "act": "Poking a finger through the first hole and wiggling it.", "en": "This hole needs a triangle.", "ne": "यो प्वाललाई त्रिभुज चाहिन्छ।" }
+      ],
+      "ask": { "face": "curious", "act": "Looking over the pieces, eager to find it.", "en": "Which piece is a triangle?", "ne": "कुन टुक्रा त्रिभुज हो?" },
+      "hint": { "face": "hush", "act": "A quiet reminder between friends.", "en": "A triangle has three corners. Count them.", "ne": "त्रिभुजका तीन वटा कुना हुन्छन्। गन त।" },
+      "options": [
+        { "id": "upside-down-triangle", "thing": "upside-down-triangle", "right": true },
+        { "id": "rectangle", "thing": "rectangle", "reply": { "face": "warm", "act": "Touching the corners in turn, landing gently on the last.", "en": "One, two, three, four. This has four corners.", "ne": "एक, दुई, तीन, चार। यसका चार कुना छन्।" } },
+        { "id": "circle", "thing": "circle", "reply": { "face": "warm", "act": "Rolling the round piece in the voice.", "en": "This is round. It has no corners.", "ne": "यो त गोलो छ। कुनै कुना छैन।" } }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        { "by": "friend", "face": "glad", "act": "Laughing at a triangle standing on its nose.", "en": "It fits! Even upside down!", "ne": "ठ्याक्कै मिल्यो! उल्टो भए पनि!" },
+        "alone",
+        { "by": "elder", "face": "warm", "act": "Showing the second hole, long and narrow.", "en": "This hole needs a triangle too.", "ne": "यो प्वाललाई पनि त्रिभुज चाहिन्छ।" }
+      ],
+      "ask": { "face": "curious", "act": "Open and patient, eyes on the pile.", "en": "Which piece is a triangle?", "ne": "कुन टुक्रा त्रिभुज हो?" },
+      "options": [
+        { "id": "square", "thing": "square", "reply": { "face": "warm", "act": "Tapping round the piece, four soft taps.", "en": "Count these corners. There is one too many.", "ne": "यसका कुना गन। एउटा बढी छ।" } },
+        { "id": "thin-triangle", "thing": "thin-triangle", "right": true },
+        { "id": "circle", "thing": "circle", "reply": { "face": "warm", "act": "Spinning the round piece, smiling.", "en": "This one is round, with no corners.", "ne": "यो त गोलो छ, कुनै कुना छैन।" } }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        { "by": "elder", "face": "warm", "act": "Threading the needle for the last time, squinting.", "en": "One hole left. It has four corners.", "ne": "अब एउटा प्वाल बाँकी। यसका चार कुना छन्।" }
+      ],
+      "ask": { "face": "curious", "act": "Curious which piece it will be, a clear stress on four.", "en": "Which piece has four corners?", "ne": "कुन टुक्राका चार वटा कुना छन्?" },
+      "options": [
+        { "id": "thin-triangle", "thing": "thin-triangle", "reply": { "face": "warm", "act": "Touching both ends and the side, counting softly.", "en": "This one has only three corners.", "ne": "यसका त तीन वटा मात्र कुना छन्।" } },
+        { "id": "circle", "thing": "circle", "reply": { "face": "warm", "act": "Sliding all the way round without stopping.", "en": "My finger never stops. There are no corners.", "ne": "औँला कतै रोकिँदैन। कुनै कुना छैन।" } },
+        { "id": "tilted-square", "thing": "tilted-square", "right": true }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        { "by": "elder", "face": "glad", "act": "Shaking out the finished quilt, pleased, then patting the mat.", "en": "All mended! Now, a riddle for you.", "ne": "सिरक तयार भयो! अब एउटा प्रश्न।" },
+        { "face": "warm", "act": "Naming the things on the mat one at a time.", "en": "A samosa. A bangle. A book.", "ne": "समोसा। चुरा। किताब।" }
+      ],
+      "ask": { "face": "curious", "act": "Playful, enjoying the riddle.", "en": "Which one is shaped like a circle?", "ne": "कुनचाहिँ वृत्त जस्तो छ?" },
+      "options": [
+        { "id": "samosa", "thing": "samosa", "reply": { "face": "warm", "act": "Hungry, pointing at the tips one by one.", "en": "The samosa has three corners, like a triangle.", "ne": "समोसाका त तीन कुना छन्, त्रिभुज जस्तै।" } },
+        { "id": "bangle", "thing": "bangle", "right": true },
+        { "id": "book", "thing": "book", "reply": { "face": "warm", "act": "Tapping the corners of the cover.", "en": "The book has four corners.", "ne": "किताबका त चार वटा कुना छन्।" } }
+      ]
+    },
+    {
+      "id": "sticks",
+      "type": "do",
+      "help": "alone",
+      "materials": [{ "en": "Seven short sticks", "ne": "सात वटा छोटा सिन्का" }],
+      "say": [
+        { "face": "glad", "act": "Off on a new hunt. Pause after it.", "en": "Find seven short sticks.", "ne": "सात वटा छोटा सिन्का खोज।" },
+        { "face": "warm", "act": "Laying down pretend sticks. A long pause after it.", "en": "Make a triangle with three sticks.", "ne": "तीन वटा सिन्काले त्रिभुज बनाऊ।" },
+        { "face": "warm", "act": "One more challenge. A long pause after it.", "en": "Make a shape with four sticks.", "ne": "चार वटा सिन्काले अर्को आकार बनाऊ।" },
+        { "face": "curious", "act": "Leaning in to look at what was made.", "en": "How many corners does each one have?", "ne": "कुनका कति वटा कुना भए?" }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        { "by": "friend", "face": "glad", "act": "Muffled, from somewhere under the quilt.", "en": "It's warm in here! I'm not coming out.", "ne": "भित्र कति न्यानो! म त निस्किन्नँ।" },
+        { "by": "elder", "face": "warm", "act": "Chuckling, tucking in a pair of feet.", "en": "Then count the corners from in there!", "ne": "त्यसो भए भित्रैबाट कुना गन है!" }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": { "en": "One idea: corners tell shapes apart. Three corners, a triangle. Four corners and four straight sides, a four-sided shape. A circle has none. Turning or stretching a triangle does not change its name.", "ne": "एउटै कुरा: कुना गनेर आकार चिनिन्छ। तीन कुना भए त्रिभुज, चार कुना र चार सिधा भुजा भए चतुर्भुज। वृत्तको कुना हुँदैन। घुमाए वा तन्काए पनि त्रिभुज त्रिभुजै रहन्छ।" },
+    "tryIt": { "en": "Look for shapes at home: a window, a plate, a folded scarf. Ask, “How many corners?” before asking the name.", "ne": "घरमा आकार खोज्नुहोस्: झ्याल, थाल, पट्याएको पछ्यौरा। नाम सोध्नुअघि “कति वटा कुना छन्?” भनी सोध्नुहोस्।" }
+  },
+  "notes": [
+    "Scope: the Grade 1 outcome is to recognise triangle, quadrilateral and circle in things around us. Next lessons: finding each shape around school; sides as well as corners; drawing the shapes.",
+    "Likely mistake: only an upright, even triangle is accepted as a triangle, and a square on its corner is not seen as four-sided. The upside-down, thin and tilted pieces are there for it.",
+    "English says “four-sided shape” for चतुर्भुज; “quadrilateral” is too long for this age. Squares and rectangles are not named in speech.",
+    "The two holes for triangles and the one for a tilted square must be readable in the quilt picture.",
+    "सिन्का are short twigs or broom straws. The grown-up should check that the ends are not sharp.",
+    "Check with a fluent reader: ठ्याक्कै मिल्ने, उति नै छन्?, त्रिभुजै रहन्छ."
+  ]
+}

@@ -1,0 +1,580 @@
+{
+  "format": 1,
+  "id": "g1-serofero-09",
+  "chapterId": "g1-serofero-09",
+  "topics": [
+    "g1-serofero-09-01"
+  ],
+  "grade": 1,
+  "subject": "serofero",
+  "title": {
+    "en": "No bus tomorrow",
+    "ne": "भोलि बस छैन"
+  },
+  "goal": {
+    "en": "Say how a phone, a radio and a letter each carry news.",
+    "ne": "फोन, रेडियो र चिठीले खबर कसरी पुर्‍याउँछन् भन्ने।"
+  },
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "lines": {},
+  "things": {
+    "radio": {
+      "en": "Radio",
+      "ne": "रेडियो",
+      "describe": "One small portable radio with a round speaker, a dial and a raised aerial. No letters or numbers."
+    },
+    "minibus": {
+      "en": "Small bus",
+      "ne": "सानो बस",
+      "describe": "A small, bright passenger bus seen from the side, door open. The windows are dark, so nobody inside can be seen. A clear plain space on its side for a numeral label. No writing."
+    },
+    "phone": {
+      "en": "Phone",
+      "ne": "फोन",
+      "describe": "One plain smartphone, held upright, the camera side facing us. No logo or letters."
+    },
+    "letter": {
+      "en": "Letter",
+      "ne": "चिठी",
+      "describe": "One plain paper envelope with a blank stamp in the corner and a folded page showing from the top. No writing."
+    },
+    "calling-child": {
+      "en": "Calling out",
+      "ne": "ठूलो स्वरले बोलाएको",
+      "describe": "One child on a hillside with both hands cupped around a wide-open mouth, calling out."
+    }
+  },
+  "steps": [
+    {
+      "id": "news",
+      "type": "tell",
+      "help": "show",
+      "show": [
+        {
+          "thing": "radio"
+        },
+        {
+          "thing": "minibus"
+        }
+      ],
+      "say": [
+        {
+          "face": "urgent",
+          "act": "Head tilted to the radio, then sitting bolt upright.",
+          "en": "The radio says no bus tomorrow! The road is blocked.",
+          "ne": "रेडियोले भन्यो, भोलि बस चल्दैन! बाटो बन्द।"
+        },
+        {
+          "face": "urgent",
+          "act": "The worry lands: somebody will be left waiting.",
+          "en": "{elder} is coming by that bus!",
+          "ne": "{elder} त त्यही बसमा आउने!"
+        },
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Quick, already looking for a plan.",
+          "en": "{elder} doesn’t know. We must tell!",
+          "ne": "{elder}लाई थाहा छैन। खबर गर्नुपर्छ!"
+        }
+      ]
+    },
+    {
+      "id": "three-ways",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "radio",
+          "say": {
+            "face": "glad",
+            "act": "Swaying to a tune, then cupping an ear.",
+            "en": "The radio talks and sings. We listen.",
+            "ne": "रेडियो बोल्छ, गाउँछ। हामी सुन्छौँ।"
+          }
+        },
+        {
+          "thing": "phone",
+          "say": {
+            "face": "warm",
+            "act": "Hand to ear like a phone, chatting back and forth.",
+            "en": "On a phone, we talk and they answer.",
+            "ne": "फोनमा हामी बोल्छौँ, उताबाट जवाफ आउँछ।"
+          }
+        },
+        {
+          "thing": "letter",
+          "say": {
+            "face": "warm",
+            "act": "Folding paper carefully, then waving it off on its journey.",
+            "en": "A letter carries our paper. It takes days.",
+            "ne": "चिठीले हाम्रो कागज लैजान्छ। पुग्न धेरै दिन लाग्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tell-elder",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "curious",
+          "act": "Looking out over the hills to where the village must be.",
+          "en": "{elder} is far away. The bus leaves in the morning.",
+          "ne": "{elder} टाढा हुनुहुन्छ। बस बिहानै चढ्ने हो।"
+        }
+      ],
+      "ask": {
+        "face": "urgent",
+        "act": "Time is short; excited more than scared.",
+        "en": "How can we tell {elder} today?",
+        "ne": "आजै कसरी खबर गर्ने?"
+      },
+      "options": [
+        {
+          "id": "calling-child",
+          "thing": "calling-child",
+          "text": {
+            "face": "warm",
+            "act": "Naming one choice: hands cupped, half a shout.",
+            "en": "Call out loudly",
+            "ne": "ठूलो स्वरले बोलाउने"
+          },
+          "reply": {
+            "by": "friend",
+            "face": "shy",
+            "act": "A huge hopeful shout on the name, then listening to nothing at all.",
+            "en": "{elder}! ... No answer. It’s too far.",
+            "ne": "{elder}! ... अहँ, सुन्नुभएन। धेरै टाढा छ।"
+          }
+        },
+        {
+          "id": "letter",
+          "thing": "letter",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: light as paper.",
+            "en": "Letter",
+            "ne": "चिठी"
+          },
+          "reply": {
+            "face": "warm",
+            "act": "Counting days on fingers, shaking the head.",
+            "en": "A letter takes days. We need to tell today.",
+            "ne": "चिठी पुग्न धेरै दिन लाग्छ। आजै चाहिन्छ।"
+          }
+        },
+        {
+          "id": "phone",
+          "thing": "phone",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: a cheerful little ring in it.",
+            "en": "Phone",
+            "ne": "फोन"
+          },
+          "right": true,
+          "reply": {
+            "by": "elder",
+            "face": "glad",
+            "act": "On the phone: surprised, then grateful, a warm chuckle.",
+            "en": "Hello? Oh! Then I’ll come the day after.",
+            "ne": "हेलो? ए, हो र! अब पर्सि आउँछु।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "type": "match",
+      "help": "together",
+      "ask": {
+        "face": "curious",
+        "act": "Spreading the three out, inviting a friend to think.",
+        "en": "What is each one good for? Match them.",
+        "ne": "कुन के गर्न काम लाग्छ? मिलाऊ।"
+      },
+      "pairs": [
+        {
+          "id": "phone",
+          "a": {
+            "thing": "phone",
+            "text": {
+              "face": "warm",
+              "act": "Naming one card: a cheerful little ring in it.",
+              "en": "Phone",
+              "ne": "फोन"
+            }
+          },
+          "b": {
+            "text": {
+              "face": "warm",
+              "act": "Chatty, as if a dear voice is on the line.",
+              "en": "To talk with someone far away",
+              "ne": "टाढाको मान्छेसँग कुरा गर्न"
+            }
+          }
+        },
+        {
+          "id": "letter",
+          "a": {
+            "thing": "letter",
+            "text": {
+              "face": "warm",
+              "act": "Naming one card: light as paper.",
+              "en": "Letter",
+              "ne": "चिठी"
+            }
+          },
+          "b": {
+            "text": {
+              "face": "warm",
+              "act": "Neat and careful, sealing the edge.",
+              "en": "To send a paper drawing",
+              "ne": "कागजको चित्र पठाउन"
+            }
+          }
+        },
+        {
+          "id": "radio",
+          "a": {
+            "thing": "radio",
+            "text": {
+              "face": "warm",
+              "act": "Naming one card: a hint of a crackly tune.",
+              "en": "Radio",
+              "ne": "रेडियो"
+            }
+          },
+          "b": {
+            "text": {
+              "face": "warm",
+              "act": "Sitting back to enjoy it.",
+              "en": "To listen to news and songs",
+              "ne": "समाचार र गीत सुन्न"
+            }
+          }
+        }
+      ],
+      "reply": {
+        "face": "warm",
+        "act": "Acting each one out with the hands.",
+        "en": "Do we talk, listen, or send paper?",
+        "ne": "यसमा बोल्छौँ, सुन्छौँ, कि कागज पठाउँछौँ?"
+      }
+    },
+    {
+      "id": "call",
+      "type": "do",
+      "help": "together",
+      "say": [
+        {
+          "face": "glad",
+          "act": "Making a phone out of a hand, setting up the game.",
+          "en": "Make your hand a phone. Ring, ring!",
+          "ne": "हातलाई फोन बनाऊ। ट्रिङ ट्रिङ!"
+        },
+        {
+          "face": "warm",
+          "act": "Playing the one who picks up.",
+          "en": "Say namaste. Then say your name.",
+          "ne": "पहिले नमस्ते भन। अनि आफ्नो नाम भन।"
+        },
+        {
+          "face": "curious",
+          "act": "Leaning into the hand-phone, eager for the gossip.",
+          "en": "Now tell your news. What did you eat today?",
+          "ne": "अब खबर सुनाऊ। आज के खायौ?"
+        }
+      ]
+    },
+    {
+      "id": "alone-radio",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        "alone",
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Reporting a very rude conversation, truly puzzled.",
+          "en": "I asked it, “How are you?”",
+          "ne": "मैले सोधेँ, “तिमीलाई कस्तो छ?”"
+        },
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Baffled, scratching the head, starting to laugh.",
+          "en": "No answer! It just went on singing.",
+          "ne": "जवाफै दिएन! गीत मात्र गाइरह्यो।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Holding back a giggle; no hint.",
+        "en": "What was {friend} talking to?",
+        "ne": "{friend} केसँग बोलेको रहेछ?"
+      },
+      "options": [
+        {
+          "id": "phone",
+          "thing": "phone",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: a cheerful little ring in it.",
+            "en": "Phone",
+            "ne": "फोन"
+          },
+          "reply": {
+            "face": "warm",
+            "act": "Hand to ear, waiting for the reply that always comes.",
+            "en": "On a phone call, someone would answer.",
+            "ne": "फोन गरेको भए, उताबाट कोही बोल्थ्यो।"
+          }
+        },
+        {
+          "id": "radio",
+          "thing": "radio",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: a hint of a crackly tune.",
+            "en": "Radio",
+            "ne": "रेडियो"
+          },
+          "right": true,
+          "reply": {
+            "by": "friend",
+            "face": "glad",
+            "act": "Slapping the forehead, laughing.",
+            "en": "Oh! The radio can’t hear me!",
+            "ne": "ए! रेडियोले त मेरो कुरा सुन्दैन!"
+          }
+        },
+        {
+          "id": "letter",
+          "thing": "letter",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: light as paper.",
+            "en": "Letter",
+            "ne": "चिठी"
+          },
+          "reply": {
+            "face": "curious",
+            "act": "Holding an envelope to one ear.",
+            "en": "Put a letter to your ear. Does it sing?",
+            "ne": "चिठी कानमा राख। गीत गाउँछ र?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone-laugh",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [
+        {
+          "thing": "mango"
+        }
+      ],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Bouncing with news too good to keep.",
+          "en": "Our first mango is ripe! I must tell {elder}.",
+          "ne": "पहिलो आँप पाक्यो! {elder}लाई सुनाउँछु।"
+        },
+        {
+          "face": "warm",
+          "act": "Softer, missing that laugh.",
+          "en": "And I want to hear {elder} laugh now.",
+          "ne": "अनि {elder} हाँसेको अहिल्यै सुन्न मन छ।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Reaching out, hand hovering; no hint.",
+        "en": "What should I use?",
+        "ne": "मलाई के चाहिन्छ?"
+      },
+      "options": [
+        {
+          "id": "phone",
+          "thing": "phone",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: a cheerful little ring in it.",
+            "en": "Phone",
+            "ne": "फोन"
+          },
+          "right": true,
+          "reply": {
+            "by": "elder",
+            "face": "glad",
+            "act": "A big delighted laugh down the line.",
+            "en": "Ha ha! Save a piece for me!",
+            "ne": "हा हा! मलाई एक चाना राखिदेऊ!"
+          }
+        },
+        {
+          "id": "letter",
+          "thing": "letter",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: light as paper.",
+            "en": "Letter",
+            "ne": "चिठी"
+          },
+          "reply": {
+            "face": "warm",
+            "act": "Sealing it, then waiting with chin in hands.",
+            "en": "It gets there late. And a laugh? I can’t hear it.",
+            "ne": "ढिलो पुग्छ। हाँसेको पनि सुनिँदैन।"
+          }
+        },
+        {
+          "id": "radio",
+          "thing": "radio",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: a hint of a crackly tune.",
+            "en": "Radio",
+            "ne": "रेडियो"
+          },
+          "reply": {
+            "face": "curious",
+            "act": "Tapping the speaker and calling into it.",
+            "en": "The radio talks to us. Can {elder} hear me?",
+            "ne": "रेडियो त आफैँ बोल्छ। {elder}ले मलाई सुन्नुहुन्छ र?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone-drawing",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Holding up a very sticky, colourful page.",
+          "en": "I drew the mango! {elder} must have this very paper.",
+          "ne": "मैले आँपको चित्र बनाएँ! यही कागज {elder}लाई पठाउने।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Taking the page carefully by the corners.",
+        "en": "How can this paper reach {elder}?",
+        "ne": "यो कागज कसरी पठाउने?"
+      },
+      "options": [
+        {
+          "id": "radio",
+          "thing": "radio",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: a hint of a crackly tune.",
+            "en": "Radio",
+            "ne": "रेडियो"
+          },
+          "reply": {
+            "face": "glad",
+            "act": "Trying to push paper into the speaker, giggling.",
+            "en": "I can’t push paper into a radio!",
+            "ne": "रेडियोभित्र कागज कसरी हाल्ने!"
+          }
+        },
+        {
+          "id": "phone",
+          "thing": "phone",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: a cheerful little ring in it.",
+            "en": "Phone",
+            "ne": "फोन"
+          },
+          "reply": {
+            "face": "warm",
+            "act": "Fair and thoughtful, weighing it up.",
+            "en": "A phone sends my voice, not this paper.",
+            "ne": "फोनबाट आवाज जान्छ। यही कागज जाँदैन।"
+          }
+        },
+        {
+          "id": "letter",
+          "thing": "letter",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: light as paper.",
+            "en": "Letter",
+            "ne": "चिठी"
+          },
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [
+        {
+          "thing": "letter"
+        }
+      ],
+      "say": [
+        {
+          "by": "elder",
+          "face": "glad",
+          "act": "Stepping off the bus, dusty and laughing.",
+          "en": "Your call reached me. But no letter came!",
+          "ne": "तिमीहरूको फोन आयो। चिठी त आएन!"
+        },
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Working it out slowly, then a laugh.",
+          "en": "You came faster than our letter!",
+          "ne": "चिठीभन्दा पहिले त तपाईं पो आउनुभयो!"
+        },
+        {
+          "face": "curious",
+          "act": "Settling down close for a story.",
+          "en": "Ask an older person at home.",
+          "ne": "अब घरमा ठूलो मान्छेलाई सोध।"
+        },
+        {
+          "face": "curious",
+          "act": "Truly wondering what the answer will be.",
+          "en": "How did news come in their childhood?",
+          "ne": "उहाँ सानो हुँदा खबर कसरी आउँथ्यो?"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: news can travel in different ways. A phone lets two people talk, a radio speaks to many people at once, and a letter carries paper but takes time.",
+      "ne": "एउटै कुरा: खबर फरक-फरक तरिकाले पुग्छ। फोनमा दुवैतिरबाट कुरा हुन्छ, रेडियोले एकै पटक धेरैलाई सुनाउँछ, चिठीले कागज पुर्‍याउँछ तर समय लाग्छ।"
+    },
+    "tryIt": {
+      "en": "Make a real call to a relative together. Let your child greet, say their name and tell one piece of news. Agree on two rules: a grown-up dials, and we don’t tell strangers on the phone our name or where we live.",
+      "ne": "सँगै कुनै आफन्तलाई साँच्चै फोन गर्नुहोस्। बच्चालाई नमस्ते गर्न, नाम भन्न र एउटा खबर सुनाउन दिनुहोस्। दुई वटा नियम बनाउनुहोस्: फोन ठूलो मान्छेले लगाउने, अनि नचिनेको मान्छेलाई फोनमा नाम र ठेगाना नभन्ने।"
+    }
+  },
+  "notes": [
+    "Scope: Grade 1 outcomes for “Communication technology and market”: name everyday means of communication and talk with family and friends.",
+    "A phone can also play radio and send a photo, so each question turns on something only one of them can do: this very paper, an answer right now, or going on singing without answering.",
+    "The word “internet” and video calls are left for a later lesson.",
+    "Format gap: the voice on the radio has no speaker role, so {guide} passes the news on.",
+    "Check: “जवाफै दिएन” and “तिमीलाई कस्तो छ?” said to a radio, as a joke.",
+    "Next lessons: phone and electrical safety with devices; television and internet; means of transport we use and see; what families buy and sell at the market."
+  ]
+}

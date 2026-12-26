@@ -1,0 +1,299 @@
+{
+ "grade": 5,
+ "subject": "social",
+ "title": {
+  "en": "Social Studies and Human Values",
+  "ne": "सामाजिक अध्ययन तथा मानवमूल्य शिक्षा"
+ },
+ "status": "official",
+ "source": "Social Studies and Human Values, Grade 5, 2080 BS, https://moecdc.gov.np/category/textbook--g-/?page=6",
+ "chapters": [
+  {
+   "id": "g5-social-01",
+   "title": {
+    "en": "We and our community",
+    "ne": "हामी र हाम्रो समुदाय"
+   },
+   "topics": [
+    {
+     "id": "g5-social-01-01",
+     "title": {
+      "en": "Our community work",
+      "ne": "हाम्रा सामुदायिक कार्य"
+     }
+    },
+    {
+     "id": "g5-social-01-02",
+     "title": {
+      "en": "Let us take part in community work",
+      "ne": "सामुदायिक कार्यमा सहभागी होऔँ"
+     }
+    },
+    {
+     "id": "g5-social-01-03",
+     "title": {
+      "en": "Social relations in the community",
+      "ne": "समुदायमा सामाजिक सम्बन्ध"
+     }
+    },
+    {
+     "id": "g5-social-01-04",
+     "title": {
+      "en": "Our occupations and businesses",
+      "ne": "हाम्रा पेसा तथा व्यवसाय"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g5-social-02",
+   "title": {
+    "en": "Our human values",
+    "ne": "हाम्रो मानव मूल्य र मान्यता"
+   },
+   "topics": [
+    {
+     "id": "g5-social-02-01",
+     "title": {
+      "en": "Our traditional practices",
+      "ne": "हाम्रा परम्परागत प्रचलनहरू"
+     }
+    },
+    {
+     "id": "g5-social-02-02",
+     "title": {
+      "en": "Dress and way of life",
+      "ne": "वेशभूषा र रहनसहन"
+     }
+    },
+    {
+     "id": "g5-social-02-03",
+     "title": {
+      "en": "Our fairs, festivals and jatras",
+      "ne": "हाम्रा मेलापर्व र जात्राहरू"
+     }
+    },
+    {
+     "id": "g5-social-02-04",
+     "title": {
+      "en": "Inspiring people",
+      "ne": "प्रेरणादायी व्यक्तित्व"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g5-social-03",
+   "title": {
+    "en": "Civic awareness, duties and rights",
+    "ne": "नागरिक चेतना, कर्तव्य र अधिकार"
+   },
+   "topics": [
+    {
+     "id": "g5-social-03-01",
+     "title": {
+      "en": "Let us protect our heritage",
+      "ne": "सम्पदाहरूको संरक्षण गरौँ"
+     }
+    },
+    {
+     "id": "g5-social-03-02",
+     "title": {
+      "en": "Our traditional social rules",
+      "ne": "हाम्रा परम्परागत सामाजिक नियम"
+     }
+    },
+    {
+     "id": "g5-social-03-03",
+     "title": {
+      "en": "Disputes and how to settle them",
+      "ne": "विवाद र यसको समाधान"
+     }
+    },
+    {
+     "id": "g5-social-03-04",
+     "title": {
+      "en": "Road safety and care",
+      "ne": "सडक सुरक्षा र सावधानी"
+     }
+    },
+    {
+     "id": "g5-social-03-05",
+     "title": {
+      "en": "Services that keep us safe",
+      "ne": "सुरक्षामा सहयोगी सेवाहरु"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g5-social-04",
+   "title": {
+    "en": "Social problems and solutions",
+    "ne": "सामाजिक समस्या र समाधान"
+   },
+   "topics": [
+    {
+     "id": "g5-social-04-01",
+     "title": {
+      "en": "Building a good society",
+      "ne": "असल समाजको निर्माण"
+     }
+    },
+    {
+     "id": "g5-social-04-02",
+     "title": {
+      "en": "Awareness against drugs",
+      "ne": "लागुपदार्थ विरुद्धको सचेतना"
+     }
+    },
+    {
+     "id": "g5-social-04-03",
+     "title": {
+      "en": "Staying alert to theft and robbery",
+      "ne": "चोरी डकैतीबाट सचेत रहौँ"
+     }
+    },
+    {
+     "id": "g5-social-04-04",
+     "title": {
+      "en": "Organisations that help solve social problems",
+      "ne": "सामाजिक समस्या समाधानमा सङ्घसंस्थाहरू"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g5-social-05",
+   "title": {
+    "en": "Our past",
+    "ne": "हाम्रो विगत"
+   },
+   "topics": [
+    {
+     "id": "g5-social-05-01",
+     "title": {
+      "en": "Origin of the word Nepal",
+      "ne": "नेपाल शब्दको उत्पत्ति"
+     }
+    },
+    {
+     "id": "g5-social-05-02",
+     "title": {
+      "en": "Our historical objects",
+      "ne": "हाम्रा ऐतिहासिक वस्तुहरू"
+     }
+    },
+    {
+     "id": "g5-social-05-03",
+     "title": {
+      "en": "Our community, past and present",
+      "ne": "हाम्रो समुदायको विगत र वर्तमान"
+     }
+    },
+    {
+     "id": "g5-social-05-04",
+     "title": {
+      "en": "Social structure and way of life",
+      "ne": "सामाजिक संरचना र रहनसहन"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g5-social-06",
+   "title": {
+    "en": "Our economic activities",
+    "ne": "हाम्रा आर्थिक क्रियाकलाप"
+   },
+   "topics": [
+    {
+     "id": "g5-social-06-01",
+     "title": {
+      "en": "Respecting and supporting labour",
+      "ne": "श्रमको सम्मान र सहयोग"
+     }
+    },
+    {
+     "id": "g5-social-06-02",
+     "title": {
+      "en": "Our local economic activities",
+      "ne": "हाम्रा स्थानीय आर्थिक क्रियाकलाप"
+     }
+    },
+    {
+     "id": "g5-social-06-03",
+     "title": {
+      "en": "Our local goods",
+      "ne": "हाम्रा स्थानीय वस्तुहरू"
+     }
+    },
+    {
+     "id": "g5-social-06-04",
+     "title": {
+      "en": "Let us use goods made at home",
+      "ne": "स्वदेशी सामानहरूको प्रयोग गरौँ"
+     }
+    },
+    {
+     "id": "g5-social-06-05",
+     "title": {
+      "en": "Main economic activities of our country",
+      "ne": "हाम्रो देशका प्रमुख आर्थिक क्रियाकलाप"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g5-social-07",
+   "title": {
+    "en": "Our Earth",
+    "ne": "हाम्रो पृथ्वी"
+   },
+   "topics": [
+    {
+     "id": "g5-social-07-01",
+     "title": {
+      "en": "Solar system, planets and satellites",
+      "ne": "सौर्यमण्डल, ग्रह र उपग्रह"
+     }
+    },
+    {
+     "id": "g5-social-07-02",
+     "title": {
+      "en": "Structure of the Earth",
+      "ne": "पृथ्वीको बनावट"
+     }
+    },
+    {
+     "id": "g5-social-07-03",
+     "title": {
+      "en": "Nepal's natural features and climate",
+      "ne": "नेपालको प्राकृतिक स्वरूप र हावापानी"
+     }
+    },
+    {
+     "id": "g5-social-07-04",
+     "title": {
+      "en": "Vegetation and social life in Nepal",
+      "ne": "नेपालमा वनस्पति र सामाजिक जनजीवन"
+     }
+    },
+    {
+     "id": "g5-social-07-05",
+     "title": {
+      "en": "Let us identify disasters",
+      "ne": "विपत् पहिचान गरौं"
+     }
+    },
+    {
+     "id": "g5-social-07-06",
+     "title": {
+      "en": "Making and reading maps",
+      "ne": "नक्सा निर्माण र अध्ययन"
+     }
+    }
+   ]
+  }
+ ]
+}

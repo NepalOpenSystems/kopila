@@ -1,0 +1,22 @@
+{
+  "name": "Kopila",
+  "slug": "kopila",
+  "scheme": "kopila",
+  "identifier": "com.example.kopila",
+  "splashColor": "#35a3df",
+  "palette": {
+    "ink": "#1b2145",
+    "red": "#cf1436",
+    "redDark": "#8f0b24",
+    "gold": "#ffb800",
+    "goldDark": "#b87a00",
+    "hill": "#25713f",
+    "white": "#ffffff",
+    "sun": "#ffd257",
+    "cardEdge": "#b9c9dc",
+    "plate": "#d3deea",
+    "plateEdge": "#b3c3d6",
+    "plateInside": "#f7f9fc"
+  },
+  "petals": ["#e5254a", "#ffb800", "#ffffff"]
+}

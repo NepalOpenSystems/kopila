@@ -1,0 +1,148 @@
+{
+ "grade": 7,
+ "subject": "nepali",
+ "title": {
+  "en": "Nepali",
+  "ne": "नेपाली"
+ },
+ "status": "official",
+ "source": "Nepali, Grade 7, 2082 BS, https://moecdc.gov.np/category/textbook--g-/?page=9",
+ "chapters": [
+  {
+   "id": "g7-nepali-01",
+   "title": {
+    "en": "My country",
+    "ne": "मेरो देश"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-nepali-02",
+   "title": {
+    "en": "Bitter words, true virtue",
+    "ne": "तितो बोली सच्चा गुण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-nepali-03",
+   "title": {
+    "en": "The importance of self-employment",
+    "ne": "स्वरोजगारको महत्त्व"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-nepali-04",
+   "title": {
+    "en": "Writer Bhupi Sherchan",
+    "ne": "साहित्यकार भूपी शेरचन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-nepali-05",
+   "title": {
+    "en": "Yoga for a healthy life",
+    "ne": "स्वस्थ्य जीवनका लागि योग"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-nepali-06",
+   "title": {
+    "en": "A letter to a younger brother",
+    "ne": "भाइलाई चिठी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-nepali-07",
+   "title": {
+    "en": "Imagination",
+    "ne": "परिकल्पना"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-nepali-08",
+   "title": {
+    "en": "Buds of creation",
+    "ne": "सिर्जनाका कोपिला"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-nepali-09",
+   "title": {
+    "en": "Mother",
+    "ne": "आमा"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-nepali-10",
+   "title": {
+    "en": "Making good use of a chance",
+    "ne": "अवसरको सदुपयोग"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-nepali-11",
+   "title": {
+    "en": "Innocent",
+    "ne": "अबोध"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-nepali-12",
+   "title": {
+    "en": "Mother Teresa",
+    "ne": "मदर टेरेसा"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-nepali-13",
+   "title": {
+    "en": "Our duty towards senior citizens",
+    "ne": "जेष्ठ नागरिकहरूप्रति हाम्रो दायित्व"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-nepali-14",
+   "title": {
+    "en": "Along the banks of the Kali Gandaki",
+    "ne": "कालीगण्डकीको किनारै किनार"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-nepali-15",
+   "title": {
+    "en": "Spring",
+    "ne": "वसन्त"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-nepali-16",
+   "title": {
+    "en": "Honouring the teacher",
+    "ne": "गुरुको सम्मान"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-nepali-17",
+   "title": {
+    "en": "A permanent home",
+    "ne": "स्थायी बास"
+   },
+   "topics": []
+  }
+ ]
+}

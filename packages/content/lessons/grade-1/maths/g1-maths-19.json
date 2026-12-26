@@ -1,0 +1,432 @@
+{
+  "format": 1,
+  "id": "g1-maths-19",
+  "chapterId": "g1-maths-19",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "Is it morning already?", "ne": "बिहान भइसक्यो र?"},
+  "goal": {
+    "en": "Say whether something we do every day happens in the morning, afternoon, evening or at night.",
+    "ne": "दिनदिनै गर्ने काम बिहान, दिउँसो, बेलुका कि राति हुन्छ भन्ने।"
+  },
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "school-bag": {"en": "School bag", "ne": "स्कुल झोला", "describe": "One plain blue school backpack, zipped up, no words or logo."},
+    "rice-plate": {
+      "en": "Plate of food",
+      "ne": "खानाको थाल",
+      "describe": "One steel plate with rice, a small bowl of dal and some greens, seen from slightly above."
+    },
+    "morning": {
+      "en": "Morning",
+      "ne": "बिहान",
+      "describe": "A village yard in the morning: the sun half up behind hills, pale pink and yellow sky, a rooster crowing on a wall. No people, no writing."
+    },
+    "afternoon": {
+      "en": "Afternoon",
+      "ne": "दिउँसो",
+      "describe": "The same yard in the afternoon: the sun high in a clear blue sky, very short shadows, washing drying in the sun. No people, no writing."
+    },
+    "evening": {
+      "en": "Evening",
+      "ne": "बेलुका",
+      "describe": "The same yard in the evening: the sun half down behind hills on the other side, deep orange sky, goats walking in through the gate, a light in the window. No people, no writing."
+    },
+    "night": {
+      "en": "Night",
+      "ne": "राति",
+      "describe": "The same yard at night: dark blue sky, moon and stars, the window dark, a dog curled up asleep. No people, no writing."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "school-bag"}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Bursting out of a nap, hair on end, grabbing the bag. Total panic.",
+          "en": "It's morning! I'm late for school!",
+          "ne": "बिहान भइसकेछ! स्कुल जान ढिलो भयो!"
+        },
+        {
+          "face": "curious",
+          "act": "Looking at the sky, then at the friend, trying not to laugh.",
+          "en": "Wait. That was only a nap!",
+          "ne": "पर्ख न। त्यो त छोटो निद्रा मात्र थियो!"
+        },
+        {
+          "face": "warm",
+          "act": "Taking the friend's arm, sitting down side by side.",
+          "en": "Let's think about a whole day.",
+          "ne": "एक दिनमा के-के हुन्छ, सम्झौँ।"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "morning",
+          "say": {
+            "face": "glad",
+            "act": "Fresh and bright, with a little stretch.",
+            "en": "In the morning, the sun comes up. We wake up.",
+            "ne": "बिहान घाम झुल्किन्छ। हामी उठ्छौँ।"
+          }
+        },
+        {
+          "thing": "afternoon",
+          "say": {
+            "face": "warm",
+            "act": "Busy and sunny, squinting up a little.",
+            "en": "In the afternoon, the sun is high. We are at school.",
+            "ne": "दिउँसो घाम माथि हुन्छ। हामी स्कुलमा हुन्छौँ।"
+          }
+        },
+        {
+          "thing": "evening",
+          "say": {
+            "face": "warm",
+            "act": "Slower, hearing hooves come up the path.",
+            "en": "In the evening, the sun goes down. Goats come home.",
+            "ne": "बेलुका घाम अस्ताउँछ। बाख्रा घर आउँछन्।"
+          }
+        },
+        {
+          "thing": "night",
+          "say": {
+            "face": "hush",
+            "act": "Almost a whisper, so as not to wake anyone.",
+            "en": "At night, it is dark. We sleep.",
+            "ne": "राति अँध्यारो हुन्छ। हामी सुत्छौँ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "day",
+      "type": "order",
+      "help": "together",
+      "ask": {
+        "face": "curious",
+        "act": "Holding four pictures like cards, handing them over.",
+        "en": "Put the day in order. Start with morning.",
+        "ne": "दिनलाई क्रमले मिलाऊ। बिहानबाट सुरु गर।"
+      },
+      "hint": {
+        "face": "hush",
+        "act": "A quiet clue, eyes on the sky.",
+        "en": "First the sun comes up. Then it is high.",
+        "ne": "पहिले घाम झुल्किन्छ। अनि माथि पुग्छ।"
+      },
+      "items": [
+        {"id": "morning", "thing": "morning", "text": {"face": "warm", "act": "Naming one card: fresh, just awake.", "en": "Morning", "ne": "बिहान"}},
+        {
+          "id": "afternoon",
+          "thing": "afternoon",
+          "text": {"face": "warm", "act": "Naming one card: bright and busy.", "en": "Afternoon", "ne": "दिउँसो"}
+        },
+        {
+          "id": "evening",
+          "thing": "evening",
+          "text": {"face": "warm", "act": "Naming one card: slower, the day is winding down.", "en": "Evening", "ne": "बेलुका"}
+        },
+        {
+          "id": "night",
+          "thing": "night",
+          "text": {"face": "warm", "act": "Naming one card: soft, as if someone sleeps.", "en": "Night", "ne": "राति"}
+        }
+      ],
+      "reply": {
+        "face": "warm",
+        "act": "Following the sun across the sky with one arm.",
+        "en": "Follow the sun: up, high, down, then dark.",
+        "ne": "घामलाई पछ्याऊ: झुल्कियो, माथि पुग्यो, अस्तायो, अँध्यारो भयो।"
+      }
+    },
+    {
+      "id": "lunch",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "rice-plate"}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Hungry at the very thought, patting the stomach.",
+          "en": "At school we eat a snack at break!",
+          "ne": "स्कुलमा छुट्टी हुँदा हामी खाजा खान्छौँ!"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Naming the three cards clearly, rising at the end.",
+        "en": "When is that? Morning, afternoon or night?",
+        "ne": "त्यो कुन बेला हो? बिहान, दिउँसो कि राति?"
+      },
+      "hint": {"face": "hush", "act": "Shading the eyes as if the sun were right above.", "en": "The sun is high then.", "ne": "त्यति बेला घाम माथि हुन्छ।"},
+      "options": [
+        {
+          "id": "night",
+          "thing": "night",
+          "text": {"face": "warm", "act": "Naming one card: soft, as if someone sleeps.", "en": "Night", "ne": "राति"},
+          "reply": {
+            "face": "hush",
+            "act": "Whispering in a dark, empty school.",
+            "en": "At night, school is closed. It is dark.",
+            "ne": "राति त स्कुल बन्द हुन्छ। अँध्यारो हुन्छ।"
+          }
+        },
+        {
+          "id": "afternoon",
+          "thing": "afternoon",
+          "text": {"face": "warm", "act": "Naming one card: bright and busy.", "en": "Afternoon", "ne": "दिउँसो"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Happily smelling the food.", "en": "Yes, in the afternoon. The sun is high.", "ne": "हो, दिउँसो। घाम माथि हुन्छ।"}
+        },
+        {
+          "id": "morning",
+          "thing": "morning",
+          "text": {"face": "warm", "act": "Naming one card: fresh, just awake.", "en": "Morning", "ne": "बिहान"},
+          "reply": {
+            "face": "warm",
+            "act": "Picturing the sunrise and a sleepy yawn.",
+            "en": "In the morning, the sun is still low.",
+            "ne": "बिहान त घाम तलै हुन्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        "alone",
+        {
+          "face": "glad",
+          "act": "Doing a rooster under the breath, then a stretch.",
+          "en": "The rooster calls. We get out of bed.",
+          "ne": "भाले बास्यो। हामी ओछ्यानबाट उठ्यौँ।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Naming all three evenly, no favourite in the voice.",
+        "en": "When is that? Evening, night or morning?",
+        "ne": "त्यो कुन बेला हो? बेलुका, राति कि बिहान?"
+      },
+      "options": [
+        {
+          "id": "evening",
+          "thing": "evening",
+          "text": {"face": "warm", "act": "Naming one card: slower, the day is winding down.", "en": "Evening", "ne": "बेलुका"},
+          "reply": {
+            "face": "warm",
+            "act": "Watching the goats come in, slow and settled.",
+            "en": "In the evening, the goats come home. Bedtime is near.",
+            "ne": "बेलुका त बाख्रा घर आउँछन्। सुत्ने बेला हुन लाग्छ।"
+          }
+        },
+        {
+          "id": "night",
+          "thing": "night",
+          "text": {"face": "warm", "act": "Naming one card: soft, as if someone sleeps.", "en": "Night", "ne": "राति"},
+          "reply": {
+            "face": "hush",
+            "act": "Whispering, pointing at the sleeping dog.",
+            "en": "At night, we are still asleep.",
+            "ne": "राति त हामी सुतिरहेका हुन्छौँ।"
+          }
+        },
+        {
+          "id": "morning",
+          "thing": "morning",
+          "text": {"face": "warm", "act": "Naming one card: fresh, just awake.", "en": "Morning", "ne": "बिहान"},
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "face": "hush",
+          "act": "Very quiet, drawing the friend into the scene.",
+          "en": "Stars are out. Everyone at home is asleep.",
+          "ne": "आकाशमा तारा छन्। घरमा सबै सुतेका छन्।"
+        }
+      ],
+      "ask": {
+        "face": "hush",
+        "act": "Still whispering, naming all three evenly.",
+        "en": "When is that? Night, afternoon or evening?",
+        "ne": "त्यो कुन बेला हो? राति, दिउँसो कि बेलुका?"
+      },
+      "options": [
+        {
+          "id": "night",
+          "thing": "night",
+          "text": {"face": "warm", "act": "Naming one card: soft, as if someone sleeps.", "en": "Night", "ne": "राति"},
+          "right": true
+        },
+        {
+          "id": "afternoon",
+          "thing": "afternoon",
+          "text": {"face": "warm", "act": "Naming one card: bright and busy.", "en": "Afternoon", "ne": "दिउँसो"},
+          "reply": {
+            "face": "warm",
+            "act": "Squinting up into bright light.",
+            "en": "In the afternoon, we see the sun instead.",
+            "ne": "दिउँसो त घाम देखिन्छ, तारा देखिँदैन।"
+          }
+        },
+        {
+          "id": "evening",
+          "thing": "evening",
+          "text": {"face": "warm", "act": "Naming one card: slower, the day is winding down.", "en": "Evening", "ne": "बेलुका"},
+          "reply": {
+            "face": "warm",
+            "act": "Looking at the lit window, a pot still cooking.",
+            "en": "In the evening, people are still awake.",
+            "ne": "बेलुका त मान्छे अझै जागै हुन्छन्।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Still holding the bag, but not so sure any more.",
+          "en": "So what time is it now?",
+          "ne": "त्यसो भए अहिले कुन बेला हो त?"
+        },
+        {
+          "face": "curious",
+          "act": "Reporting two clues like a detective, giving nothing away.",
+          "en": "The sun is going down. The goats are back.",
+          "ne": "घाम अस्ताउँदै छ। बाख्रा पनि फर्किए।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Naming all three evenly, waiting with a smile.",
+        "en": "Is it morning, evening or afternoon?",
+        "ne": "अहिले बिहान हो, बेलुका हो कि दिउँसो?"
+      },
+      "options": [
+        {
+          "id": "morning",
+          "thing": "morning",
+          "text": {"face": "warm", "act": "Naming one card: fresh, just awake.", "en": "Morning", "ne": "बिहान"},
+          "reply": {
+            "face": "warm",
+            "act": "Understanding the mix-up: the two skies look alike.",
+            "en": "In the morning, the sun comes up. Now it goes down.",
+            "ne": "बिहान घाम झुल्किन्छ। अहिले त अस्ताउँदै छ।"
+          }
+        },
+        {
+          "id": "evening",
+          "thing": "evening",
+          "text": {"face": "warm", "act": "Naming one card: slower, the day is winding down.", "en": "Evening", "ne": "बेलुका"},
+          "right": true
+        },
+        {
+          "id": "afternoon",
+          "thing": "afternoon",
+          "text": {"face": "warm", "act": "Naming one card: bright and busy.", "en": "Afternoon", "ne": "दिउँसो"},
+          "reply": {
+            "face": "warm",
+            "act": "Pointing straight up, then down to the hill.",
+            "en": "In the afternoon, the sun is high. Look, it is low.",
+            "ne": "दिउँसो घाम माथि हुन्छ। हेर, अहिले त तल छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act-it",
+      "type": "do",
+      "help": "alone",
+      "say": [
+        {
+          "face": "glad",
+          "act": "Starting a guessing game, hands ready.",
+          "en": "Act something you do in the morning.",
+          "ne": "बिहान गर्ने एउटा काम अभिनय गर।"
+        },
+        {"face": "glad", "act": "Egging the friend on, lively.", "en": "Now something you do in the evening.", "ne": "अब बेलुका गर्ने काम अभिनय गर।"},
+        {
+          "face": "curious",
+          "act": "A cheeky dare to play it with someone at home.",
+          "en": "Can someone at home guess when it is?",
+          "ne": "कुन बेला हो, घरका कसैले भन्न सक्छन्?"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Lowering the bag, a slow grin, laughing at himself.",
+          "en": "It's evening! So I am not late.",
+          "ne": "बेलुका पो रहेछ! ढिलो भएको होइन रहेछ।"
+        },
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Calling from the kitchen door, dry and fond.",
+          "en": "Put the bag down. Come and eat!",
+          "ne": "झोला राख। आऊ, खाना खाऔँ!"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Halfway through the door already, happy again.",
+          "en": "School is in the morning. After I sleep!",
+          "ne": "स्कुल त भोलि बिहान हो। सुतेर उठेपछि!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: a day goes morning, afternoon, evening, night, always in that order. We can tell which it is from the sun and from what people are doing.",
+      "ne": "एउटै कुरा: दिन सधैँ बिहान, दिउँसो, बेलुका, राति गरी क्रमले चल्छ। घाम र मान्छेका काम हेरेर कुन बेला हो थाहा हुन्छ।"
+    },
+    "tryIt": {
+      "en": "During the day, stop and ask, “Is it morning, afternoon, evening or night? How do you know?” At bedtime, tell the day back to each other in order.",
+      "ne": "दिनमा बेला-बेला “अहिले बिहान हो, दिउँसो हो, बेलुका हो कि राति? कसरी थाहा भयो?” भनी सोध्नुहोस्। सुत्ने बेला दिनभरिका काम क्रमले सम्झनुहोस्।"
+    }
+  },
+  "notes": [
+    "Answers in order: afternoon, then unhelped morning, night, evening.",
+    "Morning and evening skies look alike, which is why the last check uses them. The pictures must differ: rooster and rising sun; goats, orange sky and lit window.",
+    "School times differ (some schools run early shifts). The lesson says only that children are at school in the afternoon.",
+    "In the picture for `lunch` the shared plate of food stands in for a school snack.",
+    "Next lessons: before and after; the seven days in order from Sunday; today, yesterday and tomorrow; what we do on which day. Reading a clock is Grade 2.",
+    "Check with a fluent reader: बेलुका or साँझ for sunset; घाम झुल्किन्छ and घाम अस्ताउँछ; भाले बास्यो; whether राति sits well as a label beside बिहान, दिउँसो and बेलुका (or रात)."
+  ]
+}

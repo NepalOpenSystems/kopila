@@ -1,0 +1,460 @@
+{
+  "format": 1,
+  "id": "g1-maths-20",
+  "chapterId": "g1-maths-20",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "Shopping at the market", "ne": "हाट बजारमा किनमेल"},
+  "goal": {
+    "en": "Read the numeral on a coin or note up to 100 rupees and say how many rupees it is.",
+    "ne": "१०० रुपियाँसम्मका सिक्का र नोटको अङ्क हेरेर कति रुपियाँ हो भन्ने।"
+  },
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "shopping-bag": {"en": "Shopping bag", "ne": "झोला", "describe": "A cloth shopping bag lying on its side, tipped over, open end facing us, empty."},
+    "orange": {"en": "Orange", "ne": "सुन्तला", "describe": "One round, ripe orange with a short stem and one green leaf."},
+    "comb": {"en": "Comb", "ne": "काइँयो", "describe": "One simple comb with wide teeth, lying at a slant."},
+    "cap": {"en": "Cap", "ne": "क्याप", "describe": "One plain cloth cap with a peak at the front, no logo or letters."},
+    "one-rupee-coin": {
+      "en": "One-rupee coin",
+      "ne": "एक रुपियाँको सिक्का",
+      "describe": "A simplified small round golden coin with a clear blank centre for the numeral. No writing."
+    },
+    "two-rupee-coin": {
+      "en": "Two-rupee coin",
+      "ne": "दुई रुपियाँको सिक्का",
+      "describe": "A simplified round golden coin, a little larger than the one-rupee coin, with a clear blank centre for the numeral. No writing."
+    },
+    "five-rupee-note": {
+      "en": "Five-rupee note",
+      "ne": "पाँच रुपियाँको नोट",
+      "describe": "A simplified drawing of Nepal's five rupee note, not a copy of the real one: mainly purple and brown, with a yak on it and a large clear blank space for the numeral. No writing, no portrait."
+    },
+    "ten-rupee-note": {
+      "en": "Ten-rupee note",
+      "ne": "दश रुपियाँको नोट",
+      "describe": "A simplified drawing of Nepal's ten rupee note, not a copy of the real one: mainly brown and pink, with a blackbuck on it and a large clear blank space for the numeral. No writing, no portrait."
+    },
+    "twenty-rupee-note": {
+      "en": "Twenty-rupee note",
+      "ne": "बिस रुपियाँको नोट",
+      "describe": "A simplified drawing of Nepal's twenty rupee note, not a copy of the real one: mainly orange, with a swamp deer on it and a large clear blank space for the numeral. No writing, no portrait."
+    },
+    "fifty-rupee-note": {
+      "en": "Fifty-rupee note",
+      "ne": "पचास रुपियाँको नोट",
+      "describe": "A simplified drawing of Nepal's fifty rupee note, not a copy of the real one: mainly blue, with a snow leopard on it and a large clear blank space for the numeral. No writing, no portrait."
+    },
+    "hundred-rupee-note": {
+      "en": "Hundred-rupee note",
+      "ne": "एक सय रुपियाँको नोट",
+      "describe": "A simplified drawing of Nepal's hundred rupee note, not a copy of the real one: mainly green, with a one-horned rhino on it and a large clear blank space for the numeral. No writing, no portrait."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "shopping-bag"}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Counting money into small hands, trusting them with it.",
+          "en": "Go to the market for me. Here is some money.",
+          "ne": "मेरा लागि हाट बजार जाऊ। ल, पैसा।"
+        },
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Fanning out the notes, a bit lost.",
+          "en": "So many kinds! Which one is which?",
+          "ne": "कति थरीका! कुन चाहिँ कति हो?"
+        },
+        {
+          "face": "warm",
+          "act": "Pointing at the corner of a note, sharing the trick.",
+          "en": "Look at the number on it.",
+          "ne": "त्यसमा लेखिएको अङ्क हेर।"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "one-rupee-coin",
+          "text": {"en": "1", "ne": "१"},
+          "say": {"face": "warm", "act": "Turning a small coin over in the fingers.", "en": "This coin is one rupee.", "ne": "यो सिक्का एक रुपियाँको हो।"}
+        },
+        {
+          "thing": "two-rupee-coin",
+          "text": {"en": "2", "ne": "२"},
+          "say": {
+            "face": "warm",
+            "act": "The next coin, a little clink in the voice.",
+            "en": "This coin is two rupees.",
+            "ne": "यो सिक्का दुई रुपियाँको हो।"
+          }
+        },
+        {
+          "thing": "five-rupee-note",
+          "text": {"en": "5", "ne": "५"},
+          "say": {"face": "glad", "act": "Unfolding the first note with a crackle.", "en": "This note is five rupees.", "ne": "यो नोट पाँच रुपियाँको हो।"}
+        },
+        {
+          "thing": "ten-rupee-note",
+          "text": {"en": "10", "ne": "१०"},
+          "say": {
+            "face": "glad",
+            "act": "Showing the numerals one by one.",
+            "en": "One and zero. This note is ten rupees.",
+            "ne": "एक र शून्य। यो नोट दश रुपियाँको हो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "orange", "count": 1}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Sniffing a fruit stall, then clear on the price.",
+          "en": "This orange costs ten rupees.",
+          "ne": "यो सुन्तलाको दश रुपियाँ पर्छ।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Holding the purse open, looking in.", "en": "Which one is ten rupees?", "ne": "दश रुपियाँ कुन हो?"},
+      "hint": {"face": "hush", "act": "Drawing the numerals in the air.", "en": "Look for one, and then zero.", "ne": "एक, अनि शून्य भएको खोज।"},
+      "options": [
+        {
+          "id": "r1",
+          "thing": "one-rupee-coin",
+          "text": {"en": "1", "ne": "१", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Agreeing about the one, then looking for its missing partner.",
+            "en": "This has only one. It is one rupee.",
+            "ne": "यसमा एक मात्र छ। यो एक रुपियाँ हो।"
+          }
+        },
+        {
+          "id": "r10",
+          "thing": "ten-rupee-note",
+          "text": {"en": "10", "ne": "१०", "silent": true},
+          "right": true,
+          "reply": {
+            "face": "glad",
+            "act": "Handing the note over, taking the orange.",
+            "en": "Yes, ten rupees! Here is our orange.",
+            "ne": "हो, दश रुपियाँ! ल, सुन्तला पाइयो।"
+          }
+        },
+        {
+          "id": "r5",
+          "thing": "five-rupee-note",
+          "text": {"en": "5", "ne": "५", "silent": true},
+          "reply": {"face": "warm", "act": "Reading the note kindly.", "en": "This is five rupees. We need ten.", "ne": "यो पाँच रुपियाँ हो। दश चाहिन्छ।"}
+        }
+      ]
+    },
+    {
+      "id": "bigger",
+      "type": "example",
+      "help": "show",
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Finding more in the purse, eyes wide.",
+          "en": "There are three more notes!",
+          "ne": "अझै तीन वटा नोट रहेछन्!"
+        }
+      ],
+      "lines": [
+        {
+          "thing": "twenty-rupee-note",
+          "text": {"en": "20", "ne": "२०"},
+          "say": {
+            "face": "warm",
+            "act": "Smoothing the note flat, a finger on each numeral.",
+            "en": "Two and zero. This is twenty rupees.",
+            "ne": "दुई र शून्य। यो बिस रुपियाँ हो।"
+          }
+        },
+        {
+          "thing": "fifty-rupee-note",
+          "text": {"en": "50", "ne": "५०"},
+          "say": {
+            "face": "warm",
+            "act": "The next note, a finger on each numeral.",
+            "en": "Five and zero. This is fifty rupees.",
+            "ne": "पाँच र शून्य। यो पचास रुपियाँ हो।"
+          }
+        },
+        {
+          "thing": "hundred-rupee-note",
+          "text": {"en": "100", "ne": "१००"},
+          "say": {
+            "face": "glad",
+            "act": "Impressed: this is the biggest one they have.",
+            "en": "One and two zeros. This is one hundred rupees!",
+            "ne": "एक र दुई वटा शून्य। यो एक सय रुपियाँ हो!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "names",
+      "type": "match",
+      "help": "together",
+      "ask": {
+        "face": "glad",
+        "act": "Dealing the notes out for a quick game.",
+        "en": "How many rupees is each note? Match them.",
+        "ne": "कुन नोट कति रुपियाँको हो? मिलाऊ।"
+      },
+      "hint": {"face": "hush", "act": "A quiet reminder.", "en": "Look at the first numeral on the note.", "ne": "नोटको पहिलो अङ्क हेर।"},
+      "pairs": [
+        {
+          "id": "r50",
+          "a": {"thing": "fifty-rupee-note", "text": {"en": "50", "ne": "५०", "silent": true}},
+          "b": {"text": {"face": "warm", "act": "Naming one card, clear and even.", "en": "Fifty rupees", "ne": "पचास रुपियाँ"}}
+        },
+        {
+          "id": "r100",
+          "a": {"thing": "hundred-rupee-note", "text": {"en": "100", "ne": "१००", "silent": true}},
+          "b": {"text": {"face": "warm", "act": "Naming one card, clear and even, unhurried.", "en": "One hundred rupees", "ne": "एक सय रुपियाँ"}}
+        },
+        {
+          "id": "r20",
+          "a": {"thing": "twenty-rupee-note", "text": {"en": "20", "ne": "२०", "silent": true}},
+          "b": {"text": {"face": "warm", "act": "Naming one card, clear, a light touch.", "en": "Twenty rupees", "ne": "बिस रुपियाँ"}}
+        }
+      ],
+      "reply": {
+        "face": "warm",
+        "act": "Slowly sorting it out, a finger under the numerals.",
+        "en": "Twenty starts with two. Fifty starts with five.",
+        "ne": "बिसमा दुई पहिले, पचासमा पाँच पहिले। फेरि हेर।"
+      }
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "corn", "count": 1}],
+      "say": [
+        "alone",
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Remembering the shopping list, drawn by the smell of roasting corn.",
+          "en": "{elder} wants corn. It costs twenty rupees.",
+          "ne": "{elder}ले मकै मगाउनुभएको छ। बिस रुपियाँ पर्छ।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Holding out the money, no hint in the voice.", "en": "Which one is twenty rupees?", "ne": "बिस रुपियाँ कुन हो?"},
+      "options": [
+        {
+          "id": "r2",
+          "thing": "two-rupee-coin",
+          "text": {"en": "2", "ne": "२", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Turning the coin over, looking for the zero.",
+            "en": "This has no zero. It is two rupees.",
+            "ne": "यसमा शून्य छैन। यो दुई रुपियाँ हो।"
+          }
+        },
+        {
+          "id": "r50",
+          "thing": "fifty-rupee-note",
+          "text": {"en": "50", "ne": "५०", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Reading the first numeral on the note.",
+            "en": "This starts with five. It is fifty rupees.",
+            "ne": "यसमा पाँच पहिले छ। यो पचास रुपियाँ हो।"
+          }
+        },
+        {"id": "r20", "thing": "twenty-rupee-note", "text": {"en": "20", "ne": "२०", "silent": true}, "right": true}
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "comb", "count": 1}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Mouth watering at the corn, then spotting the next stall.",
+          "en": "We have the corn. Now the comb!",
+          "ne": "मकै त किनियो। अब काइँयो!"
+        },
+        {
+          "face": "warm",
+          "act": "Asking the seller, passing the price on clearly.",
+          "en": "The comb costs fifty rupees.",
+          "ne": "काइँयोको पचास रुपियाँ पर्छ।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Looking through the money, patient.", "en": "Which one is fifty rupees?", "ne": "पचास रुपियाँ कुन हो?"},
+      "options": [
+        {"id": "r50", "thing": "fifty-rupee-note", "text": {"en": "50", "ne": "५०", "silent": true}, "right": true},
+        {
+          "id": "r5",
+          "thing": "five-rupee-note",
+          "text": {"en": "5", "ne": "५", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Agreeing about the five, then missing the zero.",
+            "en": "This has five, but no zero. Five rupees.",
+            "ne": "पाँच त छ, तर शून्य छैन। पाँच रुपियाँ।"
+          }
+        },
+        {
+          "id": "r20",
+          "thing": "twenty-rupee-note",
+          "text": {"en": "20", "ne": "२०", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Tapping the front numeral, unhurried.",
+            "en": "This starts with two. It is twenty rupees.",
+            "ne": "यसमा दुई पहिले छ। यो बिस रुपियाँ हो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "cap", "count": 1}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "The last thing on the list, wondering who it could be for.",
+          "en": "{elder} wants a cap too. Who is it for?",
+          "ne": "{elder}ले क्याप पनि मगाउनुभएको छ। कसलाई होला?"
+        },
+        {"face": "curious", "act": "A small whistle at the price.", "en": "The cap costs one hundred rupees!", "ne": "क्यापको त एक सय रुपियाँ पर्छ!"}
+      ],
+      "ask": {"face": "curious", "act": "Down to the last of the money, careful.", "en": "Which one is one hundred rupees?", "ne": "एक सय रुपियाँ कुन हो?"},
+      "options": [
+        {
+          "id": "r10",
+          "thing": "ten-rupee-note",
+          "text": {"en": "10", "ne": "१०", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Counting the zeros with a fingertip.",
+            "en": "This has one zero. It is ten rupees.",
+            "ne": "यसमा एउटा मात्र शून्य छ। यो दश रुपियाँ हो।"
+          }
+        },
+        {"id": "r100", "thing": "hundred-rupee-note", "text": {"en": "100", "ne": "१००", "silent": true}, "right": true},
+        {
+          "id": "r50",
+          "thing": "fifty-rupee-note",
+          "text": {"en": "50", "ne": "५०", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Reading the first numeral kindly.",
+            "en": "This starts with five. It is fifty rupees.",
+            "ne": "यसमा पाँच पहिले छ। यो पचास रुपियाँ हो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "type": "do",
+      "help": "alone",
+      "materials": [
+        {"en": "Five scraps of paper and a pencil", "ne": "पाँच टुक्रा कागज र पेन्सिल"},
+        {"en": "Things from around the house", "ne": "घरका केही सामान"}
+      ],
+      "show": [
+        {"text": {"en": "5", "ne": "५"}},
+        {"text": {"en": "10", "ne": "१०"}},
+        {"text": {"en": "20", "ne": "२०"}},
+        {"text": {"en": "50", "ne": "५०"}},
+        {"text": {"en": "100", "ne": "१००"}}
+      ],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Setting up a pretend shop. Pause after it.",
+          "en": "Make play notes. Write these numbers on paper.",
+          "ne": "खेल्ने नोट बनाऊ। कागजमा यी अङ्क लेख।"
+        },
+        {
+          "face": "curious",
+          "act": "Already the bossy shopkeeper, having fun.",
+          "en": "Now play shop. What costs twenty rupees?",
+          "ne": "अब पसल खेल। बिस रुपियाँ केको पर्छ?"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Taking the corn and comb, very pleased with them.",
+          "en": "Corn, comb, cap. You read every note!",
+          "ne": "मकै, काइँयो, क्याप। सबै नोट चिनेछौ!"
+        },
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Popping the cap on a small head, dry and loving.",
+          "en": "And this cap is for you.",
+          "ne": "अनि यो क्याप चाहिँ तिम्रै लागि।"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Speechless for half a second, then beaming.",
+          "en": "For me? Come, let's share the orange!",
+          "ne": "मलाई? आऊ, सुन्तला बाँडेर खाऔँ!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: the number on a coin or note tells how many rupees it is. Zeros matter: 2 and 20, 5 and 50, 10 and 100 are very different.",
+      "ne": "एउटै कुरा: सिक्का वा नोट कति रुपियाँको हो, त्यसमा लेखिएको अङ्कले बताउँछ। शून्यले ठूलो फरक पार्छ: २ र २०, ५ र ५०, १० र १००।"
+    },
+    "tryIt": {
+      "en": "When you pay for something, let the child look at the notes in your hand and find the one you name. Let them see both sides: the numerals are written in two ways.",
+      "ne": "केही किन्दा हातका नोट बच्चालाई देखाउनुहोस् र तपाईंले भनेको नोट खोज्न लगाउनुहोस्। दुवैतिर हेर्न दिनुहोस्: अङ्क दुई तरिकाले लेखिएको हुन्छ।"
+    }
+  },
+  "notes": [
+    "Answers in order: 10, then unhelped 20, 50, 100. Each thing is paid for with one exact note, so there is no change and no adding.",
+    "The numerals on the option cards are marked \"silent\", because hearing them would give the answer.",
+    "Check before drawing: the animals (5 yak, 10 blackbuck, 20 swamp deer, 50 snow leopard, 100 one-horned rhino) and main colours on the notes now in use; which coins are still common (1 and 2 are used here; 5 and 10 rupee coins also exist); and the rules on showing banknotes. New designs are printed from time to time.",
+    "Prices are only for the story. Check they are believable.",
+    "Next lessons: three coins of one rupee are less than one five-rupee note; making 10 from smaller money; what can I buy.",
+    "Check with a fluent reader: रुपियाँ as the curriculum spells it, and दश रुपियाँ पर्छ with सुन्तलाको."
+  ]
+}

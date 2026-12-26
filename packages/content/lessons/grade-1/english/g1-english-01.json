@@ -1,0 +1,341 @@
+{
+  "format": 1,
+  "id": "g1-english-01",
+  "chapterId": "g1-english-01",
+  "topics": ["g1-english-01-01"],
+  "grade": 1,
+  "subject": "english",
+  "title": {"en": "Oranges for the family", "ne": "परिवारलाई सुन्तला"},
+  "goal": {
+    "en": "Understand and say mother, father, sister and brother in English.",
+    "ne": "अङ्ग्रेजीमा आमा, बुबा, दिदीबहिनी र दाजुभाइ भनेको बुझ्ने र भन्ने।"
+  },
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "en",
+  "things": {
+    "orange": {"en": "Orange", "ne": "सुन्तला", "describe": "One round, ripe orange with a short stem and one green leaf."},
+    "mother": {
+      "en": "Mother",
+      "ne": "आमा",
+      "describe": "A woman of about 35, head to knees, smiling, in a plain kurta and shawl. Clearly a grown-up, so she is not taken for the older sister."
+    },
+    "father": {
+      "en": "Father",
+      "ne": "बुबा",
+      "describe": "A man of about 40, head to knees, with a short moustache, a shirt and rolled-up sleeves. Clearly older than the older brother."
+    },
+    "older-sister": {
+      "en": "Older sister",
+      "ne": "दिदी",
+      "describe": "A girl of about fifteen in a school shirt and skirt, two long plaits, a school bag on her back. Clearly younger than the mother. Full figure, facing front."
+    },
+    "younger-sister": {"en": "Younger sister", "ne": "बहिनी", "describe": "A small girl of about 3 in a red frock and slippers."},
+    "older-brother": {
+      "en": "Older brother",
+      "ne": "दाजु",
+      "describe": "A boy of about 14 in a school shirt, sitting in a wheelchair with a football on his lap, grinning. Clearly a teenager."
+    },
+    "younger-brother": {
+      "en": "Younger brother",
+      "ne": "भाइ",
+      "describe": "A small boy of about four in shorts and a T-shirt, holding a toy ball. Full figure, facing front."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "orange", "count": 5}],
+      "say": [
+        "hello",
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Calling from the gate with both arms full, very pleased with the English sentence.",
+          "all": "Hello! Oranges for your family!"
+        },
+        {
+          "face": "curious",
+          "act": "Amused by the friend, leaning over to share the news, then pulling the listener in.",
+          "en": "{friend} has oranges. Who are they for?",
+          "ne": "{friend}को आज अङ्ग्रेजी मात्रै! सुनौँ, सुन्तला कसलाई?"
+        }
+      ]
+    },
+    {
+      "id": "parents",
+      "type": "example",
+      "help": "show",
+      "say": [
+        {
+          "face": "warm",
+          "act": "Proud and a little formal, as when a guest is at the door and you point out your own people.",
+          "en": "Look, my mother and my father.",
+          "ne": "हेर, मेरी आमा र मेरो बुबा।"
+        }
+      ],
+      "lines": [
+        {
+          "thing": "mother",
+          "say": {"face": "warm", "act": "Fond and proud, a small pause before the last word so it stands out.", "all": "This is my mother."}
+        },
+        {"thing": "father", "say": {"face": "glad", "act": "Same pride, a little cheekier. Lean on the last word.", "all": "This is my father."}}
+      ]
+    },
+    {
+      "id": "give-father",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "curious",
+          "act": "Turning to the listener for help, one hand on the orange.",
+          "en": "Who gets this orange? Touch.",
+          "ne": "यो सुन्तला कसलाई हो? छोएर देखाऊ।"
+        }
+      ],
+      "ask": {"by": "friend", "face": "glad", "act": "Holding out the orange, clear and slow on the person.", "all": "An orange for your father!"},
+      "options": [
+        {
+          "id": "mother",
+          "thing": "mother",
+          "reply": {
+            "face": "warm",
+            "act": "Friendly, pointing with the voice from one parent to the other.",
+            "en": "That is Mother. This one is for Father.",
+            "ne": "उहाँ त आमा। यो सुन्तला बुबालाई हो।"
+          }
+        },
+        {"id": "father", "thing": "father", "right": true}
+      ]
+    },
+    {
+      "id": "siblings",
+      "type": "example",
+      "help": "show",
+      "say": [
+        {
+          "face": "glad",
+          "act": "Out of breath, as the four of them come out of the door.",
+          "en": "Here come my sisters and brothers!",
+          "ne": "दिदी, बहिनी, दाजु, भाइ, सबै आए!"
+        },
+        {
+          "face": "hush",
+          "act": "Letting the listener in on a funny little secret about English.",
+          "en": "Older or younger, it is the same word.",
+          "ne": "अङ्ग्रेजीमा दिदी र बहिनीलाई एउटै शब्द! दाजु र भाइलाई पनि।"
+        }
+      ],
+      "lines": [
+        {
+          "thing": "older-sister",
+          "say": {"face": "warm", "act": "Admiring, looking up at someone taller. Lean on \"sister\".", "all": "This is my sister."}
+        },
+        {
+          "thing": "younger-sister",
+          "say": {"face": "glad", "act": "Tickled, looking down at a tiny one. \"Too\" is the joke.", "all": "This is my sister too."}
+        },
+        {
+          "thing": "older-brother",
+          "say": {"face": "warm", "act": "A friendly nudge to a big boy. Lean on \"brother\".", "all": "This is my brother."}
+        },
+        {
+          "thing": "younger-brother",
+          "say": {"face": "glad", "act": "Laughing as the smallest one hides. \"Too\" is the joke again.", "all": "This is my brother too."}
+        }
+      ]
+    },
+    {
+      "id": "chant",
+      "type": "tell",
+      "help": "together",
+      "show": [{"thing": "mother"}, {"thing": "father"}, {"thing": "older-sister"}, {"thing": "older-brother"}],
+      "say": [
+        {"face": "glad", "act": "Clapping hands to start a game.", "en": "Clap, and say it with me.", "ne": "ताली बजाऊ, मसँगै भन।"},
+        {
+          "face": "glad",
+          "act": "A clapping chant, one clap on each word, with room after each for the child to join in.",
+          "all": "Mother, father, sister, brother!"
+        },
+        {"face": "warm", "act": "The happy last line of the chant, arms wide open.", "all": "This is my family!"}
+      ]
+    },
+    {
+      "id": "give-brother",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "curious",
+          "act": "Head on one side, listening hard for the friend.",
+          "en": "Listen. Who is this one for?",
+          "ne": "सुन त, यो चाहिँ कसलाई?"
+        }
+      ],
+      "ask": {"by": "friend", "face": "glad", "act": "Swinging the next orange by its leaf, clear on the person.", "all": "An orange for your brother!"},
+      "options": [
+        {"id": "younger-brother", "thing": "younger-brother", "right": true},
+        {
+          "id": "older-sister",
+          "thing": "older-sister",
+          "reply": {
+            "face": "shy",
+            "act": "A little giggle, then helpful.",
+            "en": "That is my sister. This is for my brother.",
+            "ne": "यी त दिदी। यो सुन्तला भाइलाई हो।"
+          }
+        },
+        {
+          "id": "mother",
+          "thing": "mother",
+          "reply": {
+            "face": "warm",
+            "act": "Kindly, then a look down towards the little boy.",
+            "en": "That is Mother. This is for my brother.",
+            "ne": "उहाँ त आमा। यो सुन्तला भाइलाई हो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": ["alone"],
+      "ask": {"by": "friend", "face": "warm", "act": "Polite and careful, offering the orange with both hands.", "all": "An orange for your mother!"},
+      "options": [
+        {
+          "id": "older-sister",
+          "thing": "older-sister",
+          "reply": {
+            "face": "warm",
+            "act": "Easy and friendly, then looking round for Mother.",
+            "en": "That is my sister. This is for Mother.",
+            "ne": "यी त दिदी। यो सुन्तला आमालाई हो।"
+          }
+        },
+        {
+          "id": "father",
+          "thing": "father",
+          "reply": {
+            "face": "shy",
+            "act": "Smiling, because Father already has an orange in his hand.",
+            "en": "Father has one. This is for Mother.",
+            "ne": "बुबाले त पाइसक्नुभयो। यो सुन्तला आमालाई हो।"
+          }
+        },
+        {"id": "mother", "thing": "mother", "right": true}
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "ask": {"by": "friend", "face": "glad", "act": "Bending down to someone small, but giving nothing away.", "all": "An orange for your sister!"},
+      "options": [
+        {
+          "id": "younger-brother",
+          "thing": "younger-brother",
+          "reply": {
+            "face": "shy",
+            "act": "Giggling, as the little one reaches for a second orange.",
+            "en": "That is my brother. This is for my sister.",
+            "ne": "यो त भाइ। यो सुन्तला बहिनीलाई हो।"
+          }
+        },
+        {"id": "younger-sister", "thing": "younger-sister", "right": true},
+        {
+          "id": "mother",
+          "thing": "mother",
+          "reply": {
+            "face": "warm",
+            "act": "Soft, nodding at the orange Mother is peeling.",
+            "en": "Mother has one. This is for my sister.",
+            "ne": "आमाले त पाइसक्नुभयो। यो सुन्तला बहिनीलाई हो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "ask": {
+        "by": "friend",
+        "face": "curious",
+        "act": "Looking all round the yard, then itching to go and play.",
+        "all": "Where is your brother? Let's play!"
+      },
+      "options": [
+        {"id": "older-brother", "thing": "older-brother", "right": true},
+        {
+          "id": "father",
+          "thing": "father",
+          "reply": {
+            "face": "shy",
+            "act": "Amused at the thought, then pointing with the voice towards the boy with the ball.",
+            "en": "That is Father. Find my brother.",
+            "ne": "उहाँ त बुबा। खोजेको त दाजुलाई हो।"
+          }
+        },
+        {
+          "id": "older-sister",
+          "thing": "older-sister",
+          "reply": {
+            "face": "warm",
+            "act": "Close, but not quite. Light, with a hint of the ball game waiting.",
+            "en": "That is my sister. Find my brother.",
+            "ne": "यी त दिदी। खोजेको त दाजुलाई हो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "thing": "orange",
+      "groups": [1],
+      "say": [
+        {"by": "friend", "face": "glad", "act": "A surprise from behind the back: one last orange.", "all": "And an orange for you!"},
+        {
+          "face": "warm",
+          "act": "Happy and close, sitting down in the sun with sticky fingers.",
+          "en": "Let's all share! Now show me your family.",
+          "ne": "सबै मिलेर खाऔँ! अब तिम्रो परिवार देखाऊ न।"
+        },
+        {
+          "face": "curious",
+          "act": "Whispered plan for a new game at home.",
+          "en": "Point to someone at home. Say it in English.",
+          "ne": "घरमा कसैलाई देखाएर अङ्ग्रेजीमा भन।"
+        },
+        {"face": "glad", "act": "Showing how it goes, bright and easy, then leaving room for the child.", "all": "This is my sister."}
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "Four English words: mother, father, sister, brother. English uses one word, sister, for older and younger sisters, and one word, brother, for older and younger brothers.",
+      "ne": "चार वटा अङ्ग्रेजी शब्द: mother, father, sister, brother। दिदी होस् वा बहिनी, अङ्ग्रेजीमा sister नै भनिन्छ। दाजु होस् वा भाइ, brother नै भनिन्छ।"
+    },
+    "tryIt": {
+      "en": "Point to people at home, or draw them, and ask “Who is this?” Let the child answer “This is my …”. Use the people your child lives with: grandmother, grandfather, aunt and uncle are just as good.",
+      "ne": "घरका मान्छे देखाएर, वा तिनको चित्र बनाएर, “Who is this?” भनी सोध्नुहोस्। बच्चालाई “This is my ...” भन्न दिनुहोस्। बच्चा जोसँग बस्छ, उहाँहरूकै कुरा गर्नुहोस्। हजुरआमा (grandmother), हजुरबुबा (grandfather) भए पनि हुन्छ।"
+    }
+  },
+  "notes": [
+    "Nepali wording is a draft and needs a fluent check.",
+    "Next lessons: greetings and leave-taking (Good morning, Bye); My name is ..., What is your name?; How are you? I am fine; grandmother and grandfather; I have got two brothers; parts of the head and body (lessons 73 and 74).",
+    "Names in a line are never needed here except {guide} in the shared greeting and {friend}. The guide's family is never named, so the cast can change.",
+    "Some children do not live with a mother or father. The off-screen task therefore asks for \"someone at home\", and the grown-up note invites any relative. A teacher should confirm this is enough.",
+    "Five oranges: father, younger brother, mother, younger sister, and the last one for the child, then everybody shares, older children too. Keep these in step if the rounds change.",
+    "alone2 uses a younger sister and alone3 an older brother, neither used as an answer before, and alone3 has a new sentence frame."
+  ]
+}

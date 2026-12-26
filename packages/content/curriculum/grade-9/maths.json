@@ -1,0 +1,172 @@
+{
+ "grade": 9,
+ "subject": "maths",
+ "title": {
+  "en": "Mathematics",
+  "ne": "गणित"
+ },
+ "status": "official",
+ "source": "Ganit, Grade 9, 2081 BS, https://moecdc.gov.np/category/textbook--g-/?page=13",
+ "chapters": [
+  {
+   "id": "g9-maths-01",
+   "title": {
+    "en": "Sets",
+    "ne": "समूह"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-02",
+   "title": {
+    "en": "Tax",
+    "ne": "कर"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-03",
+   "title": {
+    "en": "Commission and Dividend",
+    "ne": "कमिसन र लाभांश"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-04",
+   "title": {
+    "en": "Household Arithmetic",
+    "ne": "घरायसी अङ्कगणित"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-05",
+   "title": {
+    "en": "Area",
+    "ne": "क्षेत्रफल"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-06",
+   "title": {
+    "en": "Prism",
+    "ne": "प्रिज्म"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-07",
+   "title": {
+    "en": "Cylinder and Sphere",
+    "ne": "बेलना र गोला"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-08",
+   "title": {
+    "en": "Sequence and Series",
+    "ne": "अनुक्रम र श्रेणी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-09",
+   "title": {
+    "en": "Factorization",
+    "ne": "खण्डीकरण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-10",
+   "title": {
+    "en": "Highest Common Factor and Lowest Common Multiple",
+    "ne": "महत्तम समापवर्तक र लघुत्तम समापवर्त्य"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-11",
+   "title": {
+    "en": "Linear Equation",
+    "ne": "रेखीय समीकरण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-12",
+   "title": {
+    "en": "Indices",
+    "ne": "घाताङ्क"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-13",
+   "title": {
+    "en": "Triangle",
+    "ne": "त्रिभुज"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-14",
+   "title": {
+    "en": "Quadrilateral",
+    "ne": "चतुर्भुज"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-15",
+   "title": {
+    "en": "Construction",
+    "ne": "रचना"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-16",
+   "title": {
+    "en": "Circle",
+    "ne": "वृत्त"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-17",
+   "title": {
+    "en": "Classification and Presentation of Data",
+    "ne": "तथ्याङ्कको वर्गीकरण र प्रस्तुतीकरण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-18",
+   "title": {
+    "en": "Measures of Central Tendency",
+    "ne": "केन्द्रीय प्रवृत्तिको मापन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-19",
+   "title": {
+    "en": "Probability",
+    "ne": "सम्भाव्यता"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-maths-20",
+   "title": {
+    "en": "Trigonometry",
+    "ne": "त्रिकोणमिति"
+   },
+   "topics": []
+  }
+ ]
+}

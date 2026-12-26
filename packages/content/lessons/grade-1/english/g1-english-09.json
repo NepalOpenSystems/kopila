@@ -1,0 +1,306 @@
+{
+  "format": 1,
+  "id": "g1-english-09",
+  "chapterId": "g1-english-09",
+  "topics": ["g1-english-09-01"],
+  "grade": 1,
+  "subject": "english",
+  "title": {"en": "The fruit stall", "ne": "फलफूल पसल"},
+  "goal": {
+    "en": "Know four fruits by their English names and ask for one: “A mango, please.”",
+    "ne": "चार फलको अङ्ग्रेजी नाम चिन्ने र अङ्ग्रेजीमा माग्ने: “A mango, please.”"
+  },
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "en",
+  "things": {
+    "banana": {"en": "Banana", "ne": "केरा", "describe": "One ripe yellow banana, clearly curved."},
+    "orange": {"en": "Orange", "ne": "सुन्तला", "describe": "One round, ripe orange with a short stem and one green leaf."},
+    "apple": {"en": "Apple", "ne": "स्याउ", "describe": "One round red apple with a short stem."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "mango"}, {"thing": "banana"}, {"thing": "orange"}, {"thing": "apple"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Arranging the fruit, very much the shopkeeper.",
+          "en": "Welcome to our little fruit stall!",
+          "ne": "आज फलफूल पसल हामीले थापेका!"
+        },
+        {
+          "face": "hush",
+          "act": "Explaining the one funny rule.",
+          "en": "There is one rule. Buy and sell in English!",
+          "ne": "एउटै नियम: किनबेच अङ्ग्रेजीमा मात्र!"
+        },
+        {"by": "friend", "face": "glad", "act": "First customer of the day, hopping from foot to foot after a ball game.", "all": "Good morning!"}
+      ]
+    },
+    {
+      "id": "names",
+      "type": "example",
+      "help": "show",
+      "say": [{"face": "curious", "act": "Picking up the fruit one at a time.", "en": "First, learn their names.", "ne": "पहिले फलको अङ्ग्रेजी नाम सुनौँ।"}],
+      "lines": [
+        {"thing": "mango", "say": {"face": "glad", "act": "Smelling it, eyes closed. Lean on the fruit.", "all": "This is a mango."}},
+        {"thing": "banana", "say": {"face": "warm", "act": "Holding it up like a smile. Lean on the fruit.", "all": "This is a banana."}},
+        {
+          "thing": "orange",
+          "say": {"face": "warm", "act": "Tossing it lightly and catching it. Run \"an orange\" together.", "all": "This is an orange."}
+        },
+        {"thing": "apple", "say": {"face": "glad", "act": "Polishing it on a sleeve. Run \"an apple\" together.", "all": "This is an apple."}}
+      ]
+    },
+    {
+      "id": "please",
+      "type": "tell",
+      "help": "together",
+      "show": [{"thing": "mango"}, {"thing": "banana"}, {"thing": "orange"}, {"thing": "apple"}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Leaning over, a tip about good manners.",
+          "en": "Ask nicely, like this. Say it with me.",
+          "ne": "माग्दा यसरी मिठो गरी माग्ने। मसँगै भन।"
+        },
+        {"face": "warm", "act": "Polite and bright, a smile on \"please\". A gap for the child.", "all": "A mango, please."},
+        {"face": "glad", "act": "The same tune, a little quicker. A gap for the child.", "all": "A banana, please."},
+        {"face": "warm", "act": "The same tune again, \"an orange\" run together. A gap for the child.", "all": "An orange, please."},
+        {"face": "glad", "act": "Last one, nearly singing. A gap for the child.", "all": "An apple, please."}
+      ]
+    },
+    {
+      "id": "mango",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "glad",
+          "act": "Rubbing hands together: business!",
+          "en": "Our first customer! What shall we give?",
+          "ne": "पहिलो ग्राहक आयो! के दिने? छोऊ।"
+        }
+      ],
+      "ask": {"by": "friend", "face": "glad", "act": "Thirsty after the game, eyes on the stall, careful with the English.", "all": "A mango, please!"},
+      "options": [
+        {
+          "id": "banana",
+          "thing": "banana",
+          "reply": {
+            "face": "warm",
+            "act": "Peeling an inch of it, then folding it back.",
+            "en": "This is a banana. We want a mango.",
+            "ne": "यो त केरा हो। मागेको आँप हो।"
+          }
+        },
+        {
+          "id": "mango",
+          "thing": "mango",
+          "right": true,
+          "reply": {"by": "friend", "face": "glad", "act": "Hugging it with both hands.", "all": "Thank you!"}
+        },
+        {
+          "id": "apple",
+          "thing": "apple",
+          "reply": {
+            "face": "warm",
+            "act": "Polishing it and setting it back on its pile.",
+            "en": "This is an apple. We want a mango.",
+            "ne": "यो त स्याउ हो। मागेको आँप हो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "basket",
+      "type": "order",
+      "help": "together",
+      "say": [
+        {
+          "face": "urgent",
+          "act": "Eyebrows up: that is a lot at once!",
+          "en": "The whole team is hungry! Listen well.",
+          "ne": "खेल्ने सबैलाई भोक लागेछ! राम्ररी सुन।"
+        },
+        {
+          "face": "warm",
+          "act": "Holding the empty basket ready.",
+          "en": "Put them in the basket in that order.",
+          "ne": "जुन पहिले सुन्यौ, त्यही पहिले डालोमा राख।"
+        }
+      ],
+      "ask": {
+        "by": "friend",
+        "face": "glad",
+        "act": "Counting on fingers, a clear pause after each fruit.",
+        "all": "A banana, an orange, and an apple, please!"
+      },
+      "items": [{"id": "banana", "thing": "banana"}, {"id": "orange", "thing": "orange"}, {"id": "apple", "thing": "apple"}],
+      "reply": {
+        "by": "friend",
+        "face": "warm",
+        "act": "Happy to say it again, slower, one finger for each fruit.",
+        "all": "First a banana. Then an orange. Then an apple."
+      }
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": ["alone"],
+      "ask": {"by": "friend", "face": "warm", "act": "Queuing politely this time, hands behind the back.", "all": "An apple, please!"},
+      "options": [
+        {
+          "id": "orange",
+          "thing": "orange",
+          "reply": {
+            "face": "warm",
+            "act": "Rolling it across the palm: round too, but not the one.",
+            "en": "This is an orange. We want an apple.",
+            "ne": "यो त सुन्तला हो। मागेको स्याउ हो।"
+          }
+        },
+        {
+          "id": "mango",
+          "thing": "mango",
+          "reply": {
+            "face": "warm",
+            "act": "A quick sniff, then back on the pile.",
+            "en": "This is a mango. We want an apple.",
+            "ne": "यो त आँप हो। मागेको स्याउ हो।"
+          }
+        },
+        {"id": "apple", "thing": "apple", "right": true}
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "face": "glad",
+          "act": "Standing up straighter for a special customer.",
+          "en": "Look, {elder} came to buy too!",
+          "ne": "ए, {elder} पनि किन्न आउनुभयो!"
+        }
+      ],
+      "ask": {
+        "by": "elder",
+        "face": "warm",
+        "act": "Choosing something soft and easy to chew, dry humour, natural speed.",
+        "all": "Good morning! A banana for me, please!"
+      },
+      "options": [
+        {"id": "banana", "thing": "banana", "right": true},
+        {
+          "id": "apple",
+          "thing": "apple",
+          "reply": {
+            "face": "shy",
+            "act": "Tapping own teeth, then the hard fruit.",
+            "en": "This is an apple. {elder} wants a banana.",
+            "ne": "यो त स्याउ हो। {elder}ले केरा माग्नुभयो।"
+          }
+        },
+        {
+          "id": "orange",
+          "thing": "orange",
+          "reply": {
+            "face": "warm",
+            "act": "Turning it round once and putting it back.",
+            "en": "This is an orange. {elder} wants a banana.",
+            "ne": "यो त सुन्तला हो। {elder}ले केरा माग्नुभयो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "ask": {
+        "by": "friend",
+        "face": "curious",
+        "act": "Nearly gone, then remembering someone at home. Natural speed.",
+        "all": "And an orange for my sister, please!"
+      },
+      "options": [
+        {
+          "id": "apple",
+          "thing": "apple",
+          "reply": {
+            "face": "warm",
+            "act": "Holding it next to an orange to compare.",
+            "en": "This is an apple. We want an orange.",
+            "ne": "यो त स्याउ हो। मागेको सुन्तला हो।"
+          }
+        },
+        {"id": "orange", "thing": "orange", "right": true},
+        {
+          "id": "mango",
+          "thing": "mango",
+          "reply": {
+            "face": "warm",
+            "act": "Weighing it in one hand, then swapping hands.",
+            "en": "This is a mango. We want an orange.",
+            "ne": "यो त आँप हो। मागेको सुन्तला हो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "thing": "mango",
+      "groups": [1],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Looking round at the empty stall, amazed.",
+          "en": "All sold! Only one mango is left.",
+          "ne": "सबै बिक्यो! एउटा आँप मात्र बाँकी छ।"
+        },
+        {"by": "friend", "face": "shy", "act": "The very same customer, back again, hopeful.", "all": "A mango, please!"},
+        {
+          "face": "warm",
+          "act": "Pretending to think about it, then giving in at once.",
+          "en": "You again! Come, let’s share it.",
+          "ne": "फेरि तिमी! लौ, बाँडेर खाऔँ।"
+        },
+        {
+          "face": "curious",
+          "act": "Handing the shop over to the listener.",
+          "en": "Play shop with stones for fruit. Ask nicely:",
+          "ne": "अब ढुङ्गालाई फल मानेर पसल खेल। अनि माग:"
+        },
+        {"face": "glad", "act": "Bright and polite, easy to copy.", "all": "An apple, please!"}
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "Four fruit words, mango, banana, orange and apple, used in a real request. Before orange and apple, English says “an”. The child only needs to hear and copy it for now.",
+      "ne": "चार फल: mango (आँप), banana (केरा), orange (सुन्तला), apple (स्याउ)। माग्दा अन्त्यमा “please” भन्नाले नम्र सुनिन्छ। orange र apple अगाडि “an” आउँछ। अहिले नियम नसिकाउनुहोस्, सुनेर भने पुग्छ।"
+    },
+    "tryIt": {
+      "en": "Play shop with real fruit, stones or leaves. The child asks, “A banana, please.” You give it and say, “Here you are.” The child says, “Thank you.”",
+      "ne": "साँचो फल, ढुङ्गा वा पातले पसल खेल्नुहोस्। बच्चाले “A banana, please.” भन्छ। तपाईं “Here you are.” भन्दै दिनुहोस्। बच्चाले “Thank you.” भन्छ।"
+    }
+  },
+  "notes": [
+    "Nepali wording is a draft and needs a fluent check.",
+    "Next lessons: a or an (This is a bag, This is an apple); more fruits such as guava and papaya; vegetables; That is ...",
+    "The four fruits do not all ripen in the same season in Nepal. Markets sell them together, and the story does not name a month.",
+    "Step basket: the pictures must be shown mixed up, and the names must not be read out as captions in the right order.",
+    "The shop is a game between children; no prices are used."
+  ]
+}

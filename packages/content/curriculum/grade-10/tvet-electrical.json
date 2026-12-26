@@ -1,0 +1,120 @@
+{
+ "grade": 10,
+ "subject": "tvet-electrical",
+ "title": {
+  "en": "Electrical Engineering (technical stream)",
+  "ne": "विद्युत् इन्जिनियरिङ (प्राविधिक धार)"
+ },
+ "status": "official",
+ "source": "CDC Technical Stream Curriculum: Electrical Engineering, Grades 9-10, 2078 BS, https://moecdc.gov.np/storage/gallery/1694337405.pdf",
+ "chapters": [
+  {
+   "id": "g10-tvet-electrical-01",
+   "title": {
+    "en": "Electrical Machine"
+   },
+   "topics": [
+    {
+     "id": "g10-tvet-electrical-01-01",
+     "title": {
+      "en": "Electromagnetism"
+     }
+    },
+    {
+     "id": "g10-tvet-electrical-01-02",
+     "title": {
+      "en": "Transformer"
+     }
+    },
+    {
+     "id": "g10-tvet-electrical-01-03",
+     "title": {
+      "en": "DC Machines"
+     }
+    },
+    {
+     "id": "g10-tvet-electrical-01-04",
+     "title": {
+      "en": "Three Phase Induction Machines"
+     }
+    },
+    {
+     "id": "g10-tvet-electrical-01-05",
+     "title": {
+      "en": "Synchronous Machines"
+     }
+    },
+    {
+     "id": "g10-tvet-electrical-01-06",
+     "title": {
+      "en": "Single Phase Fractional Horse Power Motors"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-tvet-electrical-02",
+   "title": {
+    "en": "Basic Electronics"
+   },
+   "topics": [
+    {
+     "id": "g10-tvet-electrical-02-01",
+     "title": {
+      "en": "Passive Components"
+     }
+    },
+    {
+     "id": "g10-tvet-electrical-02-02",
+     "title": {
+      "en": "Basics of Semiconductor"
+     }
+    },
+    {
+     "id": "g10-tvet-electrical-02-03",
+     "title": {
+      "en": "Semiconductor Diode"
+     }
+    },
+    {
+     "id": "g10-tvet-electrical-02-04",
+     "title": {
+      "en": "Power Supplies"
+     }
+    },
+    {
+     "id": "g10-tvet-electrical-02-05",
+     "title": {
+      "en": "Transistors"
+     }
+    },
+    {
+     "id": "g10-tvet-electrical-02-06",
+     "title": {
+      "en": "Field Effect Transistors"
+     }
+    },
+    {
+     "id": "g10-tvet-electrical-02-07",
+     "title": {
+      "en": "Logic Gates"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-tvet-electrical-03",
+   "title": {
+    "en": "Industrial Installation and Maintenance"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-tvet-electrical-04",
+   "title": {
+    "en": "Utilization of Electrical Energy"
+   },
+   "topics": []
+  }
+ ]
+}

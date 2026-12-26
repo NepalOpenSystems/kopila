@@ -1,0 +1,27 @@
+{
+  "name": "@kopila/player",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The lesson player: one web page, shown in a frame on the web and in a web view on phones",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    "./pages": "./generated/pages.ts",
+    "./build": "./build/pages.ts",
+    "./steps": "./src/steps/play.ts",
+    "./drawings": "./src/scene/drawings.ts",
+    "./icons": "./src/scene/icons.ts"
+  },
+  "scripts": {
+    "build": "node build/index.ts",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p build"
+  },
+  "dependencies": {
+    "@kopila/content": "*",
+    "@kopila/core": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2"
+  }
+}

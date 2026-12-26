@@ -1,0 +1,25 @@
+{
+  "id": "count-1-to-5",
+  "chapterId": "g1-maths-04",
+  "title": { "ne": "याकसँग गनौँ", "en": "Count with Yak" },
+  "goal": {
+    "ne": "१ देखि ५ सम्मका वस्तु एउटा-एउटा गरी गन्ने, अङ्कसँग मिलाउने र भनेजति वस्तु दिने।",
+    "en": "Count up to 5 objects one by one, match the amount to a numeral, and give a requested amount."
+  },
+  "numbers": [1, 2, 3, 4, 5],
+  "rounds": [
+    { "type": "count", "item": "kite", "n": 3,
+      "say": { "ne": "चङ्गा छोएर गन।", "en": "Touch the kites and count." } },
+    { "type": "howmany", "item": "gurans", "n": 2, "choices": [1, 2, 3],
+      "say": { "ne": "कति वटा गुराँस छन्?", "en": "How many flowers?" } },
+    { "type": "give", "item": "momo", "n": 3, "tray": 5,
+      "say": { "ne": "याकलाई {n} वटा मोमो देऊ।", "en": "Give Yak {n} momos." } },
+    { "type": "count", "item": "danphe", "n": 5,
+      "say": { "ne": "डाँफे छोएर गन।", "en": "Touch the birds and count." } },
+    { "type": "howmany", "item": "kite", "n": 4, "choices": [3, 4, 5],
+      "say": { "ne": "कति वटा चङ्गा छन्?", "en": "How many kites?" } },
+    { "type": "give", "item": "momo", "n": 5, "tray": 6,
+      "say": { "ne": "याकलाई {n} वटा मोमो देऊ।", "en": "Give Yak {n} momos." } }
+  ],
+  "end": { "ne": "स्याबास! तिमीले ५ सम्म गन्यौ।", "en": "Well done! You counted to 5." }
+}

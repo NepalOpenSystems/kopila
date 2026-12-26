@@ -1,0 +1,473 @@
+{
+  "format": 1,
+  "id": "g1-english-06",
+  "chapterId": "g1-english-06",
+  "topics": [
+    "g1-english-06-01",
+    "g1-english-06-02"
+  ],
+  "grade": 1,
+  "subject": "english",
+  "title": {
+    "en": "The cap that would not stay",
+    "ne": "आफैँ सर्ने क्याप"
+  },
+  "goal": {
+    "en": "Understand and say where a thing is: on the table, under the table, in the bag.",
+    "ne": "कुनै चिज कहाँ छ, अङ्ग्रेजीमा बुझ्ने र भन्ने: टेबलमाथि, टेबलमुनि, झोलाभित्र।"
+  },
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "en",
+  "things": {
+    "cap": {
+      "en": "Cap",
+      "ne": "क्याप",
+      "describe": "One plain cloth cap with a peak at the front, no logo or letters."
+    },
+    "cap-on-table": {
+      "en": "Cap on a table",
+      "ne": "टेबलमाथिको क्याप",
+      "describe": "A plain low wooden table with four open legs, seen from the front, with a plain red cloth cap on top of it. Nothing under the table. Drawn exactly like the other two pictures of this set, so only the place differs. No writing."
+    },
+    "cap-under-table": {
+      "en": "Cap under a table",
+      "ne": "टेबलमुनिको क्याप",
+      "describe": "A plain low wooden table with four open legs, seen from the front, with a plain red cloth cap on the ground between its legs. Nothing on the table. Drawn exactly like the other two pictures of this set, so only the place differs. No writing."
+    },
+    "cap-in-bag": {
+      "en": "Cap in a bag",
+      "ne": "झोलाभित्रको क्याप",
+      "describe": "An open blue school backpack standing on the ground, with the top half of a plain red cloth cap showing above the opening. No table. Drawn exactly like the other two pictures of this set, so only the place differs. No writing."
+    },
+    "book-under-table": {
+      "en": "Book under a table",
+      "ne": "टेबलमुनिको किताब",
+      "describe": "A plain low wooden table with four open legs, seen from the front, with a closed yellow book with no letters on the ground between its legs. Nothing on the table. Drawn exactly like the other two pictures of this set, so only the place differs. No writing."
+    },
+    "book-on-table": {
+      "en": "Book on a table",
+      "ne": "टेबलमाथिको किताब",
+      "describe": "A plain low wooden table with four open legs, seen from the front, with a closed yellow book with no letters on top of it. Nothing under the table. Drawn exactly like the other two pictures of this set, so only the place differs. No writing."
+    },
+    "book-in-bag": {
+      "en": "Book in a bag",
+      "ne": "झोलाभित्रको किताब",
+      "describe": "An open blue school backpack standing on the ground, with the top half of a closed yellow book with no letters showing above the opening. No table. Drawn exactly like the other two pictures of this set, so only the place differs. No writing."
+    },
+    "frog-under-cap": {
+      "en": "Frog under a cap",
+      "ne": "क्यापमुनिको भ्यागुतो",
+      "describe": "A plain red cloth cap on the ground, tipped up at the front. A small friendly green frog looks out from under it."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [
+        {
+          "thing": "cap"
+        }
+      ],
+      "say": [
+        {
+          "face": "urgent",
+          "act": "One shoe on, turning in circles. A funny kind of panic.",
+          "en": "School time! But my cap is gone!",
+          "ne": "स्कुल जाने बेला भयो! मेरो क्याप खोइ?"
+        },
+        {
+          "face": "curious",
+          "act": "Calling through the house, long on \"where\".",
+          "all": "Where is my cap?"
+        },
+        {
+          "face": "hush",
+          "act": "Eyes wide, sharing something spooky and funny.",
+          "en": "{friend} can see it. But it keeps moving!",
+          "ne": "{friend}ले त देख्यो रे। तर क्याप सरिरहन्छ!"
+        }
+      ]
+    },
+    {
+      "id": "places",
+      "type": "example",
+      "help": "show",
+      "say": [
+        {
+          "face": "curious",
+          "act": "Turning the head fast from one place to the next.",
+          "en": "Where is the cap now? Look and listen.",
+          "ne": "क्याप कहाँ-कहाँ पुग्यो? हेर, अनि सुन।"
+        }
+      ],
+      "lines": [
+        {
+          "thing": "cap-on-table",
+          "say": {
+            "by": "friend",
+            "face": "glad",
+            "act": "Pointing up there, first sighting. Lean on \"on\".",
+            "all": "On the table! The cap is on the table."
+          }
+        },
+        {
+          "thing": "cap-under-table",
+          "say": {
+            "by": "friend",
+            "face": "urgent",
+            "act": "Dropping to the knees to look. Lean on \"under\".",
+            "all": "Under the table! The cap is under the table."
+          }
+        },
+        {
+          "thing": "cap-in-bag",
+          "say": {
+            "by": "friend",
+            "face": "curious",
+            "act": "Cannot believe it. Lean on \"in\".",
+            "all": "In the bag! The cap is in the bag."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hands",
+      "type": "do",
+      "help": "together",
+      "say": [
+        {
+          "face": "glad",
+          "act": "One hand flat, the other in a fist, showing how.",
+          "en": "This flat hand is a table. The fist is a cap.",
+          "ne": "एउटा हात टेबल। अर्को हातको मुट्ठी क्याप।"
+        },
+        {
+          "face": "warm",
+          "act": "Slow and clear, a wait after it for the hands.",
+          "all": "On the table!"
+        },
+        {
+          "face": "warm",
+          "act": "Setting the fist down with a tap.",
+          "en": "Put the fist on top.",
+          "ne": "मुट्ठी माथि राख।"
+        },
+        {
+          "face": "hush",
+          "act": "Lower voice, going down with the hand. A wait after it.",
+          "all": "Under the table!"
+        },
+        {
+          "face": "warm",
+          "act": "Sliding the fist below.",
+          "en": "Now hide it underneath.",
+          "ne": "अब मुट्ठी मुनि लैजाऊ।"
+        },
+        {
+          "face": "glad",
+          "act": "Cupping the hand like a bag. A wait after it.",
+          "all": "In the bag!"
+        },
+        {
+          "face": "glad",
+          "act": "Popping the fist inside the cupped hand.",
+          "en": "Make a bag. Put the fist inside.",
+          "ne": "हातको झोला बनाऊ। मुट्ठी भित्र राख।"
+        }
+      ]
+    },
+    {
+      "id": "under",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "urgent",
+          "act": "Spinning round: it was here a moment ago!",
+          "en": "It moved again! Where is it? Touch.",
+          "ne": "फेरि सर्‍यो! अब कहाँ छ? छोऊ।"
+        }
+      ],
+      "ask": {
+        "by": "friend",
+        "face": "urgent",
+        "act": "Pointing low, half laughing. Lean on \"under\".",
+        "all": "Look! It’s under the table!"
+      },
+      "options": [
+        {
+          "id": "cap-on-table",
+          "thing": "cap-on-table",
+          "reply": {
+            "face": "warm",
+            "act": "Patting the table top, then bending down.",
+            "en": "Here it is on top. Find it underneath.",
+            "ne": "यहाँ त टेबलमाथि छ। टेबलमुनि कुन हो?"
+          }
+        },
+        {
+          "id": "cap-in-bag",
+          "thing": "cap-in-bag",
+          "reply": {
+            "face": "warm",
+            "act": "Peeping into the bag, then down at the floor.",
+            "en": "Here it is inside the bag. Find it underneath the table.",
+            "ne": "यहाँ त झोलाभित्र छ। टेबलमुनि कुन हो?"
+          }
+        },
+        {
+          "id": "cap-under-table",
+          "thing": "cap-under-table",
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": "in",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "hush",
+          "act": "Creeping up on it, one hand out. And then it is not there.",
+          "en": "I nearly had it! Where now?",
+          "ne": "झन्डै समातेको! अब कहाँ पुग्यो?"
+        }
+      ],
+      "ask": {
+        "by": "friend",
+        "face": "curious",
+        "act": "Scratching the head in wonder. Lean on \"in\".",
+        "all": "Now it’s in the bag!"
+      },
+      "options": [
+        {
+          "id": "cap-in-bag",
+          "thing": "cap-in-bag",
+          "right": true
+        },
+        {
+          "id": "cap-on-table",
+          "thing": "cap-on-table",
+          "reply": {
+            "face": "warm",
+            "act": "Tapping the table top with one finger.",
+            "en": "Here it is on top of the table. Look inside the bag.",
+            "ne": "यहाँ त टेबलमाथि छ। झोलाभित्र हेर।"
+          }
+        },
+        {
+          "id": "cap-under-table",
+          "thing": "cap-under-table",
+          "reply": {
+            "face": "warm",
+            "act": "Head upside down under the table.",
+            "en": "Here it is underneath the table. Look inside the bag.",
+            "ne": "यहाँ त टेबलमुनि छ। झोलाभित्र हेर।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "face": "warm",
+          "act": "Giving up on the cap for a moment, sensible and quick.",
+          "en": "Let’s get my book first.",
+          "ne": "बरु पहिले किताब खोजौँ।"
+        },
+        "alone"
+      ],
+      "ask": {
+        "by": "friend",
+        "face": "warm",
+        "act": "Helpful and natural, no extra weight on any word.",
+        "all": "Your book is on the table."
+      },
+      "options": [
+        {
+          "id": "book-under-table",
+          "thing": "book-under-table",
+          "reply": {
+            "face": "warm",
+            "act": "Looking down between the table legs.",
+            "en": "This one is underneath. Which is on top?",
+            "ne": "यो त टेबलमुनि छ। टेबलमाथि कुन हो?"
+          }
+        },
+        {
+          "id": "book-on-table",
+          "thing": "book-on-table",
+          "right": true
+        },
+        {
+          "id": "book-in-bag",
+          "thing": "book-in-bag",
+          "reply": {
+            "face": "warm",
+            "act": "Tapping the side of the bag.",
+            "en": "This one is inside the bag. Which is on the table?",
+            "ne": "यो त झोलाभित्र छ। टेबलमाथि कुन हो?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "face": "curious",
+          "act": "Blinking: now the book has gone as well.",
+          "en": "What? It moved too!",
+          "ne": "के? किताब पनि सर्‍यो!"
+        }
+      ],
+      "ask": {
+        "by": "friend",
+        "face": "glad",
+        "act": "Enjoying the mystery, natural, no extra weight on any word.",
+        "all": "Your book is under the table!"
+      },
+      "options": [
+        {
+          "id": "book-under-table",
+          "thing": "book-under-table",
+          "right": true
+        },
+        {
+          "id": "book-in-bag",
+          "thing": "book-in-bag",
+          "reply": {
+            "face": "warm",
+            "act": "Lifting the flap of the bag and letting it drop.",
+            "en": "This one is inside the bag. Look below the table.",
+            "ne": "यो त झोलाभित्र छ। टेबलको तल हेर।"
+          }
+        },
+        {
+          "id": "book-on-table",
+          "thing": "book-on-table",
+          "reply": {
+            "face": "warm",
+            "act": "Knocking on the table top, then pointing down.",
+            "en": "This one is on top. Look below the table.",
+            "ne": "यो त टेबलमाथि छ। टेबलको तल हेर।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "face": "glad",
+          "act": "Hugging the book tight so it cannot get away.",
+          "en": "Got it! What must I do now?",
+          "ne": "समातेँ! अब यसलाई के गर्ने?"
+        }
+      ],
+      "ask": {
+        "by": "elder",
+        "face": "warm",
+        "act": "Calling from the kitchen, dry and kind.",
+        "all": "Put your book in the bag!"
+      },
+      "options": [
+        {
+          "id": "book-on-table",
+          "thing": "book-on-table",
+          "reply": {
+            "face": "shy",
+            "act": "Imagining it wandering off again.",
+            "en": "On the table it may move again. Put it inside.",
+            "ne": "टेबलमाथि राखे फेरि सर्ला। भित्र राख्ने हो।"
+          }
+        },
+        {
+          "id": "book-under-table",
+          "thing": "book-under-table",
+          "reply": {
+            "face": "shy",
+            "act": "Giggling at the thought of leaving it on the floor.",
+            "en": "That is under the table. Put it inside the bag.",
+            "ne": "यो त टेबलमुनि भयो। झोलाभित्र राख्ने हो।"
+          }
+        },
+        {
+          "id": "book-in-bag",
+          "thing": "book-in-bag",
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "thing": "frog-under-cap",
+      "groups": [
+        1
+      ],
+      "say": [
+        {
+          "face": "urgent",
+          "act": "A squeal: the cap has just hopped.",
+          "en": "Look! My cap jumped!",
+          "ne": "हेर! मेरो क्याप त उफ्रियो!"
+        },
+        {
+          "face": "glad",
+          "act": "Lifting the cap, a gasp, then laughing with relief. Lean on \"under\".",
+          "all": "A frog! A frog under my cap!"
+        },
+        {
+          "face": "warm",
+          "act": "Letting it hop away to the wet grass.",
+          "en": "So you moved everything! Bye, frog!",
+          "ne": "ए, सार्ने त यो भ्यागुतो पो रहेछ!"
+        },
+        {
+          "face": "curious",
+          "act": "Starting a new game, already looking for a hiding place.",
+          "en": "Hide a cup at home. Then ask:",
+          "ne": "अब घरमा एउटा कप लुकाऊ। अनि सोध:"
+        },
+        {
+          "face": "glad",
+          "act": "Teasing, knowing very well where it is.",
+          "all": "Where is the cup?"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "Three little words that tell us where a thing is: on, under, in. The thing stays the same, so the child has to listen for the place.",
+      "ne": "कुनै चिज कहाँ छ भन्ने तीन वटा साना शब्द: on (माथि), under (मुनि), in (भित्र)। चिज उही रहन्छ, ठाउँ मात्र फेरिन्छ। त्यसैले बच्चाले ठाउँ बताउने शब्द सुन्नुपर्छ।"
+    },
+    "tryIt": {
+      "en": "Hide a cup and ask “Where is the cup?” Accept a pointing finger first, then “On the table”, “Under the table” or “In the bag”.",
+      "ne": "एउटा कप लुकाएर “Where is the cup?” भनी सोध्नुहोस्। पहिले औँलाले देखाए पनि हुन्छ। अनि “On the table”, “Under the table” वा “In the bag” भन्न लगाउनुहोस्।"
+    }
+  },
+  "notes": [
+    "Nepali wording is a draft and needs a fluent check.",
+    "Next lessons: This is my book, That is your pen (saying whose it is); things at home; Where are my socks? They are ... (more than one); on, in and under again with birds and animals (g1-english-11).",
+    "In each question all pictures show the same thing in three places, so the picture alone cannot give the answer.",
+    "\"Table\" is taught only by the pictures. The Nepali word is टेबल too.",
+    "A small frog moving a cap and a book is a joke, not a fact. Do not encourage children to pick frogs up; in the story it goes free."
+  ]
+}

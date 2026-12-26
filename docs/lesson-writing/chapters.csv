@@ -1,0 +1,1011 @@
+﻿order,grade,subject,chapter_id,number,title_en,title_ne,topics,list_status,scope_known,state
+1,1,nepali,g1-nepali-01,1,Me and my family,म र मेरो परिवार,0,official,outcomes,"draft, in review"
+2,1,nepali,g1-nepali-02,2,My daily life,मेरो दैनिक जीवन,0,official,outcomes,"draft, in review"
+3,1,nepali,g1-nepali-03,3,Our community,हाम्रो समुदाय,0,official,outcomes,"draft, in review"
+4,1,nepali,g1-nepali-04,4,My school,मेरो विद्यालय,0,official,outcomes,"draft, in review"
+5,1,nepali,g1-nepali-05,5,Our environment,हाम्रो वातावरण,0,official,outcomes,"draft, in review"
+6,1,nepali,g1-nepali-06,6,Our creations,हाम्रो सिर्जना,0,official,outcomes,"draft, in review"
+7,1,nepali,g1-nepali-07,7,Interests and habits,रुचि र बानी,0,official,outcomes,"draft, in review"
+8,1,nepali,g1-nepali-08,8,Our culture,हाम्रो संस्कृति,0,official,outcomes,"draft, in review"
+9,1,nepali,g1-nepali-09,9,"Communication, technology and market","सञ्चार, प्रविधि र बजार",0,official,outcomes,"draft, in review"
+10,1,nepali,g1-nepali-10,10,Our activities,हाम्रो क्रियाकलाप,0,official,outcomes,"draft, in review"
+11,1,nepali,g1-nepali-11,11,The world around us,हाम्रो वरपरको संसार,0,official,outcomes,"draft, in review"
+12,1,maths,g1-maths-01,1,"Shape, type and position","आकार, प्रकार र स्थान",0,official,outcomes,"draft, in review"
+13,1,maths,g1-maths-02,2,Lines,रेखाहरू,0,official,outcomes,"draft, in review"
+14,1,maths,g1-maths-03,3,Geometric shapes,ज्यामितीय आकारहरू,0,official,outcomes,"draft, in review"
+15,1,maths,g1-maths-04,4,Numbers up to 9,९ सम्मका सङ्ख्याहरू,0,official,outcomes,"draft, in review"
+16,1,maths,g1-maths-05,5,Zero,शून्य,0,official,outcomes,"draft, in review"
+17,1,maths,g1-maths-06,6,Ten,दश,0,official,outcomes,"draft, in review"
+18,1,maths,g1-maths-07,7,Addition with sums up to 10,योगफल १० सम्म आउने जोड,0,official,outcomes,"draft, in review"
+19,1,maths,g1-maths-08,8,Subtraction of numbers up to 10,१० सम्मका सङ्ख्याहरूको घटाउ,0,official,outcomes,"draft, in review"
+20,1,maths,g1-maths-09,9,Numbers from 11 to 20,११ देखि २० सम्मका सङ्ख्याहरू,0,official,outcomes,"draft, in review"
+21,1,maths,g1-maths-10,10,Addition with sums up to 20,योगफल २० सम्म आउने जोड,0,official,outcomes,"draft, in review"
+22,1,maths,g1-maths-11,11,Subtraction of numbers up to 20,२० सम्मका सङ्ख्याहरूको घटाउ,0,official,outcomes,"draft, in review"
+23,1,maths,g1-maths-12,12,Even and odd numbers,जोर र बिजोर सङ्ख्याहरू,0,official,outcomes,"draft, in review"
+24,1,maths,g1-maths-13,13,Numbers up to 20 in words,२० सम्मका सङ्ख्याहरू अक्षरमा,0,official,outcomes,"draft, in review"
+25,1,maths,g1-maths-14,14,Ordinal numbers,क्रमात्मक सङ्ख्याहरू,0,official,outcomes,"draft, in review"
+26,1,maths,g1-maths-15,15,Numbers from 21 to 100,२१ देखि १०० सम्मका सङ्ख्याहरू,0,official,outcomes,"draft, in review"
+27,1,maths,g1-maths-16,16,Addition with sums up to 100,योगफल १०० सम्म आउने जोड,0,official,outcomes,"draft, in review"
+28,1,maths,g1-maths-17,17,Subtraction of numbers up to two digits,दुई अङ्कसम्मका सङ्ख्याहरूको घटाउ,0,official,outcomes,"draft, in review"
+29,1,maths,g1-maths-18,18,Hindu-Arabic numerals up to 100,१०० सम्मका हिन्दु अरेबिक सङ्ख्याङ्कहरू,0,official,outcomes,"draft, in review"
+30,1,maths,g1-maths-19,19,Time,समय,0,official,outcomes,"draft, in review"
+31,1,maths,g1-maths-20,20,Coins and notes,सिक्का र नोटहरू,0,official,outcomes,"draft, in review"
+32,1,maths,g1-maths-21,21,Length,लम्बाइ,0,official,outcomes,"draft, in review"
+33,1,maths,g1-maths-22,22,Picture graphs,चित्रग्राफ,0,official,outcomes,"draft, in review"
+34,1,serofero,g1-serofero-01,1,Me and my family,म र मेरो परिवार,7,official,outcomes,"draft, in review"
+35,1,serofero,g1-serofero-02,2,Our daily routine,हाम्रो दैनिकी,7,official,outcomes,"draft, in review"
+36,1,serofero,g1-serofero-03,3,Our community,हाम्रो समुदाय,7,official,outcomes,"draft, in review"
+37,1,serofero,g1-serofero-04,4,Our school,हाम्रो विद्यालय,6,official,outcomes,"draft, in review"
+38,1,serofero,g1-serofero-05,5,Living things around us,हाम्रा वरपरका जीवजन्तु,3,official,outcomes,"draft, in review"
+39,1,serofero,g1-serofero-06,6,Our environment,हाम्रो वातावरण,3,official,outcomes,"draft, in review"
+40,1,serofero,g1-serofero-07,7,Our creations,हाम्रो सिर्जना,5,official,outcomes,"draft, in review"
+41,1,serofero,g1-serofero-08,8,Our culture,हाम्रा संस्कृति,2,official,outcomes,"draft, in review"
+42,1,serofero,g1-serofero-09,9,Communication technology and market,सञ्चार प्रविधि र बजार,3,official,outcomes,"draft, in review"
+43,1,serofero,g1-serofero-10,10,The world around us,हाम्रो वरपरको संसार,5,official,outcomes,"draft, in review"
+44,1,english,g1-english-01,1,Me and My Family,,3,official,outcomes,"draft, in review"
+45,1,english,g1-english-02,2,Alphabet,,6,official,outcomes,"draft, in review"
+46,1,english,g1-english-03,3,My Daily Life,,5,official,outcomes,"draft, in review"
+47,1,english,g1-english-04,4,My School,,5,official,outcomes,"draft, in review"
+48,1,english,g1-english-05,5,Our Environment,,4,official,outcomes,"draft, in review"
+49,1,english,g1-english-06,6,My Belongings,,4,official,outcomes,"draft, in review"
+50,1,english,g1-english-07,7,Our Culture,,2,official,outcomes,"draft, in review"
+51,1,english,g1-english-08,8,Communication Technology and Market,,3,official,outcomes,"draft, in review"
+52,1,english,g1-english-09,9,Fruits and Vegetables,,3,official,outcomes,"draft, in review"
+53,1,english,g1-english-10,10,Hobbies and Interests,,2,official,outcomes,"draft, in review"
+54,1,english,g1-english-11,11,Birds and Animals,,6,official,outcomes,"draft, in review"
+55,2,nepali,g2-nepali-01,1,Me and my family,म र मेरो परिवार,0,official,outcomes,todo
+56,2,nepali,g2-nepali-02,2,My daily life,मेरो दैनिक जीवन,0,official,outcomes,todo
+57,2,nepali,g2-nepali-03,3,Our community,हाम्रो समुदाय,0,official,outcomes,todo
+58,2,nepali,g2-nepali-04,4,My school,मेरो विद्यालय,0,official,outcomes,todo
+59,2,nepali,g2-nepali-05,5,Our environment,हाम्रो वातावरण,0,official,outcomes,todo
+60,2,nepali,g2-nepali-06,6,My creations,मेरो सिर्जना,0,official,outcomes,todo
+61,2,nepali,g2-nepali-07,7,Interests and habits,रुचि र बानी,0,official,outcomes,todo
+62,2,nepali,g2-nepali-08,8,Our culture,हाम्रो संस्कृति,0,official,outcomes,todo
+63,2,nepali,g2-nepali-09,9,Communication technology and market,सञ्चार प्रविधि र बजार,0,official,outcomes,todo
+64,2,nepali,g2-nepali-10,10,Our activities,हाम्रा क्रियाकलाप,0,official,outcomes,todo
+65,2,nepali,g2-nepali-11,11,The world around us,हाम्रो वरपरको संसार,0,official,outcomes,todo
+66,2,maths,g2-maths-01,1,Me and my family,म र मेरो परिवार,1,official,outcomes,todo
+67,2,maths,g2-maths-02,2,My daily life,मेरो दैनिक जीवन,1,official,outcomes,todo
+68,2,maths,g2-maths-03,3,Number sense,सङ्ख्याको ज्ञान,1,official,outcomes,todo
+69,2,maths,g2-maths-04,4,Our community,हाम्रो समुदाय,3,official,outcomes,todo
+70,2,maths,g2-maths-05,5,Basic operations of mathematics 1,गणितका आधारभूत क्रिया १,2,official,outcomes,todo
+71,2,maths,g2-maths-06,6,My school,मेरो विद्यालय,4,official,outcomes,todo
+72,2,maths,g2-maths-07,7,My creations,मेरो सिर्जना,1,official,outcomes,todo
+73,2,maths,g2-maths-08,8,Communication technology and market,सञ्चार प्रविधि र बजार,2,official,outcomes,todo
+74,2,maths,g2-maths-09,9,Basic operations of mathematics 2,गणितका आधारभूत क्रिया २,2,official,outcomes,todo
+75,2,serofero,g2-serofero-01,1,Me and my family,म र मेरो परिवार,6,official,outcomes,todo
+76,2,serofero,g2-serofero-02,2,My daily life,मेरो दैनिक जीवन,5,official,outcomes,todo
+77,2,serofero,g2-serofero-03,3,Our community,हाम्रो समुदाय,5,official,outcomes,todo
+78,2,serofero,g2-serofero-04,4,My school,मेरो विद्यालय,5,official,outcomes,todo
+79,2,serofero,g2-serofero-05,5,Living things around us,हाम्रो वरपरका सजीवहरू,3,official,outcomes,todo
+80,2,serofero,g2-serofero-06,6,Our environment,हाम्रो वातावरण,4,official,outcomes,todo
+81,2,serofero,g2-serofero-07,7,My creations,मेरो सिर्जना,5,official,outcomes,todo
+82,2,serofero,g2-serofero-08,8,Our culture,हाम्रा संस्कृति,2,official,outcomes,todo
+83,2,serofero,g2-serofero-09,9,Communication technology and market,सञ्चार प्रविधि र बजार,3,official,outcomes,todo
+84,2,serofero,g2-serofero-10,10,The world around us,हाम्रो वरपरको संसार,3,official,outcomes,todo
+85,2,english,g2-english-01,1,Me and My Family,,6,official,outcomes,todo
+86,2,english,g2-english-02,2,My Daily Life,,6,official,outcomes,todo
+87,2,english,g2-english-03,3,My School,,6,official,outcomes,todo
+88,2,english,g2-english-04,4,Our Environment,,6,official,outcomes,todo
+89,2,english,g2-english-05,5,My Belongings,,3,official,outcomes,todo
+90,2,english,g2-english-06,6,Our Culture,,3,official,outcomes,todo
+91,2,english,g2-english-07,7,Communication Technology and Market,,4,official,outcomes,todo
+92,2,english,g2-english-08,8,Fruits and Vegetables,,3,official,outcomes,todo
+93,2,english,g2-english-09,9,Hobbies and Interests,,3,official,outcomes,todo
+94,2,english,g2-english-10,10,Birds and Animals,,4,official,outcomes,todo
+95,3,nepali,g3-nepali-01,1,Me and my family,म र मेरो परिवार,0,official,outcomes,todo
+96,3,nepali,g3-nepali-02,2,My daily life,मेरो दैनिक जीवन,0,official,outcomes,todo
+97,3,nepali,g3-nepali-03,3,Our community,हाम्रो समुदाय,0,official,outcomes,todo
+98,3,nepali,g3-nepali-04,4,My school,मेरो विद्यालय,0,official,outcomes,todo
+99,3,nepali,g3-nepali-05,5,Our environment,हाम्रो वातावरण,0,official,outcomes,todo
+100,3,nepali,g3-nepali-06,6,My creations,मेरो सिर्जना,0,official,outcomes,todo
+101,3,nepali,g3-nepali-07,7,Interests and habits,रुचि र बानी,0,official,outcomes,todo
+102,3,nepali,g3-nepali-08,8,Our culture,हाम्रो संस्कृति,0,official,outcomes,todo
+103,3,nepali,g3-nepali-09,9,Communication technology and market,सञ्चार प्रविधि र बजार,0,official,outcomes,todo
+104,3,nepali,g3-nepali-10,10,Our activities,हाम्रा क्रियाकलाप,0,official,outcomes,todo
+105,3,nepali,g3-nepali-11,11,The world around us,हाम्रो वरपरको संसार,0,official,outcomes,todo
+106,3,maths,g3-maths-01,1,My daily life 1,मेरो दैनिक जीवन १,1,official,outcomes,todo
+107,3,maths,g3-maths-02,2,Number sense,सङ्ख्याको ज्ञान,3,official,outcomes,todo
+108,3,maths,g3-maths-03,3,Our community,हाम्रो समुदाय,4,official,outcomes,todo
+109,3,maths,g3-maths-04,4,My creations,मेरो सिर्जना,3,official,outcomes,todo
+110,3,maths,g3-maths-05,5,Basic operations of mathematics,गणितका आधारभूत क्रिया,4,official,outcomes,todo
+111,3,maths,g3-maths-06,6,My daily life 2,मेरो दैनिक जीवन २,1,official,outcomes,todo
+112,3,maths,g3-maths-07,7,Communication technology and market,सञ्चार प्रविधि र बजार,5,official,outcomes,todo
+113,3,maths,g3-maths-08,8,Measurement,नाप,1,official,outcomes,todo
+114,3,serofero,g3-serofero-01,1,My daily life,मेरो दैनिक जीवन,0,check,outcomes,todo
+115,3,serofero,g3-serofero-02,2,Our community,हाम्रो समुदाय,0,check,outcomes,todo
+116,3,serofero,g3-serofero-03,3,Our school,हाम्रो विद्यालय,0,check,outcomes,todo
+117,3,serofero,g3-serofero-04,4,Living things around us,हाम्रो वरपरका सजीवहरू,0,check,outcomes,todo
+118,3,serofero,g3-serofero-05,5,Our environment,हाम्रो वातावरण,1,check,outcomes,todo
+119,3,serofero,g3-serofero-06,6,My creations,मेरो सिर्जना,0,check,outcomes,todo
+120,3,serofero,g3-serofero-07,7,Our culture,हाम्रो संस्कृति,1,check,outcomes,todo
+121,3,serofero,g3-serofero-08,8,Communication technology and market,सञ्चार प्रविधि र बजार,1,check,outcomes,todo
+122,3,serofero,g3-serofero-09,9,The world around us,हाम्रो वरपरको संसार,1,check,outcomes,todo
+123,3,english,g3-english-01,1,Me and My Family,,5,official,outcomes,todo
+124,3,english,g3-english-02,2,My Daily Life,,5,official,outcomes,todo
+125,3,english,g3-english-03,3,My School,,5,official,outcomes,todo
+126,3,english,g3-english-04,4,Our Environment,,5,official,outcomes,todo
+127,3,english,g3-english-05,5,My Belongings,,3,official,outcomes,todo
+128,3,english,g3-english-06,6,Our Culture,,3,official,outcomes,todo
+129,3,english,g3-english-07,7,Communication Technology and Market,,3,official,outcomes,todo
+130,3,english,g3-english-08,8,Fruits and Vegetables,,2,official,outcomes,todo
+131,3,english,g3-english-09,9,Hobbies and Interests,,2,official,outcomes,todo
+132,3,english,g3-english-10,10,Birds and Animals,,2,official,outcomes,todo
+133,4,nepali,g4-nepali-01,1,All are my teachers,सबै मेरा गुरू,0,official,titles only,todo
+134,4,nepali,g4-nepali-02,2,The golden statue,सुनको मूर्ति,0,official,titles only,todo
+135,4,nepali,g4-nepali-03,3,I like books,मलाई पुस्तक मन पर्छ,0,official,titles only,todo
+136,4,nepali,g4-nepali-04,4,A letter to a friend,साथीलाई चिठी,0,official,titles only,todo
+137,4,nepali,g4-nepali-05,5,The importance of sports,खेलकुदको महत्त्व,0,official,titles only,todo
+138,4,nepali,g4-nepali-06,6,The result of lying,झुटको परिणाम,0,official,titles only,todo
+139,4,nepali,g4-nepali-07,7,Social worker Mahabir Pun,समाजसेवी महावीर पुन,0,official,titles only,todo
+140,4,nepali,g4-nepali-08,8,Asparagus farming,कुरिलो खेती,0,official,titles only,todo
+141,4,nepali,g4-nepali-09,9,The fruit of pride,घमन्डको फल,0,official,titles only,todo
+142,4,nepali,g4-nepali-10,10,The small river,सानी नदी,0,official,titles only,todo
+143,4,nepali,g4-nepali-11,11,Narayanhiti Palace Museum,नारायणहिटी दरबार सङ्ग्रहालय,0,official,titles only,todo
+144,4,nepali,g4-nepali-12,12,Justice,निसाफ,0,official,titles only,todo
+145,4,nepali,g4-nepali-13,13,Ghale Gaun,घले गाउँ,0,official,titles only,todo
+146,4,nepali,g4-nepali-14,14,To touch the moon and stars,जूनतारा छुन,0,official,titles only,todo
+147,4,nepali,g4-nepali-15,15,Friend,साथी,0,official,titles only,todo
+148,4,nepali,g4-nepali-16,16,Listening lessons (appendix),सुनाइ पाठ,0,official,titles only,todo
+149,4,maths,g4-maths-01,1,Lines and angles,रेखाहरू र कोणहरू,0,official,titles only,todo
+150,4,maths,g4-maths-02,2,Plane figures,समतलीय आकृतिहरू,0,official,titles only,todo
+151,4,maths,g4-maths-03,3,Solid objects,ठोस वस्तुहरू,0,official,titles only,todo
+152,4,maths,g4-maths-04,4,Number sense,सङ्ख्याको ज्ञान,0,official,titles only,todo
+153,4,maths,g4-maths-05,5,Basic operations of mathematics,गणितका आधारभूत क्रियाहरू,0,official,titles only,todo
+154,4,maths,g4-maths-06,6,"Fraction, decimal and percentage","भिन्न, दशमलव र प्रतिशत",0,official,titles only,todo
+155,4,maths,g4-maths-07,7,Time,समय,0,official,titles only,todo
+156,4,maths,g4-maths-08,8,Currency,मुद्रा,0,official,titles only,todo
+157,4,maths,g4-maths-09,9,Distance,दुरी,0,official,titles only,todo
+158,4,maths,g4-maths-10,10,Capacity,क्षमता,0,official,titles only,todo
+159,4,maths,g4-maths-11,11,Weight,तौल,0,official,titles only,todo
+160,4,maths,g4-maths-12,12,Perimeter and area,परिमिति र क्षेत्रफल,0,official,titles only,todo
+161,4,maths,g4-maths-13,13,Bill and budget,बिल र बजेट,0,official,titles only,todo
+162,4,maths,g4-maths-14,14,Bar diagram,स्तम्भ चित्र,0,official,titles only,todo
+163,4,maths,g4-maths-15,15,Algebra,बीजगणित,0,official,titles only,todo
+164,4,science,g4-science-01,1,Scientific learning,वैज्ञानिक सिकाइ,0,official,titles only,todo
+165,4,science,g4-science-02,2,Information and communication technology,सूचना तथा सञ्चार प्रविधि,0,official,titles only,todo
+166,4,science,g4-science-03,3,Living beings and environment,जीव र वातावरण,0,official,titles only,todo
+167,4,science,g4-science-04,4,Classification of living beings,सजीवहरूको वर्गीकरण,0,official,titles only,todo
+168,4,science,g4-science-05,5,Life processes,जीवन प्रक्रिया,0,official,titles only,todo
+169,4,science,g4-science-06,6,Matter,पदार्थ,0,official,titles only,todo
+170,4,science,g4-science-07,7,Energy,शक्ति,0,official,titles only,todo
+171,4,science,g4-science-08,8,The Earth and space,पृथ्वी र अन्तरिक्ष,0,official,titles only,todo
+172,4,social,g4-social-01,1,We and our community,हामी र हाम्रो समुदाय,5,mirror,titles only,todo
+173,4,social,g4-social-02,2,Our values,हाम्रा मूल्य मान्यता,7,mirror,titles only,todo
+174,4,social,g4-social-03,3,Civic awareness,नागरिक चेतना,7,mirror,titles only,todo
+175,4,social,g4-social-04,4,Social problems and solutions,सामाजिक समस्या र समाधान,4,mirror,titles only,todo
+176,4,social,g4-social-05,5,Our past,हाम्रो विगत,4,mirror,titles only,todo
+177,4,social,g4-social-06,6,Our economic activities,हाम्रा आर्थिक क्रियाकलाप,5,mirror,titles only,todo
+178,4,social,g4-social-07,7,Our Earth,हाम्रो पृथ्वी,6,mirror,titles only,todo
+179,4,hpca,g4-hpca-01,1,Personal hygiene,व्यक्तिगत स्वच्छता,0,official,titles only,todo
+180,4,hpca,g4-hpca-02,2,Environmental sanitation,वातावरणीय सरसफाइ,0,official,titles only,todo
+181,4,hpca,g4-hpca-03,3,Food and nutrition,खाना र पोषण,0,official,titles only,todo
+182,4,hpca,g4-hpca-04,4,"Disease, smoking and alcohol","रोग, धूमपान र मद्यपान",0,official,titles only,todo
+183,4,hpca,g4-hpca-05,5,Safety and first aid,सुरक्षा र प्राथमिक उपचार,0,official,titles only,todo
+184,4,hpca,g4-hpca-06,6,Drill and physical exercise,कवाज र शारीरिक कसरत,0,official,titles only,todo
+185,4,hpca,g4-hpca-07,7,Athletics and gymnastics,एथलेटिक्स र जिम्नास्टिक्स,0,official,titles only,todo
+186,4,hpca,g4-hpca-08,8,"Simple, local and ball games","साधारण, स्थानीय र बल खेलहरू",0,official,titles only,todo
+187,4,hpca,g4-hpca-09,9,Yoga,योग,0,official,titles only,todo
+188,4,hpca,g4-hpca-10,10,Line drawing and colour,रेखाचित्र र रङ,0,official,titles only,todo
+189,4,hpca,g4-hpca-11,11,Printing and clay work,छपाइ र माटाको काम,0,official,titles only,todo
+190,4,hpca,g4-hpca-12,12,Singing and playing instruments,गायन र वादन,0,official,titles only,todo
+191,4,hpca,g4-hpca-13,13,Dance and acting,नृत्य र अभिनय,0,official,titles only,todo
+192,4,english,g4-english-01,1,"Greetings, introductions and leave-taking",,0,mirror,titles only,todo
+193,4,english,g4-english-02,2,Possession,,0,mirror,titles only,todo
+194,4,english,g4-english-03,3,Asking for information,,0,mirror,titles only,todo
+195,4,english,g4-english-04,4,Requesting and responding,,0,mirror,titles only,todo
+196,4,english,g4-english-05,5,Expressing quantity,,0,mirror,titles only,todo
+197,4,english,g4-english-06,6,Comparison,,0,mirror,titles only,todo
+198,4,english,g4-english-07,7,Describing location,,0,mirror,titles only,todo
+199,4,english,g4-english-08,8,Stating facts,,0,mirror,titles only,todo
+200,4,english,g4-english-09,9,Giving directions,,0,mirror,titles only,todo
+201,4,english,g4-english-10,10,Narrating past events,,0,mirror,titles only,todo
+202,4,english,g4-english-11,11,Giving reasons,,0,mirror,titles only,todo
+203,4,english,g4-english-12,12,Describing people and places,,0,mirror,titles only,todo
+204,4,english,g4-english-13,13,Likes and dislikes,,0,mirror,titles only,todo
+205,4,english,g4-english-14,14,Ability,,0,mirror,titles only,todo
+206,4,english,g4-english-15,15,Agreeing and disagreeing,,0,mirror,titles only,todo
+207,4,english,g4-english-16,16,Future plans,,0,mirror,titles only,todo
+208,5,nepali,g5-nepali-01,1,Nepali is good,नेपाली नै राम्रो,0,official,titles only,todo
+209,5,nepali,g5-nepali-02,2,Nanisobha Nursery,नानीशोभा नर्सरी,0,official,titles only,todo
+210,5,nepali,g5-nepali-03,3,Means of communication,सञ्चारका साधन,0,official,titles only,todo
+211,5,nepali,g5-nepali-04,4,An application to the headteacher,प्रधानाध्यापकलाई निवेदन,0,official,titles only,todo
+212,5,nepali,g5-nepali-05,5,Playwright Balkrishna Sama,नाटककार बालकृष्ण सम,0,official,titles only,todo
+213,5,nepali,g5-nepali-06,6,Credit,जस,0,official,titles only,todo
+214,5,nepali,g5-nepali-07,7,Shared property,साझा सम्पत्ति,0,official,titles only,todo
+215,5,nepali,g5-nepali-08,8,The one who feeds us,अन्नदाता,0,official,titles only,todo
+216,5,nepali,g5-nepali-09,9,Health and lifestyle,स्वास्थ्य र जीवनशैली,0,official,titles only,todo
+217,5,nepali,g5-nepali-10,10,Jambiyang's birthday,जम्बियाङको जन्मदिन,0,official,titles only,todo
+218,5,nepali,g5-nepali-11,11,A letter to a niece,भान्जीलाई चिठी,0,official,titles only,todo
+219,5,nepali,g5-nepali-12,12,Matsya Pokhari in memory,सम्झनामा मत्स्यपोखरी,0,official,titles only,todo
+220,5,nepali,g5-nepali-13,13,Two days of competition,प्रतियोगिताका दुई दिन,0,official,titles only,todo
+221,5,nepali,g5-nepali-14,14,Butterfly or doll,पुतली,0,official,titles only,todo
+222,5,nepali,g5-nepali-15,15,Robot village,रोबोट गाउँ,0,official,titles only,todo
+223,5,maths,g5-maths-01,1,Lines and Angles,रेखा र कोणहरू,0,official,titles only,todo
+224,5,maths,g5-maths-02,2,Solid Objects,ठोस वस्तुहरू,0,official,titles only,todo
+225,5,maths,g5-maths-03,3,Number Sense,सङ्ख्याको ज्ञान,0,official,titles only,todo
+226,5,maths,g5-maths-04,4,Simplification,सरलीकरण,0,official,titles only,todo
+227,5,maths,g5-maths-05,5,Fraction,भिन्न,0,official,titles only,todo
+228,5,maths,g5-maths-06,6,Decimal,दशमलव,0,official,titles only,todo
+229,5,maths,g5-maths-07,7,Percentage,प्रतिशत,0,official,titles only,todo
+230,5,maths,g5-maths-08,8,Time,समय,0,official,titles only,todo
+231,5,maths,g5-maths-09,9,Distance,दुरी,0,official,titles only,todo
+232,5,maths,g5-maths-10,10,Capacity,क्षमता,0,official,titles only,todo
+233,5,maths,g5-maths-11,11,Weight,तौल,0,official,titles only,todo
+234,5,maths,g5-maths-12,12,"Perimeter, Area and Volume","परिमिति, क्षेत्रफल र आयतन",0,official,titles only,todo
+235,5,maths,g5-maths-13,13,Bill and Budget,बिल र बजेट,0,official,titles only,todo
+236,5,maths,g5-maths-14,14,Presentation of Data,तथ्याङ्कको प्रस्तुतीकरण,0,official,titles only,todo
+237,5,maths,g5-maths-15,15,Algebraic Expressions,बीजीय अभिव्यञ्जकहरू,0,official,titles only,todo
+238,5,science,g5-science-01,1,Scientific learning,वैज्ञानिक सिकाइ,0,official,titles only,todo
+239,5,science,g5-science-02,2,Information and communication technology,सूचना तथा सञ्चार प्रविधि,0,official,titles only,todo
+240,5,science,g5-science-03,3,Living beings and environment,जीव र वातावरण,0,official,titles only,todo
+241,5,science,g5-science-04,4,Classification of living beings,सजीवहरूको वर्गीकरण,0,official,titles only,todo
+242,5,science,g5-science-05,5,Life processes,जीवन प्रक्रिया,0,official,titles only,todo
+243,5,science,g5-science-06,6,Matter,पदार्थ,0,official,titles only,todo
+244,5,science,g5-science-07,7,Energy,शक्ति,0,official,titles only,todo
+245,5,science,g5-science-08,8,The Earth and space,पृथ्वी र अन्तरिक्ष,0,official,titles only,todo
+246,5,social,g5-social-01,1,We and our community,हामी र हाम्रो समुदाय,4,official,titles only,todo
+247,5,social,g5-social-02,2,Our human values,हाम्रो मानव मूल्य र मान्यता,4,official,titles only,todo
+248,5,social,g5-social-03,3,"Civic awareness, duties and rights","नागरिक चेतना, कर्तव्य र अधिकार",5,official,titles only,todo
+249,5,social,g5-social-04,4,Social problems and solutions,सामाजिक समस्या र समाधान,4,official,titles only,todo
+250,5,social,g5-social-05,5,Our past,हाम्रो विगत,4,official,titles only,todo
+251,5,social,g5-social-06,6,Our economic activities,हाम्रा आर्थिक क्रियाकलाप,5,official,titles only,todo
+252,5,social,g5-social-07,7,Our Earth,हाम्रो पृथ्वी,6,official,titles only,todo
+253,5,hpca,g5-hpca-01,1,Personal hygiene,व्यक्तिगत स्वच्छता,0,official,titles only,todo
+254,5,hpca,g5-hpca-02,2,Environmental sanitation,वातावरणीय सरसफाइ,0,official,titles only,todo
+255,5,hpca,g5-hpca-03,3,Food and nutrition,खाना र पोषण,0,official,titles only,todo
+256,5,hpca,g5-hpca-04,4,"Disease, smoking and alcohol","रोग, धूमपान र मद्यपान",0,official,titles only,todo
+257,5,hpca,g5-hpca-05,5,Safety and first aid,सुरक्षा र प्राथमिक उपचार,0,official,titles only,todo
+258,5,hpca,g5-hpca-06,6,Drill and physical exercise,कवाज र शारीरिक कसरत,0,official,titles only,todo
+259,5,hpca,g5-hpca-07,7,Athletics and gymnastics,एथलेटिक्स र जिम्नास्टिक्स,0,official,titles only,todo
+260,5,hpca,g5-hpca-08,8,"Simple, local and ball games","साधारण, स्थानीय र बल खेलहरू",0,official,titles only,todo
+261,5,hpca,g5-hpca-09,9,Yoga,योग,0,official,titles only,todo
+262,5,hpca,g5-hpca-10,10,Line drawing and colour,रेखाचित्र र रङ,0,official,titles only,todo
+263,5,hpca,g5-hpca-11,11,"Printing, clay work and weaving","छपाइ, माटाको काम र बुनाइ",0,official,titles only,todo
+264,5,hpca,g5-hpca-12,12,Singing and playing instruments,गायन र वादन,0,official,titles only,todo
+265,5,hpca,g5-hpca-13,13,Dance and acting,नृत्य र अभिनय,0,official,titles only,todo
+266,5,english,g5-english-01,1,Introducing and leave-taking,,0,mirror,titles only,todo
+267,5,english,g5-english-02,2,Possession,,0,mirror,titles only,todo
+268,5,english,g5-english-03,3,Asking for information,,0,mirror,titles only,todo
+269,5,english,g5-english-04,4,Requesting and apologising,,0,mirror,titles only,todo
+270,5,english,g5-english-05,5,Congratulating and thanking,,0,mirror,titles only,todo
+271,5,english,g5-english-06,6,Expressing quantity,,0,mirror,titles only,todo
+272,5,english,g5-english-07,7,Comparison,,0,mirror,titles only,todo
+273,5,english,g5-english-08,8,Describing location,,0,mirror,titles only,todo
+274,5,english,g5-english-09,9,Stating facts,,0,mirror,titles only,todo
+275,5,english,g5-english-10,10,Instructions and directions,,0,mirror,titles only,todo
+276,5,english,g5-english-11,11,Narrating past events,,0,mirror,titles only,todo
+277,5,english,g5-english-12,12,Asking for and giving reasons,,0,mirror,titles only,todo
+278,5,english,g5-english-13,13,"Describing people, places and things",,0,mirror,titles only,todo
+279,5,english,g5-english-14,14,Likes and dislikes,,0,mirror,titles only,todo
+280,5,english,g5-english-15,15,Ability,,0,mirror,titles only,todo
+281,5,english,g5-english-16,16,Agreeing and disagreeing,,0,mirror,titles only,todo
+282,5,english,g5-english-17,17,Future plans,,0,mirror,titles only,todo
+283,6,nepali,g6-nepali-01,1,Voice of the motherland,मातृभूमिको आवाज,0,official,titles only,todo
+284,6,nepali,g6-nepali-02,2,Kumar Yavakrit,कुमार यवक्रीत,0,official,titles only,todo
+285,6,nepali,g6-nepali-03,3,Nepali culture,नेपाली संस्कृति,0,official,titles only,todo
+286,6,nepali,g6-nepali-04,4,A letter to a son,छोरालाई चिठी,0,official,titles only,todo
+287,6,nepali,g6-nepali-05,5,Musician Ambar Gurung,सङ्गीतकार अम्बर गुरुङ,0,official,titles only,todo
+288,6,nepali,g6-nepali-06,6,Shining faces,चम्किला अनुहारहरू,0,official,titles only,todo
+289,6,nepali,g6-nepali-07,7,Health is greater than wealth,सम्पत्तिभन्दा स्वास्थ्य ठुलो,0,official,titles only,todo
+290,6,nepali,g6-nepali-08,8,My wishes,मेरा रहर,0,official,titles only,todo
+291,6,nepali,g6-nepali-09,9,"Wake up, wake up",जाग जाग,0,official,titles only,todo
+292,6,nepali,g6-nepali-10,10,The lamp of hope,आशाको दियो,0,official,titles only,todo
+293,6,nepali,g6-nepali-11,11,An application to take part,सहभागिताका लागि निवेदन,0,official,titles only,todo
+294,6,nepali,g6-nepali-12,12,Thomas Alva Edison,थोमस एल्भा एडिसन,0,official,titles only,todo
+295,6,nepali,g6-nepali-13,13,I find it delightful,लाग्दछ मलाई रमाइलो,0,official,titles only,todo
+296,6,nepali,g6-nepali-14,14,Picnic,वनभोज,0,official,titles only,todo
+297,6,nepali,g6-nepali-15,15,The story of water,पानीको कथा,0,official,titles only,todo
+298,6,nepali,g6-nepali-16,16,House of love,मायाको घर,0,official,titles only,todo
+299,6,maths,g6-maths-01,1,Sets,समूह,1,official,titles only,todo
+300,6,maths,g6-maths-02,2,Arithmetic,अङ्क गणित,7,official,titles only,todo
+301,6,maths,g6-maths-03,3,Mensuration,क्षेत्रमिति,2,official,titles only,todo
+302,6,maths,g6-maths-04,4,Algebra,बीजगणित,3,official,titles only,todo
+303,6,maths,g6-maths-05,5,Geometry,ज्यामिति,6,official,titles only,todo
+304,6,maths,g6-maths-06,6,Statistics,तथ्याङ्क शास्त्र,1,official,titles only,todo
+305,6,science,g6-science-01,1,Scientific learning,वैज्ञानिक सिकाइ,0,official,titles only,todo
+306,6,science,g6-science-02,2,Information and communication technology,सूचना तथा सञ्चार प्रविधि,0,official,titles only,todo
+307,6,science,g6-science-03,3,Living beings and their structure,जीवहरू र तिनीहरूको बनोट,0,official,titles only,todo
+308,6,science,g6-science-04,4,Biodiversity and environment,जैविक विविधता र वातावरण,0,official,titles only,todo
+309,6,science,g6-science-05,5,Life processes,जीवन प्रक्रिया,0,official,titles only,todo
+310,6,science,g6-science-06,6,Force and motion,बल र चाल,0,official,titles only,todo
+311,6,science,g6-science-07,7,Energy in daily life,दैनिक जीवनमा शक्ति,0,official,titles only,todo
+312,6,science,g6-science-08,8,Electricity and magnetism,विद्युत् र चुम्बकत्व,0,official,titles only,todo
+313,6,science,g6-science-09,9,Matter,पदार्थ,0,official,titles only,todo
+314,6,science,g6-science-10,10,Materials used in daily life,दैनिक प्रयोगका सामग्रीहरू,0,official,titles only,todo
+315,6,science,g6-science-11,11,The Earth and space,पृथ्वी र अन्तरिक्ष,0,official,titles only,todo
+316,6,social,g6-social-01,1,We and our society,हामी र हाम्रो समाज,6,official,titles only,todo
+317,6,social,g6-social-02,2,Our human values,हाम्रा मानव मूल्यमान्यता,7,official,titles only,todo
+318,6,social,g6-social-03,3,"Civic awareness, duties and rights","नागरिक चेतना, कर्तव्य र अधिकार",8,official,titles only,todo
+319,6,social,g6-social-04,4,Social problems and solutions,सामाजिक समस्या र समाधान,5,official,titles only,todo
+320,6,social,g6-social-05,5,Our past,हाम्रो विगत,7,official,titles only,todo
+321,6,social,g6-social-06,6,Economic activities of Nepal,नेपालका आर्थिक क्रियाकलापहरू,6,official,titles only,todo
+322,6,social,g6-social-07,7,Our Earth,हाम्रो पृथ्वी,11,official,titles only,todo
+323,6,social,g6-social-08,8,Population and its management,जनसङ्ख्या र यसको व्यवस्थापन,6,official,titles only,todo
+324,6,social,g6-social-09,9,"International relations, current events and information technology","अन्तर्राष्ट्रिय सम्बन्ध, समसामयिक घटना र सूचना प्रविधि",5,official,titles only,todo
+325,6,hpca,g6-hpca-01,1,The human body,मानव शरीर,0,official,titles only,todo
+326,6,hpca,g6-hpca-02,2,Community health and mental health,सामुदायिक स्वास्थ्य तथा मानसिक स्वास्थ्य,0,official,titles only,todo
+327,6,hpca,g6-hpca-03,3,Nutrition and food security,पोषण र खाद्य सुरक्षा,0,official,titles only,todo
+328,6,hpca,g6-hpca-04,4,"Disease, safety and first aid","रोग, सुरक्षा र प्राथमिक उपचार",0,official,titles only,todo
+329,6,hpca,g6-hpca-05,5,Sexual and reproductive health,यौनिक र प्रजनन स्वास्थ्य,0,official,titles only,todo
+330,6,hpca,g6-hpca-06,6,Physical exercise and drill,शारीरिक कसरत र कवाज,0,official,titles only,todo
+331,6,hpca,g6-hpca-07,7,Athletics and adventurous activities,एथलेटिक्स र साहसिक क्रियाकलाप,0,official,titles only,todo
+332,6,hpca,g6-hpca-08,8,Games,खेलहरू,0,official,titles only,todo
+333,6,hpca,g6-hpca-09,9,Yoga,योग,0,official,titles only,todo
+334,6,hpca,g6-hpca-10,10,"Introduction to arts, line art and colour","कलाको परिचय, रेखाङ्कन र रङ",0,official,titles only,todo
+335,6,hpca,g6-hpca-11,11,"Print making, clay work, collage and construction","छपाइ, माटाको काम, कोलाज र निर्माण",0,official,titles only,todo
+336,6,hpca,g6-hpca-12,12,Singing and playing instruments,गायन र वादन,0,official,titles only,todo
+337,6,hpca,g6-hpca-13,13,Dance and acting,नृत्य र अभिनय,0,official,titles only,todo
+338,6,english,g6-english-01,1,Introducing others,,1,mirror,titles only,todo
+339,6,english,g6-english-02,2,"Asking for, giving and denying permission",,1,mirror,titles only,todo
+340,6,english,g6-english-03,3,Requesting and responding,,1,mirror,titles only,todo
+341,6,english,g6-english-04,4,Expressing good wishes,,1,mirror,titles only,todo
+342,6,english,g6-english-05,5,Making suggestions,,1,mirror,titles only,todo
+343,6,english,g6-english-06,6,Expressing intention with reasons,,1,mirror,titles only,todo
+344,6,english,g6-english-07,7,Predicting,,1,mirror,titles only,todo
+345,6,english,g6-english-08,8,Describing past habits,,2,mirror,titles only,todo
+346,6,english,g6-english-09,9,Comparing,,1,mirror,titles only,todo
+347,6,english,g6-english-10,10,Obligations and prohibitions,,1,mirror,titles only,todo
+348,6,english,g6-english-11,11,"Describing people, places and objects",,1,mirror,titles only,todo
+349,6,english,g6-english-12,12,Apologising,,1,mirror,titles only,todo
+350,6,english,g6-english-13,13,Expressing ability,,1,mirror,titles only,todo
+351,6,english,g6-english-14,14,Stating units and quantities,,1,mirror,titles only,todo
+352,6,english,g6-english-15,15,Degrees of probability,,1,mirror,titles only,todo
+353,6,english,g6-english-16,16,Narrating a sequence of events,,1,mirror,titles only,todo
+354,6,english,g6-english-17,17,Surprise and dismay,,1,mirror,titles only,todo
+355,6,english,g6-english-18,18,Asking for information and reason,,1,mirror,titles only,todo
+356,7,nepali,g7-nepali-01,1,My country,मेरो देश,0,official,titles only,todo
+357,7,nepali,g7-nepali-02,2,"Bitter words, true virtue",तितो बोली सच्चा गुण,0,official,titles only,todo
+358,7,nepali,g7-nepali-03,3,The importance of self-employment,स्वरोजगारको महत्त्व,0,official,titles only,todo
+359,7,nepali,g7-nepali-04,4,Writer Bhupi Sherchan,साहित्यकार भूपी शेरचन,0,official,titles only,todo
+360,7,nepali,g7-nepali-05,5,Yoga for a healthy life,स्वस्थ्य जीवनका लागि योग,0,official,titles only,todo
+361,7,nepali,g7-nepali-06,6,A letter to a younger brother,भाइलाई चिठी,0,official,titles only,todo
+362,7,nepali,g7-nepali-07,7,Imagination,परिकल्पना,0,official,titles only,todo
+363,7,nepali,g7-nepali-08,8,Buds of creation,सिर्जनाका कोपिला,0,official,titles only,todo
+364,7,nepali,g7-nepali-09,9,Mother,आमा,0,official,titles only,todo
+365,7,nepali,g7-nepali-10,10,Making good use of a chance,अवसरको सदुपयोग,0,official,titles only,todo
+366,7,nepali,g7-nepali-11,11,Innocent,अबोध,0,official,titles only,todo
+367,7,nepali,g7-nepali-12,12,Mother Teresa,मदर टेरेसा,0,official,titles only,todo
+368,7,nepali,g7-nepali-13,13,Our duty towards senior citizens,जेष्ठ नागरिकहरूप्रति हाम्रो दायित्व,0,official,titles only,todo
+369,7,nepali,g7-nepali-14,14,Along the banks of the Kali Gandaki,कालीगण्डकीको किनारै किनार,0,official,titles only,todo
+370,7,nepali,g7-nepali-15,15,Spring,वसन्त,0,official,titles only,todo
+371,7,nepali,g7-nepali-16,16,Honouring the teacher,गुरुको सम्मान,0,official,titles only,todo
+372,7,nepali,g7-nepali-17,17,A permanent home,स्थायी बास,0,official,titles only,todo
+373,7,maths,g7-maths-01,1,Set,समूह,0,official,titles only,todo
+374,7,maths,g7-maths-02,2,Whole Number,पूर्ण सङ्ख्या,0,official,titles only,todo
+375,7,maths,g7-maths-03,3,Integer,पूर्णाङ्क,0,official,titles only,todo
+376,7,maths,g7-maths-04,4,Rational Number,आनुपातिक सङ्ख्याहरू,0,official,titles only,todo
+377,7,maths,g7-maths-05,5,Fraction and Decimal,भिन्न र दशमलव,0,official,titles only,todo
+378,7,maths,g7-maths-06,6,Ratio and Proportion,अनुपात र समानुपात,0,official,titles only,todo
+379,7,maths,g7-maths-07,7,Profit and Loss,नाफा र नोक्सान,0,official,titles only,todo
+380,7,maths,g7-maths-08,8,Unitary Method,ऐकिक नियम,0,official,titles only,todo
+381,7,maths,g7-maths-09,9,"Perimeter, Area and Volume","परिमिति, क्षेत्रफल र आयतन",0,official,titles only,todo
+382,7,maths,g7-maths-10,10,Indices,घाताङ्क,0,official,titles only,todo
+383,7,maths,g7-maths-11,11,Algebraic Expression,बीजीय अभिव्यञ्जक,0,official,titles only,todo
+384,7,maths,g7-maths-12,12,"Equation, Inequality and Graph","समीकरण, असमानता र ग्राफ",0,official,titles only,todo
+385,7,maths,g7-maths-13,13,Lines and Angles,रेखा र कोणहरू,0,official,titles only,todo
+386,7,maths,g7-maths-14,14,Plane Figures,समतलीय आकृतिहरू,0,official,titles only,todo
+387,7,maths,g7-maths-15,15,Congruent Figures,अनुरूप आकृतिहरू,0,official,titles only,todo
+388,7,maths,g7-maths-16,16,Solid Objects,ठोस वस्तुहरू,0,official,titles only,todo
+389,7,maths,g7-maths-17,17,Coordinates,निर्देशाङ्कहरू,0,official,titles only,todo
+390,7,maths,g7-maths-18,18,Symmetry and Tessellation,सममिति र टेसेलेसन,0,official,titles only,todo
+391,7,maths,g7-maths-19,19,Transformation,स्थानान्तरण,0,official,titles only,todo
+392,7,maths,g7-maths-20,20,Bearing and Scale Drawing,दिशा स्थिति र स्केल ड्रइङ,0,official,titles only,todo
+393,7,maths,g7-maths-21,21,Presentation of Data,तथ्याङ्कको प्रस्तुतीकरण,0,official,titles only,todo
+394,7,science,g7-science-01,1,Scientific learning,वैज्ञानिक सिकाइ,0,official,titles only,todo
+395,7,science,g7-science-02,2,Information and communication technology,सूचना तथा सञ्चार प्रविधि,0,official,titles only,todo
+396,7,science,g7-science-03,3,Living beings and their structure,जीवहरू र तिनको बनोट,0,official,titles only,todo
+397,7,science,g7-science-04,4,Biodiversity and environment,जैविक विविधता र वातावरण,0,official,titles only,todo
+398,7,science,g7-science-05,5,Life processes,जीवन प्रक्रिया,0,official,titles only,todo
+399,7,science,g7-science-06,6,Force and motion,बल र चाल,0,official,titles only,todo
+400,7,science,g7-science-07,7,Energy in daily life,दैनिक जीवनमा शक्ति,0,official,titles only,todo
+401,7,science,g7-science-08,8,Electricity and magnetism,विद्युत् र चुम्वकत्व,0,official,titles only,todo
+402,7,science,g7-science-09,9,Matter,पदार्थ,0,official,titles only,todo
+403,7,science,g7-science-10,10,Materials used in daily life,दैनिक प्रयोगका पदार्थ,0,official,titles only,todo
+404,7,science,g7-science-11,11,The Earth and space,पृथ्वी र अन्तरिक्ष,0,official,titles only,todo
+405,7,social,g7-social-01,1,We and our society,हामी र हाम्रो समाज,5,mirror,titles only,todo
+406,7,social,g7-social-02,2,Our human values,हाम्रा मानव मूल्य मान्यता,9,mirror,titles only,todo
+407,7,social,g7-social-03,3,"Civic awareness, rights and duties","नागरिक चेतना, अधिकार र कर्तव्य",7,mirror,titles only,todo
+408,7,social,g7-social-04,4,Social problems and solutions,सामाजिक समस्या र समाधान,6,mirror,titles only,todo
+409,7,social,g7-social-05,5,Our past,हाम्रो विगत,7,mirror,titles only,todo
+410,7,social,g7-social-06,6,Our economic activities,हाम्रा आर्थिक क्रियाकलाप,5,mirror,titles only,todo
+411,7,social,g7-social-07,7,Our Earth,हाम्रो पृथ्वी,10,mirror,titles only,todo
+412,7,social,g7-social-08,8,Population and its management,जनसङ्ख्या र यसको व्यवस्थापन,6,mirror,titles only,todo
+413,7,social,g7-social-09,9,Our international relations and cooperation,हाम्रो अन्तर्राष्ट्रिय सम्बन्ध र सहयोग,5,mirror,titles only,todo
+414,7,hpca,g7-hpca-01,1,The human body,मानव शरीर,0,mirror,titles only,todo
+415,7,hpca,g7-hpca-02,2,Community health and mental health,सामुदायिक स्वास्थ्य तथा मानसिक स्वास्थ्य,0,mirror,titles only,todo
+416,7,hpca,g7-hpca-03,3,Nutrition and food security,पोषण र खाद्य सुरक्षा,0,mirror,titles only,todo
+417,7,hpca,g7-hpca-04,4,"Disease, safety and first aid","रोग, सुरक्षा र प्राथमिक उपचार",0,mirror,titles only,todo
+418,7,hpca,g7-hpca-05,5,Sexual and reproductive health,यौनिक तथा प्रजनन स्वास्थ्य,0,mirror,titles only,todo
+419,7,hpca,g7-hpca-06,6,Physical exercise and drill,शारीरिक कसरत र कवाज,0,mirror,titles only,todo
+420,7,hpca,g7-hpca-07,7,Athletics and adventurous activities,एथलेटिक्स र साहसिक क्रियाकलाप,0,mirror,titles only,todo
+421,7,hpca,g7-hpca-08,8,Games,खेल,0,mirror,titles only,todo
+422,7,hpca,g7-hpca-09,9,Yoga,योग,0,mirror,titles only,todo
+423,7,hpca,g7-hpca-10,10,"Introduction to arts, line drawing and colour","कलाको परिचय, रेखाचित्र र रङ",0,mirror,titles only,todo
+424,7,hpca,g7-hpca-11,11,"Print making, clay work, collage and construction","छपाइ, माटाको काम, कोलाज र निर्माण",0,mirror,titles only,todo
+425,7,hpca,g7-hpca-12,12,Singing and playing instruments,गायन र वादन,0,mirror,titles only,todo
+426,7,hpca,g7-hpca-13,13,Dance and acting,नृत्य र अभिनय,0,mirror,titles only,todo
+427,7,english,g7-english-01,1,Introducing others in formal situations,,1,mirror,titles only,todo
+428,7,english,g7-english-02,2,Permission,,0,mirror,titles only,todo
+429,7,english,g7-english-03,3,Requesting and responding,,1,mirror,titles only,todo
+430,7,english,g7-english-04,4,Expressing wishes,,1,mirror,titles only,todo
+431,7,english,g7-english-05,5,Making suggestions,,1,mirror,titles only,todo
+432,7,english,g7-english-06,6,Wants and needs,,1,mirror,titles only,todo
+433,7,english,g7-english-07,7,Opinions and feelings,,2,mirror,titles only,todo
+434,7,english,g7-english-08,8,Talking about the past,,1,mirror,titles only,todo
+435,7,english,g7-english-09,9,Comparison and contrast,,1,mirror,titles only,todo
+436,7,english,g7-english-10,10,Obligations and prohibitions,,1,mirror,titles only,todo
+437,7,english,g7-english-11,11,"Describing people, places and objects",,2,mirror,titles only,todo
+438,7,english,g7-english-12,12,Describing appearances,,1,mirror,titles only,todo
+439,7,english,g7-english-13,13,Ability with reasons,,1,mirror,titles only,todo
+440,7,english,g7-english-14,14,"Height, weight and distance",,2,mirror,titles only,todo
+441,7,english,g7-english-15,15,Degrees of probability,,1,mirror,titles only,todo
+442,7,english,g7-english-16,16,Narrating a sequence of events,,1,mirror,titles only,todo
+443,7,english,g7-english-17,17,Surprise and dismay,,0,mirror,titles only,todo
+444,7,english,g7-english-18,18,Seeking confirmation,,2,mirror,titles only,todo
+445,7,english,g7-english-19,19,Reporting facts and truths,,2,mirror,titles only,todo
+446,8,maths,g8-maths-01,1,Set,समूह,0,mirror,titles only,todo
+447,8,maths,g8-maths-02,2,Whole Numbers,पूर्णसङ्ख्या,0,mirror,titles only,todo
+448,8,maths,g8-maths-03,3,Rational and Irrational Numbers,आनुपातिक र अनानुपातिक सङ्ख्या,0,mirror,titles only,todo
+449,8,maths,g8-maths-04,4,Ratio and Proportion,अनुपात र समानुपात,0,mirror,titles only,todo
+450,8,maths,g8-maths-05,5,Profit and Loss,नाफा र नोक्सान,0,mirror,titles only,todo
+451,8,maths,g8-maths-06,6,Unitary Method,ऐकिक नियम,0,mirror,titles only,todo
+452,8,maths,g8-maths-07,7,Simple Interest,साधारण ब्याज,0,mirror,titles only,todo
+453,8,maths,g8-maths-08,8,Area and Volume,क्षेत्रफल र आयतन,0,mirror,titles only,todo
+454,8,maths,g8-maths-09,9,Indices,घाताङ्क,0,mirror,titles only,todo
+455,8,maths,g8-maths-10,10,Algebraic Expression,बीजीय अभिब्यञ्जक,0,mirror,titles only,todo
+456,8,maths,g8-maths-11,11,Algebraic Fraction,बीजीय भिन्न,0,mirror,titles only,todo
+457,8,maths,g8-maths-12,12,Equation and Graph,"समीकरण, असमानता र ग्राफ",0,mirror,titles only,todo
+458,8,maths,g8-maths-13,13,Lines and Angles,रेखा र कोणहरु,0,mirror,titles only,todo
+459,8,maths,g8-maths-14,14,Plane Figures,समतलीय आकृति,0,mirror,titles only,todo
+460,8,maths,g8-maths-15,15,Congruency and Similarity,अनुरुप तथा समरुप आकृति,0,mirror,titles only,todo
+461,8,maths,g8-maths-16,16,Solid Objects,ठोस वस्तुहरु,0,mirror,titles only,todo
+462,8,maths,g8-maths-17,17,Coordinates,निर्देशाङ्क,0,mirror,titles only,todo
+463,8,maths,g8-maths-18,18,Tessellation,सममिति र टेसेलेसन,0,mirror,titles only,todo
+464,8,maths,g8-maths-19,19,Transformation,स्थानान्तरण,0,mirror,titles only,todo
+465,8,maths,g8-maths-20,20,Bearing and Scale Drawing,दिशा स्थिती र स्केल ड्रोङ्ग,0,mirror,titles only,todo
+466,8,maths,g8-maths-21,21,Statistics,तथ्याङ्क शास्त्र,0,mirror,titles only,todo
+467,8,science,g8-science-01,1,Scientific Learning,वैज्ञानिक सिकाइ,0,mirror,titles only,todo
+468,8,science,g8-science-02,2,Information and Communication Technology,सूचना तथा सञ्चार प्रविधि,0,mirror,titles only,todo
+469,8,science,g8-science-03,3,Living Beings and Their Structure,जीव र तिनीहरूको बनोट,0,mirror,titles only,todo
+470,8,science,g8-science-04,4,Biodiversity and Environment,जैविक विविधता र वातावरण,0,mirror,titles only,todo
+471,8,science,g8-science-05,5,Life Process,जीवन प्रक्रिया,0,mirror,titles only,todo
+472,8,science,g8-science-06,6,Force and Motion,बल र चाल,0,mirror,titles only,todo
+473,8,science,g8-science-07,7,Energy in Daily Life,दैनिक जीवनमा शक्ति,0,mirror,titles only,todo
+474,8,science,g8-science-08,8,Electricity and Magnetism,विद्युत् र चुम्बकत्व,0,mirror,titles only,todo
+475,8,science,g8-science-09,9,Matter,पदार्थ,0,mirror,titles only,todo
+476,8,science,g8-science-10,10,Materials Used in Daily Life,दैनिक उपयोगका पदार्थ,0,mirror,titles only,todo
+477,8,science,g8-science-11,11,The Earth and Universe,पृथ्वी र अन्तरिक्ष,0,mirror,titles only,todo
+478,8,social,g8-social-01,1,We and our society,हामी र हाम्रो समाज,5,mirror,titles only,todo
+479,8,social,g8-social-02,2,Our human values,हाम्रो मानव मूल्य मान्यता,9,mirror,titles only,todo
+480,8,social,g8-social-03,3,"Civic awareness, duties and rights","नागरिक चेतना, कर्तव्य र अधिकार",7,mirror,titles only,todo
+481,8,social,g8-social-04,4,Social problems and ills,सामाजिक समस्या र विकृतिहरू,5,mirror,titles only,todo
+482,8,social,g8-social-05,5,Our past,हाम्रो विगत,8,mirror,titles only,todo
+483,8,social,g8-social-06,6,Our economic activities,हाम्रो आर्थिक क्रियाकलाप,5,mirror,titles only,todo
+484,8,social,g8-social-07,7,Our Earth,हाम्रो पृथ्वी,7,mirror,titles only,todo
+485,8,social,g8-social-08,8,Population and its management,जनसङ्ख्या र यसको व्यवस्थापन,4,mirror,titles only,todo
+486,8,social,g8-social-09,9,"International relations, current events and information technology","अन्तर्राष्ट्रिय सम्बन्ध, समसामयिक घटना र सूचना प्रविधि",5,mirror,titles only,todo
+487,8,hpca,g8-hpca-01,1,Human Body,मानव शरीर,0,mirror,titles only,todo
+488,8,hpca,g8-hpca-02,2,Community Health and Mental Health,सामुदायिक स्वास्थ्य तथा मानसिक स्वास्थ्य,0,mirror,titles only,todo
+489,8,hpca,g8-hpca-03,3,Nutrition and Food Security,पोषण र खाद्य सुरक्षा,0,mirror,titles only,todo
+490,8,hpca,g8-hpca-04,4,"Disease, Safety and First Aid","रोग, सुरक्षा र प्राथमिक उपचार",0,mirror,titles only,todo
+491,8,hpca,g8-hpca-05,5,Sexual and Reproductive Health,यौनिक तथा प्रजनन स्वास्थ्य,0,mirror,titles only,todo
+492,8,hpca,g8-hpca-06,6,Physical Exercise and Drill,शारीरिक कसरत र कवाज,0,mirror,titles only,todo
+493,8,hpca,g8-hpca-07,7,Athletics and Adventurous Activities,एथलेटिक्स र साहसिक क्रियाकलाप,0,mirror,titles only,todo
+494,8,hpca,g8-hpca-08,8,Games,खेलहरू,0,mirror,titles only,todo
+495,8,hpca,g8-hpca-09,9,Yoga,योग,0,mirror,titles only,todo
+496,8,hpca,g8-hpca-10,10,"Introduction to Arts, Line Art and Colour","कलाको परिचय, रेखाचित्र र रङ",0,mirror,titles only,todo
+497,8,hpca,g8-hpca-11,11,"Print Making, Clay Work, Collage and Construction","छपाइ, माटाको काम, कोलाज र निर्माण",0,mirror,titles only,todo
+498,8,hpca,g8-hpca-12,12,Singing and Playing Instrument,गायन र वादन,0,mirror,titles only,todo
+499,8,hpca,g8-hpca-13,13,Dance and Acting,नृत्य र अभिनय,0,mirror,titles only,todo
+500,8,english,g8-english-01,1,Asking for information and repetition,,0,mirror,titles only,todo
+501,8,english,g8-english-02,2,Permission,,0,mirror,titles only,todo
+502,8,english,g8-english-03,3,Requesting and responding,,0,mirror,titles only,todo
+503,8,english,g8-english-04,4,Talking about personal experiences,,0,mirror,titles only,todo
+504,8,english,g8-english-05,5,Persuading,,0,mirror,titles only,todo
+505,8,english,g8-english-06,6,Getting things done,,0,mirror,titles only,todo
+506,8,english,g8-english-07,7,Expressing predictions,,0,mirror,titles only,todo
+507,8,english,g8-english-08,8,Talking about the past,,0,mirror,titles only,todo
+508,8,english,g8-english-09,9,Making comparison and contrast,,0,mirror,titles only,todo
+509,8,english,g8-english-10,10,Making an invitation and responding,,0,mirror,titles only,todo
+510,8,english,g8-english-11,11,"Describing places, people and objects",,0,mirror,titles only,todo
+511,8,english,g8-english-12,12,"Expressing likes, dislikes and preferences",,0,mirror,titles only,todo
+512,8,english,g8-english-13,13,"Interpreting charts, graphs and tables",,0,mirror,titles only,todo
+513,8,english,g8-english-14,14,Expressing conditions,,0,mirror,titles only,todo
+514,8,english,g8-english-15,15,Giving explanation,,0,mirror,titles only,todo
+515,8,english,g8-english-16,16,Narrating a sequence of events,,0,mirror,titles only,todo
+516,8,english,g8-english-17,17,Making and accepting offers,,0,mirror,titles only,todo
+517,8,english,g8-english-18,18,Asking for and giving opinion,,0,mirror,titles only,todo
+518,8,english,g8-english-19,19,Reporting,,0,mirror,titles only,todo
+519,9,nepali,g9-nepali-01,1,Cloud and lightning,मेघ बिजुली,0,official,outcomes,todo
+520,9,nepali,g9-nepali-02,2,Taste,स्वाद,0,official,outcomes,todo
+521,9,nepali,g9-nepali-03,3,Kitchen garden,करेसाबारी,0,official,outcomes,todo
+522,9,nepali,g9-nepali-04,4,Application,निवेदन,0,official,outcomes,todo
+523,9,nepali,g9-nepali-05,5,Satyamohan Joshi,सत्यमोहन जोशी,0,official,outcomes,todo
+524,9,nepali,g9-nepali-06,6,Environmental balance,पर्यावरण सन्तुलन,0,official,outcomes,todo
+525,9,nepali,g9-nepali-07,7,The story of Kaljit and the giant demon,कालजित र अजङ्गको राक्षसको कथा,0,official,outcomes,todo
+526,9,nepali,g9-nepali-08,8,The country in a sarangi,सारङ्गीमा देश,0,official,outcomes,todo
+527,9,nepali,g9-nepali-09,9,Gazing at Kanchenjunga,कञ्चनजङ्घालाई नियाल्दा,0,official,outcomes,todo
+528,9,nepali,g9-nepali-10,10,The school's role in personality development,व्यक्तित्व विकासमा विद्यालयको भूमिका,0,official,outcomes,todo
+529,9,nepali,g9-nepali-11,11,The pain of time,समय पीडा,0,official,outcomes,todo
+530,9,nepali,g9-nepali-12,12,Michael Faraday,माइकल फेराडे,0,official,outcomes,todo
+531,9,nepali,g9-nepali-13,13,Official letter,कार्यालयीय चिठी,0,official,outcomes,todo
+532,9,nepali,g9-nepali-14,14,Nepali folk instruments,नेपाली लोकबाजा,0,official,outcomes,todo
+533,9,nepali,g9-nepali-15,15,Mother's picture,आमाको तस्बिर,0,official,outcomes,todo
+534,9,nepali,g9-nepali-16,16,Building the future,भविष्य निर्माण,0,official,outcomes,todo
+535,9,maths,g9-maths-01,1,Sets,समूह,0,official,outcomes,todo
+536,9,maths,g9-maths-02,2,Tax,कर,0,official,outcomes,todo
+537,9,maths,g9-maths-03,3,Commission and Dividend,कमिसन र लाभांश,0,official,outcomes,todo
+538,9,maths,g9-maths-04,4,Household Arithmetic,घरायसी अङ्कगणित,0,official,outcomes,todo
+539,9,maths,g9-maths-05,5,Area,क्षेत्रफल,0,official,outcomes,todo
+540,9,maths,g9-maths-06,6,Prism,प्रिज्म,0,official,outcomes,todo
+541,9,maths,g9-maths-07,7,Cylinder and Sphere,बेलना र गोला,0,official,outcomes,todo
+542,9,maths,g9-maths-08,8,Sequence and Series,अनुक्रम र श्रेणी,0,official,outcomes,todo
+543,9,maths,g9-maths-09,9,Factorization,खण्डीकरण,0,official,outcomes,todo
+544,9,maths,g9-maths-10,10,Highest Common Factor and Lowest Common Multiple,महत्तम समापवर्तक र लघुत्तम समापवर्त्य,0,official,outcomes,todo
+545,9,maths,g9-maths-11,11,Linear Equation,रेखीय समीकरण,0,official,outcomes,todo
+546,9,maths,g9-maths-12,12,Indices,घाताङ्क,0,official,outcomes,todo
+547,9,maths,g9-maths-13,13,Triangle,त्रिभुज,0,official,outcomes,todo
+548,9,maths,g9-maths-14,14,Quadrilateral,चतुर्भुज,0,official,outcomes,todo
+549,9,maths,g9-maths-15,15,Construction,रचना,0,official,outcomes,todo
+550,9,maths,g9-maths-16,16,Circle,वृत्त,0,official,outcomes,todo
+551,9,maths,g9-maths-17,17,Classification and Presentation of Data,तथ्याङ्कको वर्गीकरण र प्रस्तुतीकरण,0,official,outcomes,todo
+552,9,maths,g9-maths-18,18,Measures of Central Tendency,केन्द्रीय प्रवृत्तिको मापन,0,official,outcomes,todo
+553,9,maths,g9-maths-19,19,Probability,सम्भाव्यता,0,official,outcomes,todo
+554,9,maths,g9-maths-20,20,Trigonometry,त्रिकोणमिति,0,official,outcomes,todo
+555,9,opt-maths,g9-opt-maths-01,1,Algebra,बीजगणित,5,official,titles only,todo
+556,9,opt-maths,g9-opt-maths-02,2,Trigonometry,त्रिकोणमिति,0,official,titles only,todo
+557,9,opt-maths,g9-opt-maths-03,3,Geometry,ज्यामिति,0,official,titles only,todo
+558,9,opt-maths,g9-opt-maths-04,4,Vector,भेक्टर,0,official,titles only,todo
+559,9,opt-maths,g9-opt-maths-05,5,Statistics,तथ्याङ्क शास्त्र,0,official,titles only,todo
+560,9,opt-maths,g9-opt-maths-06,6,Limit,सीमा,0,official,titles only,todo
+561,9,science,g9-science-01,1,Scientific study,वैज्ञानिक अध्ययन,0,official,outcomes,todo
+562,9,science,g9-science-02,2,Classification of living beings,सजीवहरूको वर्गीकरण,0,official,outcomes,todo
+563,9,science,g9-science-03,3,Mushrooms,च्याउ,0,official,outcomes,todo
+564,9,science,g9-science-04,4,Evolution,क्रमविकास,0,official,outcomes,todo
+565,9,science,g9-science-05,5,Body structure and life processes,शारीरिक संरचना र जीवन प्रक्रिया,0,official,outcomes,todo
+566,9,science,g9-science-06,6,Nature and environment,प्रकृति र वातावरण,0,official,outcomes,todo
+567,9,science,g9-science-07,7,Force and motion,बल र चाल,0,official,outcomes,todo
+568,9,science,g9-science-08,8,Simple machines,सरल यन्त्र,0,official,outcomes,todo
+569,9,science,g9-science-09,9,Energy,ऊर्जा,0,official,outcomes,todo
+570,9,science,g9-science-10,10,Waves,तरङ्ग,0,official,outcomes,todo
+571,9,science,g9-science-11,11,Electricity,विद्युत्,0,official,outcomes,todo
+572,9,science,g9-science-12,12,The universe,ब्रह्माण्ड,0,official,outcomes,todo
+573,9,science,g9-science-13,13,Information and communication technology,सूचना तथा सञ्चार प्रविधि,0,official,outcomes,todo
+574,9,science,g9-science-14,14,Atomic structure and chemical bonds,परमाणु संरचना र रासायनिक बन्ड,0,official,outcomes,todo
+575,9,science,g9-science-15,15,Chemical reactions,रासायनिक प्रतिक्रिया,0,official,outcomes,todo
+576,9,science,g9-science-16,16,Gases,ग्यास,0,official,outcomes,todo
+577,9,science,g9-science-17,17,Metals and non-metals,धातु र अधातु,0,official,outcomes,todo
+578,9,science,g9-science-18,18,Carbon and its compounds,कार्बन र यसका यौगिकहरू,0,official,outcomes,todo
+579,9,science,g9-science-19,19,Substances used in agriculture,कृषि क्षेत्रमा प्रयोग हुने पदार्थहरू,0,official,outcomes,todo
+580,9,social,g9-social-01,1,We and our society,हामी र हाम्रो समाज,5,official,outcomes,todo
+581,9,social,g9-social-02,2,Infrastructure for development,विकासका पूर्वाधार,5,official,outcomes,todo
+582,9,social,g9-social-03,3,Our social values,हाम्रा सामाजिक मूल्यमान्यता,10,official,outcomes,todo
+583,9,social,g9-social-04,4,Social problems and solutions,सामाजिक समस्या र समाधान,4,official,outcomes,todo
+584,9,social,g9-social-05,5,Civic awareness,नागरिक चेतना,10,official,outcomes,todo
+585,9,social,g9-social-06,6,Our Earth,हाम्रो पृथ्वी,13,official,outcomes,todo
+586,9,social,g9-social-07,7,Our past,हाम्रो विगत,7,official,outcomes,todo
+587,9,social,g9-social-08,8,Our economic activities,हाम्रा आर्थिक क्रियाकलाप,6,official,outcomes,todo
+588,9,social,g9-social-09,9,"International relations, peace and cooperation","अन्तर्राष्ट्रिय सम्बन्ध, शान्ति र सहयोग",5,official,outcomes,todo
+589,9,social,g9-social-10,10,Population and its management,जनसङ्ख्या र यसको व्यवस्थापन,6,official,outcomes,todo
+590,9,computer,g9-computer-01,1,Computer System,,0,official,titles only,todo
+591,9,computer,g9-computer-02,2,Number System,,0,official,titles only,todo
+592,9,computer,g9-computer-03,3,Block Programming,,0,official,titles only,todo
+593,9,computer,g9-computer-04,4,Web Technology,,0,official,titles only,todo
+594,9,computer,g9-computer-05,5,Internet and Social Media,,0,official,titles only,todo
+595,9,computer,g9-computer-06,6,Cyber Security and Digital Citizenship,,0,official,titles only,todo
+596,9,computer,g9-computer-07,7,Concept of Programming,,0,official,titles only,todo
+597,9,accountancy,g9-accountancy-01,1,Office and staff,कार्यालय र कर्मचारी,0,official,titles only,todo
+598,9,accountancy,g9-accountancy-02,2,Office assistant,कार्यालय सहायक,0,official,titles only,todo
+599,9,accountancy,g9-accountancy-03,3,Office resources,कार्यालय स्रोतसाधन,0,official,titles only,todo
+600,9,accountancy,g9-accountancy-04,4,Correspondence,पत्र व्यवहार,0,official,titles only,todo
+601,9,accountancy,g9-accountancy-05,5,Records management,अभिलेख व्यवस्थापन,0,official,titles only,todo
+602,9,accountancy,g9-accountancy-06,6,Communication and information technology,सञ्चार र सूचना प्रविधि,0,official,titles only,todo
+603,9,accountancy,g9-accountancy-07,7,Business,व्यवसाय,0,official,titles only,todo
+604,9,accountancy,g9-accountancy-08,8,Assemblies and meetings,सभा र बैठक,0,official,titles only,todo
+605,9,accountancy,g9-accountancy-09,9,Accounting,लेखाविधि,0,official,titles only,todo
+606,9,accountancy,g9-accountancy-10,10,Basic accounting system,आधारभूत लेखाप्रणाली,0,official,titles only,todo
+607,9,accountancy,g9-accountancy-11,11,Vouchers,भौचर,0,official,titles only,todo
+608,9,accountancy,g9-accountancy-12,12,Ledgers,बहीखाता,0,official,titles only,todo
+609,9,accountancy,g9-accountancy-13,13,Subsidiary books,सहायक पुस्तिका,0,official,titles only,todo
+610,9,accountancy,g9-accountancy-14,14,Trial balance,सन्तुलन परीक्षण,0,official,titles only,todo
+611,9,accountancy,g9-accountancy-15,15,Government accounting system,सरकारी लेखाप्रणाली,0,official,titles only,todo
+612,9,economics,g9-economics-01,1,Basic Concepts of Economics and Allocation of Resources,अर्थशास्त्रको आधारभूत अवधारणा र साधनको बाँडफाँट,3,official,titles only,todo
+613,9,economics,g9-economics-02,2,Micro Economics,व्यष्टि अर्थशास्त्र,4,official,titles only,todo
+614,9,economics,g9-economics-03,3,Macroeconomics,समष्टि अर्थशास्त्र,3,official,titles only,todo
+615,9,economics,g9-economics-04,4,Development Economics,विकास अर्थशास्त्र,2,official,titles only,todo
+616,9,economics,g9-economics-05,5,Nepal's Economy,नेपालको अर्थतन्त्र,2,official,titles only,todo
+617,9,economics,g9-economics-06,6,Quantitative Technique in Economics,अर्थशास्त्रमा परिमाणात्मक पद्धति,2,official,titles only,todo
+618,9,english,g9-english-01,1,Travel and holidays,,1,mirror,outcomes,todo
+619,9,english,g9-english-02,2,Health and hygiene,,1,mirror,outcomes,todo
+620,9,english,g9-english-03,3,"Family, market and public place",,1,mirror,outcomes,todo
+621,9,english,g9-english-04,4,Life and death,,1,mirror,outcomes,todo
+622,9,english,g9-english-05,5,"Ethics, norms and values",,1,mirror,outcomes,todo
+623,9,english,g9-english-06,6,Custom and culture,,1,mirror,outcomes,todo
+624,9,english,g9-english-07,7,Ecology and environment,,1,mirror,outcomes,todo
+625,9,english,g9-english-08,8,Science and technology,,1,mirror,outcomes,todo
+626,9,english,g9-english-09,9,Work and leisure,,1,mirror,outcomes,todo
+627,9,english,g9-english-10,10,The earth and space,,1,mirror,outcomes,todo
+628,9,english,g9-english-11,11,Gadgets and instruments,,1,mirror,outcomes,todo
+629,9,english,g9-english-12,12,People and places,,1,mirror,outcomes,todo
+630,9,english,g9-english-13,13,Organization profile,,1,mirror,outcomes,todo
+631,9,english,g9-english-14,14,History and civilization,,1,mirror,outcomes,todo
+632,9,english,g9-english-15,15,People and lifestyle,,1,mirror,outcomes,todo
+633,9,english,g9-english-16,16,Games and sports,,1,mirror,outcomes,todo
+634,9,english,g9-english-17,17,Global warming and climate change,,1,mirror,outcomes,todo
+635,9,english,g9-english-18,18,Transportation and communication,,1,mirror,outcomes,todo
+636,9,tvet-computer,g9-tvet-computer-01,1,Programming Principles and Concept in C Language,,7,official,titles only,todo
+637,9,tvet-computer,g9-tvet-computer-02,2,Fundamentals of Computer and Application,,7,official,titles only,todo
+638,9,tvet-computer,g9-tvet-computer-03,3,Fundamentals of Electro-System,,7,official,titles only,todo
+639,9,tvet-computer,g9-tvet-computer-04,4,Website Design,,7,official,titles only,todo
+640,9,tvet-electrical,g9-tvet-electrical-01,1,Computer Applications,,7,official,titles only,todo
+641,9,tvet-electrical,g9-tvet-electrical-02,2,Engineering Drawing,,8,official,titles only,todo
+642,9,tvet-electrical,g9-tvet-electrical-03,3,Basic Electrical Engineering,,6,official,titles only,todo
+643,9,tvet-electrical,g9-tvet-electrical-04,4,Basic Electrical Installation and Workshop Technology,,7,official,titles only,todo
+644,10,nepali,g10-nepali-01,1,Bright journey,उज्यालो यात्रा,0,official,outcomes,todo
+645,10,nepali,g10-nepali-02,2,Household quarrel,घरझगडा,0,official,outcomes,todo
+646,10,nepali,g10-nepali-03,3,Medical science and Ayurvedic medicine,चिकित्सा विज्ञान र आयुर्वेद चिकित्सा,0,official,outcomes,todo
+647,10,nepali,g10-nepali-04,4,May it never be like this,यस्तो कहिल्यै नहोस्,0,official,outcomes,todo
+648,10,nepali,g10-nepali-05,5,Laxmi Prasad Devkota,लक्ष्मीप्रसाद देवकोटा,0,official,outcomes,todo
+649,10,nepali,g10-nepali-06,6,"Which is greater, rights or duties?",अधिकार ठुलो कि कर्तव्य ठुलो ?,0,official,outcomes,todo
+650,10,nepali,g10-nepali-07,7,The enemy,शत्रु,0,official,outcomes,todo
+651,10,nepali,g10-nepali-08,8,"Nepali, our labour and skill",नेपाली हाम्रो श्रम र सिप,0,official,outcomes,todo
+652,10,nepali,g10-nepali-09,9,Education in my country,मेरो देशको शिक्षा,0,official,outcomes,todo
+653,10,nepali,g10-nepali-10,10,Business letter,व्यावसायिक चिठी,0,official,outcomes,todo
+654,10,nepali,g10-nepali-11,11,Duty,कर्तव्य,0,official,outcomes,todo
+655,10,nepali,g10-nepali-12,12,Pablo Picasso,पाब्लो पिकासो,0,official,outcomes,todo
+656,10,nepali,g10-nepali-13,13,Please wait,पख्नोस्,0,official,outcomes,todo
+657,10,nepali,g10-nepali-14,14,Love of home,घरको माया,0,official,outcomes,todo
+658,10,nepali,g10-nepali-15,15,A poem about the village,गाउँमाथि एउटा कविता,0,official,outcomes,todo
+659,10,nepali,g10-nepali-16,16,Dimension,आयाम,0,official,outcomes,todo
+660,10,nepali,g10-nepali-17,17,Sanduk Ruit,सन्दुक रुइत,0,official,outcomes,todo
+661,10,maths,g10-maths-01,1,Sets,समूह,0,official,outcomes,todo
+662,10,maths,g10-maths-02,2,Compound Interest,चक्रीय ब्याज,0,official,outcomes,todo
+663,10,maths,g10-maths-03,3,Growth and Depreciation,वृद्धि र ह्रास,0,official,outcomes,todo
+664,10,maths,g10-maths-04,4,Currency and Exchange Rate,मुद्रा र विनिमय दर,0,official,outcomes,todo
+665,10,maths,g10-maths-05,5,Area and Volume,क्षेत्रफल र आयतन,0,official,outcomes,todo
+666,10,maths,g10-maths-06,6,Sequence and Series,अनुक्रम र श्रेणी,0,official,outcomes,todo
+667,10,maths,g10-maths-07,7,Quadratic Equation,वर्ग समीकरण,0,official,outcomes,todo
+668,10,maths,g10-maths-08,8,Algebraic Fraction,बीजीय भिन्न,0,official,outcomes,todo
+669,10,maths,g10-maths-09,9,Indices,घाताङ्क,0,official,outcomes,todo
+670,10,maths,g10-maths-10,10,Triangle and Quadrilaterals,त्रिभुज र चतुर्भुजहरू,0,official,outcomes,todo
+671,10,maths,g10-maths-11,11,Construction,रचना,0,official,outcomes,todo
+672,10,maths,g10-maths-12,12,Circle,वृत्त,0,official,outcomes,todo
+673,10,maths,g10-maths-13,13,Statistics,तथ्याङ्क शास्त्र,0,official,outcomes,todo
+674,10,maths,g10-maths-14,14,Probability,सम्भाव्यता,0,official,outcomes,todo
+675,10,maths,g10-maths-15,15,Trigonometry,त्रिकोणमिति,0,official,outcomes,todo
+676,10,science,g10-science-01,1,Scientific study,वैज्ञानिक अध्ययन,0,official,outcomes,todo
+677,10,science,g10-science-02,2,Classification of living beings,सजीवहरूको वर्गीकरण,0,official,outcomes,todo
+678,10,science,g10-science-03,3,Honey bee,मौरी,0,official,outcomes,todo
+679,10,science,g10-science-04,4,Heredity,वंशानुक्रम,0,official,outcomes,todo
+680,10,science,g10-science-05,5,Body structure and life processes,शारीरिक संरचना र जीवन प्रक्रिया,0,official,outcomes,todo
+681,10,science,g10-science-06,6,Nature and environment,प्रकृति र वातावरण,0,official,outcomes,todo
+682,10,science,g10-science-07,7,Force and motion,बल र चाल,0,official,outcomes,todo
+683,10,science,g10-science-08,8,Pressure,चाप,0,official,outcomes,todo
+684,10,science,g10-science-09,9,Heat,ताप,0,official,outcomes,todo
+685,10,science,g10-science-10,10,Waves,तरङ्ग,0,official,outcomes,todo
+686,10,science,g10-science-11,11,Electricity and magnetism,विद्युत् र चुम्बकत्व,0,official,outcomes,todo
+687,10,science,g10-science-12,12,The universe,ब्रह्माण्ड,0,official,outcomes,todo
+688,10,science,g10-science-13,13,Information and communication technology,सूचना तथा सञ्चार प्रविधि,0,official,outcomes,todo
+689,10,science,g10-science-14,14,Classification of elements,तत्त्वको वर्गीकरण,0,official,outcomes,todo
+690,10,science,g10-science-15,15,Chemical reactions,रासायनिक प्रतिक्रिया,0,official,outcomes,todo
+691,10,science,g10-science-16,16,Gases,ग्यास,0,official,outcomes,todo
+692,10,science,g10-science-17,17,Metals and non-metals,धातु र अधातु,0,official,outcomes,todo
+693,10,science,g10-science-18,18,Hydrocarbons and their compounds,हाइड्रोकार्बन र यसका यौगिकहरू,0,official,outcomes,todo
+694,10,science,g10-science-19,19,Chemicals used in daily life,दैनिक जीवनमा प्रयोग हुने रसायनहरू,0,official,outcomes,todo
+695,10,social,g10-social-01,1,We and our society,हामी र हाम्रो समाज,4,official,outcomes,todo
+696,10,social,g10-social-02,2,Development and its infrastructure,विकास र विकासको पूर्वाधार,4,official,outcomes,todo
+697,10,social,g10-social-03,3,Our social values,हाम्रा सामाजिक मूल्य र मान्यता,8,official,outcomes,todo
+698,10,social,g10-social-04,4,Social problems and solutions,सामाजिक समस्या र समाधान,7,official,outcomes,todo
+699,10,social,g10-social-05,5,Civic awareness,नागरिक चेतना,8,official,outcomes,todo
+700,10,social,g10-social-06,6,Our Earth,हाम्रो पृथ्वी,12,official,outcomes,todo
+701,10,social,g10-social-07,7,Our past,हाम्रो विगत,10,official,outcomes,todo
+702,10,social,g10-social-08,8,Economic activities,आर्थिक क्रियाकलाप,9,official,outcomes,todo
+703,10,social,g10-social-09,9,Our international relations and cooperation,हाम्रो अन्तर्राष्ट्रिय सम्बन्ध र सहयोग,6,official,outcomes,todo
+704,10,social,g10-social-10,10,Population and its management,जनसङ्ख्या र यसको व्यवस्थापन,6,official,outcomes,todo
+705,10,computer,g10-computer-01,1,Computer Network and Communication,,0,official,titles only,todo
+706,10,computer,g10-computer-02,2,Database Management System,,0,official,titles only,todo
+707,10,computer,g10-computer-03,3,Multimedia,,0,official,titles only,todo
+708,10,computer,g10-computer-04,4,Programming in Python,,0,official,titles only,todo
+709,10,computer,g10-computer-05,5,AI and Contemporary Technologies,,0,official,titles only,todo
+710,10,english,g10-english-01,1,Current affairs and issues,,1,mirror,outcomes,todo
+711,10,english,g10-english-02,2,Festivals and celebrations,,1,mirror,outcomes,todo
+712,10,english,g10-english-03,3,Health and wellness,,1,mirror,outcomes,todo
+713,10,english,g10-english-04,4,Work and leisure,,1,mirror,outcomes,todo
+714,10,english,g10-english-05,5,Science and experiment,,1,mirror,outcomes,todo
+715,10,english,g10-english-06,6,Food and cuisine,,1,mirror,outcomes,todo
+716,10,english,g10-english-07,7,Cyber security,,1,mirror,outcomes,todo
+717,10,english,g10-english-08,8,Hobbies and interests,,1,mirror,outcomes,todo
+718,10,english,g10-english-09,9,History and culture,,1,mirror,outcomes,todo
+719,10,english,g10-english-10,10,Games and sports,,1,mirror,outcomes,todo
+720,10,english,g10-english-11,11,Ethics and morality,,1,mirror,outcomes,todo
+721,10,english,g10-english-12,12,Nature and development,,1,mirror,outcomes,todo
+722,10,english,g10-english-13,13,Population and migration,,1,mirror,outcomes,todo
+723,10,english,g10-english-14,14,Travel and adventure,,1,mirror,outcomes,todo
+724,10,english,g10-english-15,15,People and places,,1,mirror,outcomes,todo
+725,10,english,g10-english-16,16,Success and celebration,,1,mirror,outcomes,todo
+726,10,english,g10-english-17,17,Countries and towns,,1,mirror,outcomes,todo
+727,10,english,g10-english-18,18,Media and entertainment,,1,mirror,outcomes,todo
+728,10,tvet-computer,g10-tvet-computer-01,1,Data Structure & OOP Concept using C++,,6,official,titles only,todo
+729,10,tvet-computer,g10-tvet-computer-02,2,"Computer Hardware, Electronics Repair and Maintenance",,6,official,titles only,todo
+730,10,tvet-computer,g10-tvet-computer-03,3,Database Management System,,7,official,titles only,todo
+731,10,tvet-computer,g10-tvet-computer-04,4,Digital Design & Microprocessor,,0,official,titles only,todo
+732,10,tvet-electrical,g10-tvet-electrical-01,1,Electrical Machine,,6,official,titles only,todo
+733,10,tvet-electrical,g10-tvet-electrical-02,2,Basic Electronics,,7,official,titles only,todo
+734,10,tvet-electrical,g10-tvet-electrical-03,3,Industrial Installation and Maintenance,,0,official,titles only,todo
+735,10,tvet-electrical,g10-tvet-electrical-04,4,Utilization of Electrical Energy,,0,official,titles only,todo
+736,11,physics,g11-physics-01,1,Physical Quantities,,2,mirror,outcomes,todo
+737,11,physics,g11-physics-02,2,Vectors,,3,mirror,outcomes,todo
+738,11,physics,g11-physics-03,3,Kinematics,,4,mirror,outcomes,todo
+739,11,physics,g11-physics-04,4,Dynamics,,4,mirror,outcomes,todo
+740,11,physics,g11-physics-05,5,"Work, Energy and Power",,4,mirror,outcomes,todo
+741,11,physics,g11-physics-06,6,Circular Motion,,5,mirror,outcomes,todo
+742,11,physics,g11-physics-07,7,Gravitation,,5,mirror,outcomes,todo
+743,11,physics,g11-physics-08,8,Elasticity,,4,mirror,outcomes,todo
+744,11,physics,g11-physics-09,9,Heat and Temperature,,3,mirror,outcomes,todo
+745,11,physics,g11-physics-10,10,Thermal Expansion,,3,mirror,outcomes,todo
+746,11,physics,g11-physics-11,11,Quantity of Heat,,4,mirror,outcomes,todo
+747,11,physics,g11-physics-12,12,Rate of Heat Flow,,4,mirror,outcomes,todo
+748,11,physics,g11-physics-13,13,Ideal Gas,,3,mirror,outcomes,todo
+749,11,physics,g11-physics-14,14,Reflection at Curved Mirrors,,2,mirror,outcomes,todo
+750,11,physics,g11-physics-15,15,Refraction at Plane Surfaces,,3,mirror,outcomes,todo
+751,11,physics,g11-physics-16,16,Refraction through Prisms,,2,mirror,outcomes,todo
+752,11,physics,g11-physics-17,17,Lenses,,3,mirror,outcomes,todo
+753,11,physics,g11-physics-18,18,Dispersion,,3,mirror,outcomes,todo
+754,11,physics,g11-physics-19,19,Electric Charges,,2,mirror,outcomes,todo
+755,11,physics,g11-physics-20,20,Electric Field,,2,mirror,outcomes,todo
+756,11,physics,g11-physics-21,21,Potential and Potential Energy,,4,mirror,outcomes,todo
+757,11,physics,g11-physics-22,22,Capacitor,,5,mirror,outcomes,todo
+758,11,physics,g11-physics-23,23,DC Circuits,,5,mirror,outcomes,todo
+759,11,physics,g11-physics-24,24,Nuclear Physics,,3,mirror,outcomes,todo
+760,11,physics,g11-physics-25,25,Solids,,2,mirror,outcomes,todo
+761,11,physics,g11-physics-26,26,Recent Trends in Physics,,4,mirror,outcomes,todo
+762,11,chemistry,g11-chemistry-01,1,Foundation and Fundamentals,,3,mirror,outcomes,todo
+763,11,chemistry,g11-chemistry-02,2,Stoichiometry,,3,mirror,outcomes,todo
+764,11,chemistry,g11-chemistry-03,3,Atomic Structure,,4,mirror,outcomes,todo
+765,11,chemistry,g11-chemistry-04,4,Classification of Elements and Periodic Table,,2,mirror,outcomes,todo
+766,11,chemistry,g11-chemistry-05,5,Chemical Bonding and Shapes of Molecules,,5,mirror,outcomes,todo
+767,11,chemistry,g11-chemistry-06,6,Oxidation and Reduction,,3,mirror,outcomes,todo
+768,11,chemistry,g11-chemistry-07,7,States of Matter,,4,mirror,outcomes,todo
+769,11,chemistry,g11-chemistry-08,8,Chemical Equilibrium,,3,mirror,outcomes,todo
+770,11,chemistry,g11-chemistry-09,9,Chemistry of Non-metals,,6,mirror,outcomes,todo
+771,11,chemistry,g11-chemistry-10,10,Chemistry of Metals,,3,mirror,outcomes,todo
+772,11,chemistry,g11-chemistry-11,11,Bio-inorganic Chemistry,,3,mirror,outcomes,todo
+773,11,chemistry,g11-chemistry-12,12,Basic Concepts of Organic Chemistry,,4,mirror,outcomes,todo
+774,11,chemistry,g11-chemistry-13,13,Fundamental Principles,,4,mirror,outcomes,todo
+775,11,chemistry,g11-chemistry-14,14,Hydrocarbons,,3,mirror,outcomes,todo
+776,11,chemistry,g11-chemistry-15,15,Aromatic Hydrocarbons,,3,mirror,outcomes,todo
+777,11,chemistry,g11-chemistry-16,16,Fundamentals of Applied Chemistry,,3,mirror,outcomes,todo
+778,11,biology,g11-biology-01,1,Biomolecules & Cell Biology,,3,official,outcomes,todo
+779,11,biology,g11-biology-02,2,Floral Diversity,,7,official,outcomes,todo
+780,11,biology,g11-biology-03,3,Introductory Microbiology,,3,official,outcomes,todo
+781,11,biology,g11-biology-04,4,Ecology,,4,official,outcomes,todo
+782,11,biology,g11-biology-05,5,Vegetation,,2,official,outcomes,todo
+783,11,biology,g11-biology-06,6,Introduction to Biology,,1,official,outcomes,todo
+784,11,biology,g11-biology-07,7,Evolutionary Biology,,3,official,outcomes,todo
+785,11,biology,g11-biology-08,8,Faunal Diversity,,4,official,outcomes,todo
+786,11,biology,g11-biology-09,9,Biota and Environment,,4,official,outcomes,todo
+787,11,biology,g11-biology-10,10,Conservation Biology,,3,official,outcomes,todo
+788,11,maths,g11-maths-01,1,Algebra,,8,official,outcomes,todo
+789,11,maths,g11-maths-02,2,Trigonometry,,2,official,outcomes,todo
+790,11,maths,g11-maths-03,3,Analytic Geometry,,3,official,outcomes,todo
+791,11,maths,g11-maths-04,4,Vectors,,3,official,outcomes,todo
+792,11,maths,g11-maths-05,5,Statistics and Probability,,3,official,outcomes,todo
+793,11,maths,g11-maths-06,6,Calculus,,3,official,outcomes,todo
+794,11,maths,g11-maths-07,7,Computational Methods or Mechanics,,2,official,outcomes,todo
+795,11,applied-maths,g11-applied-maths-01,1,Data Handling,,0,official,outcomes,todo
+796,11,applied-maths,g11-applied-maths-02,2,Measurement,,5,official,outcomes,todo
+797,11,applied-maths,g11-applied-maths-03,3,Consumer Mathematics,,6,official,outcomes,todo
+798,11,applied-maths,g11-applied-maths-04,4,Selecting the Best Value/Alternative,,2,official,outcomes,todo
+799,11,applied-maths,g11-applied-maths-05,5,Selection and Arrangements,,0,official,outcomes,todo
+800,11,applied-maths,g11-applied-maths-06,6,Probability and Prediction,,0,official,outcomes,todo
+801,11,applied-maths,g11-applied-maths-07,7,Linear Modeling,,0,official,outcomes,todo
+802,11,computer,g11-computer-01,1,Computer System and Organization,,3,official,outcomes,todo
+803,11,computer,g11-computer-02,2,Computer Software and Application,,5,official,outcomes,todo
+804,11,computer,g11-computer-03,3,Interactive Technology and Social Media,,4,official,outcomes,todo
+805,11,computer,g11-computer-04,4,Web Technology,,5,official,outcomes,todo
+806,11,computer,g11-computer-05,5,Database Management System,,3,official,outcomes,todo
+807,11,computer,g11-computer-06,6,Cyber Security and Ethical Issues,,3,official,outcomes,todo
+808,11,computer,g11-computer-07,7,Computational Thinking and Programming,,3,official,outcomes,todo
+809,11,computer,g11-computer-08,8,Emerging Technology,,4,official,outcomes,todo
+810,11,english,g11-english-01,1,Education and Humanity,,0,check,outcomes,todo
+811,11,english,g11-english-02,2,Communication,,0,check,outcomes,todo
+812,11,english,g11-english-03,3,Media and Society,,0,check,outcomes,todo
+813,11,english,g11-english-04,4,History and Culture,,0,check,outcomes,todo
+814,11,english,g11-english-05,5,Life and Love,,0,check,outcomes,todo
+815,11,english,g11-english-06,6,Health and Exercise,,0,check,outcomes,todo
+816,11,english,g11-english-07,7,Ecology and Development,,0,check,outcomes,todo
+817,11,english,g11-english-08,8,Humour and Satire,,0,check,outcomes,todo
+818,11,english,g11-english-09,9,Democracy and Human Rights,,0,check,outcomes,todo
+819,11,english,g11-english-10,10,Home Life and Family Relationship,,0,check,outcomes,todo
+820,11,english,g11-english-11,11,Arts and Creations,,0,check,outcomes,todo
+821,11,english,g11-english-12,12,Fantasy,,0,check,outcomes,todo
+822,11,english,g11-english-13,13,Career and Entrepreneurship,,0,check,outcomes,todo
+823,11,english,g11-english-14,14,Power and Politics,,0,check,outcomes,todo
+824,11,english,g11-english-15,15,War and Peace,,0,check,outcomes,todo
+825,11,english,g11-english-16,16,Critical Thinking,,0,check,outcomes,todo
+826,11,english,g11-english-17,17,Globalisation and Diaspora,,0,check,outcomes,todo
+827,11,english,g11-english-18,18,Immigration and Identity,,0,check,outcomes,todo
+828,11,english,g11-english-19,19,Travel and Tourism,,0,check,outcomes,todo
+829,11,english,g11-english-20,20,Science and Technology,,0,check,outcomes,todo
+830,11,english,g11-english-21,21,Literature: short stories,,7,check,outcomes,todo
+831,11,english,g11-english-22,22,Literature: poems,,5,check,outcomes,todo
+832,11,english,g11-english-23,23,Literature: essays,,5,check,outcomes,todo
+833,11,english,g11-english-24,24,Literature: one-act plays,,3,check,outcomes,todo
+834,11,business,g11-business-01,1,Introduction to Business,,0,check,outcomes,todo
+835,11,business,g11-business-02,2,Business Idea,,0,check,outcomes,todo
+836,11,business,g11-business-03,3,Resource Mobilization,,0,check,outcomes,todo
+837,11,business,g11-business-04,4,Forms of Business Ownership,,0,check,outcomes,todo
+838,11,business,g11-business-05,5,Business Ethics and Social Responsibility,,0,check,outcomes,todo
+839,11,business,g11-business-06,6,Risk and Insurance,,0,check,outcomes,todo
+840,11,business,g11-business-07,7,Taxation,,0,check,outcomes,todo
+841,11,business,g11-business-08,8,Office Management,,0,check,outcomes,todo
+842,11,nepali,g11-nepali-01,1,Brave ancestors,वीर पुर्खा,0,check,outcomes,todo
+843,11,nepali,g11-nepali-02,2,Love of the village,गाउँको माया,0,check,outcomes,todo
+844,11,nepali,g11-nepali-03,3,A new journey of culture,संस्कृतिको नयाँ यात्रा,0,check,outcomes,todo
+845,11,nepali,g11-nepali-04,4,Yogmaya,योगमाया,0,check,outcomes,todo
+846,11,nepali,g11-nepali-05,5,A letter to a friend,साथीलाई चिठी,0,check,outcomes,todo
+847,11,nepali,g11-nepali-06,6,Will it come back?,त्यो फेरि फर्कला ?,0,check,outcomes,todo
+848,11,nepali,g11-nepali-07,7,Prospects and dimensions of ecotourism,पर्यापर्यटनका सम्भावना र आयाम,0,check,outcomes,todo
+849,11,nepali,g11-nepali-08,8,Here comes the latest news,लौ आयो ताजा खबर,0,check,outcomes,todo
+850,11,nepali,g11-nepali-09,9,A story of success,सफलताको कथा,0,check,outcomes,todo
+851,11,nepali,g11-nepali-10,10,A day at the farm school,कृषिशालामा एक दिन,0,check,outcomes,todo
+852,11,nepali,g11-nepali-11,11,A visit to Rara,रारा भ्रमण,0,check,outcomes,todo
+853,11,nepali,g11-nepali-12,12,Water resources and energy,जलस्रोत र ऊर्जा,0,check,outcomes,todo
+854,11,social,g11-social-01,1,The idea of social and life skills education,सामाजिक तथा जीवनोपयोगी शिक्षाको अवधारणा,3,check,outcomes,todo
+855,11,social,g11-social-02,2,Digital and basic research skills as life skills,जीवनोपयोगी सिपको रूपमा डिजिटल सिपहरू तथा सामान्य अनुसन्धान सिपहरू,5,check,outcomes,todo
+856,11,social,g11-social-03,3,Life skills,जीवनोपयोगी सिप,5,check,outcomes,todo
+857,11,social,g11-social-04,4,Origin and development of humans and society,मानव तथा समाजको उद्भव र विकास,5,check,outcomes,todo
+858,11,social,g11-social-05,5,Geography and social relations,भूगोल र सामाजिक सम्बन्ध,4,check,outcomes,todo
+859,11,social,g11-social-06,6,World history,विश्वको इतिहास,4,check,outcomes,todo
+860,11,social,g11-social-07,7,"Social identity, diversity and class division","सामाजिक पहिचान, विविधता र वर्ग विभाजन",4,check,outcomes,todo
+861,11,social,g11-social-08,8,Constitution and civic awareness,संविधान र नागरिक सचेतना,4,check,outcomes,todo
+862,11,social,g11-social-09,9,"Settlement, population and development","बस्ती, जनसङ्ख्या र विकास",5,check,outcomes,todo
+863,11,social,g11-social-10,10,Economy and development,अर्थतन्त्र र विकास,7,check,outcomes,todo
+864,11,social,g11-social-11,11,Health services and social development,स्वास्थ्य सेवा र सामाजिक विकास,7,check,outcomes,todo
+865,12,physics,g12-physics-01,1,Rotational Dynamics,,4,mirror,outcomes,todo
+866,12,physics,g12-physics-02,2,Periodic Motion,,3,mirror,outcomes,todo
+867,12,physics,g12-physics-03,3,Fluid Statics,,4,mirror,outcomes,todo
+868,12,physics,g12-physics-04,4,First Law of Thermodynamics,,3,mirror,outcomes,todo
+869,12,physics,g12-physics-05,5,Second Law of Thermodynamics,,4,mirror,outcomes,todo
+870,12,physics,g12-physics-06,6,Wave Motion,,2,mirror,outcomes,todo
+871,12,physics,g12-physics-07,7,Mechanical Waves,,2,mirror,outcomes,todo
+872,12,physics,g12-physics-08,8,Waves in Pipes and Strings,,3,mirror,outcomes,todo
+873,12,physics,g12-physics-09,9,Acoustic Phenomena,,2,mirror,outcomes,todo
+874,12,physics,g12-physics-10,10,Nature and Propagation of Light,,2,mirror,outcomes,todo
+875,12,physics,g12-physics-11,11,Interference,,2,mirror,outcomes,todo
+876,12,physics,g12-physics-12,12,Diffraction,,3,mirror,outcomes,todo
+877,12,physics,g12-physics-13,13,Polarization,,2,mirror,outcomes,todo
+878,12,physics,g12-physics-14,14,Electrical Circuits,,4,mirror,outcomes,todo
+879,12,physics,g12-physics-15,15,Thermoelectric Effects,,2,mirror,outcomes,todo
+880,12,physics,g12-physics-16,16,Magnetic Field,,4,mirror,outcomes,todo
+881,12,physics,g12-physics-17,17,Magnetic Properties of Materials,,3,mirror,outcomes,todo
+882,12,physics,g12-physics-18,18,Electromagnetic Induction,,4,mirror,outcomes,todo
+883,12,physics,g12-physics-19,19,Alternating Currents,,4,mirror,outcomes,todo
+884,12,physics,g12-physics-20,20,Electrons,,3,mirror,outcomes,todo
+885,12,physics,g12-physics-21,21,Photons,,3,mirror,outcomes,todo
+886,12,physics,g12-physics-22,22,Semiconductor Devices,,3,mirror,outcomes,todo
+887,12,physics,g12-physics-23,23,Quantization of Energy,,5,mirror,outcomes,todo
+888,12,physics,g12-physics-24,24,Radioactivity and Nuclear Reactions,,4,mirror,outcomes,todo
+889,12,physics,g12-physics-25,25,Recent Trends in Physics,,4,mirror,outcomes,todo
+890,12,chemistry,g12-chemistry-01,1,Volumetric Analysis,,3,mirror,outcomes,todo
+891,12,chemistry,g12-chemistry-02,2,Ionic Equilibrium,,5,mirror,outcomes,todo
+892,12,chemistry,g12-chemistry-03,3,Chemical Kinetics,,5,mirror,outcomes,todo
+893,12,chemistry,g12-chemistry-04,4,Thermodynamics,,4,mirror,outcomes,todo
+894,12,chemistry,g12-chemistry-05,5,Electrochemistry,,3,mirror,outcomes,todo
+895,12,chemistry,g12-chemistry-06,6,Transition Metals,,3,mirror,outcomes,todo
+896,12,chemistry,g12-chemistry-07,7,Studies of Heavy Metals,,5,mirror,outcomes,todo
+897,12,chemistry,g12-chemistry-08,8,Haloalkanes,,3,mirror,outcomes,todo
+898,12,chemistry,g12-chemistry-09,9,Haloarenes,,3,mirror,outcomes,todo
+899,12,chemistry,g12-chemistry-10,10,Alcohols,,4,mirror,outcomes,todo
+900,12,chemistry,g12-chemistry-11,11,Phenols,,3,mirror,outcomes,todo
+901,12,chemistry,g12-chemistry-12,12,Ethers,,2,mirror,outcomes,todo
+902,12,chemistry,g12-chemistry-13,13,Aldehydes and Ketones,,3,mirror,outcomes,todo
+903,12,chemistry,g12-chemistry-14,14,Carboxylic Acids and Derivatives,,3,mirror,outcomes,todo
+904,12,chemistry,g12-chemistry-15,15,Nitro Compounds,,2,mirror,outcomes,todo
+905,12,chemistry,g12-chemistry-16,16,Amines,,3,mirror,outcomes,todo
+906,12,chemistry,g12-chemistry-17,17,Organometallic Compounds,,2,mirror,outcomes,todo
+907,12,chemistry,g12-chemistry-18,18,Chemistry in the Service of Mankind,,4,mirror,outcomes,todo
+908,12,chemistry,g12-chemistry-19,19,Modern Chemical Manufactures,,5,mirror,outcomes,todo
+909,12,chemistry,g12-chemistry-20,20,Cement,,3,mirror,outcomes,todo
+910,12,chemistry,g12-chemistry-21,21,Paper and Pulp,,3,mirror,outcomes,todo
+911,12,chemistry,g12-chemistry-22,22,Nuclear Chemistry and Radioactivity,,3,mirror,outcomes,todo
+912,12,biology,g12-biology-01,1,Plant Anatomy,,3,official,outcomes,todo
+913,12,biology,g12-biology-02,2,Plant Physiology,,4,official,outcomes,todo
+914,12,biology,g12-biology-03,3,Genetics,,4,official,outcomes,todo
+915,12,biology,g12-biology-04,4,Embryology,,2,official,outcomes,todo
+916,12,biology,g12-biology-05,5,Biotechnology,,4,official,outcomes,todo
+917,12,biology,g12-biology-06,6,Animal Tissues,,4,official,outcomes,todo
+918,12,biology,g12-biology-07,7,Developmental Biology,,2,official,outcomes,todo
+919,12,biology,g12-biology-08,8,Human Biology,,7,official,outcomes,todo
+920,12,biology,g12-biology-09,9,Human Population and Health Disorders,,3,official,outcomes,todo
+921,12,biology,g12-biology-10,10,Applied Biology,,4,official,outcomes,todo
+922,12,maths,g12-maths-01,1,Algebra,,5,official,outcomes,todo
+923,12,maths,g12-maths-02,2,Trigonometry,,2,official,outcomes,todo
+924,12,maths,g12-maths-03,3,Analytic Geometry,,4,official,outcomes,todo
+925,12,maths,g12-maths-04,4,Vectors,,1,official,outcomes,todo
+926,12,maths,g12-maths-05,5,Statistics and Probability,,2,official,outcomes,todo
+927,12,maths,g12-maths-06,6,Calculus,,3,official,outcomes,todo
+928,12,maths,g12-maths-07,7,Computational Methods or Mechanics,,3,official,outcomes,todo
+929,12,applied-maths,g12-applied-maths-01,1,Data Handling,,3,official,outcomes,todo
+930,12,applied-maths,g12-applied-maths-02,2,Measurement,,3,official,outcomes,todo
+931,12,applied-maths,g12-applied-maths-03,3,Consumer Mathematics,,6,official,outcomes,todo
+932,12,applied-maths,g12-applied-maths-04,4,Selecting the Best Value/Alternative,,2,official,outcomes,todo
+933,12,applied-maths,g12-applied-maths-05,5,Selection and Arrangements,,0,official,outcomes,todo
+934,12,applied-maths,g12-applied-maths-06,6,Probability and Prediction,,1,official,outcomes,todo
+935,12,applied-maths,g12-applied-maths-07,7,Linear Modeling,,0,official,outcomes,todo
+936,12,computer,g12-computer-01,1,Concept of Digital Logic,,3,official,outcomes,todo
+937,12,computer,g12-computer-02,2,Computer Network,,5,official,outcomes,todo
+938,12,computer,g12-computer-03,3,Web Development,,4,official,outcomes,todo
+939,12,computer,g12-computer-04,4,Computer Programming,,4,official,outcomes,todo
+940,12,computer,g12-computer-05,5,Object Oriented Programming,,3,official,outcomes,todo
+941,12,computer,g12-computer-06,6,Artificial Intelligence and Application,,5,official,outcomes,todo
+942,12,computer,g12-computer-07,7,Software Development Process,,4,official,outcomes,todo
+943,12,computer,g12-computer-08,8,Software Project,,0,official,outcomes,todo
+944,12,english,g12-english-01,1,Critical Thinking,,0,check,outcomes,todo
+945,12,english,g12-english-02,2,Family,,0,check,outcomes,todo
+946,12,english,g12-english-03,3,Sports,,0,check,outcomes,todo
+947,12,english,g12-english-04,4,Technology,,0,check,outcomes,todo
+948,12,english,g12-english-05,5,Education,,0,check,outcomes,todo
+949,12,english,g12-english-06,6,Money and Economy,,0,check,outcomes,todo
+950,12,english,g12-english-07,7,Humour,,0,check,outcomes,todo
+951,12,english,g12-english-08,8,Human Culture,,0,check,outcomes,todo
+952,12,english,g12-english-09,9,Ecology and Environment,,0,check,outcomes,todo
+953,12,english,g12-english-10,10,Career Opportunities,,0,check,outcomes,todo
+954,12,english,g12-english-11,11,Hobbies,,0,check,outcomes,todo
+955,12,english,g12-english-12,12,Animal World,,0,check,outcomes,todo
+956,12,english,g12-english-13,13,History,,0,check,outcomes,todo
+957,12,english,g12-english-14,14,Human Rights,,0,check,outcomes,todo
+958,12,english,g12-english-15,15,Leisure and Entertainment,,0,check,outcomes,todo
+959,12,english,g12-english-16,16,Fantasy,,0,check,outcomes,todo
+960,12,english,g12-english-17,17,War and Peace,,0,check,outcomes,todo
+961,12,english,g12-english-18,18,Music and Creation,,0,check,outcomes,todo
+962,12,english,g12-english-19,19,Migration and Diaspora,,0,check,outcomes,todo
+963,12,english,g12-english-20,20,Power and Politics,,0,check,outcomes,todo
+964,12,english,g12-english-21,21,Literature: short stories,,7,check,outcomes,todo
+965,12,english,g12-english-22,22,Literature: poems,,5,check,outcomes,todo
+966,12,english,g12-english-23,23,Literature: essays,,5,check,outcomes,todo
+967,12,english,g12-english-24,24,Literature: one-act plays,,3,check,outcomes,todo
+968,12,business,g12-business-01,1,Nature of Management,,0,check,outcomes,todo
+969,12,business,g12-business-02,2,Classical Management Perspective,,2,check,outcomes,todo
+970,12,business,g12-business-03,3,Planning and Decision Making,,0,check,outcomes,todo
+971,12,business,g12-business-04,4,Organizing,,4,check,outcomes,todo
+972,12,business,g12-business-05,5,Leading,,0,check,outcomes,todo
+973,12,business,g12-business-06,6,Controlling,,0,check,outcomes,todo
+974,12,business,g12-business-07,7,Other Management Functions,,3,check,outcomes,todo
+975,12,business,g12-business-08,8,Contemporary Issues on Management,,4,check,outcomes,todo
+976,12,business,g12-business-09,9,Business Letter Writing,,0,check,outcomes,todo
+977,12,business,g12-business-10,10,Business Plan,,0,check,outcomes,todo
+978,12,accounting,g12-accounting-01,1,Accounting for Companies,,3,check,outcomes,todo
+979,12,accounting,g12-accounting-02,2,Corporate Financial Statements,,3,check,outcomes,todo
+980,12,accounting,g12-accounting-03,3,Cost Accounting,,6,check,outcomes,todo
+981,12,accounting,g12-accounting-04,4,Computer Accounting,,0,check,outcomes,todo
+982,12,economics,g12-economics-01,1,Basic Concept of Economics and Resource Allocation,,4,check,outcomes,todo
+983,12,economics,g12-economics-02,2,Micro Economics,,2,check,outcomes,todo
+984,12,economics,g12-economics-03,3,Macro Economics,,3,check,outcomes,todo
+985,12,economics,g12-economics-04,4,Development Economics,,2,check,outcomes,todo
+986,12,economics,g12-economics-05,5,Nepalese Economy,,3,check,outcomes,todo
+987,12,economics,g12-economics-06,6,Quantitative Techniques in Economics,,2,check,outcomes,todo
+988,12,nepali,g12-nepali-01,1,Mother's dream,आमाको सपना,0,check,outcomes,todo
+989,12,nepali,g12-nepali-02,2,Damayanti in separation,विरहिणी दमयन्ती,0,check,outcomes,todo
+990,12,nepali,g12-nepali-03,3,Climbing the Ghanghasya hill,घनघस्याको उकालो काट्ता,0,check,outcomes,todo
+991,12,nepali,g12-nepali-04,4,Business letter,व्यावसायिक पत्र,0,check,outcomes,todo
+992,12,nepali,g12-nepali-05,5,One grave,एक चिहान,0,check,outcomes,todo
+993,12,nepali,g12-nepali-06,6,Stephen William Hawking,स्टिफन विलियम हकिङ,0,check,outcomes,todo
+994,12,nepali,g12-nepali-07,7,The snow peaks call us,हामीलाई बोलाउँछन् हिमचुली,0,check,outcomes,todo
+995,12,nepali,g12-nepali-08,8,Motherhood,मातृत्व,0,check,outcomes,todo
+996,12,nepali,g12-nepali-09,9,Gorkhe,गोर्खे,0,check,outcomes,todo
+997,12,nepali,g12-nepali-10,10,Nepali identity,नेपाली पहिचान,0,check,outcomes,todo
+998,12,nepali,g12-nepali-11,11,Cooperatives,सहकारी,0,check,outcomes,todo
+999,12,nepali,g12-nepali-12,12,Path of life,जीवन मार्ग,0,check,outcomes,todo
+1000,12,social,g12-social-01,1,The idea of social and life skills education,सामाजिक तथा जीवनोपयोगी शिक्षाको अवधारणा,2,check,outcomes,todo
+1001,12,social,g12-social-02,2,Digital and basic research skills as life skills,जीवनोपयोगी सिपका रूपमा डिजिटल सिपहरू तथा सामान्य अनुसन्धान सिपहरू,9,check,outcomes,todo
+1002,12,social,g12-social-03,3,Life skills,जीवनोपयोगी सिप,6,check,outcomes,todo
+1003,12,social,g12-social-04,4,Development and philosophy of society,समाजको विकास र दर्शन,5,check,outcomes,todo
+1004,12,social,g12-social-05,5,Geography and social life,भूगोल र सामाजिक जीवन,10,check,outcomes,todo
+1005,12,social,g12-social-06,6,History of Nepal,नेपालको इतिहास,8,check,outcomes,todo
+1006,12,social,g12-social-07,7,Social identity and diversity,सामाजिक पहिचान र विविधता,6,check,outcomes,todo
+1007,12,social,g12-social-08,8,Constitution and civic awareness,संविधान र नागरिक सचेतना,7,check,outcomes,todo
+1008,12,social,g12-social-09,9,Urbanisation and migration,सहरीकरण र बसाइँसराइ,8,check,outcomes,todo
+1009,12,social,g12-social-10,10,Economy and development,अर्थतन्त्र र विकास,7,check,outcomes,todo
+1010,12,social,g12-social-11,11,Education and social development,शिक्षा र सामाजिक विकास,5,check,outcomes,todo

@@ -1,0 +1,341 @@
+{
+  "format": 1,
+  "id": "g1-english-03",
+  "chapterId": "g1-english-03",
+  "topics": [ "g1-english-03-01" ],
+  "grade": 1,
+  "subject": "english",
+  "title": { "en": "Late for school!", "ne": "स्कुल जान ढिलो भयो!" },
+  "goal": {
+    "en": "Follow and say four morning instructions in English: brush your teeth, wash your face, eat your food, comb your hair.",
+    "ne": "बिहानका चार काम अङ्ग्रेजीमा बुझ्ने र भन्ने: दाँत माझ्ने, मुख धुने, खाना खाने, कपाल कोर्ने।"
+  },
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "en",
+  "things": {
+    "school-bag": { "en": "School bag", "ne": "स्कुल झोला", "describe": "One plain blue school backpack, zipped up, no words or logo." },
+    "toothbrush": {
+      "en": "Toothbrush",
+      "ne": "दाँत माझ्ने ब्रस",
+      "describe": "One toothbrush with a little toothpaste on the bristles, lying at a slant."
+    },
+    "water-bucket": {
+      "en": "Bucket of water",
+      "ne": "पानीको बाल्टिन",
+      "describe": "One bucket full of clear water with a small mug hooked on its rim."
+    },
+    "rice-plate": {
+      "en": "Plate of food",
+      "ne": "खानाको थाल",
+      "describe": "One steel plate with rice, a small bowl of dal and some greens, seen from slightly above."
+    },
+    "comb": { "en": "Comb", "ne": "काइँयो", "describe": "One simple comb with wide teeth, lying at a slant." }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [ { "thing": "school-bag" } ],
+      "say": [
+        {
+          "face": "urgent",
+          "act": "Just woken up, hair everywhere, a squeak of alarm, but this is funny too.",
+          "en": "Oh no, I woke up late!",
+          "ne": "आम्मै, म त ढिलो उठेछु!"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Calling from the gate, wide awake and pleased about it.",
+          "all": "Good morning! Let's go to school!"
+        },
+        {
+          "face": "hush",
+          "act": "Quick whisper, delighted with Grandmother.",
+          "en": "{elder} will tell us what to do.",
+          "ne": "{elder} अङ्ग्रेजी सिक्दै हुनुहुन्छ। सुनौँ, के भन्नुहुन्छ!"
+        }
+      ]
+    },
+    {
+      "id": "first-two",
+      "type": "example",
+      "help": "show",
+      "say": [ { "face": "curious", "act": "Ears pricked up, half awake.", "en": "Look, and listen.", "ne": "चित्र हेर, अनि सुन।" } ],
+      "lines": [
+        {
+          "thing": "toothbrush",
+          "say": {
+            "by": "elder",
+            "face": "warm",
+            "act": "Enjoying her new English, unhurried, holding out the brush. Lean on \"brush\" and \"teeth\".",
+            "all": "Brush your teeth!"
+          }
+        },
+        {
+          "thing": "water-bucket",
+          "say": {
+            "by": "elder",
+            "face": "warm",
+            "act": "Teasing the sleepy one, a splash in the voice. Lean on \"wash\" and \"face\".",
+            "all": "Wash your face!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "do-first",
+      "type": "do",
+      "help": "together",
+      "show": [ { "thing": "toothbrush" }, { "thing": "water-bucket" } ],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Jumping up, inviting a friend into a game of pretending.",
+          "en": "Stand up! Let's pretend.",
+          "ne": "उठ! सँगै नक्कल गरौँ।"
+        },
+        { "by": "elder", "face": "warm", "act": "A cheerful order, with time after it to move.", "all": "Brush your teeth!" },
+        {
+          "face": "glad",
+          "act": "Mouth full of pretend foam.",
+          "en": "Brush, brush, brush your teeth.",
+          "ne": "दाँत माझेजस्तो गर। माथि, तल!"
+        },
+        { "by": "elder", "face": "warm", "act": "A cheerful order, with time after it to move.", "all": "Wash your face!" },
+        {
+          "face": "glad",
+          "act": "A small gasp, as if the water is cold.",
+          "en": "Splash your face. Oh, cold!",
+          "ne": "मुख धोएजस्तो गर। आहा, चिसो!"
+        }
+      ]
+    },
+    {
+      "id": "next-two",
+      "type": "example",
+      "help": "show",
+      "say": [
+        {
+          "face": "curious",
+          "act": "Catching the smell of food, then listening again.",
+          "en": "There is more. Listen!",
+          "ne": "अझै छ है, सुन!"
+        }
+      ],
+      "lines": [
+        {
+          "thing": "rice-plate",
+          "say": {
+            "by": "elder",
+            "face": "warm",
+            "act": "Setting the plate down with love, no arguing allowed. Lean on \"eat\" and \"food\".",
+            "all": "Eat your food!"
+          }
+        },
+        {
+          "thing": "comb",
+          "say": {
+            "by": "elder",
+            "face": "warm",
+            "act": "Dryly amused at the state of that hair. Lean on \"comb\" and \"hair\".",
+            "all": "Comb your hair!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "do-next",
+      "type": "do",
+      "help": "together",
+      "show": [ { "thing": "rice-plate" }, { "thing": "comb" } ],
+      "say": [
+        { "by": "elder", "face": "warm", "act": "A cheerful order, with time after it to move.", "all": "Eat your food!" },
+        { "face": "glad", "act": "Chewing happily.", "en": "Pretend to eat. Yum!", "ne": "खाना खाएजस्तो गर। मिठो!" },
+        { "by": "elder", "face": "warm", "act": "A cheerful order, with time after it to move.", "all": "Comb your hair!" },
+        {
+          "face": "glad",
+          "act": "A tiny \"ow\" in the smile, as the comb meets a knot.",
+          "en": "Pretend to comb your hair.",
+          "ne": "कपाल कोरेजस्तो गर है।"
+        }
+      ]
+    },
+    {
+      "id": "face",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "urgent",
+          "act": "Hopping on one foot, asking for quick help.",
+          "en": "What do I need? Touch it.",
+          "ne": "मलाई के चाहिन्छ? छोएर देखाऊ।"
+        }
+      ],
+      "ask": { "by": "elder", "face": "warm", "act": "Clear and unhurried, from the doorway.", "all": "Wash your face!" },
+      "options": [
+        {
+          "id": "comb",
+          "thing": "comb",
+          "reply": {
+            "face": "shy",
+            "act": "Giggling at the thought of combing a face.",
+            "en": "A comb is for hair. My face needs a wash.",
+            "ne": "काइँयो त कपाल कोर्ने हो। मुख पो धुनु छ।"
+          }
+        },
+        { "id": "water-bucket", "thing": "water-bucket", "right": true },
+        {
+          "id": "toothbrush",
+          "thing": "toothbrush",
+          "reply": {
+            "face": "warm",
+            "act": "Showing clean teeth, then touching both cheeks.",
+            "en": "That is for teeth. My face needs a wash.",
+            "ne": "ब्रस त दाँत माझ्ने हो। मुख पो धुनु छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [ "alone" ],
+      "ask": { "by": "elder", "face": "warm", "act": "Calling from the kitchen, warm and firm.", "all": "Eat your food!" },
+      "options": [
+        { "id": "rice-plate", "thing": "rice-plate", "right": true },
+        {
+          "id": "water-bucket",
+          "thing": "water-bucket",
+          "reply": {
+            "face": "shy",
+            "act": "Face still dripping, laughing.",
+            "en": "My face is clean. Now it is time to eat.",
+            "ne": "मुख त धोइसकेँ। अब खाना खाने हो।"
+          }
+        },
+        {
+          "id": "comb",
+          "thing": "comb",
+          "reply": {
+            "face": "shy",
+            "act": "Pretending to nibble the comb, then thinking better of it.",
+            "en": "I can't eat a comb! Where is the food?",
+            "ne": "काइँयो त खान मिल्दैन! खाना कहाँ छ?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "ask": {
+        "by": "elder",
+        "face": "warm",
+        "act": "Noticing sticky fingers after the meal. Natural, no extra weight on any word.",
+        "all": "Now wash your hands!"
+      },
+      "options": [
+        {
+          "id": "toothbrush",
+          "thing": "toothbrush",
+          "reply": {
+            "face": "warm",
+            "act": "Holding up sticky fingers to show the trouble.",
+            "en": "That is for teeth. My hands are sticky!",
+            "ne": "ब्रस त दाँत माझ्ने हो। हात पो धुनु छ।"
+          }
+        },
+        {
+          "id": "rice-plate",
+          "thing": "rice-plate",
+          "reply": {
+            "face": "shy",
+            "act": "Patting a full tummy.",
+            "en": "I am full! Now I wash my hands.",
+            "ne": "पेट त भरियो! अब हात धुने हो।"
+          }
+        },
+        { "id": "water-bucket", "thing": "water-bucket", "right": true }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "ask": { "face": "glad", "act": "Telling a friend what comes next, quick and happy, nearly ready.", "all": "Now I comb my hair." },
+      "options": [
+        {
+          "id": "toothbrush",
+          "thing": "toothbrush",
+          "reply": {
+            "face": "shy",
+            "act": "Laughing, imagining toothpaste in the hair.",
+            "en": "That is for teeth. My hair is a mess!",
+            "ne": "ब्रस त दाँत माझ्ने हो। कपाल पो कोर्नु छ।"
+          }
+        },
+        { "id": "comb", "thing": "comb", "right": true },
+        {
+          "id": "rice-plate",
+          "thing": "rice-plate",
+          "reply": {
+            "face": "warm",
+            "act": "Content after a good meal, then patting the wild hair.",
+            "en": "I have eaten. Now my hair!",
+            "ne": "खाना त खाइसकेँ। अब कपाल कोर्ने हो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "thing": "school-bag",
+      "groups": [ 1 ],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Bag on, proud, then stopping short at the friend's hair and trying not to laugh.",
+          "en": "I'm ready! But {friend}, look at your hair!",
+          "ne": "म त तयार! तर {friend}, तिम्रो कपाल!"
+        },
+        { "face": "glad", "act": "Bursting with giggles, copying Grandmother's way of saying it.", "all": "Comb your hair!" },
+        {
+          "face": "warm",
+          "act": "A cosy plan for tomorrow, just between friends.",
+          "en": "Tomorrow morning, say this at home.",
+          "ne": "भोलि बिहान घरमा यसो भन है।"
+        },
+        { "face": "glad", "act": "Bright and clear, easy to copy.", "all": "Brush your teeth!" }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "Four short morning instructions in English. The child shows understanding by moving or touching before saying the words.",
+      "ne": "बिहानका चार वटा छोटा अङ्ग्रेजी वाक्य। बच्चाले पहिले हाउभाउ गरेर वा छोएर बुझेको देखाउँछ, अनि बोल्छ।"
+    },
+    "tryIt": {
+      "en": "In the morning, say “Wash your face” or “Comb your hair” and let the child do it. Then swap: the child says it and you do it.",
+      "ne": "बिहान “Wash your face” वा “Comb your hair” भन्नुहोस् र बच्चालाई त्यही काम गर्न दिनुहोस्। अनि पालो फेर्नुहोस्: बच्चाले भन्छ, तपाईं गर्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Nepali wording is a draft and needs a fluent check.",
+    "Next lessons: I can jump, She can sing (ability); I'm happy, I'm sad (feelings); It is seven o'clock; the seven days of the week.",
+    "alone2 is a new sentence made from a known word (wash) and a new one (hands). alone3 changes the speaker and the frame (I ... my ...).",
+    "Families differ on whether they brush before or after the morning meal, so no step asks for a right order.",
+    "The elder is learning English, which adults in many places do. If the elder in the cast changes, only the act notes that say \"Grandmother\" need a look.",
+    "The end joke is about uncombed hair, shared between friends. Keep it light."
+  ]
+}

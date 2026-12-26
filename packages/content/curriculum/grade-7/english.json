@@ -1,0 +1,294 @@
+{
+ "grade": 7,
+ "subject": "english",
+ "title": {
+  "en": "English",
+  "ne": "अङ्ग्रेजी"
+ },
+ "status": "mirror",
+ "source": "CDC English Curriculum, Grades 6-8, no year shown, https://drmathnp.com/wp-content/uploads/2023/10/Nepali-1.pdf",
+ "chapters": [
+  {
+   "id": "g7-english-01",
+   "title": {
+    "en": "Introducing others in formal situations"
+   },
+   "topics": [
+    {
+     "id": "g7-english-01-01",
+     "title": {
+      "en": "Job interview"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-english-02",
+   "title": {
+    "en": "Permission"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-english-03",
+   "title": {
+    "en": "Requesting and responding"
+   },
+   "topics": [
+    {
+     "id": "g7-english-03-01",
+     "title": {
+      "en": "Letter to the editor"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-english-04",
+   "title": {
+    "en": "Expressing wishes"
+   },
+   "topics": [
+    {
+     "id": "g7-english-04-01",
+     "title": {
+      "en": "Festivals of Nepal"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-english-05",
+   "title": {
+    "en": "Making suggestions"
+   },
+   "topics": [
+    {
+     "id": "g7-english-05-01",
+     "title": {
+      "en": "Food Habits"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-english-06",
+   "title": {
+    "en": "Wants and needs"
+   },
+   "topics": [
+    {
+     "id": "g7-english-06-01",
+     "title": {
+      "en": "Holiday plan"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-english-07",
+   "title": {
+    "en": "Opinions and feelings"
+   },
+   "topics": [
+    {
+     "id": "g7-english-07-01",
+     "title": {
+      "en": "News article"
+     }
+    },
+    {
+     "id": "g7-english-07-02",
+     "title": {
+      "en": "Speech"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-english-08",
+   "title": {
+    "en": "Talking about the past"
+   },
+   "topics": [
+    {
+     "id": "g7-english-08-01",
+     "title": {
+      "en": "Autobiography"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-english-09",
+   "title": {
+    "en": "Comparison and contrast"
+   },
+   "topics": [
+    {
+     "id": "g7-english-09-01",
+     "title": {
+      "en": "Charts"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-english-10",
+   "title": {
+    "en": "Obligations and prohibitions"
+   },
+   "topics": [
+    {
+     "id": "g7-english-10-01",
+     "title": {
+      "en": "Leaflet"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-english-11",
+   "title": {
+    "en": "Describing people, places and objects"
+   },
+   "topics": [
+    {
+     "id": "g7-english-11-01",
+     "title": {
+      "en": "Biography"
+     }
+    },
+    {
+     "id": "g7-english-11-02",
+     "title": {
+      "en": "Description of a place"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-english-12",
+   "title": {
+    "en": "Describing appearances"
+   },
+   "topics": [
+    {
+     "id": "g7-english-12-01",
+     "title": {
+      "en": "Description"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-english-13",
+   "title": {
+    "en": "Ability with reasons"
+   },
+   "topics": [
+    {
+     "id": "g7-english-13-01",
+     "title": {
+      "en": "Sports news"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-english-14",
+   "title": {
+    "en": "Height, weight and distance"
+   },
+   "topics": [
+    {
+     "id": "g7-english-14-01",
+     "title": {
+      "en": "Description of Mt. K2"
+     }
+    },
+    {
+     "id": "g7-english-14-02",
+     "title": {
+      "en": "Prospectus"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-english-15",
+   "title": {
+    "en": "Degrees of probability"
+   },
+   "topics": [
+    {
+     "id": "g7-english-15-01",
+     "title": {
+      "en": "Climate change"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-english-16",
+   "title": {
+    "en": "Narrating a sequence of events"
+   },
+   "topics": [
+    {
+     "id": "g7-english-16-01",
+     "title": {
+      "en": "Narration of a party"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-english-17",
+   "title": {
+    "en": "Surprise and dismay"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-english-18",
+   "title": {
+    "en": "Seeking confirmation"
+   },
+   "topics": [
+    {
+     "id": "g7-english-18-01",
+     "title": {
+      "en": "Menu"
+     }
+    },
+    {
+     "id": "g7-english-18-02",
+     "title": {
+      "en": "Market place"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-english-19",
+   "title": {
+    "en": "Reporting facts and truths"
+   },
+   "topics": [
+    {
+     "id": "g7-english-19-01",
+     "title": {
+      "en": "Description of elephants"
+     }
+    },
+    {
+     "id": "g7-english-19-02",
+     "title": {
+      "en": "Operating instructions"
+     }
+    }
+   ]
+  }
+ ]
+}

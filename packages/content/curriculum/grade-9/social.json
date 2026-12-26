@@ -1,0 +1,599 @@
+{
+ "grade": 9,
+ "subject": "social",
+ "title": {
+  "en": "Social Studies",
+  "ne": "सामाजिक अध्ययन"
+ },
+ "status": "official",
+ "source": "Social Studies, Grade 9, as listed in 2026, https://moecdc.gov.np/content/708/social-studies-class-9/",
+ "chapters": [
+  {
+   "id": "g9-social-01",
+   "title": {
+    "en": "We and our society",
+    "ne": "हामी र हाम्रो समाज"
+   },
+   "topics": [
+    {
+     "id": "g9-social-01-01",
+     "title": {
+      "en": "Development of society",
+      "ne": "समाज विकास"
+     }
+    },
+    {
+     "id": "g9-social-01-02",
+     "title": {
+      "en": "Stages in the development of society",
+      "ne": "समाज विकासका चरण"
+     }
+    },
+    {
+     "id": "g9-social-01-03",
+     "title": {
+      "en": "Basis for classifying societies",
+      "ne": "समाज वर्गीकरणका आधार"
+     }
+    },
+    {
+     "id": "g9-social-01-04",
+     "title": {
+      "en": "Classifying societies by way of life",
+      "ne": "जीवन पद्धतिका आधारमा समाजको वर्गीकरण"
+     }
+    },
+    {
+     "id": "g9-social-01-05",
+     "title": {
+      "en": "Basic elements of society",
+      "ne": "समाजका आधारभूत तत्त्व"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-social-02",
+   "title": {
+    "en": "Infrastructure for development",
+    "ne": "विकासका पूर्वाधार"
+   },
+   "topics": [
+    {
+     "id": "g9-social-02-01",
+     "title": {
+      "en": "The idea of development and its preconditions",
+      "ne": "विकासको अवधारणा र पूर्वसर्त"
+     }
+    },
+    {
+     "id": "g9-social-02-02",
+     "title": {
+      "en": "Infrastructure: education, health and communication",
+      "ne": "विकासको पूर्वाधार : शिक्षा, स्वास्थ्य र सञ्चार"
+     }
+    },
+    {
+     "id": "g9-social-02-03",
+     "title": {
+      "en": "Infrastructure: electricity, drinking water, transport and human resources",
+      "ne": "विकासको पूर्वाधार : विद्युत्, खानेपानी, यातायात र जनशक्ति"
+     }
+    },
+    {
+     "id": "g9-social-02-04",
+     "title": {
+      "en": "Traditional knowledge, skills and technology",
+      "ne": "परम्परागत ज्ञान, सिप र प्रविधि"
+     }
+    },
+    {
+     "id": "g9-social-02-05",
+     "title": {
+      "en": "Drafting a local development proposal",
+      "ne": "स्थानीय स्तरमा विकास प्रस्ताव तर्जुमा"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-social-03",
+   "title": {
+    "en": "Our social values",
+    "ne": "हाम्रा सामाजिक मूल्यमान्यता"
+   },
+   "topics": [
+    {
+     "id": "g9-social-03-01",
+     "title": {
+      "en": "Religions practised in Nepal",
+      "ne": "नेपालमा प्रचलित धर्म"
+     }
+    },
+    {
+     "id": "g9-social-03-02",
+     "title": {
+      "en": "Human values and their importance",
+      "ne": "मानवमूल्य र यसको महत्त्व"
+     }
+    },
+    {
+     "id": "g9-social-03-03",
+     "title": {
+      "en": "Nepali painting",
+      "ne": "नेपाली चित्रकला"
+     }
+    },
+    {
+     "id": "g9-social-03-04",
+     "title": {
+      "en": "Nepali sculpture",
+      "ne": "नेपाली मूर्तिकला"
+     }
+    },
+    {
+     "id": "g9-social-03-05",
+     "title": {
+      "en": "Nepali architecture",
+      "ne": "नेपाली वास्तुकला"
+     }
+    },
+    {
+     "id": "g9-social-03-06",
+     "title": {
+      "en": "Religious tolerance and secularism",
+      "ne": "धार्मिक सहिष्णुता र धर्म निरपेक्षता"
+     }
+    },
+    {
+     "id": "g9-social-03-07",
+     "title": {
+      "en": "Empathy and cooperation",
+      "ne": "समानुभूति र सहयोग"
+     }
+    },
+    {
+     "id": "g9-social-03-08",
+     "title": {
+      "en": "A culture of peace",
+      "ne": "शान्ति संस्कृति"
+     }
+    },
+    {
+     "id": "g9-social-03-09",
+     "title": {
+      "en": "Our national luminaries",
+      "ne": "हाम्रा राष्ट्रिय विभूति"
+     }
+    },
+    {
+     "id": "g9-social-03-10",
+     "title": {
+      "en": "National figures",
+      "ne": "राष्ट्रिय व्यक्तित्व"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-social-04",
+   "title": {
+    "en": "Social problems and solutions",
+    "ne": "सामाजिक समस्या र समाधान"
+   },
+   "topics": [
+    {
+     "id": "g9-social-04-01",
+     "title": {
+      "en": "Identifying social problems",
+      "ne": "सामाजिक समस्याको पहिचान"
+     }
+    },
+    {
+     "id": "g9-social-04-02",
+     "title": {
+      "en": "Local organisations in social reform",
+      "ne": "सामाजिक सुधारमा स्थानीय सङ्घसंस्था"
+     }
+    },
+    {
+     "id": "g9-social-04-03",
+     "title": {
+      "en": "Role of national organisations in social reform",
+      "ne": "सामाजिक सुधारमा राष्ट्रिय सङ्घसंस्थाको भूमिका"
+     }
+    },
+    {
+     "id": "g9-social-04-04",
+     "title": {
+      "en": "Home-grown practices for solving social problems",
+      "ne": "सामाजिक समस्या समाधानका मौलिक अभ्यास"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-social-05",
+   "title": {
+    "en": "Civic awareness",
+    "ne": "नागरिक चेतना"
+   },
+   "topics": [
+    {
+     "id": "g9-social-05-01",
+     "title": {
+      "en": "Introduction to the constitution",
+      "ne": "संविधानको परिचय"
+     }
+    },
+    {
+     "id": "g9-social-05-02",
+     "title": {
+      "en": "Constitutional development",
+      "ne": "संवैधानिक विकासक्रम"
+     }
+    },
+    {
+     "id": "g9-social-05-03",
+     "title": {
+      "en": "The Constituent Assembly and the present constitution",
+      "ne": "संविधान सभा र वर्तमान संविधान"
+     }
+    },
+    {
+     "id": "g9-social-05-04",
+     "title": {
+      "en": "Fundamental rights",
+      "ne": "मौलिक हक"
+     }
+    },
+    {
+     "id": "g9-social-05-05",
+     "title": {
+      "en": "Civic identity",
+      "ne": "नागरिक पहिचान"
+     }
+    },
+    {
+     "id": "g9-social-05-06",
+     "title": {
+      "en": "Duties of citizens",
+      "ne": "नागरिक कर्तव्य"
+     }
+    },
+    {
+     "id": "g9-social-05-07",
+     "title": {
+      "en": "Good governance",
+      "ne": "सुशासन"
+     }
+    },
+    {
+     "id": "g9-social-05-08",
+     "title": {
+      "en": "Democratic conduct",
+      "ne": "लोकतान्त्रिक आचरण"
+     }
+    },
+    {
+     "id": "g9-social-05-09",
+     "title": {
+      "en": "Civil society",
+      "ne": "नागरिक समाज"
+     }
+    },
+    {
+     "id": "g9-social-05-10",
+     "title": {
+      "en": "Nation and nationality",
+      "ne": "राष्ट्र र राष्ट्रियता"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-social-06",
+   "title": {
+    "en": "Our Earth",
+    "ne": "हाम्रो पृथ्वी"
+   },
+   "topics": [
+    {
+     "id": "g9-social-06-01",
+     "title": {
+      "en": "Latitude and longitude",
+      "ne": "अक्षांश र देशान्तर"
+     }
+    },
+    {
+     "id": "g9-social-06-02",
+     "title": {
+      "en": "Landforms of Nepal",
+      "ne": "नेपालको धरातलीय स्वरूप"
+     }
+    },
+    {
+     "id": "g9-social-06-03",
+     "title": {
+      "en": "Climate of Nepal",
+      "ne": "नेपालको हावापानी"
+     }
+    },
+    {
+     "id": "g9-social-06-04",
+     "title": {
+      "en": "Natural vegetation",
+      "ne": "प्राकृतिक वनस्पति"
+     }
+    },
+    {
+     "id": "g9-social-06-05",
+     "title": {
+      "en": "Minerals and water resources in Nepal",
+      "ne": "नेपालमा खनिज र जलस्रोत"
+     }
+    },
+    {
+     "id": "g9-social-06-06",
+     "title": {
+      "en": "Map work",
+      "ne": "नक्सा कार्य"
+     }
+    },
+    {
+     "id": "g9-social-06-07",
+     "title": {
+      "en": "Asia: geography and natural environment",
+      "ne": "एसिया : भौगोलिक र प्राकृतिक वातावरण"
+     }
+    },
+    {
+     "id": "g9-social-06-08",
+     "title": {
+      "en": "Asia: economic activity and social life",
+      "ne": "एसिया : आर्थिक क्रियाकलाप र सामाजिक जीवन"
+     }
+    },
+    {
+     "id": "g9-social-06-09",
+     "title": {
+      "en": "Europe: geography and natural environment",
+      "ne": "युरोप : भौगोलिक तथा प्राकृतिक वातावरण"
+     }
+    },
+    {
+     "id": "g9-social-06-10",
+     "title": {
+      "en": "Europe: economic and social life",
+      "ne": "युरोप : आर्थिक र सामाजिक जनजीवन"
+     }
+    },
+    {
+     "id": "g9-social-06-11",
+     "title": {
+      "en": "Australia: geography and natural environment",
+      "ne": "अस्ट्रेलिया : भौगोलिक र प्राकृतिक वातावरण"
+     }
+    },
+    {
+     "id": "g9-social-06-12",
+     "title": {
+      "en": "Australia: economic activity and social life",
+      "ne": "अस्ट्रेलिया : आर्थिक क्रियाकलाप र सामाजिक जीवन"
+     }
+    },
+    {
+     "id": "g9-social-06-13",
+     "title": {
+      "en": "Disasters",
+      "ne": "विपत्"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-social-07",
+   "title": {
+    "en": "Our past",
+    "ne": "हाम्रो विगत"
+   },
+   "topics": [
+    {
+     "id": "g9-social-07-01",
+     "title": {
+      "en": "Historical sources",
+      "ne": "ऐतिहासिक स्रोत"
+     }
+    },
+    {
+     "id": "g9-social-07-02",
+     "title": {
+      "en": "History of the Shakya dynasty",
+      "ne": "शाक्यवंशीय इतिहास"
+     }
+    },
+    {
+     "id": "g9-social-07-03",
+     "title": {
+      "en": "Unification of Nepal: causes and effects",
+      "ne": "नेपालको एकीकरण : कारण र प्रभाव"
+     }
+    },
+    {
+     "id": "g9-social-07-04",
+     "title": {
+      "en": "The Anglo-Nepal war: causes and effects",
+      "ne": "नेपाल अङ्ग्रेज युद्ध : कारण र प्रभाव"
+     }
+    },
+    {
+     "id": "g9-social-07-05",
+     "title": {
+      "en": "Heroes and heroines of the Anglo-Nepal war",
+      "ne": "नेपाल अङ्ग्रेज युद्धमा वीरवीराङ्गनाहरूको योगदान"
+     }
+    },
+    {
+     "id": "g9-social-07-06",
+     "title": {
+      "en": "Why Rana rule rose and ended",
+      "ne": "राणा शासनको उदय र अन्त्यका कारण"
+     }
+    },
+    {
+     "id": "g9-social-07-07",
+     "title": {
+      "en": "Economic and social effects of Rana rule",
+      "ne": "राणाशासनको आर्थिक सामाजिक प्रभाव"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-social-08",
+   "title": {
+    "en": "Our economic activities",
+    "ne": "हाम्रा आर्थिक क्रियाकलाप"
+   },
+   "topics": [
+    {
+     "id": "g9-social-08-01",
+     "title": {
+      "en": "Agriculture",
+      "ne": "कृषि"
+     }
+    },
+    {
+     "id": "g9-social-08-02",
+     "title": {
+      "en": "Traditional and modern farming",
+      "ne": "परम्परागत र आधुनिक कृषि प्रणाली"
+     }
+    },
+    {
+     "id": "g9-social-08-03",
+     "title": {
+      "en": "Industry",
+      "ne": "उद्योग"
+     }
+    },
+    {
+     "id": "g9-social-08-04",
+     "title": {
+      "en": "Trade",
+      "ne": "व्यापार"
+     }
+    },
+    {
+     "id": "g9-social-08-05",
+     "title": {
+      "en": "Trade diversification and marketing in Nepal",
+      "ne": "नेपालमा व्यापार विविधीकरण र बजारीकरण"
+     }
+    },
+    {
+     "id": "g9-social-08-06",
+     "title": {
+      "en": "Labour, employment and enterprise",
+      "ne": "श्रम, रोजगार र उद्यमशीलता"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-social-09",
+   "title": {
+    "en": "International relations, peace and cooperation",
+    "ne": "अन्तर्राष्ट्रिय सम्बन्ध, शान्ति र सहयोग"
+   },
+   "topics": [
+    {
+     "id": "g9-social-09-01",
+     "title": {
+      "en": "Nepal's friendly countries and organisations",
+      "ne": "नेपालका मित्रराष्ट्र र संस्था"
+     }
+    },
+    {
+     "id": "g9-social-09-02",
+     "title": {
+      "en": "The United Nations and Nepal",
+      "ne": "संयुक्त राष्ट्रसङ्घ र नेपाल"
+     }
+    },
+    {
+     "id": "g9-social-09-03",
+     "title": {
+      "en": "Regional organisations and Nepal",
+      "ne": "क्षेत्रीय सङ्गठन र नेपाल"
+     }
+    },
+    {
+     "id": "g9-social-09-04",
+     "title": {
+      "en": "Information and communication technology",
+      "ne": "सूचना तथा सञ्चार प्रविधि"
+     }
+    },
+    {
+     "id": "g9-social-09-05",
+     "title": {
+      "en": "Current events and their effects",
+      "ne": "समसामयिक घटना र यसको प्रभाव"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-social-10",
+   "title": {
+    "en": "Population and its management",
+    "ne": "जनसङ्ख्या र यसको व्यवस्थापन"
+   },
+   "topics": [
+    {
+     "id": "g9-social-10-01",
+     "title": {
+      "en": "Demographic elements",
+      "ne": "जनसाङ्ख्यिक तत्त्व"
+     }
+    },
+    {
+     "id": "g9-social-10-02",
+     "title": {
+      "en": "What drives population change in Nepal",
+      "ne": "नेपालमा जनसङ्ख्या परिवर्तनमा प्रभाव पार्ने तत्त्व"
+     }
+    },
+    {
+     "id": "g9-social-10-03",
+     "title": {
+      "en": "Causes and effects of migration in Nepal",
+      "ne": "नेपालमा बसाइँसराइका कारण र असर"
+     }
+    },
+    {
+     "id": "g9-social-10-04",
+     "title": {
+      "en": "Causes and effects of population growth",
+      "ne": "जनसङ्ख्या वृद्धिका कारण र असर"
+     }
+    },
+    {
+     "id": "g9-social-10-05",
+     "title": {
+      "en": "Population management",
+      "ne": "जनसङ्ख्या व्यवस्थापन"
+     }
+    },
+    {
+     "id": "g9-social-10-06",
+     "title": {
+      "en": "Family health and care",
+      "ne": "पारिवारिक स्वास्थ्य र हेरचाह"
+     }
+    }
+   ]
+  }
+ ]
+}

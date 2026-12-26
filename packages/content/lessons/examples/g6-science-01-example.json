@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "id": "g6-science-01-example",
+  "chapterId": "g6-science-01",
+  "grade": 6,
+  "subject": "science",
+  "title": { "en": "Every step type, once", "ne": "हरेक प्रकारको चरण, एक पटक" },
+  "goal": { "en": "Show writers how each step type is written. This is not a real lesson.", "ne": "हरेक चरण कसरी लेख्ने भनी देखाउने। यो साँचो पाठ होइन।" },
+  "minutes": 10,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "ne",
+  "lines": {
+    "look": { "by": "friend", "face": "curious", "act": "Holding the leaf up to the light, half to himself.", "en": "{guide}, why is this leaf wet underneath?", "ne": "{guide}, यो पात तलपट्टि किन भिजेको छ?" }
+  },
+  "things": {
+    "leaf": { "en": "Leaf", "ne": "पात", "describe": "One broad green pumpkin leaf, seen from above, with clear veins." }
+  },
+  "models": {
+    "beam-balance": { "describe": "A beam balance. The learner adds 10 g weights on the right until it is level. Settings: left, the hidden mass in grams." }
+  },
+  "steps": [
+    { "id": "story", "type": "tell", "help": "show", "show": [{ "thing": "leaf", "count": 1 }], "say": ["look", { "face": "warm", "act": "Intrigued, thinking aloud.", "en": "Let's find out.", "ne": "पत्ता लगाऔँ।" }] },
+    { "id": "worked", "type": "example", "help": "show", "ask": { "en": "What is 3/4 of 20?", "ne": "२० को ३/४ कति हुन्छ?" }, "lines": [
+      { "math": "20 \\div 4 = 5", "say": { "en": "First, one quarter.", "ne": "पहिले एक चौथाइ।" } },
+      { "math": "5 \\times 3 = 15", "say": { "en": "Then three of them.", "ne": "अनि त्यस्ता तीन।" } }
+    ] },
+    { "id": "count", "type": "count", "help": "together", "thing": "mango", "groups": [5] },
+    { "id": "join", "type": "join", "play": "apart", "help": "together", "thing": "mango", "groups": [3, 2], "ask": "ask" },
+    { "id": "take", "type": "takeaway", "help": "together", "thing": "mango", "groups": [5], "take": 2, "ask": { "en": "How many are left?", "ne": "कति वटा बाँकी?" } },
+    { "id": "make", "type": "make", "help": "together", "thing": "mango", "groups": [4, 4], "target": 5 },
+    { "id": "pick", "type": "choose", "help": "together", "ask": { "en": "Which one holds its shape?", "ne": "कुनको आकार आफैँ बदलिँदैन?" }, "options": [
+      { "id": "stone", "text": { "en": "A stone", "ne": "ढुङ्गा" }, "right": true },
+      { "id": "water", "text": { "en": "Water", "ne": "पानी" }, "reply": { "en": "Pour water into a cup, then a plate. What happens to its shape?", "ne": "पानी कचौरामा, अनि थालमा खन्याऊ। आकार के हुन्छ?" } }
+    ] },
+    { "id": "pairs", "type": "match", "help": "together", "ask": { "en": "Match the picture to its word.", "ne": "चित्रलाई शब्दसँग मिलाऊ।" }, "pairs": [
+      { "id": "mango", "a": { "thing": "mango" }, "b": { "text": { "all": "आँप" } } },
+      { "id": "corn", "a": { "thing": "corn" }, "b": { "text": { "all": "मकै" } } }
+    ], "reply": { "en": "Say each word aloud. Which picture is it?", "ne": "शब्द ठूलो स्वरले भन। कुन चित्र हो?" } },
+    { "id": "bins", "type": "sort", "help": "together", "ask": { "en": "Living, or not living?", "ne": "सजीव कि निर्जीव?" }, "bins": [
+      { "id": "living", "text": { "en": "Living", "ne": "सजीव" } }, { "id": "not", "text": { "en": "Not living", "ne": "निर्जीव" } }
+    ], "items": [
+      { "id": "chick", "thing": "chick", "bin": "living" }, { "id": "stone", "text": { "en": "Stone", "ne": "ढुङ्गा" }, "bin": "not" }
+    ], "reply": { "en": "Does it grow? Does it need food?", "ne": "यो बढ्छ? यसलाई खाना चाहिन्छ?" } },
+    { "id": "line-up", "type": "order", "help": "together", "ask": { "en": "Put these in order, first to last.", "ne": "पहिलोदेखि अन्तिमसम्म मिलाऊ।" }, "items": [
+      { "id": "seed", "text": { "en": "Seed", "ne": "बीउ" } }, { "id": "shoot", "text": { "en": "Shoot", "ne": "टुसा" } }, { "id": "plant", "text": { "en": "Plant", "ne": "बोट" } }
+    ], "reply": { "en": "What do you put in the soil first?", "ne": "माटोमा सबैभन्दा पहिले के राख्छौ?" } },
+    { "id": "write-ka", "type": "trace", "help": "together", "glyph": { "all": "क" }, "say": [{ "en": "Follow the line with your finger.", "ne": "औँलाले रेखा पछ्याऊ।" }] },
+    { "id": "poem", "type": "read", "help": "together", "passage": { "title": { "all": "पानी" }, "source": "original", "lines": [{ "all": "थोपा थोपा पानी झर्‍यो," }, { "all": "पातमाथि मोती बन्यो।" }] } },
+    { "id": "poem-q", "type": "choose", "about": "poem", "help": "alone", "check": true, "ask": { "all": "पानी कहाँ झर्‍यो?" }, "options": [
+      { "id": "leaf", "text": { "all": "पातमा" }, "right": true },
+      { "id": "roof", "text": { "all": "छानामा" }, "reply": { "all": "दोस्रो हरफ फेरि पढ।" } }
+    ] },
+    { "id": "table", "type": "answer", "help": "alone", "check": true, "show": [
+      { "table": { "head": [{ "en": "Day", "ne": "दिन" }, { "en": "Rain (mm)", "ne": "वर्षा (मिमि)" }], "rows": [[{ "en": "Sunday", "ne": "आइतबार" }, { "en": "12", "ne": "१२" }], [{ "en": "Monday", "ne": "सोमबार" }, { "en": "8", "ne": "८" }]] } }
+    ], "ask": { "en": "How much rain fell in the two days?", "ne": "दुई दिनमा जम्मा कति वर्षा भयो?" }, "accept": [20], "tolerance": 0, "unit": { "en": "mm", "ne": "मिमि" },
+      "replies": [{ "when": 4, "reply": { "en": "That is the difference. We want both days together.", "ne": "त्यो त फरक भयो। दुवै दिनको जम्मा चाहिन्छ।" } }], "reply": { "en": "Add Sunday's rain and Monday's rain.", "ne": "आइतबार र सोमबारको वर्षा जोड।" } },
+    { "id": "try-model", "type": "explore", "help": "together", "model": "beam-balance", "settings": { "left": 40 }, "ask": { "en": "How many weights make it level?", "ne": "कति वटा ढक राख्दा बराबर हुन्छ?" }, "finding": { "en": "Four weights of 10 g balance 40 g.", "ne": "१० ग्रामका चार ढकले ४० ग्राम बराबर हुन्छ।" } },
+    { "id": "outside", "type": "do", "help": "alone", "materials": [{ "en": "Three leaves", "ne": "तीन पात" }], "say": [{ "en": "Find three leaves and put them in order of size.", "ne": "तीन वटा पात खोज र सानोदेखि ठूलो क्रममा राख।" }] },
+    { "id": "end", "type": "end", "say": [{ "en": "See you next time!", "ne": "फेरि भेटौँला!" }] }
+  ],
+  "grownups": {
+    "idea": { "en": "The one idea of the lesson, in plain words.", "ne": "पाठको एउटै मुख्य कुरा, सरल भाषामा।" },
+    "tryIt": { "en": "Something to do together without the screen.", "ne": "स्क्रिनविना सँगै गर्ने एउटा काम।" }
+  },
+  "notes": ["Facts to check and doubts go here. Learners never see them."]
+}

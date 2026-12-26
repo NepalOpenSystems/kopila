@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Grade %GRADE% lessons to play</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      name="claude:search"
+      content="Playable Grade %GRADE% lessons for Nepal's school curriculum in English and Nepali: maths, English, Nepali and Serofero"
+    />
+    <meta name="color-scheme" content="light" />
+    <style>
+      %CSS%
+    </style>
+  </head>
+  <body>
+    <div id="menu">
+      <header class="top">
+        <div class="wrap">
+          <h1>Grade %GRADE% lessons</h1>
+          <p id="about"></p>
+          <div class="pickl" role="group" aria-label="Language">
+            <button type="button" data-l="en">English</button><button type="button" data-l="ne" lang="ne">नेपाली</button>
+          </div>
+        </div>
+      </header>
+      <nav class="wrap" id="nav"></nav>
+    </div>
+    <div id="stagebox" hidden></div>
+    <div id="rail" hidden>
+      <button type="button" id="prev" aria-label="Step before"></button>
+      <p id="where"></p>
+      <button type="button" id="next" aria-label="Next step"></button>
+    </div>
+    <script src="lessons.js"></script>
+    <script>
+      %JS%
+    </script>
+  </body>
+</html>

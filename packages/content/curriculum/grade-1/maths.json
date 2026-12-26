@@ -1,0 +1,188 @@
+{
+ "grade": 1,
+ "subject": "maths",
+ "title": {
+  "en": "Mathematics",
+  "ne": "गणित"
+ },
+ "status": "official",
+ "source": "Mero Ganit, Grade 1, 2076 BS, https://moecdc.gov.np/content/149/my-maths-class-1--2076-/",
+ "chapters": [
+  {
+   "id": "g1-maths-01",
+   "title": {
+    "en": "Shape, type and position",
+    "ne": "आकार, प्रकार र स्थान"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-02",
+   "title": {
+    "en": "Lines",
+    "ne": "रेखाहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-03",
+   "title": {
+    "en": "Geometric shapes",
+    "ne": "ज्यामितीय आकारहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-04",
+   "title": {
+    "en": "Numbers up to 9",
+    "ne": "९ सम्मका सङ्ख्याहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-05",
+   "title": {
+    "en": "Zero",
+    "ne": "शून्य"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-06",
+   "title": {
+    "en": "Ten",
+    "ne": "दश"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-07",
+   "title": {
+    "en": "Addition with sums up to 10",
+    "ne": "योगफल १० सम्म आउने जोड"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-08",
+   "title": {
+    "en": "Subtraction of numbers up to 10",
+    "ne": "१० सम्मका सङ्ख्याहरूको घटाउ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-09",
+   "title": {
+    "en": "Numbers from 11 to 20",
+    "ne": "११ देखि २० सम्मका सङ्ख्याहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-10",
+   "title": {
+    "en": "Addition with sums up to 20",
+    "ne": "योगफल २० सम्म आउने जोड"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-11",
+   "title": {
+    "en": "Subtraction of numbers up to 20",
+    "ne": "२० सम्मका सङ्ख्याहरूको घटाउ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-12",
+   "title": {
+    "en": "Even and odd numbers",
+    "ne": "जोर र बिजोर सङ्ख्याहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-13",
+   "title": {
+    "en": "Numbers up to 20 in words",
+    "ne": "२० सम्मका सङ्ख्याहरू अक्षरमा"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-14",
+   "title": {
+    "en": "Ordinal numbers",
+    "ne": "क्रमात्मक सङ्ख्याहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-15",
+   "title": {
+    "en": "Numbers from 21 to 100",
+    "ne": "२१ देखि १०० सम्मका सङ्ख्याहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-16",
+   "title": {
+    "en": "Addition with sums up to 100",
+    "ne": "योगफल १०० सम्म आउने जोड"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-17",
+   "title": {
+    "en": "Subtraction of numbers up to two digits",
+    "ne": "दुई अङ्कसम्मका सङ्ख्याहरूको घटाउ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-18",
+   "title": {
+    "en": "Hindu-Arabic numerals up to 100",
+    "ne": "१०० सम्मका हिन्दु अरेबिक सङ्ख्याङ्कहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-19",
+   "title": {
+    "en": "Time",
+    "ne": "समय"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-20",
+   "title": {
+    "en": "Coins and notes",
+    "ne": "सिक्का र नोटहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-21",
+   "title": {
+    "en": "Length",
+    "ne": "लम्बाइ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g1-maths-22",
+   "title": {
+    "en": "Picture graphs",
+    "ne": "चित्रग्राफ"
+   },
+   "topics": []
+  }
+ ]
+}

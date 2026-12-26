@@ -1,0 +1,156 @@
+{
+ "grade": 12,
+ "subject": "economics",
+ "title": {
+  "en": "Economics",
+  "ne": "अर्थशास्त्र"
+ },
+ "status": "check",
+ "source": "Class 12 Economics syllabus (education website), https://iswori.com.np/class-12-economics-grid-syllabus-2080/",
+ "chapters": [
+  {
+   "id": "g12-economics-01",
+   "title": {
+    "en": "Basic Concept of Economics and Resource Allocation"
+   },
+   "topics": [
+    {
+     "id": "g12-economics-01-01",
+     "title": {
+      "en": "Scarcity and choice"
+     }
+    },
+    {
+     "id": "g12-economics-01-02",
+     "title": {
+      "en": "Opportunity cost"
+     }
+    },
+    {
+     "id": "g12-economics-01-03",
+     "title": {
+      "en": "Production possibility curve"
+     }
+    },
+    {
+     "id": "g12-economics-01-04",
+     "title": {
+      "en": "Economic systems"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-economics-02",
+   "title": {
+    "en": "Micro Economics"
+   },
+   "topics": [
+    {
+     "id": "g12-economics-02-01",
+     "title": {
+      "en": "Market and revenue curves"
+     }
+    },
+    {
+     "id": "g12-economics-02-02",
+     "title": {
+      "en": "Cost curves"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-economics-03",
+   "title": {
+    "en": "Macro Economics"
+   },
+   "topics": [
+    {
+     "id": "g12-economics-03-01",
+     "title": {
+      "en": "Banking and monetary policy"
+     }
+    },
+    {
+     "id": "g12-economics-03-02",
+     "title": {
+      "en": "Government finance"
+     }
+    },
+    {
+     "id": "g12-economics-03-03",
+     "title": {
+      "en": "International trade"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-economics-04",
+   "title": {
+    "en": "Development Economics"
+   },
+   "topics": [
+    {
+     "id": "g12-economics-04-01",
+     "title": {
+      "en": "Poverty, inequality and unemployment"
+     }
+    },
+    {
+     "id": "g12-economics-04-02",
+     "title": {
+      "en": "Human Development Index"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-economics-05",
+   "title": {
+    "en": "Nepalese Economy"
+   },
+   "topics": [
+    {
+     "id": "g12-economics-05-01",
+     "title": {
+      "en": "Foreign trade and employment"
+     }
+    },
+    {
+     "id": "g12-economics-05-02",
+     "title": {
+      "en": "Development planning"
+     }
+    },
+    {
+     "id": "g12-economics-05-03",
+     "title": {
+      "en": "Sustainable Development Goals"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-economics-06",
+   "title": {
+    "en": "Quantitative Techniques in Economics"
+   },
+   "topics": [
+    {
+     "id": "g12-economics-06-01",
+     "title": {
+      "en": "Standard deviation and variance"
+     }
+    },
+    {
+     "id": "g12-economics-06-02",
+     "title": {
+      "en": "Index numbers"
+     }
+    }
+   ]
+  }
+ ]
+}

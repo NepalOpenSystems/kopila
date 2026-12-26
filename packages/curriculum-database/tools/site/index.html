@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Nepal curriculum database</title>
+<meta name="claude:search" content="A browsable database of Nepal's school curriculum: every grade from early childhood to Grade 12, with its subjects, chapters and topics in Nepali and English. Pick a grade and subject or search all titles. Each list shows its source and whether it is confirmed, and gaps are listed. Sky-blue page with a wall of blocks, one per subject. Also: syllabus, course list, textbook contents.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Mukta:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1a2b);--ink:light-dark(#10233f,#e9f1fb);--soft:light-dark(#4a5d78,#a9bbd3);--line:light-dark(#d5dfeb,#2a3c56);--sky:light-dark(#8fd0f5,#143a5c);--ok:light-dark(#10233f,#f2f7fd);--mirror:light-dark(#fff,#6fb7e6);--check:light-dark(#d6143c,#ff6b86);--sel:light-dark(#e6f4fd,#17304c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1160px;margin:auto;padding:0 18px}
+header{background:var(--sky);padding:26px 0 0}
+h1,h2,h3{font-family:"Baloo 2",Mukta,sans-serif;font-weight:700;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,5vw,46px)}h2{font-size:30px}h3{font-size:21px}
+header p{margin:6px 0 16px;max-width:66ch}
+input{width:100%;max-width:560px;height:48px;border:2px solid var(--ink);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;padding:0 14px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--check);outline-offset:2px}
+#wall{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:4px;align-items:end;margin-top:20px}
+#wall button{display:flex;flex-direction:column;gap:3px;justify-content:flex-end;padding:6px 3px 0;min-height:150px;border-radius:6px 6px 0 0}
+#wall button:hover{background:color-mix(in srgb,var(--bg) 35%,transparent)}
+#wall button[aria-pressed=true]{background:var(--bg)}
+#wall b{font:700 20px/44px "Baloo 2",sans-serif;text-align:center}
+i.k{display:block;height:11px;border-radius:2px;border:2px solid var(--ok)}
+i.official{background:var(--ok)}i.mirror{background:var(--mirror)}i.check{background:var(--check);border-color:var(--check)}
+.key{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px;margin:16px 0 0}
+.key span{display:flex;gap:8px;align-items:center}.key i.k{width:20px;flex:none}
+.sky .k,.st i.k{--ok:var(--ink)}
+main.w{padding-top:28px;padding-bottom:40px}
+.cols{display:grid;grid-template-columns:270px minmax(0,1fr);gap:36px;margin-top:16px}
+#subs{display:flex;flex-direction:column;gap:2px;align-self:start}
+#subs button{display:grid;grid-template-columns:14px 1fr;gap:12px;align-items:center;text-align:left;padding:8px 10px;min-height:44px;border-radius:6px;line-height:1.25}
+#subs button[aria-pressed=true]{background:var(--sel);font-weight:600}#subs i.k{width:14px;height:14px}
+#subs small,.e{color:var(--soft)}small{font-size:14px}#subs small{display:block;font-weight:400}
+.st{font-size:15px;color:var(--soft);margin:8px 0 14px;display:grid;gap:3px}.st a,a{color:inherit;overflow-wrap:anywhere}
+.st strong{color:var(--ink);font-weight:600}
+ol{list-style:none;margin:0;padding:0}
+#list>li,#hits>li{display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:2px 10px;padding:11px 0;border-top:1px solid var(--line)}
+.n{font:700 20px/1.3 "Baloo 2",sans-serif}.t{font-weight:600;font-size:18px;line-height:1.35}.e{line-height:1.35}
+.p{font-size:14px;color:var(--soft);text-align:right;white-space:nowrap}
+#list ol{grid-column:2/-1;columns:2;column-gap:28px;margin-top:6px}
+#list ol li{break-inside:avoid;padding:3px 0 3px 12px;border-left:2px solid var(--sky);line-height:1.35;font-size:16px}
+#list ol .e{display:block;font-size:14.5px}
+#hits button{text-align:left;padding:0;display:block;width:100%}#hits>li{grid-template-columns:minmax(0,1fr)}
+#more{border:2px solid var(--ink);border-radius:6px;min-height:44px;padding:0 18px;margin-top:14px}
+.gap{margin-top:36px}.gap li{padding:10px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 18px}
+footer{background:var(--sky);padding:26px 0 34px}footer li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:18px;padding:9px 0;border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+[hidden]{display:none!important}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr);gap:18px}#list ol{columns:1}#wall{gap:1px}#wall b{font-size:17px}#list>li{grid-template-columns:30px minmax(0,1fr) auto}.gap li,footer li{grid-template-columns:minmax(0,1fr);gap:0}}
+</style></head><body>
+<header class="sky"><div class="w">
+<h1>Nepal curriculum database</h1>
+<p id="sum">Subjects, chapters and topics from early childhood to Grade 12, in Nepali and English.</p>
+<label for="q">Search every chapter and topic</label><br>
+<input id="q" type="search" placeholder="fractions, भिन्न, photosynthesis" autocomplete="off">
+<div class="key"><span><i class="k official"></i>Read on the CDC site</span><span><i class="k mirror"></i>CDC document, hosted elsewhere</span><span><i class="k check"></i>To check: unofficial or incomplete</span></div>
+<div id="wall" aria-label="Grades. Each block is one subject."></div>
+</div></header>
+<main class="w">
+<section id="found" hidden><h2 id="fh" aria-live="polite"></h2><ol id="hits"></ol><button id="more">Show more</button></section>
+<section id="browse"><h2 id="gh">Loading the database</h2><div class="cols"><div id="subs"></div><div><h3 id="bh"></h3><div class="st" id="st"></div><ol id="list"></ol></div></div>
+<div class="gap" id="gg"><h3>Missing for this grade</h3><ol id="gl"></ol></div></section>
+</main>
+<footer class="sky"><div class="w"><h2>Everything still missing</h2><p id="note"></p><ol id="all"></ol></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const gn=g=>g?'Grade '+g:'Early childhood',say={official:'Read on the CDC site',mirror:'CDC document, hosted on another site',check:'To check against the CDC document'};
+let B=[],I={},idx=[],cur=null,shown=40,hits=[];
+const norm=s=>(s||'').toLowerCase().normalize('NFC');
+const inG=(r,g)=>{const[a,b]=r.split('-').map(Number);return g>=a&&g<=(b??a)};
+const slug=b=>b.id==='ecd'?'grade-0-ecd':'grade-'+b.id.slice(1);
+const two=(p,t)=>{const m=t.ne||t.en;p.append(el('span','t',m));if(t.ne&&t.en)p.append(el('div','e',t.en))};
+const gapRow=m=>{const l=el('li');l.append(el('strong','',m.grades==='0'?'Early childhood':(m.grades.includes('-')?'Grades ':'Grade ')+m.grades.replace('-',' to ')));const d=el('div');d.append(el('strong','',m.what),el('div','e',m.why));l.append(d);return l};
+function open(b,move){
+  cur=b;const g=b.grade,s=I.sources[b.source];
+  document.querySelectorAll('#wall button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.g==g));
+  $('gh').textContent=gn(g);
+  $('subs').replaceChildren(...B.filter(x=>x.grade===g).map(x=>{const u=el('button'),d=el('span','',x.title.en);u.append(el('i','k '+x.status),d);d.append(el('small','',x.title.ne+', '+x.chapters.length+(x.chapters.length>1?' units':' unit')));u.setAttribute('aria-pressed',x===b);u.onclick=()=>{location.hash=slug(x)};return u}));
+  $('bh').textContent=b.title.en+' · '+b.title.ne;
+  const st=$('st');st.replaceChildren(el('strong','',say[b.status]));
+  const l=el('div');const a=el('a','',s.title);a.href=s.url;a.target='_blank';a.rel='noopener';l.append('Source: ',a,s.edition?', '+s.edition:'');if(s.file&&s.file!==s.url){const f=el('a','','open the PDF');f.href=s.file;f.target='_blank';f.rel='noopener';l.append(', ',f)}st.append(l,el('div','',b.curriculum));
+  const o=b.titleOrigin,tr=o.en==='translation'?'English':o.ne==='translation'?'Nepali':'';
+  if(tr)st.append(el('div','',tr+' titles are Claude’s translation and need a fluent check.'));
+  if(o.ne==='none')st.append(el('div','',"The source is in English, so there are no Nepali titles."));
+  if(b.hoursSource)st.append(el('div','','Teaching hours come from: '+I.sources[b.hoursSource].title));
+  if(s.note)st.append(el('div','',s.note));
+  $('list').replaceChildren(...b.chapters.map(c=>{const r=el('li'),m=el('div');r.id=c.id;two(m,c.title);
+    r.append(el('span','n',c.number),m,el('span','p',[c.form,c.hours&&c.hours+' hours',c.page&&'page '+c.page].filter(Boolean).join(', ')));
+    if(c.topics.length){const t=el('ol');c.topics.forEach(x=>{const i=el('li');i.append(x.title.ne||x.title.en);if(x.title.ne&&x.title.en)i.append(el('span','e',x.title.en));t.append(i)});r.append(t)}return r}));
+  const mg=I.missing.filter(m=>inG(m.grades,g));$('gg').hidden=!mg.length;$('gl').replaceChildren(...mg.map(gapRow));
+}
+function route(){const h=location.hash.slice(1);return B.find(b=>slug(b)===h)||B.find(b=>b.id==='g1-maths')}
+function draw(){$('hits').replaceChildren(...hits.slice(0,shown).map(h=>{const l=el('li'),u=el('button');two(u,h.t);u.append(el('div','e',gn(h.b.grade)+', '+h.b.title.en+', unit '+h.c.number+(h.t===h.c.title?'':': '+(h.c.title.en||h.c.title.ne))));u.onclick=()=>{$('q').value='';search();if(location.hash.slice(1)===slug(h.b)||h.b===cur)open(h.b);else{open(h.b);location.hash=slug(h.b)}setTimeout(()=>$(h.c.id)?.scrollIntoView({block:'center'}),60)};l.append(u);return l}));$('more').hidden=hits.length<=shown}
+function search(){const q=norm($('q').value.trim());$('found').hidden=!q;$('browse').hidden=!!q;if(!q)return;const w=q.split(/\s+/);shown=40;hits=idx.filter(x=>w.every(y=>x.s.includes(y)));$('fh').textContent=hits.length?hits.length+(hits.length>1?' matches':' match'):'No match. Try another spelling or the other language.';draw()}
+$('q').addEventListener('input',search);$('more').addEventListener('click',()=>{shown+=60;draw()});
+addEventListener('hashchange',()=>{if(B.length&&route()!==cur)open(route())});
+Promise.all(['subjects.json','info.json'].map(f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([b,i])=>{
+  B=b;I=i;let nc=0,nt=0;
+  B.forEach(b=>b.chapters.forEach(c=>{nc++;[c,...c.topics].forEach((x,k)=>{if(k)nt++;idx.push({b,c,t:x.title,s:norm(x.title.ne+' '+x.title.en)})})}));
+  $('sum').textContent=B.length+' subject lists, '+nc.toLocaleString('en')+' chapters or units and '+nt.toLocaleString('en')+' topics, from early childhood to Grade 12. Most have Nepali and English titles.';
+  $('wall').replaceChildren(...Array.from({length:13},(_,g)=>{const u=el('button'),m=B.filter(b=>b.grade===g);u.dataset.g=g;m.forEach(b=>u.append(el('i','k '+b.status)));u.append(el('b','',g||'EC'));u.setAttribute('aria-label',gn(g)+', '+m.length+' subjects');u.onclick=()=>{$('q').value='';search();const s=cur&&m.find(b=>b.subject===cur.subject)||m[0];location.hash=slug(s);if(cur!==s)open(s)};return u}));
+  $('note').textContent=I.meta.note;$('all').replaceChildren(...I.missing.map(gapRow));open(route());if($('q').value)search();
+}).catch(()=>{$('gh').textContent='The database did not load. Reload the page to try again.'});
+}
+</script></body></html>

@@ -1,0 +1,47 @@
+{
+ "grade": 10,
+ "subject": "computer",
+ "title": {
+  "en": "Computer Science",
+  "ne": "कम्प्युटर विज्ञान"
+ },
+ "status": "official",
+ "source": "Computer Science, Grade 10, 2082 BS, https://moecdc.gov.np/category/textbook--g-/?page=17",
+ "chapters": [
+  {
+   "id": "g10-computer-01",
+   "title": {
+    "en": "Computer Network and Communication"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-computer-02",
+   "title": {
+    "en": "Database Management System"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-computer-03",
+   "title": {
+    "en": "Multimedia"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-computer-04",
+   "title": {
+    "en": "Programming in Python"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-computer-05",
+   "title": {
+    "en": "AI and Contemporary Technologies"
+   },
+   "topics": []
+  }
+ ]
+}

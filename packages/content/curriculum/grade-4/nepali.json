@@ -1,0 +1,140 @@
+{
+ "grade": 4,
+ "subject": "nepali",
+ "title": {
+  "en": "Nepali",
+  "ne": "नेपाली"
+ },
+ "status": "official",
+ "source": "Nepali, Grade 4, 2079 BS, https://giwmscdnone.gov.np/media/pdf_upload/my%20nepali%204_hmvu8hd.pdf",
+ "chapters": [
+  {
+   "id": "g4-nepali-01",
+   "title": {
+    "en": "All are my teachers",
+    "ne": "सबै मेरा गुरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-nepali-02",
+   "title": {
+    "en": "The golden statue",
+    "ne": "सुनको मूर्ति"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-nepali-03",
+   "title": {
+    "en": "I like books",
+    "ne": "मलाई पुस्तक मन पर्छ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-nepali-04",
+   "title": {
+    "en": "A letter to a friend",
+    "ne": "साथीलाई चिठी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-nepali-05",
+   "title": {
+    "en": "The importance of sports",
+    "ne": "खेलकुदको महत्त्व"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-nepali-06",
+   "title": {
+    "en": "The result of lying",
+    "ne": "झुटको परिणाम"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-nepali-07",
+   "title": {
+    "en": "Social worker Mahabir Pun",
+    "ne": "समाजसेवी महावीर पुन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-nepali-08",
+   "title": {
+    "en": "Asparagus farming",
+    "ne": "कुरिलो खेती"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-nepali-09",
+   "title": {
+    "en": "The fruit of pride",
+    "ne": "घमन्डको फल"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-nepali-10",
+   "title": {
+    "en": "The small river",
+    "ne": "सानी नदी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-nepali-11",
+   "title": {
+    "en": "Narayanhiti Palace Museum",
+    "ne": "नारायणहिटी दरबार सङ्ग्रहालय"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-nepali-12",
+   "title": {
+    "en": "Justice",
+    "ne": "निसाफ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-nepali-13",
+   "title": {
+    "en": "Ghale Gaun",
+    "ne": "घले गाउँ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-nepali-14",
+   "title": {
+    "en": "To touch the moon and stars",
+    "ne": "जूनतारा छुन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-nepali-15",
+   "title": {
+    "en": "Friend",
+    "ne": "साथी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-nepali-16",
+   "title": {
+    "en": "Listening lessons (appendix)",
+    "ne": "सुनाइ पाठ"
+   },
+   "topics": []
+  }
+ ]
+}

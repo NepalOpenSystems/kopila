@@ -1,0 +1,596 @@
+{
+ "en-alone": {
+  "text": "Now you do it by yourself.",
+  "act": "In a proud, trusting voice, as if handing the friend something special.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "22792b61da40"
+ },
+ "en-ask": {
+  "text": "How many altogether?",
+  "act": "Wondering aloud, soft and intrigued, rising at the end and leaving the question hanging.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "fd63bd329a8e"
+ },
+ "en-fewer-6-5": {
+  "text": "Oh, six! We only need five.",
+  "act": "Amused surprise at one too many, a giggle in the voice, then helpful and clear on the number.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "be801f9eade1"
+ },
+ "en-hello": {
+  "text": "Namaste! I'm Juna. Will you help me?",
+  "act": "Popping up, delighted to see a friend. Big smile on the greeting, proud of her name, then a hopeful little plea on the question.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "7aba2c142beb"
+ },
+ "en-lift": {
+  "text": "Let's look! Lift the basket.",
+  "act": "Almost a whisper, sharing a secret. Breathless excitement just before a surprise.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "38f077529395"
+ },
+ "en-miss": {
+  "text": "Oh, I got mixed up too. Let's count them again.",
+  "act": "Smiling and sheepish at herself, no disappointment at all, then cheerfully ready to try again.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "4ed1510ea560"
+ },
+ "en-miss2": {
+  "text": "Hmm. Let's count them again.",
+  "act": "Thinking aloud and puzzled on the first word, then warm and willing.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "588ca55f0f6f"
+ },
+ "en-miss3": {
+  "text": "Let's touch each one and count.",
+  "act": "Slow, gentle and close, side by side with the friend.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "801cd5f5f781"
+ },
+ "en-more-1-5": {
+  "text": "Only one. We need five.",
+  "act": "Light and friendly, not a correction. Encouraging, as if saying nearly there.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "e055148335a7"
+ },
+ "en-more-2-5": {
+  "text": "Only two. We need five.",
+  "act": "Light and friendly, not a correction. Encouraging, as if saying nearly there.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "e055148335a7"
+ },
+ "en-more-3-5": {
+  "text": "Only three. We need five.",
+  "act": "Light and friendly, not a correction. Encouraging, as if saying nearly there.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "e055148335a7"
+ },
+ "en-more-4-5": {
+  "text": "Only four. We need five.",
+  "act": "Light and friendly, not a correction. Encouraging, as if saying nearly there.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "e055148335a7"
+ },
+ "en-n-1": {
+  "text": "one",
+  "act": "One single counting word, said while touching a chick. Short, crisp and cheerful, light upward lift. No drawn-out vowel.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "5e598deb7134"
+ },
+ "en-n-2": {
+  "text": "two",
+  "act": "One single counting word, said while touching a chick. Short, crisp and cheerful, light upward lift. No drawn-out vowel.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "5e598deb7134"
+ },
+ "en-n-3": {
+  "text": "three",
+  "act": "One single counting word, said while touching a chick. Short, crisp and cheerful, light upward lift. No drawn-out vowel.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "5e598deb7134"
+ },
+ "en-n-4": {
+  "text": "four",
+  "act": "One single counting word, said while touching a chick. Short, crisp and cheerful, light upward lift. No drawn-out vowel.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "5e598deb7134"
+ },
+ "en-n-5": {
+  "text": "five",
+  "act": "One single counting word, said while touching a chick. Short, crisp and cheerful, light upward lift. No drawn-out vowel.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "5e598deb7134"
+ },
+ "en-n-6": {
+  "text": "six",
+  "act": "One single counting word, said while touching a chick. Short, crisp and cheerful, light upward lift. No drawn-out vowel.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "5e598deb7134"
+ },
+ "en-right-1-1": {
+  "text": "One and one. Altogether, two!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "6218f64d72ba"
+ },
+ "en-right-1-2": {
+  "text": "One and two. Altogether, three!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "6218f64d72ba"
+ },
+ "en-right-1-3": {
+  "text": "One and three. Altogether, four!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "6218f64d72ba"
+ },
+ "en-right-1-4": {
+  "text": "One and four. Altogether, five!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "6218f64d72ba"
+ },
+ "en-right-2-1": {
+  "text": "Two and one. Altogether, three!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "6218f64d72ba"
+ },
+ "en-right-2-2": {
+  "text": "Two and two. Altogether, four!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "6218f64d72ba"
+ },
+ "en-right-2-3": {
+  "text": "Two and three. Altogether, five!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "6218f64d72ba"
+ },
+ "en-right-3-1": {
+  "text": "Three and one. Altogether, four!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "6218f64d72ba"
+ },
+ "en-right-3-2": {
+  "text": "Three and two. Altogether, five!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "6218f64d72ba"
+ },
+ "en-right-4-1": {
+  "text": "Four and one. Altogether, five!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "6218f64d72ba"
+ },
+ "en-rightone-5": {
+  "text": "Yes, five!",
+  "act": "Quick happy yes, then the number with a warm, satisfied smile.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "294faf644e19"
+ },
+ "en-these-1": {
+  "text": "One here. And these too!",
+  "act": "Noticing, gentle; then a little spark of discovery on the second sentence.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "ad02037f497d"
+ },
+ "en-these-2": {
+  "text": "Two here. And these too!",
+  "act": "Noticing, gentle; then a little spark of discovery on the second sentence.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "ad02037f497d"
+ },
+ "en-these-3": {
+  "text": "Three here. And these too!",
+  "act": "Noticing, gentle; then a little spark of discovery on the second sentence.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "ad02037f497d"
+ },
+ "en-these-4": {
+  "text": "Four here. And these too!",
+  "act": "Noticing, gentle; then a little spark of discovery on the second sentence.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "ad02037f497d"
+ },
+ "ne-alone": {
+  "text": "अब तिमी आफैँ गर।",
+  "act": "In a proud, trusting voice, as if handing the friend something special.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "fb6f2a2fbbb9"
+ },
+ "ne-ask": {
+  "text": "जम्मा कति वटा?",
+  "act": "Wondering aloud, soft and intrigued, rising at the end and leaving the question hanging.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "37d2a46e8dd6"
+ },
+ "ne-fewer-6-5": {
+  "text": "ए, छ वटा! पाँच वटा मात्र चाहिन्छ।",
+  "act": "Amused surprise at one too many, a giggle in the voice, then helpful and clear on the number.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "d8f7a3eb5164"
+ },
+ "ne-hello": {
+  "text": "नमस्ते! म जुना। मलाई सघाउँछौ?",
+  "act": "Popping up, delighted to see a friend. Big smile on the greeting, proud of her name, then a hopeful little plea on the question.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "e0d698a85374"
+ },
+ "ne-lift": {
+  "text": "हेरौँ त! डोको उचाल।",
+  "act": "Almost a whisper, sharing a secret. Breathless excitement just before a surprise.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "28c5063146ce"
+ },
+ "ne-miss": {
+  "text": "ए, म पनि झुक्किएँ। फेरि गनौँ।",
+  "act": "Smiling and sheepish at herself, no disappointment at all, then cheerfully ready to try again.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "48ded4e5cca0"
+ },
+ "ne-miss2": {
+  "text": "हँ... फेरि गनौँ त।",
+  "act": "Thinking aloud and puzzled on the first word, then warm and willing.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "7c737c7986e2"
+ },
+ "ne-miss3": {
+  "text": "एक-एक गरेर छोऊ, अनि गनौँ।",
+  "act": "Slow, gentle and close, side by side with the friend.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "025c3ce95a8e"
+ },
+ "ne-more-1-5": {
+  "text": "एउटा मात्र। पाँच वटा चाहिन्छ।",
+  "act": "Light and friendly, not a correction. Encouraging, as if saying nearly there.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "d5396eb1fd4d"
+ },
+ "ne-more-2-5": {
+  "text": "दुई वटा मात्र। पाँच वटा चाहिन्छ।",
+  "act": "Light and friendly, not a correction. Encouraging, as if saying nearly there.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "d5396eb1fd4d"
+ },
+ "ne-more-3-5": {
+  "text": "तीन वटा मात्र। पाँच वटा चाहिन्छ।",
+  "act": "Light and friendly, not a correction. Encouraging, as if saying nearly there.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "d5396eb1fd4d"
+ },
+ "ne-more-4-5": {
+  "text": "चार वटा मात्र। पाँच वटा चाहिन्छ।",
+  "act": "Light and friendly, not a correction. Encouraging, as if saying nearly there.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "d5396eb1fd4d"
+ },
+ "ne-n-1": {
+  "text": "एक",
+  "act": "One single counting word, said while touching a chick. Short, crisp and cheerful, light upward lift. No drawn-out vowel.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "fa496dac09af"
+ },
+ "ne-n-2": {
+  "text": "दुई",
+  "act": "One single counting word, said while touching a chick. Short, crisp and cheerful, light upward lift. No drawn-out vowel.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "fa496dac09af"
+ },
+ "ne-n-3": {
+  "text": "तीन",
+  "act": "One single counting word, said while touching a chick. Short, crisp and cheerful, light upward lift. No drawn-out vowel.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "fa496dac09af"
+ },
+ "ne-n-4": {
+  "text": "चार",
+  "act": "One single counting word, said while touching a chick. Short, crisp and cheerful, light upward lift. No drawn-out vowel.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "fa496dac09af"
+ },
+ "ne-n-5": {
+  "text": "पाँच",
+  "act": "One single counting word, said while touching a chick. Short, crisp and cheerful, light upward lift. No drawn-out vowel.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "fa496dac09af"
+ },
+ "ne-n-6": {
+  "text": "छ",
+  "act": "One single counting word, said while touching a chick. Short, crisp and cheerful, light upward lift. No drawn-out vowel.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "fa496dac09af"
+ },
+ "ne-right-1-1": {
+  "text": "एक र एक। जम्मा दुई!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "449c21847db6"
+ },
+ "ne-right-1-2": {
+  "text": "एक र दुई। जम्मा तीन!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "449c21847db6"
+ },
+ "ne-right-1-3": {
+  "text": "एक र तीन। जम्मा चार!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "449c21847db6"
+ },
+ "ne-right-1-4": {
+  "text": "एक र चार। जम्मा पाँच!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "449c21847db6"
+ },
+ "ne-right-2-1": {
+  "text": "दुई र एक। जम्मा तीन!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "449c21847db6"
+ },
+ "ne-right-2-2": {
+  "text": "दुई र दुई। जम्मा चार!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "449c21847db6"
+ },
+ "ne-right-2-3": {
+  "text": "दुई र तीन। जम्मा पाँच!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "449c21847db6"
+ },
+ "ne-right-3-1": {
+  "text": "तीन र एक। जम्मा चार!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "449c21847db6"
+ },
+ "ne-right-3-2": {
+  "text": "तीन र दुई। जम्मा पाँच!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "449c21847db6"
+ },
+ "ne-right-4-1": {
+  "text": "चार र एक। जम्मा पाँच!",
+  "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "449c21847db6"
+ },
+ "ne-rightone-5": {
+  "text": "हो, पाँच!",
+  "act": "Quick happy yes, then the number with a warm, satisfied smile.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "37b96be011ff"
+ },
+ "ne-these-1": {
+  "text": "यहाँ एउटा। अनि यी पनि!",
+  "act": "Noticing, gentle; then a little spark of discovery on the second sentence.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "24963b5ccb74"
+ },
+ "ne-these-2": {
+  "text": "यहाँ दुई वटा। अनि यी पनि!",
+  "act": "Noticing, gentle; then a little spark of discovery on the second sentence.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "24963b5ccb74"
+ },
+ "ne-these-3": {
+  "text": "यहाँ तीन वटा। अनि यी पनि!",
+  "act": "Noticing, gentle; then a little spark of discovery on the second sentence.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "24963b5ccb74"
+ },
+ "ne-these-4": {
+  "text": "यहाँ चार वटा। अनि यी पनि!",
+  "act": "Noticing, gentle; then a little spark of discovery on the second sentence.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "24963b5ccb74"
+ }
+}

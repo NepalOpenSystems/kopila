@@ -1,0 +1,344 @@
+{
+  "format": 1,
+  "id": "g1-nepali-03",
+  "chapterId": "g1-nepali-03",
+  "grade": 1,
+  "subject": "nepali",
+  "title": {"en": "Clear the road: उ and ए", "ne": "बाटो खुलाऔँ: उ र ए"},
+  "goal": {"en": "Hear whether a word starts with उ or ए, and find its letter.", "ne": "शब्द उ बाट सुरु हुन्छ कि ए बाट, सुनेर चिन्ने र अक्षर छान्ने।"},
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "ne",
+  "lines": {
+    "which-letter": {
+      "face": "curious",
+      "act": "Quick and bright, as there is work to do. Rise at the end.",
+      "en": "Which letter starts this word?",
+      "ne": "यो शब्द कुन अक्षरबाट सुरु हुन्छ?"
+    }
+  },
+  "things": {
+    "sugarcane": {"en": "Sugarcane", "ne": "उखु", "describe": "Three cut stalks of sugarcane lying together, with clear joints and a few leaves."},
+    "ambulance": {
+      "en": "Ambulance",
+      "ne": "एम्बुलेन्स",
+      "describe": "A white ambulance van seen from the side, with a blue light on the roof and a red stripe. No letters on it."
+    },
+    "uphill-road": {"en": "Uphill road", "ne": "उकालो", "describe": "A narrow road climbing steeply up a green hillside, seen from the bottom."},
+    "one-finger": {"en": "One", "ne": "एक", "describe": "A child’s hand held up with only the first finger raised."},
+    "gift": {"en": "Gift", "ne": "उपहार", "describe": "One small box wrapped in plain paper and tied with a ribbon."},
+    "potato": {"en": "Potato", "ne": "आलु", "describe": "One round brown potato."},
+    "ginger": {"en": "Ginger", "ne": "अदुवा", "describe": "One knobbly piece of fresh ginger root."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "sugarcane", "count": 1}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Running up out of breath, more excited than scared.",
+          "en": "Sugarcane has fallen all over the road!",
+          "ne": "उखु बाटोभरि खस्यो!"
+        },
+        {
+          "face": "urgent",
+          "act": "Hearing the siren far away. Brave and quick: we know what to do.",
+          "en": "An ambulance is coming. Let’s call for help!",
+          "ne": "एम्बुलेन्स आउँदै छ। सबैलाई बोलाऔँ!"
+        }
+      ]
+    },
+    {
+      "id": "sounds",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "sugarcane",
+          "text": {"all": "उ", "silent": true},
+          "say": {"face": "curious", "act": "Say the word, hold only its first sound with round lips, then the word again.", "all": "उखु। उ... उखु।"}
+        },
+        {
+          "text": {"all": "उ", "silent": true},
+          "say": {
+            "face": "warm",
+            "act": "Showing a round mouth, like blowing on hot tea. Leave time for the child to try.",
+            "en": "Make your lips round. Copy me.",
+            "ne": "ओठ गोलो पार। म जस्तै भन।"
+          }
+        },
+        {
+          "text": {"all": "ए", "silent": true},
+          "say": {
+            "face": "glad",
+            "act": "A real shout from the roadside to people in the field, friendly and long on the first sound.",
+            "all": "ए! ए साथी हो! यता आऊ!"
+          }
+        },
+        {
+          "text": {"all": "ए", "silent": true},
+          "say": {
+            "face": "glad",
+            "act": "Grinning wide, so the smile shapes the sound. Leave time for the child to call.",
+            "en": "Now smile. Call out like me.",
+            "ne": "अब मुस्कुराऊ। म जस्तै बोलाऊ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trace-u",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"act": "Round and soft, said as the finger lifts.", "all": "उ"},
+      "say": [
+        {
+          "face": "warm",
+          "act": "Calm for a moment, finger drawing slowly beside the child’s.",
+          "en": "Trace this letter with your finger.",
+          "ne": "यो अक्षर औँलाले पछ्याऊ।"
+        }
+      ]
+    },
+    {
+      "id": "trace-e",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"act": "A cheerful call to someone across the road.", "all": "ए"},
+      "say": [
+        {
+          "face": "glad",
+          "act": "Pleased to meet the calling letter.",
+          "en": "This is the calling letter. Trace it too.",
+          "ne": "यो बोलाउने अक्षर हो। यो पनि पछ्याऊ।"
+        }
+      ]
+    },
+    {
+      "id": "uphill",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "uphill-road", "count": 1}],
+      "say": [
+        {
+          "face": "curious",
+          "act": "Shading the eyes, watching people puff their way up the hill.",
+          "en": "People are climbing the hill to help.",
+          "ne": "सघाउन मान्छे उकालो चढ्दै हुनुहुन्छ।"
+        },
+        {"face": "warm", "act": "Slow, a little puffed as if climbing, round lips on the first sound.", "all": "उकालो। उकालो।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "e",
+          "text": {"act": "Bright, through a smile, like calling a friend.", "all": "ए"},
+          "reply": {"face": "curious", "act": "Smile on the first pair, round lips on the second.", "all": "ए, एक। उ, उकालो।"}
+        },
+        {
+          "id": "a",
+          "text": {"act": "Short and relaxed, mouth hardly open, as if just waking up.", "all": "अ"},
+          "reply": {"face": "curious", "act": "Small mouth on the first pair, round lips on the second.", "all": "अ, अनार। उ, उकालो।"}
+        },
+        {
+          "id": "u",
+          "text": {"act": "Soft, through round lips, like cooling hot tea.", "all": "उ"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Happy puff at the top of the hill.", "all": "उ, उकालो!"}
+        }
+      ]
+    },
+    {
+      "id": "two-sides",
+      "type": "sort",
+      "help": "together",
+      "say": [
+        {
+          "face": "warm",
+          "act": "Naming four pictures one by one, with a clear pause after each.",
+          "all": "एम्बुलेन्स। उखु। एक। उकालो।",
+          "hidden": true
+        }
+      ],
+      "ask": {
+        "face": "glad",
+        "act": "Brisk and cheerful, sharing out the work.",
+        "en": "Put each picture with its letter.",
+        "ne": "हरेक चित्र आफ्नो अक्षरसँग राख।"
+      },
+      "bins": [{"id": "u", "text": {"act": "Round lips, soft.", "all": "उ"}}, {"id": "e", "text": {"act": "Smiling lips, bright.", "all": "ए"}}],
+      "items": [
+        {"id": "ambulance", "thing": "ambulance", "bin": "e"},
+        {"id": "sugarcane", "thing": "sugarcane", "bin": "u"},
+        {"id": "one-finger", "thing": "one-finger", "bin": "e"},
+        {"id": "uphill-road", "thing": "uphill-road", "bin": "u"}
+      ],
+      "reply": {
+        "face": "curious",
+        "act": "Touching your own lips to feel what they do.",
+        "en": "Say it slowly. Round lips, or smiling?",
+        "ne": "बिस्तारै भन। ओठ गोलो भयो कि फैलियो?"
+      }
+    },
+    {
+      "id": "eleven",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        "alone",
+        {
+          "face": "glad",
+          "act": "Counting heads, amazed at how many came.",
+          "en": "Look, eleven people came to help!",
+          "ne": "हेर, सघाउन एघार जना आउनुभयो!"
+        },
+        {"face": "warm", "act": "Plain and clear, no extra weight on the first sound.", "all": "एघार।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "u",
+          "text": {"act": "Soft, through round lips, like cooling hot tea.", "all": "उ"},
+          "reply": {"face": "curious", "act": "Round lips, then a smile, side by side.", "all": "उ, उखु। ए, एघार।"}
+        },
+        {
+          "id": "e",
+          "text": {"act": "Bright, through a smile, like calling a friend.", "all": "ए"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Calling it out, proud of the crowd.", "all": "ए, एघार!"}
+        },
+        {
+          "id": "aa",
+          "text": {"act": "Wide open and a little longer, like a happy yawn.", "all": "आ"},
+          "reply": {"face": "curious", "act": "Wide mouth, then a smile, side by side.", "all": "आ, आलु। ए, एघार।"}
+        },
+        {
+          "id": "a",
+          "text": {"act": "Short and relaxed, mouth hardly open, as if just waking up.", "all": "अ"},
+          "reply": {"face": "curious", "act": "Small mouth, then a smile, side by side.", "all": "अ, अनार। ए, एघार।"}
+        }
+      ]
+    },
+    {
+      "id": "gift",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"text": {"all": "उ"}}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Pointing along the row, the same weight on every name, giving nothing away.",
+          "all": "आलु। एम्बुलेन्स। अदुवा। उपहार।",
+          "hidden": true
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Finger on the letter, eyes going along the pictures, playful suspense.",
+        "en": "Which picture starts with this letter?",
+        "ne": "कुन चित्र यही अक्षरबाट सुरु हुन्छ?"
+      },
+      "options": [
+        {
+          "id": "potato",
+          "thing": "potato",
+          "reply": {"face": "curious", "act": "Wide mouth, then round lips, enjoying how different they feel.", "all": "आ, आलु। उ, उखु।"}
+        },
+        {
+          "id": "ambulance",
+          "thing": "ambulance",
+          "reply": {"face": "curious", "act": "A tiny siren of a smile, then round lips.", "all": "ए, एम्बुलेन्स। उ, उखु।"}
+        },
+        {
+          "id": "ginger",
+          "thing": "ginger",
+          "reply": {"face": "curious", "act": "Small mouth, then round lips, slow and friendly.", "all": "अ, अदुवा। उ, उखु।"}
+        },
+        {"id": "gift", "thing": "gift", "right": true, "reply": {"face": "glad", "act": "As if someone just handed it over.", "all": "उ, उपहार!"}}
+      ]
+    },
+    {
+      "id": "moment",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "face": "urgent",
+          "act": "The last stalks are nearly gone. One hand up to the driver, polite and hopeful.",
+          "en": "The ambulance is here. The road is almost clear.",
+          "ne": "एम्बुलेन्स आइपुग्यो। बाटो खुल्नै लाग्यो।"
+        },
+        {"face": "urgent", "act": "Asking the driver for one small moment. Clear and friendly.", "all": "एकछिन!", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "aa",
+          "text": {"act": "Wide open and a little longer, like a happy yawn.", "all": "आ"},
+          "reply": {"face": "curious", "act": "Wide mouth, then a smile, quick and light.", "all": "आ, आलु। ए, एकछिन।"}
+        },
+        {
+          "id": "u",
+          "text": {"act": "Soft, through round lips, like cooling hot tea.", "all": "उ"},
+          "reply": {"face": "curious", "act": "Round lips, then a smile, quick and light.", "all": "उ, उखु। ए, एकछिन।"}
+        },
+        {
+          "id": "e",
+          "text": {"act": "Bright, through a smile, like calling a friend.", "all": "ए"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Quick and triumphant, as the last stalk is carried off.", "all": "ए, एकछिन!"}
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [{"thing": "ambulance", "count": 1}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Waving with both arms as it drives past, thrilled.",
+          "en": "The road is clear! Off goes the ambulance.",
+          "ne": "बाटो खुल्यो! एम्बुलेन्स गयो।"
+        },
+        {
+          "face": "warm",
+          "act": "Tired, happy and sticky, sharing with everyone who came.",
+          "en": "Everyone helped. Now we share some sugarcane!",
+          "ne": "सबैले सघाउनुभयो। अब उखु बाँडेर खाऔँ!"
+        },
+        {
+          "face": "curious",
+          "act": "Crouching to draw in the dust, inviting a friend to join.",
+          "en": "Write today’s two letters in dust.",
+          "ne": "आजका दुई अक्षर धुलोमा लेख।"
+        },
+        {"face": "glad", "act": "A cheerful last dare.", "en": "Say each one aloud.", "ne": "दुवै ठूलो स्वरले भन।"}
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: उ and ए are two sounds with two letters. Lips are round for उ and spread for ए. The child also meets अ and आ again.",
+      "ne": "एउटै कुरा: उ र ए दुई आवाज हुन्, अक्षर पनि दुई वटा छन्। उ भन्ने बेला ओठ गोलो हुन्छ, ए भन्ने बेला फैलिन्छ। अ र आ पनि फेरि आउँछन्।"
+    },
+    "tryIt": {
+      "en": "On a walk, say a word such as उज्यालो or एक and ask which letter it starts with. No dust nearby? Write on paper or in the air.",
+      "ne": "हिँड्दा उज्यालो वा एक जस्तो शब्द भन्नुहोस्। कुन अक्षरबाट सुरु हुन्छ, सोध्नुहोस्। धुलो छैन भने कागजमा वा हावामा लेखे पनि हुन्छ।"
+    }
+  },
+  "notes": [
+    "Table 21, theme 4 (Our community): recognise and say उ and ए, then tell अ, आ, इ, उ, ए apart; shape उ, ऊ, ऋ, ए, ऐ. Taken here: उ and ए, with अ and आ mixed in.",
+    "Next lessons: इ mixed with these, once it has been taught; उ and ऊ; ए and ऐ; ऋ; the signs ु and े; full stop and question mark in the voice.",
+    "Grown-ups do the clearing. The children only call for help from the roadside, and nobody is shown on the road.",
+    "New in the checks: एघार, उपहार, एकछिन. The right option also carries a reply; the lesson works without it."
+  ]
+}

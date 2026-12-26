@@ -1,0 +1,397 @@
+{
+  "format": 1,
+  "id": "g1-maths-01",
+  "chapterId": "g1-maths-01",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "Puppies, come inside!", "ne": "छाउरा हो, भित्र आओ!"},
+  "goal": {"en": "Say whether something is inside or outside.", "ne": "कुनै चिज भित्र छ कि बाहिर छ, छुट्याउने।"},
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "puppy-in-box": {
+      "en": "Puppy in a box",
+      "ne": "बाकसभित्रको छाउरो",
+      "describe": "One small brown puppy sitting inside an open cardboard box. The front of the box is cut low, so its head and chest show, with box walls clearly behind it and on both sides."
+    },
+    "puppy-beside-box": {
+      "en": "Puppy beside a box",
+      "ne": "बाकसको छेउको छाउरो",
+      "describe": "The same puppy sitting on the ground right beside the same empty cardboard box, close but not touching."
+    },
+    "puppy-on-box": {
+      "en": "Puppy on a box",
+      "ne": "बाकसमाथिको छाउरो",
+      "describe": "The same puppy standing on top of the same box. The box is closed, so it is clear that nothing is around the puppy."
+    },
+    "puppy-in-basket": {
+      "en": "Puppy in a basket",
+      "ne": "डालोभित्रको छाउरो",
+      "describe": "The same puppy sitting inside a low, round bamboo basket, head and front paws showing over the rim."
+    },
+    "puppy-beside-basket": {
+      "en": "Puppy beside a basket",
+      "ne": "डालोको छेउको छाउरो",
+      "describe": "The same puppy sitting on the ground right beside the same empty bamboo basket, close but not touching."
+    },
+    "puppy-on-basket": {
+      "en": "Puppy on a basket",
+      "ne": "डालोमाथिको छाउरो",
+      "describe": "The same bamboo basket turned upside down, with the same puppy sitting on top of it."
+    },
+    "ball-in-bucket": {
+      "en": "Ball in a bucket",
+      "ne": "बाल्टिनभित्रको बल",
+      "describe": "A red ball inside a plain bucket, the top half of the ball showing above the rim."
+    },
+    "ball-in-basket": {
+      "en": "Ball in a basket",
+      "ne": "डालोभित्रको बल",
+      "describe": "The same red ball inside the same low bamboo basket, the top half of the ball showing above the rim."
+    },
+    "ball-beside-bucket": {
+      "en": "Ball beside a bucket",
+      "ne": "बाल्टिनको छेउको बल",
+      "describe": "The same red ball on the ground right beside the same empty bucket, close but not touching."
+    }
+  },
+  "models": {
+    "in-and-out": {
+      "describe": "One thing and one open container on the ground, drawn like the puppy and box in this lesson's pictures. The child drags the thing anywhere. Once let go inside the container it counts as inside; beside it or on its rim counts as outside. If it lands in the place asked for, the finding is spoken. If not, it stays where it was put and the ask is said again. Settings: thing, container, start (inside or outside) and goal (inside or outside)."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "puppy-beside-box"}],
+      "say": [
+        "hello",
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Rubbing cold arms, breath coming fast; real worry for the puppies on the second sentence.",
+          "en": "It's getting cold. The puppies are outside!",
+          "ne": "जाडो बढ्यो। छाउरा त बाहिरै छन्!"
+        },
+        {
+          "face": "warm",
+          "act": "Patting the box, cosy and pleased with the plan, already on the way.",
+          "en": "This box is warm. Let's bring them inside.",
+          "ne": "यो बाकस न्यानो छ। छाउरालाई भित्र ल्याऔँ।"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "puppy-beside-box",
+          "say": {
+            "face": "curious",
+            "act": "Pointing with the voice, a small shiver, leaning gently on the word for outside.",
+            "en": "This puppy is outside the box.",
+            "ne": "यो छाउरो बाकसबाहिर छ।"
+          }
+        },
+        {
+          "thing": "puppy-in-box",
+          "say": {
+            "face": "glad",
+            "act": "A happy little sigh as the puppy settles, leaning gently on the word for inside.",
+            "en": "Now it is inside the box.",
+            "ne": "अब यो बाकसभित्र छ।"
+          }
+        },
+        {
+          "thing": "puppy-on-box",
+          "say": {
+            "by": "friend",
+            "face": "glad",
+            "act": "Far too quick and sure, as if this one is easy.",
+            "en": "This one is inside too!",
+            "ne": "यो पनि भित्र छ!"
+          }
+        },
+        {
+          "thing": "puppy-on-box",
+          "say": {
+            "face": "curious",
+            "act": "Holding back a giggle at the friend's slip, then showing kindly what is really there.",
+            "en": "Hmm, it's on top. It is still outside!",
+            "ne": "हँ... यो त माथि छ। अझै बाहिरै छ!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "put-in",
+      "type": "explore",
+      "help": "together",
+      "model": "in-and-out",
+      "settings": {"thing": "puppy", "container": "box", "start": "outside", "goal": "inside"},
+      "ask": {
+        "face": "warm",
+        "act": "Soft and careful, as if handing over something small and sleepy.",
+        "en": "Put the puppy inside the box.",
+        "ne": "छाउरोलाई बाकसभित्र राख।"
+      },
+      "finding": {"face": "glad", "act": "Cosy delight, as the puppy curls up.", "en": "There! The puppy is inside.", "ne": "ल! छाउरो भित्र पुग्यो।"}
+    },
+    {
+      "id": "take-out",
+      "type": "explore",
+      "help": "together",
+      "model": "in-and-out",
+      "settings": {"thing": "puppy", "container": "box", "start": "inside", "goal": "outside"},
+      "say": [
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Sudden giggling alarm. This cannot wait!",
+          "en": "Oh no! The puppy needs to pee!",
+          "ne": "ए! छाउरोलाई त पिसाब लाग्यो!"
+        }
+      ],
+      "ask": {
+        "face": "urgent",
+        "act": "Laughing and hurrying at once, still clear on the word for outside.",
+        "en": "Quick! Take it outside the box.",
+        "ne": "छिटो! बाकसबाहिर निकाल।"
+      },
+      "finding": {
+        "face": "glad",
+        "act": "Breathing out with relief, a laugh just behind the words.",
+        "en": "Phew! The puppy is outside.",
+        "ne": "धन्न! छाउरो बाहिर पुग्यो।"
+      }
+    },
+    {
+      "id": "box",
+      "type": "choose",
+      "help": "together",
+      "say": [{"face": "glad", "act": "Amused to find puppies everywhere.", "en": "Look, three puppies!", "ne": "हेर, तीन वटा छाउरा!"}],
+      "ask": {
+        "face": "curious",
+        "act": "Looking from one puppy to the next, rising at the end.",
+        "en": "Which puppy is inside the box?",
+        "ne": "कुन छाउरो बाकसभित्र छ?"
+      },
+      "hint": {
+        "face": "hush",
+        "act": "A quiet clue between friends, drawing the walls in the air.",
+        "en": "Look for box walls around the puppy.",
+        "ne": "कुन छाउरोको वरिपरि बाकसको भित्ता छ?"
+      },
+      "options": [
+        {
+          "id": "on",
+          "thing": "puppy-on-box",
+          "reply": {
+            "face": "warm",
+            "act": "Looking up at the puppy, tickled by where it climbed.",
+            "en": "This one is on top of the box.",
+            "ne": "यो त बाकसमाथि चढेको छ।"
+          }
+        },
+        {"id": "in", "thing": "puppy-in-box", "right": true},
+        {
+          "id": "beside",
+          "thing": "puppy-beside-box",
+          "reply": {
+            "face": "warm",
+            "act": "Noticing how close the puppy is, gentle on the word for outside.",
+            "en": "This one is beside the box, outside.",
+            "ne": "यो त बाकसको छेउमा, बाहिर छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "face": "glad",
+          "act": "Laughing at the puppies, who have found a new game.",
+          "en": "The puppies found a basket!",
+          "ne": "छाउराले डालो भेट्टाए!"
+        },
+        "alone"
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Wondering aloud, then leaving the question quietly open.",
+        "en": "Which puppy is inside the basket?",
+        "ne": "कुन छाउरो डालोभित्र छ?"
+      },
+      "options": [
+        {
+          "id": "beside",
+          "thing": "puppy-beside-basket",
+          "reply": {
+            "face": "warm",
+            "act": "Friendly, peering at the small gap between puppy and basket.",
+            "en": "This one is near the basket, but outside.",
+            "ne": "यो डालोको नजिकै छ, तर बाहिर छ।"
+          }
+        },
+        {
+          "id": "on",
+          "thing": "puppy-on-basket",
+          "reply": {
+            "face": "warm",
+            "act": "Smiling at the puppy perched up high like a little king.",
+            "en": "This one is sitting on the basket.",
+            "ne": "यो त डालोमाथि बसेको छ।"
+          }
+        },
+        {"id": "in", "thing": "puppy-in-basket", "right": true}
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Counting heads and suddenly noticing. Concerned, not frightened.",
+          "en": "Wait! One puppy is still cold.",
+          "ne": "पर्ख! एउटा छाउरोलाई अझै जाडो छ।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Searching around, tender about the one left behind.", "en": "Which puppy is outside?", "ne": "कुन छाउरो बाहिर छ?"},
+      "options": [
+        {
+          "id": "in-box",
+          "thing": "puppy-in-box",
+          "reply": {
+            "face": "warm",
+            "act": "Peeking into the box, pleased this one is snug.",
+            "en": "This one is warm inside the box.",
+            "ne": "यो त बाकसभित्र न्यानोमा छ।"
+          }
+        },
+        {"id": "beside-basket", "thing": "puppy-beside-basket", "right": true},
+        {
+          "id": "in-basket",
+          "thing": "puppy-in-basket",
+          "reply": {
+            "face": "warm",
+            "act": "Peeking over the rim of the basket, quiet so it stays asleep.",
+            "en": "This one is inside the basket.",
+            "ne": "यो त डालोभित्र छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "face": "glad",
+          "act": "Relieved and proud, then remembering one last thing.",
+          "en": "The puppies are all in! Now their toys.",
+          "ne": "छाउरा सबै भित्र आए! अब खेलौना खोजौँ।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Eyes darting about, playful, rising at the end.", "en": "Which ball is outside?", "ne": "कुन बल बाहिर छ?"},
+      "options": [
+        {"id": "beside-bucket", "thing": "ball-beside-bucket", "right": true},
+        {
+          "id": "in-bucket",
+          "thing": "ball-in-bucket",
+          "reply": {
+            "face": "warm",
+            "act": "Looking down into the bucket, a small friendly echo in the voice.",
+            "en": "This ball is inside the bucket.",
+            "ne": "यो बल त बाल्टिनभित्र छ।"
+          }
+        },
+        {
+          "id": "in-basket",
+          "thing": "ball-in-basket",
+          "reply": {
+            "face": "warm",
+            "act": "Tapping the side of the basket, light and helpful.",
+            "en": "This ball is inside the basket.",
+            "ne": "यो बल त डालोभित्र छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stone",
+      "type": "do",
+      "help": "alone",
+      "materials": [{"en": "One stone", "ne": "एउटा ढुङ्गा"}, {"en": "One cup", "ne": "एउटा कप"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Bright with a new idea, inviting a friend away from the screen.",
+          "en": "Find a stone and a cup.",
+          "ne": "एउटा ढुङ्गा र एउटा कप खोज।"
+        },
+        {
+          "face": "warm",
+          "act": "Simple and clear, with a pause after it so there is time to do it.",
+          "en": "Put the stone inside the cup.",
+          "ne": "ढुङ्गालाई कपभित्र राख।"
+        },
+        {
+          "face": "curious",
+          "act": "A cheeky change of mind, clear on the word for outside.",
+          "en": "Now put it outside the cup.",
+          "ne": "अब ढुङ्गालाई कपबाहिर राख।"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        {
+          "by": "friend",
+          "face": "hush",
+          "act": "Tiptoeing, amazed at how fast they dropped off.",
+          "en": "Shh! The puppies are asleep.",
+          "ne": "श्श! छाउरा त निदाइसके।"
+        },
+        {
+          "face": "hush",
+          "act": "Barely above a whisper, tucking them in, a smile in every word.",
+          "en": "Everyone is warm inside. Sleep well, puppies!",
+          "ne": "सबै न्यानोमा, भित्रै छन्। मजाले सुत है!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: a thing is inside when the box or basket is around it. Beside it or on top of it is outside.",
+      "ne": "एउटै कुरा: बाकस वा डालोले वरिपरि घेरेको चिज भित्र हुन्छ। छेउमा वा माथि भएको चिज बाहिर हुन्छ।"
+    },
+    "tryIt": {
+      "en": "Draw a big circle on the ground. Call “Inside!” or “Outside!” and let the child jump. Then swap, and you jump.",
+      "ne": "भुइँमा ठूलो गोलो घेरा बनाउनुहोस्। “भित्र!” वा “बाहिर!” भन्नुहोस् र बच्चालाई उफ्रिन दिनुहोस्। त्यसपछि पालो साट्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Scope: first of the Grade 1 position outcomes. Next lessons: above and below; in front and behind; near and far; right, left and middle; same and different kinds; big and small.",
+    "On top counts as outside here because the box is not around the puppy. Step alone2 asks for outside, so it offers no picture of a puppy on top.",
+    "Check with a fluent reader: बाकसबाहिर and कपबाहिर as one word; डालो for a low bamboo basket in different regions.",
+    "Beside, on and in must look clearly different at small size, or the checks are unfair."
+  ]
+}

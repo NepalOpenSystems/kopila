@@ -1,0 +1,438 @@
+{
+ "grade": 1,
+ "subject": "serofero",
+ "title": {
+  "en": "Hamro Serophero (Our Surroundings)",
+  "ne": "हाम्रो सेरोफेरो"
+ },
+ "status": "official",
+ "source": "Hamro Serophero, Grade 1, 2076 BS, https://moecdc.gov.np/content/146/our-sefofero-class-1--2076-/",
+ "chapters": [
+  {
+   "id": "g1-serofero-01",
+   "title": {
+    "en": "Me and my family",
+    "ne": "म र मेरो परिवार"
+   },
+   "topics": [
+    {
+     "id": "g1-serofero-01-01",
+     "title": {
+      "en": "Introducing ourselves",
+      "ne": "हाम्रो परिचय"
+     }
+    },
+    {
+     "id": "g1-serofero-01-02",
+     "title": {
+      "en": "Our food",
+      "ne": "हाम्रो खानेकुरा"
+     }
+    },
+    {
+     "id": "g1-serofero-01-03",
+     "title": {
+      "en": "Our clothes",
+      "ne": "हाम्रो पहिरन"
+     }
+    },
+    {
+     "id": "g1-serofero-01-04",
+     "title": {
+      "en": "Our toys",
+      "ne": "हाम्रो खेलौना"
+     }
+    },
+    {
+     "id": "g1-serofero-01-05",
+     "title": {
+      "en": "Our family",
+      "ne": "हाम्रो परिवार"
+     }
+    },
+    {
+     "id": "g1-serofero-01-06",
+     "title": {
+      "en": "Our work",
+      "ne": "हाम्रो काम"
+     }
+    },
+    {
+     "id": "g1-serofero-01-07",
+     "title": {
+      "en": "Our things",
+      "ne": "हाम्रो सामान"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-serofero-02",
+   "title": {
+    "en": "Our daily routine",
+    "ne": "हाम्रो दैनिकी"
+   },
+   "topics": [
+    {
+     "id": "g1-serofero-02-01",
+     "title": {
+      "en": "Our body",
+      "ne": "हाम्रो शरीर"
+     }
+    },
+    {
+     "id": "g1-serofero-02-02",
+     "title": {
+      "en": "Yoga",
+      "ne": "योग"
+     }
+    },
+    {
+     "id": "g1-serofero-02-03",
+     "title": {
+      "en": "Our habits",
+      "ne": "हाम्रो बानी"
+     }
+    },
+    {
+     "id": "g1-serofero-02-04",
+     "title": {
+      "en": "Electricity",
+      "ne": "विद्युत्"
+     }
+    },
+    {
+     "id": "g1-serofero-02-05",
+     "title": {
+      "en": "Sound",
+      "ne": "आवाज"
+     }
+    },
+    {
+     "id": "g1-serofero-02-06",
+     "title": {
+      "en": "Light",
+      "ne": "उज्यालो"
+     }
+    },
+    {
+     "id": "g1-serofero-02-07",
+     "title": {
+      "en": "Physical activities and games",
+      "ne": "शारीरिक क्रियाकलाप र खेल"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-serofero-03",
+   "title": {
+    "en": "Our community",
+    "ne": "हाम्रो समुदाय"
+   },
+   "topics": [
+    {
+     "id": "g1-serofero-03-01",
+     "title": {
+      "en": "Getting along together",
+      "ne": "मेलमिलाप"
+     }
+    },
+    {
+     "id": "g1-serofero-03-02",
+     "title": {
+      "en": "Following rules",
+      "ne": "नियमको पालना"
+     }
+    },
+    {
+     "id": "g1-serofero-03-03",
+     "title": {
+      "en": "Well and unwell",
+      "ne": "सन्चो बिसन्चो"
+     }
+    },
+    {
+     "id": "g1-serofero-03-04",
+     "title": {
+      "en": "Animals",
+      "ne": "जनावर"
+     }
+    },
+    {
+     "id": "g1-serofero-03-05",
+     "title": {
+      "en": "Printing",
+      "ne": "छपाइ"
+     }
+    },
+    {
+     "id": "g1-serofero-03-06",
+     "title": {
+      "en": "Games",
+      "ne": "खेल"
+     }
+    },
+    {
+     "id": "g1-serofero-03-07",
+     "title": {
+      "en": "Let us act",
+      "ne": "अभिनय गरौँ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-serofero-04",
+   "title": {
+    "en": "Our school",
+    "ne": "हाम्रो विद्यालय"
+   },
+   "topics": [
+    {
+     "id": "g1-serofero-04-01",
+     "title": {
+      "en": "Getting to know the school",
+      "ne": "विद्यालयको चिनारी"
+     }
+    },
+    {
+     "id": "g1-serofero-04-02",
+     "title": {
+      "en": "Physical exercise",
+      "ne": "शारीरिक कसरत"
+     }
+    },
+    {
+     "id": "g1-serofero-04-03",
+     "title": {
+      "en": "Our safety",
+      "ne": "हाम्रो सुरक्षा"
+     }
+    },
+    {
+     "id": "g1-serofero-04-04",
+     "title": {
+      "en": "Staying safe from disasters",
+      "ne": "प्रकोपबाट बचौँ"
+     }
+    },
+    {
+     "id": "g1-serofero-04-05",
+     "title": {
+      "en": "Caring for plants",
+      "ne": "बोटबिरुवाको हेरचाह"
+     }
+    },
+    {
+     "id": "g1-serofero-04-06",
+     "title": {
+      "en": "Our classroom",
+      "ne": "हाम्रो कक्षाकोठा"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-serofero-05",
+   "title": {
+    "en": "Living things around us",
+    "ne": "हाम्रा वरपरका जीवजन्तु"
+   },
+   "topics": [
+    {
+     "id": "g1-serofero-05-01",
+     "title": {
+      "en": "Living and non-living",
+      "ne": "सजीव र निर्जीव"
+     }
+    },
+    {
+     "id": "g1-serofero-05-02",
+     "title": {
+      "en": "Plants",
+      "ne": "बिरुवा"
+     }
+    },
+    {
+     "id": "g1-serofero-05-03",
+     "title": {
+      "en": "Parts of a plant",
+      "ne": "बिरुवाका भाग"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-serofero-06",
+   "title": {
+    "en": "Our environment",
+    "ne": "हाम्रो वातावरण"
+   },
+   "topics": [
+    {
+     "id": "g1-serofero-06-01",
+     "title": {
+      "en": "Cleanliness",
+      "ne": "सरसफाइ"
+     }
+    },
+    {
+     "id": "g1-serofero-06-02",
+     "title": {
+      "en": "Objects around us",
+      "ne": "हाम्रा वरपरका वस्तु"
+     }
+    },
+    {
+     "id": "g1-serofero-06-03",
+     "title": {
+      "en": "Properties of objects",
+      "ne": "वस्तुका गुण"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-serofero-07",
+   "title": {
+    "en": "Our creations",
+    "ne": "हाम्रो सिर्जना"
+   },
+   "topics": [
+    {
+     "id": "g1-serofero-07-01",
+     "title": {
+      "en": "Line drawing",
+      "ne": "रेखाचित्र"
+     }
+    },
+    {
+     "id": "g1-serofero-07-02",
+     "title": {
+      "en": "Our house",
+      "ne": "हाम्रो घर"
+     }
+    },
+    {
+     "id": "g1-serofero-07-03",
+     "title": {
+      "en": "Making things from clay",
+      "ne": "माटाबाट सामान बनाऔँ"
+     }
+    },
+    {
+     "id": "g1-serofero-07-04",
+     "title": {
+      "en": "Let us play",
+      "ne": "खेल खेलौँ"
+     }
+    },
+    {
+     "id": "g1-serofero-07-05",
+     "title": {
+      "en": "Let us sing, play music and dance",
+      "ne": "गाऔँ, बजाऔँ र नाचौँ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-serofero-08",
+   "title": {
+    "en": "Our culture",
+    "ne": "हाम्रा संस्कृति"
+   },
+   "topics": [
+    {
+     "id": "g1-serofero-08-01",
+     "title": {
+      "en": "Our festivals",
+      "ne": "हाम्रा चाडपर्व"
+     }
+    },
+    {
+     "id": "g1-serofero-08-02",
+     "title": {
+      "en": "Our customs",
+      "ne": "हाम्रो संस्कार"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-serofero-09",
+   "title": {
+    "en": "Communication technology and market",
+    "ne": "सञ्चार प्रविधि र बजार"
+   },
+   "topics": [
+    {
+     "id": "g1-serofero-09-01",
+     "title": {
+      "en": "Conversation and information",
+      "ne": "कुराकानी र जानकारी"
+     }
+    },
+    {
+     "id": "g1-serofero-09-02",
+     "title": {
+      "en": "Means of transport",
+      "ne": "यातायातका साधन"
+     }
+    },
+    {
+     "id": "g1-serofero-09-03",
+     "title": {
+      "en": "Market",
+      "ne": "बजार"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-serofero-10",
+   "title": {
+    "en": "The world around us",
+    "ne": "हाम्रो वरपरको संसार"
+   },
+   "topics": [
+    {
+     "id": "g1-serofero-10-01",
+     "title": {
+      "en": "Weather",
+      "ne": "मौसम"
+     }
+    },
+    {
+     "id": "g1-serofero-10-02",
+     "title": {
+      "en": "Clothes for the weather",
+      "ne": "मौसमअनुसारका पहिरन"
+     }
+    },
+    {
+     "id": "g1-serofero-10-03",
+     "title": {
+      "en": "Land",
+      "ne": "जमिन"
+     }
+    },
+    {
+     "id": "g1-serofero-10-04",
+     "title": {
+      "en": "Water",
+      "ne": "पानी"
+     }
+    },
+    {
+     "id": "g1-serofero-10-05",
+     "title": {
+      "en": "Air",
+      "ne": "हावा"
+     }
+    }
+   ]
+  }
+ ]
+}

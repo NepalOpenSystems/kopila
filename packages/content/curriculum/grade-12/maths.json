@@ -1,0 +1,188 @@
+{
+ "grade": 12,
+ "subject": "maths",
+ "title": {
+  "en": "Mathematics",
+  "ne": "गणित"
+ },
+ "status": "official",
+ "source": "CDC Secondary Curriculum, Part 5 (optional subjects), 2076 BS, https://giwmscdnone.gov.np/media/pdf_upload/Secondary%20Education%20Curriculum,%202076%20Grade%2011-12%20Part%205%20(Optional%20Subject)_txyddsj.pdf",
+ "chapters": [
+  {
+   "id": "g12-maths-01",
+   "title": {
+    "en": "Algebra"
+   },
+   "topics": [
+    {
+     "id": "g12-maths-01-01",
+     "title": {
+      "en": "Permutations and combinations"
+     }
+    },
+    {
+     "id": "g12-maths-01-02",
+     "title": {
+      "en": "Binomial theorem"
+     }
+    },
+    {
+     "id": "g12-maths-01-03",
+     "title": {
+      "en": "Complex numbers"
+     }
+    },
+    {
+     "id": "g12-maths-01-04",
+     "title": {
+      "en": "Sequences and series"
+     }
+    },
+    {
+     "id": "g12-maths-01-05",
+     "title": {
+      "en": "Matrix-based linear systems"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-maths-02",
+   "title": {
+    "en": "Trigonometry"
+   },
+   "topics": [
+    {
+     "id": "g12-maths-02-01",
+     "title": {
+      "en": "Properties of triangles"
+     }
+    },
+    {
+     "id": "g12-maths-02-02",
+     "title": {
+      "en": "Solving triangles"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-maths-03",
+   "title": {
+    "en": "Analytic Geometry"
+   },
+   "topics": [
+    {
+     "id": "g12-maths-03-01",
+     "title": {
+      "en": "Circle"
+     }
+    },
+    {
+     "id": "g12-maths-03-02",
+     "title": {
+      "en": "Parabola"
+     }
+    },
+    {
+     "id": "g12-maths-03-03",
+     "title": {
+      "en": "Ellipse"
+     }
+    },
+    {
+     "id": "g12-maths-03-04",
+     "title": {
+      "en": "Hyperbola"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-maths-04",
+   "title": {
+    "en": "Vectors"
+   },
+   "topics": [
+    {
+     "id": "g12-maths-04-01",
+     "title": {
+      "en": "Scalar and vector products"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-maths-05",
+   "title": {
+    "en": "Statistics and Probability"
+   },
+   "topics": [
+    {
+     "id": "g12-maths-05-01",
+     "title": {
+      "en": "Correlation and regression"
+     }
+    },
+    {
+     "id": "g12-maths-05-02",
+     "title": {
+      "en": "Conditional probability"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-maths-06",
+   "title": {
+    "en": "Calculus"
+   },
+   "topics": [
+    {
+     "id": "g12-maths-06-01",
+     "title": {
+      "en": "Derivatives and applications"
+     }
+    },
+    {
+     "id": "g12-maths-06-02",
+     "title": {
+      "en": "Anti-derivatives"
+     }
+    },
+    {
+     "id": "g12-maths-06-03",
+     "title": {
+      "en": "Differential equations"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-maths-07",
+   "title": {
+    "en": "Computational Methods or Mechanics"
+   },
+   "topics": [
+    {
+     "id": "g12-maths-07-01",
+     "title": {
+      "en": "Gauss elimination"
+     }
+    },
+    {
+     "id": "g12-maths-07-02",
+     "title": {
+      "en": "Linear programming"
+     }
+    },
+    {
+     "id": "g12-maths-07-03",
+     "title": {
+      "en": "Forces and Newton's laws"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "grade": 9,
+ "subject": "nepali",
+ "title": {
+  "en": "Nepali",
+  "ne": "नेपाली"
+ },
+ "status": "official",
+ "source": "Nepali, Grade 9, 2082 BS, https://moecdc.gov.np/category/textbook--g-/?page=13",
+ "chapters": [
+  {
+   "id": "g9-nepali-01",
+   "title": {
+    "en": "Cloud and lightning",
+    "ne": "मेघ बिजुली"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-nepali-02",
+   "title": {
+    "en": "Taste",
+    "ne": "स्वाद"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-nepali-03",
+   "title": {
+    "en": "Kitchen garden",
+    "ne": "करेसाबारी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-nepali-04",
+   "title": {
+    "en": "Application",
+    "ne": "निवेदन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-nepali-05",
+   "title": {
+    "en": "Satyamohan Joshi",
+    "ne": "सत्यमोहन जोशी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-nepali-06",
+   "title": {
+    "en": "Environmental balance",
+    "ne": "पर्यावरण सन्तुलन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-nepali-07",
+   "title": {
+    "en": "The story of Kaljit and the giant demon",
+    "ne": "कालजित र अजङ्गको राक्षसको कथा"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-nepali-08",
+   "title": {
+    "en": "The country in a sarangi",
+    "ne": "सारङ्गीमा देश"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-nepali-09",
+   "title": {
+    "en": "Gazing at Kanchenjunga",
+    "ne": "कञ्चनजङ्घालाई नियाल्दा"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-nepali-10",
+   "title": {
+    "en": "The school's role in personality development",
+    "ne": "व्यक्तित्व विकासमा विद्यालयको भूमिका"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-nepali-11",
+   "title": {
+    "en": "The pain of time",
+    "ne": "समय पीडा"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-nepali-12",
+   "title": {
+    "en": "Michael Faraday",
+    "ne": "माइकल फेराडे"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-nepali-13",
+   "title": {
+    "en": "Official letter",
+    "ne": "कार्यालयीय चिठी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-nepali-14",
+   "title": {
+    "en": "Nepali folk instruments",
+    "ne": "नेपाली लोकबाजा"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-nepali-15",
+   "title": {
+    "en": "Mother's picture",
+    "ne": "आमाको तस्बिर"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-nepali-16",
+   "title": {
+    "en": "Building the future",
+    "ne": "भविष्य निर्माण"
+   },
+   "topics": []
+  }
+ ]
+}

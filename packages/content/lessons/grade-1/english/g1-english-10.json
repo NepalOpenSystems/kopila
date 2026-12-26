@@ -1,0 +1,333 @@
+{
+  "format": 1,
+  "id": "g1-english-10",
+  "chapterId": "g1-english-10",
+  "topics": ["g1-english-10-01", "g1-english-10-02"],
+  "grade": 1,
+  "subject": "english",
+  "title": {"en": "Let’s swap!", "ne": "साटौँ न!"},
+  "goal": {
+    "en": "Understand and say “I like ...” and “I don’t like ...” about food.",
+    "ne": "खानेकुरा मन पर्‍यो कि परेन, अङ्ग्रेजीमा बुझ्ने र भन्ने: “I like ...”, “I don’t like ...”।"
+  },
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "en",
+  "things": {
+    "banana": {"en": "Banana", "ne": "केरा", "describe": "One ripe yellow banana, clearly curved."},
+    "lemon": {
+      "en": "Lemon",
+      "ne": "कागती",
+      "describe": "One small round lemon of the kind sold in Nepal (kagati), yellow-green, with one leaf, beside a cut half that shows the juicy inside."
+    },
+    "happy-face": {
+      "en": "Happy face",
+      "ne": "मन परेको अनुहार",
+      "describe": "The simple round face of a child with a big smile and bright eyes, licking the lips. No writing."
+    },
+    "yuck-face": {
+      "en": "Yuck face",
+      "ne": "मन नपरेको अनुहार",
+      "describe": "The same simple round face as happy-face, but with screwed-up eyes, a wrinkled nose and the tongue a little out. Funny, not sad or angry."
+    },
+    "apple": {"en": "Apple", "ne": "स्याउ", "describe": "One round red apple with a short stem."},
+    "radish": {"en": "White radish", "ne": "मुला", "describe": "One long white radish with its green leaves on."},
+    "orange": {"en": "Orange", "ne": "सुन्तला", "describe": "One round, ripe orange with a short stem and one green leaf."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "banana"}, {"thing": "lemon"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Unwrapping the snack with great hope, then a small sag.",
+          "en": "Snack time! Oh, I have a banana.",
+          "ne": "खाजा खाने बेला! ए, मेरो त केरा रहेछ।"
+        },
+        {
+          "face": "curious",
+          "act": "Peeking into the friend’s box, trying not to laugh.",
+          "en": "{friend} has a lemon. Look at that face!",
+          "ne": "{friend}को कागती रहेछ। अनुहार हेर न!"
+        },
+        {"by": "friend", "face": "shy", "act": "A groan, with the whole face screwed up.", "all": "Oh no! A lemon!"}
+      ]
+    },
+    {
+      "id": "faces",
+      "type": "example",
+      "help": "show",
+      "say": [
+        {
+          "face": "curious",
+          "act": "Studying the two faces like a detective.",
+          "en": "A happy face: “I like it.”",
+          "ne": "मन पर्‍यो भने अनुहार खुसी देखिन्छ।"
+        },
+        {"face": "shy", "act": "Trying the other face on.", "en": "A screwed-up face: “I don’t like it.”", "ne": "मन परेन भने चाहिँ नाक खुम्चिन्छ।"}
+      ],
+      "lines": [
+        {"thing": "happy-face", "say": {"by": "friend", "face": "glad", "act": "Dreamy and sure. Lean on \"like\".", "all": "I like bananas!"}},
+        {
+          "thing": "yuck-face",
+          "say": {"by": "friend", "face": "shy", "act": "A shiver from the sour taste. Lean on \"don’t\".", "all": "I don’t like lemons!"}
+        }
+      ]
+    },
+    {
+      "id": "say-it",
+      "type": "do",
+      "help": "together",
+      "say": [
+        {"face": "glad", "act": "Rubbing the tummy, ready to act.", "en": "Make the happy face. Say it with me.", "ne": "खुसी अनुहार बनाऊ। मसँगै भन।"},
+        {"face": "glad", "act": "Big smile in the voice, a gap for the child.", "all": "I like mangoes!"},
+        {"face": "shy", "act": "Already pulling a silly face.", "en": "Now wrinkle your nose!", "ne": "अब नाक खुम्च्याऊ!"},
+        {"face": "shy", "act": "Through a wrinkled nose, a gap for the child.", "all": "I don’t like lemons!"}
+      ]
+    },
+    {
+      "id": "guide",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "curious",
+          "act": "Taking a brave lick of the lemon, hiding the face behind a hand.",
+          "en": "Now my turn. Which is my face?",
+          "ne": "अब म चाख्छु। मेरो अनुहार कुन होला?"
+        }
+      ],
+      "ask": {"face": "glad", "act": "A surprise: it is delicious! Lean on \"like\".", "all": "Mmm! I like lemons!"},
+      "options": [
+        {
+          "id": "yuck-face",
+          "thing": "yuck-face",
+          "reply": {
+            "face": "glad",
+            "act": "Smacking the lips and taking another lick.",
+            "en": "Sour is yummy for me! I like it.",
+            "ne": "मलाई त अमिलो मिठो लाग्छ! मन पर्‍यो।"
+          }
+        },
+        {
+          "id": "happy-face",
+          "thing": "happy-face",
+          "right": true,
+          "reply": {"face": "glad", "act": "Grinning with a mouth full of sour.", "en": "Yes! I like sour things.", "ne": "हो! मलाई अमिलो मन पर्छ।"}
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "help": "together",
+      "ask": {
+        "face": "warm",
+        "act": "Laying out the food in a row, one ear on the friend.",
+        "en": "Listen to {friend}. Which face fits?",
+        "ne": "{friend}को कुरा सुन। कुन अनुहार मिल्छ?"
+      },
+      "bins": [{"id": "like", "thing": "happy-face"}, {"id": "dont-like", "thing": "yuck-face"}],
+      "items": [
+        {
+          "id": "apple",
+          "thing": "apple",
+          "text": {"by": "friend", "face": "glad", "act": "Quick and certain, mouth already open.", "all": "I like apples."},
+          "bin": "like"
+        },
+        {
+          "id": "radish",
+          "thing": "radish",
+          "text": {"by": "friend", "face": "shy", "act": "Edging away from it. Clear on \"don’t\".", "all": "I don’t like radishes."},
+          "bin": "dont-like"
+        },
+        {
+          "id": "lemon",
+          "thing": "lemon",
+          "text": {"by": "friend", "face": "shy", "act": "Shuddering for show. Clear on \"don’t\".", "all": "I don’t like lemons."},
+          "bin": "dont-like"
+        },
+        {
+          "id": "mango",
+          "thing": "mango",
+          "text": {"by": "friend", "face": "glad", "act": "A long happy sigh first.", "all": "I like mangoes."},
+          "bin": "like"
+        }
+      ],
+      "reply": {
+        "face": "hush",
+        "act": "A finger to the ear, giving away the trick.",
+        "en": "Listen again. “Don’t” means the wrinkled nose.",
+        "ne": "फेरि सुन। “don’t” आयो भने मन परेन।"
+      }
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "face": "warm",
+          "act": "A small bow towards the best seat in the yard.",
+          "en": "What shall we give {elder}? Listen.",
+          "ne": "{elder}लाई के दिऊँ? सुन है।"
+        },
+        "alone"
+      ],
+      "ask": {
+        "by": "elder",
+        "face": "warm",
+        "act": "Honest and dry; an apple is hard on old teeth. Even weight on both halves.",
+        "all": "I don’t like apples. I like oranges."
+      },
+      "options": [
+        {
+          "id": "apple",
+          "thing": "apple",
+          "reply": {
+            "face": "shy",
+            "act": "Tapping the hard apple with a fingernail.",
+            "en": "{elder} doesn’t like apples. They are hard.",
+            "ne": "{elder}लाई स्याउ मन पर्दैन रे। साह्रो हुन्छ।"
+          }
+        },
+        {
+          "id": "lemon",
+          "thing": "lemon",
+          "reply": {
+            "face": "warm",
+            "act": "Holding the sour thing behind the back.",
+            "en": "{elder} didn’t say lemon. What does {elder} like?",
+            "ne": "कागतीको त कुरै भएन। मन पर्ने कुन हो?"
+          }
+        },
+        {"id": "orange", "thing": "orange", "right": true}
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [{"face": "curious", "act": "Turning to the listener, hungry too.", "en": "And me? What shall I eat?", "ne": "अनि म चाहिँ के खाऊँ?"}],
+      "ask": {"face": "glad", "act": "Quite sure of it. Even weight on both halves.", "all": "I like lemons. I don’t like bananas."},
+      "options": [
+        {"id": "lemon", "thing": "lemon", "right": true},
+        {
+          "id": "banana",
+          "thing": "banana",
+          "reply": {
+            "face": "shy",
+            "act": "Pushing the banana politely away.",
+            "en": "I don’t like bananas. What do I like?",
+            "ne": "मलाई केरा मन पर्दैन। मन पर्ने कुन हो?"
+          }
+        },
+        {
+          "id": "apple",
+          "thing": "apple",
+          "reply": {
+            "face": "warm",
+            "act": "Setting the apple aside for later.",
+            "en": "I didn’t say apple. What do I like?",
+            "ne": "स्याउको त कुरै भएन। मन पर्ने कुन हो?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "face": "hush",
+          "act": "Careful now, this one is the other way round.",
+          "en": "What must we not give {friend}?",
+          "ne": "{friend}लाई कुन चाहिँ नदिने?"
+        }
+      ],
+      "ask": {
+        "by": "friend",
+        "face": "warm",
+        "act": "Listing them on fingers, no extra weight anywhere.",
+        "all": "I like bananas. I don’t like radishes. I like apples."
+      },
+      "options": [
+        {
+          "id": "apple",
+          "thing": "apple",
+          "reply": {
+            "face": "warm",
+            "act": "Handing it over and hearing a happy crunch.",
+            "en": "{friend} likes apples. What gets a wrinkled nose?",
+            "ne": "{friend}लाई स्याउ त मन पर्छ। मन नपर्ने कुन हो?"
+          }
+        },
+        {"id": "radish", "thing": "radish", "right": true},
+        {
+          "id": "banana",
+          "thing": "banana",
+          "reply": {
+            "face": "warm",
+            "act": "Smiling: that one would make him very happy.",
+            "en": "{friend} likes bananas. What gets a wrinkled nose?",
+            "ne": "{friend}लाई केरा त मन पर्छ। मन नपर्ने कुन हो?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "thing": "banana",
+      "groups": [1],
+      "say": [
+        {
+          "face": "glad",
+          "act": "The idea lands: two problems, one answer!",
+          "en": "I like lemons. {friend} likes bananas. Let’s swap!",
+          "ne": "मलाई कागती, {friend}लाई केरा। साटौँ न!"
+        },
+        {"by": "friend", "face": "glad", "act": "Mouth full, completely happy.", "all": "Mmm! I like bananas!"},
+        {
+          "face": "warm",
+          "act": "Side by side, each with the right snack.",
+          "en": "We like different things. That’s fine!",
+          "ne": "सबैलाई एउटै कुरा मन पर्दैन, हुन्छ नि!"
+        },
+        {
+          "face": "curious",
+          "act": "Truly wanting to know.",
+          "en": "What do you like? Tell someone at home.",
+          "ne": "तिमीलाई के मन पर्छ? घरमा यसरी भन:"
+        },
+        {"face": "glad", "act": "Bright, ready to be copied with any other fruit.", "all": "I like mangoes!"}
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "Two sentences that differ by one small word: “I like lemons” and “I don’t like lemons”. The child has to listen for “don’t”.",
+      "ne": "एउटा सानो शब्दले अर्थ उल्टाउँछ: “I like lemons” (मलाई कागती मन पर्छ), “I don’t like lemons” (मलाई कागती मन पर्दैन)। बच्चाले “don’t” आयो कि आएन, ध्यान दिएर सुन्नुपर्छ।"
+    },
+    "tryIt": {
+      "en": "At a meal, take turns: “I like ...” with a happy face, “I don’t like ...” with a wrinkled nose. Not liking a food is all right; tasting it again another day is good too.",
+      "ne": "खाना खाँदा पालैपालो भन्नुहोस्: खुसी अनुहार बनाएर “I like ...”, नाक खुम्च्याएर “I don’t like ...”। कुनै कुरा मन नपर्नु ठिकै हो। अर्को दिन फेरि चाख्न भने पनि राम्रो हुन्छ।"
+    }
+  },
+  "notes": [
+    "Nepali wording is a draft and needs a fluent check.",
+    "Next lessons: I like dancing, I don't like singing (things we do); I like to read books; Do you like ...? Yes, I do; He likes, She likes.",
+    "After \"like\" the fruit words take an s (mangoes, bananas). The child only hears and copies this for now.",
+    "The elder is called \"she\" in one English reply, as the cast now stands. Check it if the elder changes.",
+    "The word radishes is new and is carried by its picture. It is there so that the last check has something not liked other than the lemon.",
+    "These likes belong to the characters: the guide likes lemons, not bananas; the friend likes bananas, apples and mangoes, not lemons or radishes; the elder likes oranges, not apples. Other lessons should not say the opposite."
+  ]
+}

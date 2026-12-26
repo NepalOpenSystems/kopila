@@ -1,0 +1,344 @@
+{
+  "format": 1,
+  "id": "g1-nepali-07",
+  "chapterId": "g1-nepali-07",
+  "grade": 1,
+  "subject": "nepali",
+  "title": {"en": "The kite on the roof: च and छ", "ne": "छानामा चङ्गा: च र छ"},
+  "goal": {"en": "Hear whether a word starts with च or छ, and find its letter.", "ne": "शब्द च बाट सुरु हुन्छ कि छ बाट, सुनेर चिन्ने र अक्षर छान्ने।"},
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "ne",
+  "lines": {
+    "which-letter": {
+      "face": "curious",
+      "act": "Eyes still on the roof, half whispering. Rise at the end.",
+      "en": "Which letter starts this word?",
+      "ne": "यो शब्द कुन अक्षरबाट सुरु हुन्छ?"
+    },
+    "which-picture": {
+      "face": "curious",
+      "act": "Tapping the letter, then looking slowly from picture to picture.",
+      "en": "Which picture starts with this letter?",
+      "ne": "कुन चित्र यही अक्षरबाट सुरु हुन्छ?"
+    }
+  },
+  "things": {
+    "kite": {"en": "Kite", "ne": "चङ्गा", "describe": "One simple diamond-shaped paper kite lying flat, with a spool of thread beside it. No letters."},
+    "roof": {"en": "Roof", "ne": "छाना", "describe": "The sloping tin roof of a small house, drawn large. Only the top of the wall shows below it."},
+    "bird": {
+      "en": "Bird",
+      "ne": "चरा",
+      "describe": "One small bird flying, wings spread, seen from the side. A plain brown and blue bird, not a parrot or a hen."
+    },
+    "puppy": {"en": "Puppy", "ne": "छाउरो", "describe": "One small brown puppy sitting on the ground, facing front."},
+    "glasses": {"en": "Glasses", "ne": "चस्मा", "describe": "One pair of round eyeglasses, open, seen from the front."},
+    "slippers": {"en": "Slippers", "ne": "चप्पल", "describe": "One pair of plain rubber slippers side by side."},
+    "rabbit": {"en": "Rabbit", "ne": "खरायो", "describe": "One white rabbit with long ears, sitting, seen from the side."},
+    "lizard": {"en": "Lizard", "ne": "छेपारो", "describe": "One brown garden lizard with a long tail, seen from the side."},
+    "tortoise": {"en": "Tortoise", "ne": "कछुवा", "describe": "One friendly tortoise with a patterned shell, walking, seen from the side."},
+    "umbrella": {"en": "Umbrella", "ne": "छाता", "describe": "One open umbrella with a curved handle like a hook."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "kite", "count": 1}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "warm",
+          "act": "Dreamy, both hands on an invisible string.",
+          "en": "I love flying my kite.",
+          "ne": "मलाई चङ्गा उडाउन मन पर्छ।"
+        },
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "The string goes slack. Hands on the head, dismayed and a bit comic.",
+          "all": "ओहो! चङ्गा छानामा अड्कियो!"
+        },
+        {
+          "face": "warm",
+          "act": "Calm and firm, a hand on the friend’s shoulder.",
+          "en": "We won’t climb. Let’s call {elder}.",
+          "ne": "छानामा नचढौँ। {elder}लाई बोलाऔँ।"
+        }
+      ]
+    },
+    {
+      "id": "sounds",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "kite",
+          "text": {"all": "च", "silent": true},
+          "say": {"face": "curious", "act": "Say the word, lift out its first sound, light and dry, then the word again.", "all": "चङ्गा। च... चङ्गा।"}
+        },
+        {
+          "text": {"all": "च", "silent": true},
+          "say": {
+            "face": "warm",
+            "act": "Palm before the lips: hardly any air at all. Leave time for the child to try.",
+            "en": "Say it on your palm. Only a little air.",
+            "ne": "हत्केला मुखअगाडि राखेर भन। थोरै हावा लाग्छ।"
+          }
+        },
+        {
+          "thing": "roof",
+          "text": {"all": "छ", "silent": true},
+          "say": {"face": "curious", "act": "Say the word, blow hard on its first sound, then the word again.", "all": "छाना। छ... छाना।"}
+        },
+        {
+          "text": {"all": "छ", "silent": true},
+          "say": {
+            "face": "glad",
+            "act": "As if trying to blow the kite off the roof. Leave time for the child to try.",
+            "en": "Now say it like blowing. Lots of air!",
+            "ne": "अब फुकेजस्तै भन। धेरै हावा लाग्छ!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trace-cha",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"act": "Light and quick, no puff of air.", "all": "च"},
+      "say": [
+        {
+          "face": "warm",
+          "act": "Smooth and light, like letting out a kite string.",
+          "en": "Trace this letter with your finger.",
+          "ne": "यो अक्षर औँलाले पछ्याऊ।"
+        }
+      ]
+    },
+    {
+      "id": "trace-chha",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"act": "With a strong puff, like blowing away a feather.", "all": "छ"},
+      "say": [
+        {
+          "face": "curious",
+          "act": "Following a loop that twists like a tangled string.",
+          "en": "This one twists. Trace it slowly.",
+          "ne": "यो अलि घुम्छ। बिस्तारै पछ्याऊ।"
+        }
+      ]
+    },
+    {
+      "id": "bird",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "bird", "count": 1}],
+      "say": [
+        {
+          "face": "curious",
+          "act": "Head tilted back, noticing a small visitor.",
+          "en": "Who is flying near the kite?",
+          "ne": "चङ्गानजिकै को उड्दै छ?"
+        },
+        {"face": "warm", "act": "Soft, so it does not fly away. A light first sound.", "all": "चरा। चरा।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "chha",
+          "text": {"act": "With a strong puff, like blowing away a feather.", "all": "छ"},
+          "reply": {"face": "curious", "act": "A strong puff on the first pair, light and dry on the second.", "all": "छ, छाना। च, चरा।"}
+        },
+        {
+          "id": "kha",
+          "text": {"act": "With a clear puff of air, like warming cold fingers.", "all": "ख"},
+          "reply": {"face": "curious", "act": "A puff from the back of the mouth, then a light sound at the front.", "all": "ख, खरायो। च, चरा।"}
+        },
+        {
+          "id": "cha",
+          "text": {"act": "Light and quick, no puff of air.", "all": "च"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Chirping it happily.", "all": "च, चरा!"}
+        }
+      ]
+    },
+    {
+      "id": "watchers",
+      "type": "sort",
+      "help": "together",
+      "say": [{"face": "warm", "act": "Counting off who and what is around, a pause after each name.", "all": "छाउरो। चरा। छाना। चल्ला।", "hidden": true}],
+      "ask": {
+        "face": "glad",
+        "act": "Rubbing hands together, ready to begin.",
+        "en": "Put each picture with its letter.",
+        "ne": "हरेक चित्र आफ्नो अक्षरसँग राख।"
+      },
+      "bins": [
+        {"id": "cha", "text": {"act": "Light and quick, no puff of air.", "all": "च"}},
+        {"id": "chha", "text": {"act": "With a strong puff, like blowing away a feather.", "all": "छ"}}
+      ],
+      "items": [
+        {"id": "puppy", "thing": "puppy", "bin": "chha"},
+        {"id": "bird", "thing": "bird", "bin": "cha"},
+        {"id": "roof", "thing": "roof", "bin": "chha"},
+        {"id": "chick", "thing": "chick", "bin": "cha"}
+      ],
+      "reply": {
+        "face": "curious",
+        "act": "Testing each word against your own palm.",
+        "en": "Say it on your palm. Little air, or lots?",
+        "ne": "हत्केलामा भन। हावा थोरै लाग्यो कि धेरै?"
+      }
+    },
+    {
+      "id": "glasses",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "glasses", "count": 1}],
+      "say": [
+        "alone",
+        {
+          "face": "curious",
+          "act": "Screwing up the eyes, then having a better idea.",
+          "en": "I will look more carefully.",
+          "ne": "म अझ राम्ररी हेर्छु।"
+        },
+        {"face": "warm", "act": "Putting them on the nose. Plain and clear, no hint.", "all": "चस्मा।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "chha",
+          "text": {"act": "With a strong puff, like blowing away a feather.", "all": "छ"},
+          "reply": {"face": "curious", "act": "A strong puff, then hardly any air, peering over the rims.", "all": "छ, छाना। च, चस्मा।"}
+        },
+        {
+          "id": "cha",
+          "text": {"act": "Light and quick, no puff of air.", "all": "च"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Everything suddenly sharp and bright.", "all": "च, चस्मा!"}
+        },
+        {
+          "id": "ga",
+          "text": {"act": "Low and humming in the throat, no puff.", "all": "ग"},
+          "reply": {"face": "curious", "act": "A low hum in the throat, then a light sound behind the teeth.", "all": "ग, गमला। च, चस्मा।"}
+        }
+      ]
+    },
+    {
+      "id": "lizard",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"text": {"all": "छ"}}],
+      "say": [{"face": "warm", "act": "Slow and even along the row, giving nothing away.", "all": "चप्पल। खरायो। छेपारो। कछुवा।", "hidden": true}],
+      "ask": "which-picture",
+      "options": [
+        {
+          "id": "slippers",
+          "thing": "slippers",
+          "reply": {"face": "curious", "act": "Little air, then lots, palm up to feel the difference.", "all": "च, चप्पल। छ, छाना।"}
+        },
+        {
+          "id": "rabbit",
+          "thing": "rabbit",
+          "reply": {"face": "curious", "act": "Both blow, but in different places: the back of the mouth, then the front.", "all": "ख, खरायो। छ, छाना।"}
+        },
+        {
+          "id": "lizard",
+          "thing": "lizard",
+          "right": true,
+          "reply": {"face": "glad", "act": "Quick and wriggly, like a tail vanishing into the wall.", "all": "छ, छेपारो!"}
+        },
+        {
+          "id": "tortoise",
+          "thing": "tortoise",
+          "reply": {"face": "curious", "act": "A dry tap at the back, then a big puff at the front.", "all": "क, कछुवा। छ, छाना।"}
+        }
+      ]
+    },
+    {
+      "id": "umbrella",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "umbrella", "count": 1}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Relief: footsteps, and help with a long handle.",
+          "en": "{elder} is here with something useful!",
+          "ne": "{elder} काम लाग्ने चिज लिएर आउनुभयो!"
+        },
+        {"face": "curious", "act": "Eyeing the curved handle, starting to see the plan. Plain on the first sound.", "all": "छाता।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "chha",
+          "text": {"act": "With a strong puff, like blowing away a feather.", "all": "छ"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Popping it open with a whoosh.", "all": "छ, छाता!"}
+        },
+        {
+          "id": "cha",
+          "text": {"act": "Light and quick, no puff of air.", "all": "च"},
+          "reply": {"face": "curious", "act": "Little air, then a big puff, like an umbrella opening.", "all": "च, चरा। छ, छाता।"}
+        },
+        {
+          "id": "kha",
+          "text": {"act": "With a clear puff of air, like warming cold fingers.", "all": "ख"},
+          "reply": {"face": "curious", "act": "A puff from the back, then a puff from the front.", "all": "ख, खरायो। छ, छाता।"}
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [{"thing": "kite", "count": 1}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Watching the hooked handle catch the string, then a cheer as it floats down.",
+          "en": "The umbrella caught the string. Down it comes!",
+          "ne": "छाताले धागो तान्यो। चङ्गा झर्‍यो!"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Hugging the slightly crumpled kite, beaming.",
+          "en": "My kite is back! Thank you!",
+          "ne": "मेरो चङ्गा आयो! धन्यवाद!"
+        },
+        {
+          "face": "curious",
+          "act": "Turning to the child with real interest. Leave time to answer.",
+          "en": "What do you love doing? Say it aloud.",
+          "ne": "तिमीलाई के गर्न मन पर्छ? ठूलो स्वरले भन।"
+        },
+        {"face": "warm", "act": "Showing the action with your own body, inviting.", "en": "Now show me how you do it.", "ne": "अब त्यो गरेर देखाऊ।"}
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: च and छ are two sounds with two letters. The mouth does the same thing for both, but छ blows out much more air.",
+      "ne": "एउटै कुरा: च र छ दुई आवाज हुन्, अक्षर पनि दुई वटा छन्। दुवैमा मुख उस्तै हुन्छ, तर छ भन्दा धेरै हावा निस्किन्छ।"
+    },
+    "tryIt": {
+      "en": "Put a scrap of paper on your palm. Say च, then छ, and see which one moves it. Fly kites in open ground, away from roofs, roads and electric wires.",
+      "ne": "हत्केलामा कागजको सानो टुक्रा राख्नुहोस्। च भन्नुहोस्, अनि छ। कुन बेला हल्लियो, हेर्नुहोस्। चङ्गा खुला चौरमा उडाउनुहोस्, छाना, सडक र बिजुलीको तारबाट टाढा।"
+    }
+  },
+  "notes": [
+    "Table 21, theme 13 (Hobbies and interests): recognise and say ङ, च, छ, ज, झ with and without vowel signs; first and last sounds; make new words by changing letters; recognise and copy ञ. Taken here: च and छ, with क, ख, ग mixed in.",
+    "Next lessons: ज and झ (जुत्ता, झोला); ङ at the end of a word (रङ, नङ) and ञ; the signs on these letters; saying what I like and do not like; good habits.",
+    "Some speakers say छानो for छाना. छाना is used throughout; check.",
+    "Safety: nobody climbs, a grown-up reaches from the ground, and the wires are named in the panel for grown-ups.",
+    "New in the checks: चस्मा, छेपारो, छाता."
+  ]
+}

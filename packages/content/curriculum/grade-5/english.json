@@ -1,0 +1,131 @@
+{
+ "grade": 5,
+ "subject": "english",
+ "title": {
+  "en": "English",
+  "ne": "अङ्ग्रेजी"
+ },
+ "status": "mirror",
+ "source": "CDC Basic Level Curriculum, Grades 4-5, 2078 BS, https://drmathnp.com/wp-content/uploads/2025/10/Basic-Education-Curriculum-2078-Grade-4-5-Compulsory-Subjects.pdf",
+ "chapters": [
+  {
+   "id": "g5-english-01",
+   "title": {
+    "en": "Introducing and leave-taking"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-english-02",
+   "title": {
+    "en": "Possession"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-english-03",
+   "title": {
+    "en": "Asking for information"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-english-04",
+   "title": {
+    "en": "Requesting and apologising"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-english-05",
+   "title": {
+    "en": "Congratulating and thanking"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-english-06",
+   "title": {
+    "en": "Expressing quantity"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-english-07",
+   "title": {
+    "en": "Comparison"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-english-08",
+   "title": {
+    "en": "Describing location"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-english-09",
+   "title": {
+    "en": "Stating facts"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-english-10",
+   "title": {
+    "en": "Instructions and directions"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-english-11",
+   "title": {
+    "en": "Narrating past events"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-english-12",
+   "title": {
+    "en": "Asking for and giving reasons"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-english-13",
+   "title": {
+    "en": "Describing people, places and things"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-english-14",
+   "title": {
+    "en": "Likes and dislikes"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-english-15",
+   "title": {
+    "en": "Ability"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-english-16",
+   "title": {
+    "en": "Agreeing and disagreeing"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-english-17",
+   "title": {
+    "en": "Future plans"
+   },
+   "topics": []
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "grade": 10,
+ "subject": "nepali",
+ "title": {
+  "en": "Nepali",
+  "ne": "नेपाली"
+ },
+ "status": "official",
+ "source": "Nepali, Grade 10, 2082 BS, https://moecdc.gov.np/category/textbook--g-/?page=16",
+ "chapters": [
+  {
+   "id": "g10-nepali-01",
+   "title": {
+    "en": "Bright journey",
+    "ne": "उज्यालो यात्रा"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-nepali-02",
+   "title": {
+    "en": "Household quarrel",
+    "ne": "घरझगडा"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-nepali-03",
+   "title": {
+    "en": "Medical science and Ayurvedic medicine",
+    "ne": "चिकित्सा विज्ञान र आयुर्वेद चिकित्सा"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-nepali-04",
+   "title": {
+    "en": "May it never be like this",
+    "ne": "यस्तो कहिल्यै नहोस्"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-nepali-05",
+   "title": {
+    "en": "Laxmi Prasad Devkota",
+    "ne": "लक्ष्मीप्रसाद देवकोटा"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-nepali-06",
+   "title": {
+    "en": "Which is greater, rights or duties?",
+    "ne": "अधिकार ठुलो कि कर्तव्य ठुलो ?"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-nepali-07",
+   "title": {
+    "en": "The enemy",
+    "ne": "शत्रु"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-nepali-08",
+   "title": {
+    "en": "Nepali, our labour and skill",
+    "ne": "नेपाली हाम्रो श्रम र सिप"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-nepali-09",
+   "title": {
+    "en": "Education in my country",
+    "ne": "मेरो देशको शिक्षा"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-nepali-10",
+   "title": {
+    "en": "Business letter",
+    "ne": "व्यावसायिक चिठी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-nepali-11",
+   "title": {
+    "en": "Duty",
+    "ne": "कर्तव्य"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-nepali-12",
+   "title": {
+    "en": "Pablo Picasso",
+    "ne": "पाब्लो पिकासो"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-nepali-13",
+   "title": {
+    "en": "Please wait",
+    "ne": "पख्नोस्"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-nepali-14",
+   "title": {
+    "en": "Love of home",
+    "ne": "घरको माया"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-nepali-15",
+   "title": {
+    "en": "A poem about the village",
+    "ne": "गाउँमाथि एउटा कविता"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-nepali-16",
+   "title": {
+    "en": "Dimension",
+    "ne": "आयाम"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-nepali-17",
+   "title": {
+    "en": "Sanduk Ruit",
+    "ne": "सन्दुक रुइत"
+   },
+   "topics": []
+  }
+ ]
+}

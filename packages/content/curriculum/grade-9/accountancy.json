@@ -1,0 +1,132 @@
+{
+ "grade": 9,
+ "subject": "accountancy",
+ "title": {
+  "en": "Office Management and Accountancy",
+  "ne": "कार्यालय सञ्चालन तथा लेखा"
+ },
+ "status": "official",
+ "source": "Office Management and Accountancy, Grade 9, 2082 BS, https://moecdc.gov.np/category/textbook--g-/?page=14",
+ "chapters": [
+  {
+   "id": "g9-accountancy-01",
+   "title": {
+    "en": "Office and staff",
+    "ne": "कार्यालय र कर्मचारी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-accountancy-02",
+   "title": {
+    "en": "Office assistant",
+    "ne": "कार्यालय सहायक"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-accountancy-03",
+   "title": {
+    "en": "Office resources",
+    "ne": "कार्यालय स्रोतसाधन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-accountancy-04",
+   "title": {
+    "en": "Correspondence",
+    "ne": "पत्र व्यवहार"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-accountancy-05",
+   "title": {
+    "en": "Records management",
+    "ne": "अभिलेख व्यवस्थापन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-accountancy-06",
+   "title": {
+    "en": "Communication and information technology",
+    "ne": "सञ्चार र सूचना प्रविधि"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-accountancy-07",
+   "title": {
+    "en": "Business",
+    "ne": "व्यवसाय"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-accountancy-08",
+   "title": {
+    "en": "Assemblies and meetings",
+    "ne": "सभा र बैठक"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-accountancy-09",
+   "title": {
+    "en": "Accounting",
+    "ne": "लेखाविधि"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-accountancy-10",
+   "title": {
+    "en": "Basic accounting system",
+    "ne": "आधारभूत लेखाप्रणाली"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-accountancy-11",
+   "title": {
+    "en": "Vouchers",
+    "ne": "भौचर"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-accountancy-12",
+   "title": {
+    "en": "Ledgers",
+    "ne": "बहीखाता"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-accountancy-13",
+   "title": {
+    "en": "Subsidiary books",
+    "ne": "सहायक पुस्तिका"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-accountancy-14",
+   "title": {
+    "en": "Trial balance",
+    "ne": "सन्तुलन परीक्षण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-accountancy-15",
+   "title": {
+    "en": "Government accounting system",
+    "ne": "सरकारी लेखाप्रणाली"
+   },
+   "topics": []
+  }
+ ]
+}

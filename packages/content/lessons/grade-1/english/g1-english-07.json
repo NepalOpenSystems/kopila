@@ -1,0 +1,309 @@
+{
+  "format": 1,
+  "id": "g1-english-07",
+  "chapterId": "g1-english-07",
+  "topics": ["g1-english-07-02"],
+  "grade": 1,
+  "subject": "english",
+  "title": {"en": "One flower for each year", "ne": "जति वर्ष, त्यति फूल"},
+  "goal": {
+    "en": "Understand “How old are you?” and answer with five, six or seven.",
+    "ne": "“How old are you?” भनेको बुझ्ने र आफ्नो उमेर अङ्ग्रेजीमा भन्ने (पाँच, छ, सात)।"
+  },
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "en",
+  "things": {
+    "birthday-boy": {
+      "en": "Birthday boy",
+      "ne": "जन्मदिन भएको भाइ",
+      "describe": "A small boy smiling shyly in clean everyday clothes, a dab of red tika on his forehead. No cake, no candles, no numbers."
+    },
+    "marigold": {"en": "Marigold", "ne": "सयपत्री", "describe": "One round orange marigold flower head, seen from the front."},
+    "five-fingers": {
+      "en": "Five fingers",
+      "ne": "पाँच औँला",
+      "describe": "A child's one open hand with all five fingers up. No letters or numerals. Same hands and style in all pictures of this set."
+    },
+    "six-fingers": {
+      "en": "Six fingers",
+      "ne": "छ औँला",
+      "describe": "A child's two hands side by side: one open with five fingers up, the other with only one finger up. No letters or numerals. Same hands and style in all pictures of this set."
+    },
+    "seven-fingers": {
+      "en": "Seven fingers",
+      "ne": "सात औँला",
+      "describe": "A child's two hands side by side: one open with five fingers up, the other with two fingers up. No letters or numerals. Same hands and style in all pictures of this set."
+    },
+    "birthday-party": {
+      "en": "Birthday party",
+      "ne": "जन्मदिनको रमाइलो",
+      "describe": "Five children of different ages in a courtyard, each wearing an orange marigold garland, laughing. One uses a crutch. A plate of sel roti on a mat. No cake, no candles, no writing."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "birthday-boy"}],
+      "say": [
+        {"by": "friend", "face": "glad", "act": "Bursting in with big news.", "all": "Today is my brother’s birthday!"},
+        {
+          "face": "glad",
+          "act": "Clapping, passing the news on.",
+          "en": "It’s {friend}’s little brother’s birthday!",
+          "ne": "आज {friend}को भाइको जन्मदिन रे!"
+        },
+        {
+          "face": "curious",
+          "act": "Holding up the thread and the needle case, full of ideas.",
+          "en": "One flower for each year. Let’s make a garland!",
+          "ne": "जति वर्ष, त्यति फूल। माला बनाऔँ!"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "tell",
+      "help": "together",
+      "show": [{"thing": "marigold", "count": 7}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Tipping the flowers out on a cloth.",
+          "en": "Touch the flowers. Count in English with me.",
+          "ne": "फूल छोऊ। मसँगै अङ्ग्रेजीमा गन।"
+        },
+        {
+          "face": "glad",
+          "act": "An even, bouncing count with room after each number. A pleased lift on the last one.",
+          "all": "One, two, three, four, five, six, seven!"
+        }
+      ]
+    },
+    {
+      "id": "ages",
+      "type": "example",
+      "help": "show",
+      "say": [
+        {
+          "face": "curious",
+          "act": "Remembering that every garland needs a number first.",
+          "en": "First we ask the age. Listen!",
+          "ne": "पहिले कति वर्ष भयो भनी सोध्ने। सुन!"
+        },
+        {"face": "curious", "act": "Asking a friend, kind and interested. Lean on \"old\".", "all": "How old are you?"},
+        {"face": "warm", "act": "Fingers wiggling, ready to answer.", "en": "Now look at the fingers.", "ne": "जवाफ यसरी दिने। औँला हेर है।"}
+      ],
+      "lines": [
+        {"thing": "five-fingers", "say": {"face": "glad", "act": "Proud, one hand shooting up. Lean on the number.", "all": "Five. I’m five."}},
+        {"thing": "six-fingers", "say": {"face": "glad", "act": "A little prouder, one more finger. Lean on the number.", "all": "Six. I’m six."}},
+        {
+          "thing": "seven-fingers",
+          "say": {"face": "glad", "act": "Proudest of all, nearly on tiptoe. Lean on the number.", "all": "Seven. I’m seven."}
+        }
+      ]
+    },
+    {
+      "id": "brother",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "curious",
+          "act": "Needle ready, turning to the brother.",
+          "en": "How many flowers for him? Touch the fingers.",
+          "ne": "उसलाई कति वटा फूल? मिल्ने औँला छोऊ।"
+        },
+        {"face": "curious", "act": "Asking the friend, clear and friendly.", "all": "How old is your brother?"}
+      ],
+      "ask": {"by": "friend", "face": "glad", "act": "Very proud of the little one. Lean on the number.", "all": "He’s six!"},
+      "options": [
+        {
+          "id": "five-fingers",
+          "thing": "five-fingers",
+          "reply": {
+            "face": "warm",
+            "act": "Touching each finger, then holding up one more.",
+            "en": "Here are five. He needs one more.",
+            "ne": "यहाँ पाँच छन्। उसलाई अझै एउटा चाहिन्छ।"
+          }
+        },
+        {
+          "id": "seven-fingers",
+          "thing": "seven-fingers",
+          "reply": {
+            "face": "warm",
+            "act": "Touching each finger, then folding one down.",
+            "en": "Here are seven. That is one too many.",
+            "ne": "यहाँ सात छन्। एउटा बढी भयो।"
+          }
+        },
+        {
+          "id": "six-fingers",
+          "thing": "six-fingers",
+          "right": true,
+          "reply": {"face": "glad", "act": "Threading them one by one, quick and happy.", "all": "One, two, three, four, five, six!"}
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "face": "glad",
+          "act": "Looking up: a whole line of friends is waiting.",
+          "en": "More friends want garlands!",
+          "ne": "अरू साथी पनि माला लिन आए!"
+        },
+        "alone"
+      ],
+      "ask": {"by": "friend", "face": "warm", "act": "Bringing a friend forward by the hand. Say the number once, plainly.", "all": "My friend is seven."},
+      "options": [
+        {"id": "seven-fingers", "thing": "seven-fingers", "right": true},
+        {
+          "id": "five-fingers",
+          "thing": "five-fingers",
+          "reply": {
+            "face": "warm",
+            "act": "Slowly, touching each finger, then an open, wondering look for the right one.",
+            "all": "One, two, three, four, five. This is five."
+          }
+        },
+        {
+          "id": "six-fingers",
+          "thing": "six-fingers",
+          "reply": {
+            "face": "warm",
+            "act": "Slowly, touching each finger, a small rest before the sixth.",
+            "all": "One, two, three, four, five, six. This is six."
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [{"face": "curious", "act": "Bending down to a small girl who is hiding.", "all": "How old is your sister?"}],
+      "ask": {"by": "friend", "face": "warm", "act": "Answering for the shy one. Say the number once, plainly.", "all": "She’s five."},
+      "options": [
+        {
+          "id": "six-fingers",
+          "thing": "six-fingers",
+          "reply": {
+            "face": "warm",
+            "act": "Counting each finger as if tapping a drum, slower at the end.",
+            "all": "One, two, three, four, five, six. This is six."
+          }
+        },
+        {"id": "five-fingers", "thing": "five-fingers", "right": true},
+        {
+          "id": "seven-fingers",
+          "thing": "seven-fingers",
+          "reply": {
+            "face": "warm",
+            "act": "A long count, a little breath before the last two.",
+            "all": "One, two, three, four, five, six, seven. This is seven."
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "face": "hush",
+          "act": "Crouching beside a very quiet child, kind.",
+          "en": "This friend is shy. {friend} will answer for them.",
+          "ne": "यो साथी लजालु छ। {friend}ले बोलिदिने रे।"
+        },
+        {"face": "curious", "act": "To the last child in the line, thread in hand.", "all": "And how old are you?"}
+      ],
+      "ask": {"by": "friend", "face": "shy", "act": "Playing a small new child with a tiny voice. Say the number once, plainly.", "all": "I’m six."},
+      "options": [
+        {
+          "id": "seven-fingers",
+          "thing": "seven-fingers",
+          "reply": {
+            "face": "warm",
+            "act": "Counting along a row of fingers, light on the last two.",
+            "all": "One, two, three, four, five, six, seven. This is seven."
+          }
+        },
+        {
+          "id": "five-fingers",
+          "thing": "five-fingers",
+          "reply": {"face": "warm", "act": "Counting one open hand, a gentle close on the last word.", "all": "One, two, three, four, five. This is five."}
+        },
+        {"id": "six-fingers", "thing": "six-fingers", "right": true}
+      ]
+    },
+    {
+      "id": "you",
+      "type": "do",
+      "help": "together",
+      "say": [
+        {
+          "face": "glad",
+          "act": "Turning round: one friend has been forgotten!",
+          "en": "Now you! Show your age on your fingers.",
+          "ne": "अब तिम्रो पालो! कति वर्ष, औँलाले देखाऊ।"
+        },
+        {"face": "warm", "act": "Close and encouraging, saying it is easy.", "en": "Say one of these:", "ne": "अनि यीमध्ये एउटा भन:"},
+        {"face": "warm", "act": "Three separate little sentences, each with a gap for the child to join in.", "all": "I’m five. I’m six. I’m seven."},
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "The real question at last, straight to the listener. Leave a long gap.",
+          "all": "How old are you?"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "thing": "birthday-party",
+      "groups": [1],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Everybody orange and laughing. Straightening one last garland.",
+          "en": "Everyone has a garland!",
+          "ne": "सबैले माला लगाए!"
+        },
+        {"by": "friend", "face": "glad", "act": "A cheer with the whole courtyard, arms up.", "all": "Happy birthday!"},
+        {"face": "warm", "act": "A small task for later, friend to friend.", "en": "Ask a friend today:", "ne": "आज एउटा साथीलाई सोध है:"},
+        {"face": "curious", "act": "Friendly and clear, easy to copy.", "all": "How old are you?"}
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One question and its answer: “How old are you?” “I’m six.” The numbers here are five, six and seven, the usual ages in Grade 1.",
+      "ne": "एउटा प्रश्न र त्यसको जवाफ: “How old are you?” “I’m six.” यहाँ five (पाँच), six (छ) र seven (सात) मात्र सिकाइन्छ, किनकि कक्षा १ का धेरै बच्चा यही उमेरका हुन्छन्।"
+    },
+    "tryIt": {
+      "en": "Ask “How old are you?” and count the years on fingers together in English. If your child is younger or older, teach that number instead. If you don’t mark birthdays, the question works just as well.",
+      "ne": "“How old are you?” भनी सोध्नुहोस् र औँला भाँच्दै अङ्ग्रेजीमा सँगै गन्नुहोस्। बच्चा योभन्दा सानो वा ठूलो भए त्यही उमेरको सङ्ख्या सिकाउनुहोस्। जन्मदिन नमनाउने घरमा पनि यो प्रश्न काम लाग्छ।"
+    }
+  },
+  "notes": [
+    "Nepali wording is a draft and needs a fluent check.",
+    "Next lessons: Dashain (who celebrates it, tika, swings, There are fifteen days in Dashain); numbers eight to twenty; How old is Sita? She's eleven; birthday words.",
+    "Counting one to seven in English is needed here and no earlier English lesson taught it, so step count does it. A lesson on one to ten in English may be wanted before this one.",
+    "The number of fingers must be easy to see. The caption of a finger picture must not be shown or spoken before the child answers, or it gives the answer away.",
+    "The garland with one flower for each year is our own idea for the story, not a custom.",
+    "The friend has a little brother of six and a little sister of five in this lesson. The friend and the guide never say their own ages, so the cast can change. In the example step the guide only shows how to answer.",
+    "A tap on each flower in step count would be better as a count step, but nothing in the format says that the counting voice should be English for a child who has chosen Nepali."
+  ]
+}

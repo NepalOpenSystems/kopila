@@ -1,0 +1,344 @@
+{
+  "format": 1,
+  "id": "g1-nepali-09",
+  "chapterId": "g1-nepali-09",
+  "grade": 1,
+  "subject": "nepali",
+  "title": {"en": "A call from the market: म and न", "ne": "बजारबाट फोन: म र न"},
+  "goal": {"en": "Hear whether a word starts with म or न, and find its letter.", "ne": "शब्द म बाट सुरु हुन्छ कि न बाट, सुनेर चिन्ने र अक्षर छान्ने।"},
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "ne",
+  "lines": {
+    "which-letter": {
+      "face": "curious",
+      "act": "Hand over the phone, checking before you speak into it. Rise at the end.",
+      "en": "Which letter starts this word?",
+      "ne": "यो शब्द कुन अक्षरबाट सुरु हुन्छ?"
+    },
+    "which-picture": {
+      "face": "curious",
+      "act": "Finger on the letter, then along the market stall.",
+      "en": "Which picture starts with this letter?",
+      "ne": "कुन चित्र यही अक्षरबाट सुरु हुन्छ?"
+    }
+  },
+  "things": {
+    "telephone": {"en": "Telephone", "ne": "टेलिफोन", "describe": "One plain desk telephone with its handset resting on top. No numbers or writing."},
+    "salt": {"en": "Salt", "ne": "नुन", "describe": "A small heap of white salt on a dark plate, with a little spoon."},
+    "radish": {"en": "White radish", "ne": "मुला", "describe": "One long white radish with its green leaves on."},
+    "coconut": {"en": "Coconut", "ne": "नरिवल", "describe": "One brown hairy coconut, and one half beside it showing the white inside."},
+    "honey": {"en": "Honey", "ne": "मह", "describe": "One glass jar of golden honey with a wooden dipper. No label."},
+    "pear": {"en": "Pear", "ne": "नासपाती", "describe": "One round brownish-yellow pear with a short stalk. It must not look like the guava or the peach."},
+    "watermelon": {"en": "Watermelon", "ne": "तरबुजा", "describe": "One round green watermelon with a red slice beside it."},
+    "padlock": {"en": "Padlock", "ne": "ताला", "describe": "One closed metal padlock, no key."},
+    "socks": {"en": "Socks", "ne": "मोजा", "describe": "One pair of striped woollen socks."},
+    "candle": {"en": "Candle", "ne": "मैनबत्ती", "describe": "One white candle standing on a small plate, not lit."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "telephone", "count": 1}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Half shouting over market noise, friendly.",
+          "en": "Hello! I am at the market.",
+          "ne": "हेलो! म बजारमा छु।"
+        },
+        {
+          "by": "elder",
+          "face": "curious",
+          "act": "One finger in the other ear, straining to hear.",
+          "en": "I can’t hear you well. What shall I buy?",
+          "ne": "राम्ररी सुनिएन। के-के किनूँ?"
+        },
+        {
+          "face": "hush",
+          "act": "Hand over the phone, a quick plan between friends.",
+          "en": "Let’s say the first sounds clearly.",
+          "ne": "पहिलो आवाज प्रस्टसँग भनौँ।"
+        }
+      ]
+    },
+    {
+      "id": "sounds",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "corn",
+          "text": {"all": "म", "silent": true},
+          "say": {"face": "curious", "act": "Say the food’s name, close the lips and hum its first sound, then the name again.", "all": "मकै। म... मकै।"}
+        },
+        {
+          "text": {"all": "म", "silent": true},
+          "say": {
+            "face": "warm",
+            "act": "Lips pressed shut like a happy cow about to moo. Leave time for the child to try.",
+            "en": "Close your lips. Then say it.",
+            "ne": "पहिले ओठ बन्द गर। अनि भन।"
+          }
+        },
+        {
+          "thing": "salt",
+          "text": {"all": "न", "silent": true},
+          "say": {
+            "face": "curious",
+            "act": "Say the word, keep the lips open and hum its first sound in the nose, then the word again.",
+            "all": "नुन। न... नुन।"
+          }
+        },
+        {
+          "text": {"all": "न", "silent": true},
+          "say": {
+            "face": "warm",
+            "act": "A finger showing the open gap between the lips. Leave time for the child to try.",
+            "en": "Now keep your lips open. Say it.",
+            "ne": "अब ओठ खुलै राख। अनि भन।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trace-ma",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"act": "Lips closed first, a warm hum, then open.", "all": "म"},
+      "say": [
+        {
+          "face": "warm",
+          "act": "Careful, as if writing a shopping list.",
+          "en": "Write it on our list. Trace it.",
+          "ne": "किन्ने चिज लेखौँ। यो अक्षर पछ्याऊ।"
+        }
+      ]
+    },
+    {
+      "id": "trace-na",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"act": "Lips open all the time, the hum is in the nose.", "all": "न"},
+      "say": [
+        {
+          "face": "glad",
+          "act": "Moving briskly to the second line of the list.",
+          "en": "Here is the next one. Trace it too.",
+          "ne": "अब अर्को अक्षर। यो पनि पछ्याऊ।"
+        }
+      ]
+    },
+    {
+      "id": "radish",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "radish", "count": 1}],
+      "say": [
+        {"by": "elder", "face": "curious", "act": "Crackling line, asking again.", "en": "Which vegetable shall I buy?", "ne": "कुन तरकारी किनूँ?"},
+        {"face": "glad", "act": "Calling into the phone, lips firmly together at the start.", "all": "मुला! मुला!", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "na",
+          "text": {"act": "Lips open all the time, the hum is in the nose.", "all": "न"},
+          "reply": {"face": "curious", "act": "Lips open on the first pair, closed on the second.", "all": "न, नुन। म, मुला।"}
+        },
+        {
+          "id": "ma",
+          "text": {"act": "Lips closed first, a warm hum, then open.", "all": "म"},
+          "right": true,
+          "reply": {"face": "glad", "act": "The message got through at last.", "all": "म, मुला!"}
+        },
+        {
+          "id": "ta",
+          "text": {"act": "Tongue on the back of the teeth, soft and flat.", "all": "त"},
+          "reply": {"face": "curious", "act": "Tongue on the teeth first, then lips shut and a hum.", "all": "त, तारा। म, मुला।"}
+        }
+      ]
+    },
+    {
+      "id": "list",
+      "type": "sort",
+      "help": "together",
+      "say": [{"face": "warm", "act": "Reading the list aloud slowly, a pause after each thing.", "all": "नरिवल। मह। मकै। नुन।", "hidden": true}],
+      "ask": {"face": "glad", "act": "Shaking open two bags, ready to pack.", "en": "Put each thing with its letter.", "ne": "हरेक चिज आफ्नो अक्षरसँग राख।"},
+      "bins": [
+        {"id": "ma", "text": {"act": "Lips closed first, a warm hum, then open.", "all": "म"}},
+        {"id": "na", "text": {"act": "Lips open all the time, the hum is in the nose.", "all": "न"}}
+      ],
+      "items": [
+        {"id": "coconut", "thing": "coconut", "bin": "na"},
+        {"id": "honey", "thing": "honey", "bin": "ma"},
+        {"id": "corn", "thing": "corn", "bin": "ma"},
+        {"id": "salt", "thing": "salt", "bin": "na"}
+      ],
+      "reply": {
+        "face": "curious",
+        "act": "Touching your lips to feel if they meet.",
+        "en": "Say it slowly. Did your lips close first?",
+        "ne": "बिस्तारै भन। सुरुमा ओठ बन्द भयो?"
+      }
+    },
+    {
+      "id": "pear",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "pear", "count": 1}],
+      "say": [
+        "alone",
+        {
+          "by": "elder",
+          "face": "curious",
+          "act": "The line hisses, trying once more with good humour.",
+          "en": "Which fruit shall I bring?",
+          "ne": "कुन फलफूल ल्याऊँ?"
+        },
+        {"face": "warm", "act": "Into the phone, plain and clear, no extra hum.", "all": "नासपाती।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "ma",
+          "text": {"act": "Lips closed first, a warm hum, then open.", "all": "म"},
+          "reply": {"face": "curious", "act": "Lips closed, then lips open, one hand on the phone.", "all": "म, मकै। न, नासपाती।"}
+        },
+        {
+          "id": "cha",
+          "text": {"act": "Light and quick, no puff of air.", "all": "च"},
+          "reply": {"face": "curious", "act": "Light and breathy, then a hum in the nose.", "all": "च, चरा। न, नासपाती।"}
+        },
+        {
+          "id": "na",
+          "text": {"act": "Lips open all the time, the hum is in the nose.", "all": "न"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Mouth watering already.", "all": "न, नासपाती!"}
+        }
+      ]
+    },
+    {
+      "id": "socks",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"text": {"all": "म"}}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Naming what is on the stall, steady and even, giving nothing away.",
+          "all": "नरिवल। तरबुजा। ताला। मोजा।",
+          "hidden": true
+        }
+      ],
+      "ask": "which-picture",
+      "options": [
+        {
+          "id": "coconut",
+          "thing": "coconut",
+          "reply": {"face": "curious", "act": "Lips open on the first pair, closed on the second.", "all": "न, नरिवल। म, मकै।"}
+        },
+        {
+          "id": "watermelon",
+          "thing": "watermelon",
+          "reply": {"face": "curious", "act": "Tongue on the teeth, then lips together.", "all": "त, तरबुजा। म, मकै।"}
+        },
+        {
+          "id": "padlock",
+          "thing": "padlock",
+          "reply": {"face": "curious", "act": "A little click on the teeth, then a hum with closed lips.", "all": "त, ताला। म, मकै।"}
+        },
+        {"id": "socks", "thing": "socks", "right": true, "reply": {"face": "glad", "act": "Wiggling cold toes at the thought.", "all": "म, मोजा!"}}
+      ]
+    },
+    {
+      "id": "candle",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "candle", "count": 1}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "urgent",
+          "act": "Coins jingling, the stall is about to close.",
+          "en": "One last thing. Quick, tell me!",
+          "ne": "अन्तिम एउटा चिज छिटो भन त!"
+        },
+        {"face": "warm", "act": "Quick into the phone, but plain on the first sound.", "all": "मैनबत्ती।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "ma",
+          "text": {"act": "Lips closed first, a warm hum, then open.", "all": "म"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Picturing a small bright room.", "all": "म, मैनबत्ती!"}
+        },
+        {
+          "id": "ga",
+          "text": {"act": "Low and humming in the throat, no puff.", "all": "ग"},
+          "reply": {"face": "curious", "act": "A buzz in the throat first, then a hum with closed lips.", "all": "ग, गमला। म, मैनबत्ती।"}
+        },
+        {
+          "id": "na",
+          "text": {"act": "Lips open all the time, the hum is in the nose.", "all": "न"},
+          "reply": {"face": "curious", "act": "Lips open, then lips closed, quick because time is short.", "all": "न, नुन। म, मैनबत्ती।"}
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [{"thing": "corn", "count": 1}, {"thing": "salt", "count": 1}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "glad",
+          "act": "Loaded with bags, laughing, nothing forgotten.",
+          "en": "I got everything! I am coming home.",
+          "ne": "सबै किनेँ! अब घर आउँदै छु।"
+        },
+        {
+          "face": "glad",
+          "act": "Putting down the phone, very satisfied.",
+          "en": "We said the first sounds clearly. It worked.",
+          "ne": "पहिलो आवाज प्रस्ट भन्यौँ। कुरा बुझियो।"
+        },
+        {
+          "face": "curious",
+          "act": "Making a phone out of thumb and little finger.",
+          "en": "Make a phone with your hand. Call someone.",
+          "ne": "हातको फोन बनाऊ। कसैलाई बोलाऊ।"
+        },
+        {
+          "face": "warm",
+          "act": "Counting them off on fingers. Leave time to answer.",
+          "en": "Say three things to buy.",
+          "ne": "किन्ने तीन वटा चिज भन।"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: म and न are two sounds with two letters. Both hum, but the lips close for म and stay open for न. On a phone they are easy to mix up.",
+      "ne": "एउटै कुरा: म र न दुई आवाज हुन्, अक्षर पनि दुई वटा छन्। म भन्दा ओठ बन्द हुन्छ, न भन्दा खुलै रहन्छ। फोनमा यी दुई सजिलै झुक्किन्छन्।"
+    },
+    "tryIt": {
+      "en": "Before going to the shop, let the child tell you three things to buy. Ask for the first sound of each. At the shop, find things that start with म or न.",
+      "ne": "पसल जानुअघि किन्ने तीन वटा चिज भन्न लगाउनुहोस्। हरेकको पहिलो आवाज सोध्नुहोस्। पसलमा म वा न बाट सुरु हुने चिज सँगै खोज्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Table 21, theme 11 (Communication, technology and market): recognise and say द, ध, न, प, फ, ब, भ, म, य with and without vowel signs; first and last sounds; split and change letters in words. Taken here: म and न.",
+    "Next lessons: प and फ; ब and भ; द and ध; य; the signs on all of these; taking a short phone message; asking a price in the market.",
+    "The elder stands in the open market and is only heard through the phone, so the lines by `elder` could be given a phone sound if the player ever allows it.",
+    "The story happens over a voice call, so the child sees the thing while the elder only hears it.",
+    "New in the checks: नासपाती, मोजा, मैनबत्ती."
+  ]
+}

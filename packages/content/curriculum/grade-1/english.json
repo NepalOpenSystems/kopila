@@ -1,0 +1,358 @@
+{
+ "grade": 1,
+ "subject": "english",
+ "title": {
+  "en": "English",
+  "ne": "अङ्ग्रेजी"
+ },
+ "status": "official",
+ "source": "My English, Grade 1, 2078 BS, https://moecdc.gov.np/content/150/my-english-class-1--/",
+ "chapters": [
+  {
+   "id": "g1-english-01",
+   "title": {
+    "en": "Me and My Family"
+   },
+   "topics": [
+    {
+     "id": "g1-english-01-01",
+     "title": {
+      "en": "Lessons 1 to 14"
+     }
+    },
+    {
+     "id": "g1-english-01-02",
+     "title": {
+      "en": "Head and Shoulders (lesson 73)"
+     }
+    },
+    {
+     "id": "g1-english-01-03",
+     "title": {
+      "en": "I See with My Eyes (lesson 74)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-english-02",
+   "title": {
+    "en": "Alphabet"
+   },
+   "topics": [
+    {
+     "id": "g1-english-02-01",
+     "title": {
+      "en": "Aa to Ee (lessons 15 to 25)"
+     }
+    },
+    {
+     "id": "g1-english-02-02",
+     "title": {
+      "en": "Ff to Jj (lessons 26 to 36)"
+     }
+    },
+    {
+     "id": "g1-english-02-03",
+     "title": {
+      "en": "Kk to Oo (lessons 37 to 47)"
+     }
+    },
+    {
+     "id": "g1-english-02-04",
+     "title": {
+      "en": "Pp to Tt (lessons 48 to 58)"
+     }
+    },
+    {
+     "id": "g1-english-02-05",
+     "title": {
+      "en": "Uu to Zz (lessons 59 to 71)"
+     }
+    },
+    {
+     "id": "g1-english-02-06",
+     "title": {
+      "en": "Revision Aa to Zz (lesson 72)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-english-03",
+   "title": {
+    "en": "My Daily Life"
+   },
+   "topics": [
+    {
+     "id": "g1-english-03-01",
+     "title": {
+      "en": "Brush Your Teeth"
+     }
+    },
+    {
+     "id": "g1-english-03-02",
+     "title": {
+      "en": "I Can Jump"
+     }
+    },
+    {
+     "id": "g1-english-03-03",
+     "title": {
+      "en": "I'm Happy"
+     }
+    },
+    {
+     "id": "g1-english-03-04",
+     "title": {
+      "en": "It's Seven O'clock"
+     }
+    },
+    {
+     "id": "g1-english-03-05",
+     "title": {
+      "en": "Seven Days"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-english-04",
+   "title": {
+    "en": "My School"
+   },
+   "topics": [
+    {
+     "id": "g1-english-04-01",
+     "title": {
+      "en": "Come Here"
+     }
+    },
+    {
+     "id": "g1-english-04-02",
+     "title": {
+      "en": "May I...?"
+     }
+    },
+    {
+     "id": "g1-english-04-03",
+     "title": {
+      "en": "I'm Pawan"
+     }
+    },
+    {
+     "id": "g1-english-04-04",
+     "title": {
+      "en": "Things in the Classroom"
+     }
+    },
+    {
+     "id": "g1-english-04-05",
+     "title": {
+      "en": "Let's Play"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-english-05",
+   "title": {
+    "en": "Our Environment"
+   },
+   "topics": [
+    {
+     "id": "g1-english-05-01",
+     "title": {
+      "en": "On the Table"
+     }
+    },
+    {
+     "id": "g1-english-05-02",
+     "title": {
+      "en": "The Rainbow"
+     }
+    },
+    {
+     "id": "g1-english-05-03",
+     "title": {
+      "en": "Red Rose"
+     }
+    },
+    {
+     "id": "g1-english-05-04",
+     "title": {
+      "en": "This is a Bag"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-english-06",
+   "title": {
+    "en": "My Belongings"
+   },
+   "topics": [
+    {
+     "id": "g1-english-06-01",
+     "title": {
+      "en": "In the Bag"
+     }
+    },
+    {
+     "id": "g1-english-06-02",
+     "title": {
+      "en": "Under the Table"
+     }
+    },
+    {
+     "id": "g1-english-06-03",
+     "title": {
+      "en": "Things at Home"
+     }
+    },
+    {
+     "id": "g1-english-06-04",
+     "title": {
+      "en": "Where Are My Socks?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-english-07",
+   "title": {
+    "en": "Our Culture"
+   },
+   "topics": [
+    {
+     "id": "g1-english-07-01",
+     "title": {
+      "en": "Dashain"
+     }
+    },
+    {
+     "id": "g1-english-07-02",
+     "title": {
+      "en": "Birthday"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-english-08",
+   "title": {
+    "en": "Communication Technology and Market"
+   },
+   "topics": [
+    {
+     "id": "g1-english-08-01",
+     "title": {
+      "en": "Ramu is a Farmer"
+     }
+    },
+    {
+     "id": "g1-english-08-02",
+     "title": {
+      "en": "Rice and Curry"
+     }
+    },
+    {
+     "id": "g1-english-08-03",
+     "title": {
+      "en": "Vehicles"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-english-09",
+   "title": {
+    "en": "Fruits and Vegetables"
+   },
+   "topics": [
+    {
+     "id": "g1-english-09-01",
+     "title": {
+      "en": "Fruits"
+     }
+    },
+    {
+     "id": "g1-english-09-02",
+     "title": {
+      "en": "A/An"
+     }
+    },
+    {
+     "id": "g1-english-09-03",
+     "title": {
+      "en": "Vegetables"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-english-10",
+   "title": {
+    "en": "Hobbies and Interests"
+   },
+   "topics": [
+    {
+     "id": "g1-english-10-01",
+     "title": {
+      "en": "I Like Fruits"
+     }
+    },
+    {
+     "id": "g1-english-10-02",
+     "title": {
+      "en": "I Don't Like Leaves"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g1-english-11",
+   "title": {
+    "en": "Birds and Animals"
+   },
+   "topics": [
+    {
+     "id": "g1-english-11-01",
+     "title": {
+      "en": "The Tiger"
+     }
+    },
+    {
+     "id": "g1-english-11-02",
+     "title": {
+      "en": "The Cock"
+     }
+    },
+    {
+     "id": "g1-english-11-03",
+     "title": {
+      "en": "Birds in the Tree"
+     }
+    },
+    {
+     "id": "g1-english-11-04",
+     "title": {
+      "en": "On/In/Under"
+     }
+    },
+    {
+     "id": "g1-english-11-05",
+     "title": {
+      "en": "Big and Small"
+     }
+    },
+    {
+     "id": "g1-english-11-06",
+     "title": {
+      "en": "My Pet"
+     }
+    }
+   ]
+  }
+ ]
+}

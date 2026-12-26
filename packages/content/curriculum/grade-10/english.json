@@ -1,0 +1,264 @@
+{
+ "grade": 10,
+ "subject": "english",
+ "title": {
+  "en": "English",
+  "ne": "अङ्ग्रेजी"
+ },
+ "status": "mirror",
+ "source": "CDC English Curriculum, Grades 9-10, 2078 BS, https://drmathnp.com/wp-content/uploads/2026/07/English-Syllabus-Grade-9-and-10-2078.pdf",
+ "chapters": [
+  {
+   "id": "g10-english-01",
+   "title": {
+    "en": "Current affairs and issues"
+   },
+   "topics": [
+    {
+     "id": "g10-english-01-01",
+     "title": {
+      "en": "Reporting statements"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-english-02",
+   "title": {
+    "en": "Festivals and celebrations"
+   },
+   "topics": [
+    {
+     "id": "g10-english-02-01",
+     "title": {
+      "en": "Reporting questions"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-english-03",
+   "title": {
+    "en": "Health and wellness"
+   },
+   "topics": [
+    {
+     "id": "g10-english-03-01",
+     "title": {
+      "en": "Reporting commands"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-english-04",
+   "title": {
+    "en": "Work and leisure"
+   },
+   "topics": [
+    {
+     "id": "g10-english-04-01",
+     "title": {
+      "en": "Giving, withholding and reporting permission"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-english-05",
+   "title": {
+    "en": "Science and experiment"
+   },
+   "topics": [
+    {
+     "id": "g10-english-05-01",
+     "title": {
+      "en": "Expressing conditions"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-english-06",
+   "title": {
+    "en": "Food and cuisine"
+   },
+   "topics": [
+    {
+     "id": "g10-english-06-01",
+     "title": {
+      "en": "Asking for and giving reasons"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-english-07",
+   "title": {
+    "en": "Cyber security"
+   },
+   "topics": [
+    {
+     "id": "g10-english-07-01",
+     "title": {
+      "en": "Criticising"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-english-08",
+   "title": {
+    "en": "Hobbies and interests"
+   },
+   "topics": [
+    {
+     "id": "g10-english-08-01",
+     "title": {
+      "en": "Expressing likes, dislikes and preferences"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-english-09",
+   "title": {
+    "en": "History and culture"
+   },
+   "topics": [
+    {
+     "id": "g10-english-09-01",
+     "title": {
+      "en": "Narrating past events"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-english-10",
+   "title": {
+    "en": "Games and sports"
+   },
+   "topics": [
+    {
+     "id": "g10-english-10-01",
+     "title": {
+      "en": "Talking about past actions with present significance"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-english-11",
+   "title": {
+    "en": "Ethics and morality"
+   },
+   "topics": [
+    {
+     "id": "g10-english-11-01",
+     "title": {
+      "en": "Agreeing and disagreeing"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-english-12",
+   "title": {
+    "en": "Nature and development"
+   },
+   "topics": [
+    {
+     "id": "g10-english-12-01",
+     "title": {
+      "en": "Expressing degrees of probability and certainty"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-english-13",
+   "title": {
+    "en": "Population and migration"
+   },
+   "topics": [
+    {
+     "id": "g10-english-13-01",
+     "title": {
+      "en": "Interpreting"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-english-14",
+   "title": {
+    "en": "Travel and adventure"
+   },
+   "topics": [
+    {
+     "id": "g10-english-14-01",
+     "title": {
+      "en": "Confirming and denying"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-english-15",
+   "title": {
+    "en": "People and places"
+   },
+   "topics": [
+    {
+     "id": "g10-english-15-01",
+     "title": {
+      "en": "Describing people and places"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-english-16",
+   "title": {
+    "en": "Success and celebration"
+   },
+   "topics": [
+    {
+     "id": "g10-english-16-01",
+     "title": {
+      "en": "Congratulating"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-english-17",
+   "title": {
+    "en": "Countries and towns"
+   },
+   "topics": [
+    {
+     "id": "g10-english-17-01",
+     "title": {
+      "en": "Comparing and contrasting"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-english-18",
+   "title": {
+    "en": "Media and entertainment"
+   },
+   "topics": [
+    {
+     "id": "g10-english-18-01",
+     "title": {
+      "en": "Asking for and giving opinions"
+     }
+    }
+   ]
+  }
+ ]
+}

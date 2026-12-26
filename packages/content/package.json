@@ -1,0 +1,23 @@
+{
+  "name": "@kopila/content",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Everything people edit: lessons, characters, drawings, words, voices and settings",
+  "license": "CC-BY-SA-4.0",
+  "type": "module",
+  "exports": {
+    "./files": "./src/files.ts",
+    "./bundled": "./src/bundled.ts",
+    "./*": "./*"
+  },
+  "dependencies": {
+    "@kopila/core": "*"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "expo": "~58.1.5"
+  }
+}

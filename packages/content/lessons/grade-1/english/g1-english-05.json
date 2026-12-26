@@ -1,0 +1,380 @@
+{
+  "format": 1,
+  "id": "g1-english-05",
+  "chapterId": "g1-english-05",
+  "topics": ["g1-english-05-02", "g1-english-05-03"],
+  "grade": 1,
+  "subject": "english",
+  "title": {"en": "The rainbow will not wait", "ne": "इन्द्रेणी हराउनुअघि"},
+  "goal": {
+    "en": "Understand and say four colours in English: red, yellow, green, blue.",
+    "ne": "चार रङको अङ्ग्रेजी नाम बुझ्ने र भन्ने: रातो, पहेँलो, हरियो, निलो।"
+  },
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "en",
+  "things": {
+    "rainbow": {
+      "en": "Rainbow",
+      "ne": "इन्द्रेणी",
+      "describe": "A clear rainbow over green hills and a few tin roofs just after rain. The red band is on the outside (top). No writing."
+    },
+    "red-crayon": {
+      "en": "Red crayon",
+      "ne": "रातो क्रेयोन",
+      "describe": "One wax crayon in plain, strong red, lying at a slant beside a short thick scribble of the same red. Same shape and size as the other crayons. No letters."
+    },
+    "yellow-crayon": {
+      "en": "Yellow crayon",
+      "ne": "पहेँलो क्रेयोन",
+      "describe": "One wax crayon in plain, strong yellow, lying at a slant beside a short thick scribble of the same yellow. Same shape and size as the other crayons. No letters."
+    },
+    "green-crayon": {
+      "en": "Green crayon",
+      "ne": "हरियो क्रेयोन",
+      "describe": "One wax crayon in plain, strong green, lying at a slant beside a short thick scribble of the same green. Same shape and size as the other crayons. No letters."
+    },
+    "blue-crayon": {
+      "en": "Blue crayon",
+      "ne": "निलो क्रेयोन",
+      "describe": "One wax crayon in plain, strong blue, lying at a slant beside a short thick scribble of the same blue. Same shape and size as the other crayons. No letters."
+    },
+    "rose": {
+      "en": "Red rose",
+      "ne": "रातो गुलाफ",
+      "describe": "One open, bright red rose with a very short stem. No leaves, so that red is the only strong colour."
+    },
+    "banana": {"en": "Banana", "ne": "केरा", "describe": "One ripe yellow banana, clearly curved."},
+    "leaf": {"en": "Leaf", "ne": "पात", "describe": "One broad green leaf, seen from above, with clear veins."},
+    "bucket": {"en": "Bucket", "ne": "बाल्टिन", "describe": "One blue plastic bucket with a handle, clearly larger than a bottle."},
+    "rainbow-drawing": {
+      "en": "Drawing of a rainbow",
+      "ne": "इन्द्रेणीको चित्र",
+      "describe": "A child's crayon drawing on white paper: a rainbow with four thick bands, from the outside red, yellow, green, blue. Under it a small red rose, a yellow banana and a green leaf. No writing."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "rainbow"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Running out after the rain, then stopping with a gasp.",
+          "en": "The rain stopped. Look, a rainbow!",
+          "ne": "पानी रोकियो। हेर, इन्द्रेणी!"
+        },
+        {
+          "face": "urgent",
+          "act": "It is already getting paler. A quick, happy plan.",
+          "en": "It will go soon. Let’s draw it!",
+          "ne": "यो छिट्टै हराउँछ। चित्र बनाइहालौँ!"
+        },
+        {"by": "friend", "face": "glad", "act": "Arriving out of breath with a fistful of crayons.", "all": "Here are my crayons!"}
+      ]
+    },
+    {
+      "id": "colours",
+      "type": "example",
+      "help": "show",
+      "say": [
+        {
+          "face": "curious",
+          "act": "Laying the crayons in a row, curious about each name.",
+          "en": "Listen to the name of each colour.",
+          "ne": "रङको अङ्ग्रेजी नाम सुनौँ है।"
+        }
+      ],
+      "lines": [
+        {
+          "thing": "red-crayon",
+          "say": {"face": "glad", "act": "Bold and bright, a small wait for the child to repeat after the first word.", "all": "Red. This is red."}
+        },
+        {
+          "thing": "yellow-crayon",
+          "say": {"face": "warm", "act": "Sunny and light, a small wait after the first word.", "all": "Yellow. This is yellow."}
+        },
+        {
+          "thing": "green-crayon",
+          "say": {"face": "warm", "act": "Fresh and calm, like looking over a field. A small wait after the first word.", "all": "Green. This is green."}
+        },
+        {
+          "thing": "blue-crayon",
+          "say": {"face": "curious", "act": "Looking up at the clearing sky. A small wait after the first word.", "all": "Blue. This is blue."}
+        }
+      ]
+    },
+    {
+      "id": "chant",
+      "type": "tell",
+      "help": "together",
+      "show": [{"thing": "red-crayon"}, {"thing": "yellow-crayon"}, {"thing": "green-crayon"}, {"thing": "blue-crayon"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "One hand up, ready to paint the air.",
+          "en": "Draw it in the air. Say it with me.",
+          "ne": "हावामा इन्द्रेणी कोर। मसँगै भन।"
+        },
+        {
+          "face": "glad",
+          "act": "A swinging chant, one big arc of the arm for each colour, with room for the child.",
+          "all": "Red, yellow, green, blue!"
+        },
+        {"face": "warm", "act": "Stepping back to admire it, arms wide.", "all": "Hello, rainbow!"}
+      ]
+    },
+    {
+      "id": "red",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "curious",
+          "act": "Hand hovering over the crayons, eyes on the sky.",
+          "en": "The top line first. Which crayon?",
+          "ne": "पहिले सबैभन्दा माथिको धर्का। कुन रङ?"
+        }
+      ],
+      "ask": {"by": "friend", "face": "glad", "act": "Kneeling over the paper, one hand held out, eyes still on the sky.", "all": "Red, please!"},
+      "options": [
+        {
+          "id": "blue-crayon",
+          "thing": "blue-crayon",
+          "reply": {
+            "face": "warm",
+            "act": "Holding it up against the sky to compare.",
+            "en": "This is blue, like the sky. We want red.",
+            "ne": "यो त निलो, आकाशजस्तो। हामीलाई रातो चाहिन्छ।"
+          }
+        },
+        {
+          "id": "red-crayon",
+          "thing": "red-crayon",
+          "right": true,
+          "reply": {"by": "friend", "face": "glad", "act": "Pleased, already colouring.", "all": "Red! Thank you!"}
+        },
+        {
+          "id": "yellow-crayon",
+          "thing": "yellow-crayon",
+          "reply": {
+            "face": "warm",
+            "act": "Friendly, turning the crayon in the fingers.",
+            "en": "This is yellow, like the sun. We want red.",
+            "ne": "यो त पहेँलो, घामजस्तो। हामीलाई रातो चाहिन्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "urgent",
+          "act": "The real one is getting pale. Quick, but fun.",
+          "en": "Yellow is done. Hurry, the next one!",
+          "ne": "पहेँलो पनि सकियो। छिटो, अब अर्को!"
+        }
+      ],
+      "ask": {"by": "friend", "face": "urgent", "act": "Colouring fast, tongue out, not looking up.", "all": "Green, please!"},
+      "options": [
+        {
+          "id": "green-crayon",
+          "thing": "green-crayon",
+          "right": true,
+          "reply": {"by": "friend", "face": "glad", "act": "Grabbing it, delighted.", "all": "Green! Thank you!"}
+        },
+        {
+          "id": "red-crayon",
+          "thing": "red-crayon",
+          "reply": {
+            "face": "shy",
+            "act": "Pointing with the voice at the line that is already there.",
+            "en": "This is red. We drew that one. Find green.",
+            "ne": "यो त रातो, कोरिसक्यौँ। अब हरियो खोज।"
+          }
+        },
+        {
+          "id": "blue-crayon",
+          "thing": "blue-crayon",
+          "reply": {
+            "face": "warm",
+            "act": "Close, but the turn of this one is still to come.",
+            "en": "This is blue. It comes last. Find green.",
+            "ne": "यो त निलो, अन्तिममा आउँछ। अब हरियो खोज।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "same",
+      "type": "match",
+      "help": "together",
+      "ask": {
+        "face": "warm",
+        "act": "Spreading three treasures from the garden beside the crayons.",
+        "en": "Let’s draw these too. Match the colours.",
+        "ne": "यी पनि चित्रमा राखौँ। उस्तै रङ मिलाऊ।"
+      },
+      "pairs": [
+        {
+          "id": "rose",
+          "a": {"thing": "rose", "text": {"face": "warm", "act": "A little sniff of the flower first. Lean on the last word.", "all": "The rose is red."}},
+          "b": {"thing": "red-crayon"}
+        },
+        {
+          "id": "banana",
+          "a": {"thing": "banana", "text": {"face": "glad", "act": "Hungry for it. Lean on the last word.", "all": "The banana is yellow."}},
+          "b": {"thing": "yellow-crayon"}
+        },
+        {
+          "id": "leaf",
+          "a": {"thing": "leaf", "text": {"face": "curious", "act": "Holding it up to the light. Lean on the last word.", "all": "The leaf is green."}},
+          "b": {"thing": "green-crayon"}
+        }
+      ],
+      "reply": {
+        "face": "curious",
+        "act": "Holding the two side by side and squinting.",
+        "en": "Look at both. Are the colours the same?",
+        "ne": "दुवै हेर त। रङ उस्तै छ?"
+      }
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": ["alone"],
+      "ask": {"by": "friend", "face": "glad", "act": "One last line to go. Hand out, excited.", "all": "And now blue, please!"},
+      "options": [
+        {
+          "id": "red-crayon",
+          "thing": "red-crayon",
+          "reply": {
+            "face": "warm",
+            "act": "Tapping the top line of the drawing.",
+            "en": "This is red, like the rose. Find blue.",
+            "ne": "यो त रातो, गुलाफजस्तो। निलो खोज।"
+          }
+        },
+        {
+          "id": "green-crayon",
+          "thing": "green-crayon",
+          "reply": {
+            "face": "warm",
+            "act": "Running a finger along the leaf.",
+            "en": "This is green, like the leaf. Find blue.",
+            "ne": "यो त हरियो, पातजस्तो। निलो खोज।"
+          }
+        },
+        {"id": "blue-crayon", "thing": "blue-crayon", "right": true}
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "ask": {"face": "curious", "act": "Looking round the yard for something to draw. No pointing in the voice.", "all": "Find something yellow!"},
+      "options": [
+        {
+          "id": "leaf",
+          "thing": "leaf",
+          "reply": {
+            "face": "warm",
+            "act": "Laying the leaf on the green line: a perfect match.",
+            "en": "The leaf is green. What is yellow?",
+            "ne": "पात त हरियो छ। पहेँलो कुन हो?"
+          }
+        },
+        {"id": "banana", "thing": "banana", "right": true},
+        {
+          "id": "rose",
+          "thing": "rose",
+          "reply": {
+            "face": "warm",
+            "act": "Holding the rose to the red line.",
+            "en": "The rose is red. What is yellow?",
+            "ne": "गुलाफ त रातो छ। पहेँलो कुन हो?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "ask": {"by": "friend", "face": "curious", "act": "A guessing game, head on one side, rising at the end.", "all": "What is green?"},
+      "options": [
+        {"id": "leaf", "thing": "leaf", "right": true},
+        {
+          "id": "bucket",
+          "thing": "bucket",
+          "reply": {
+            "face": "shy",
+            "act": "Peeping into the bucket as if the colour were inside.",
+            "en": "The bucket is blue. What is green?",
+            "ne": "बाल्टिन त निलो छ। हरियो कुन हो?"
+          }
+        },
+        {
+          "id": "banana",
+          "thing": "banana",
+          "reply": {
+            "face": "warm",
+            "act": "Pretending to peel it, then laughing.",
+            "en": "The banana is yellow. What is green?",
+            "ne": "केरा त पहेँलो छ। हरियो कुन हो?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "thing": "rainbow-drawing",
+      "groups": [1],
+      "say": [
+        {
+          "face": "hush",
+          "act": "Looking up: the sky is empty. Quiet surprise, not sad.",
+          "en": "Oh! The rainbow in the sky is gone.",
+          "ne": "ए! आकाशको इन्द्रेणी त हराइसकेछ।"
+        },
+        {"face": "glad", "act": "Lifting the paper high, glowing with pride.", "en": "But ours is still here!", "ne": "तर हाम्रो त यहीँ छ!"},
+        {
+          "face": "curious",
+          "act": "Sending a friend off on a small hunt.",
+          "en": "Find something red at home. Say it:",
+          "ne": "अब घरमा रातो चिज खोज। अनि यसो भन:"
+        },
+        {"face": "glad", "act": "Triumphant, as if just having found it.", "all": "This is red!"}
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "Four English colour words: red, yellow, green, blue. The child finds the crayon by ear, then finds the colour in real things.",
+      "ne": "चार रङका अङ्ग्रेजी नाम: red (रातो), yellow (पहेँलो), green (हरियो), blue (निलो)। बच्चाले पहिले नाम सुनेर रङ चिन्छ, अनि त्यही रङ अरू चिजमा खोज्छ।"
+    },
+    "tryIt": {
+      "en": "Ask “What is red?” and let the child touch something red. Then swap. If the child often mixes up red and green, it may be the eyes, not the words: tell the teacher or a health worker.",
+      "ne": "“What is red?” भनी सोध्नुहोस् र बच्चालाई रातो चिज छुन दिनुहोस्। अनि पालो फेर्नुहोस्। रातो र हरियो छुट्याउन बारम्बार गाह्रो भए शब्द होइन, आँखाको कारण हुन सक्छ। शिक्षक वा स्वास्थ्यकर्मीलाई भन्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Nepali wording is a draft and needs a fluent check.",
+    "Next lessons: On the table (where things are; the first step is in g1-english-06); This is a bag, Is it a bag? Yes, it is; What is this?; Where do you live?; white, black, orange and other colours.",
+    "A real rainbow has more colours than these four. The drawing keeps their true order from the outside in: red, yellow, green, blue.",
+    "Some children cannot tell red from green. The picture captions should be spoken in English, and the player should not rely on colour alone.",
+    "The bucket picture is shared and must stay blue.",
+    "The words sky, sun and crayon appear only as passing words; nothing depends on them."
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "format": 1,
+  "id": "g1-maths-14",
+  "chapterId": "g1-maths-14",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "Who comes first?", "ne": "को पहिलो?"},
+  "goal": {"en": "Say who is first, second, third, fourth or fifth in a line.", "ne": "लहरमा को पहिलो, दोस्रो, तेस्रो, चौथो र पाँचौँ छ भन्ने।"},
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "goat": {"en": "Goat", "ne": "बाख्रा", "describe": "One friendly brown and white goat, standing, seen from the side."},
+    "cat": {"en": "Cat", "ne": "बिरालो", "describe": "One small striped cat, sitting, looking innocent."},
+    "ant": {"en": "Ant", "ne": "कमिला", "describe": "One friendly black ant, drawn large, from the side."},
+    "snail": {"en": "Snail", "ne": "शङ्खेकिरो", "describe": "One small brown snail with a round shell, smiling, seen from the side."},
+    "finish-flag": {
+      "en": "Finish flag",
+      "ne": "दौड सकिने झन्डा",
+      "describe": "One plain red cloth flag on a short bamboo pole stuck in the ground. No writing or symbols."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "goat"}, {"thing": "cat"}, {"thing": "chick"}, {"thing": "ant"}, {"thing": "snail"}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "A sports commentator with the biggest news of the day.",
+          "en": "Today is the great race!",
+          "ne": "आज ठूलो दौड हुँदै छ!"
+        },
+        {
+          "face": "curious",
+          "act": "Looking along the runners, stopping kindly at the smallest.",
+          "en": "The snail is running too. Who will win?",
+          "ne": "शङ्खेकिरो पनि दौडिन्छ रे। को जित्ला?"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "show": [{"thing": "finish-flag"}, {"thing": "chick"}, {"thing": "cat"}, {"thing": "ant"}, {"thing": "goat"}, {"thing": "snail"}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Finger on the flag, then sliding along the line.",
+          "en": "The race ends here, at the flag.",
+          "ne": "दौड यहाँ सकिन्छ, झन्डामा।"
+        }
+      ],
+      "lines": [
+        {
+          "thing": "chick",
+          "text": {"en": "1st", "ne": "पहिलो"},
+          "say": {"face": "glad", "act": "Arm up for the winner.", "en": "The chick is first.", "ne": "चल्ला पहिलो।"}
+        },
+        {
+          "thing": "cat",
+          "text": {"en": "2nd", "ne": "दोस्रो"},
+          "say": {"face": "warm", "act": "Nodding at the next one in.", "en": "The cat is second.", "ne": "बिरालो दोस्रो।"}
+        },
+        {
+          "thing": "ant",
+          "text": {"en": "3rd", "ne": "तेस्रो"},
+          "say": {"face": "glad", "act": "Impressed by such short legs.", "en": "The ant is third.", "ne": "कमिला तेस्रो।"}
+        },
+        {
+          "thing": "goat",
+          "text": {"en": "4th", "ne": "चौथो"},
+          "say": {
+            "face": "warm",
+            "act": "Amused: this one stopped for a snack.",
+            "en": "The goat ate grass. It is fourth.",
+            "ne": "बाख्रा घाँस खाँदै थियो। चौथो।"
+          }
+        },
+        {
+          "thing": "snail",
+          "text": {"en": "5th", "ne": "पाँचौँ"},
+          "say": {
+            "face": "glad",
+            "act": "Cheering the last one in just as loudly.",
+            "en": "And the snail is fifth. Well run!",
+            "ne": "अनि शङ्खेकिरो पाँचौँ। स्याबास!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "second",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "finish-flag"}, {"thing": "chick"}, {"thing": "cat"}, {"thing": "ant"}, {"thing": "goat"}, {"thing": "snail"}],
+      "ask": {"face": "curious", "act": "Looking back at the same line, clear on the place.", "en": "Who came second?", "ne": "दोस्रो को आयो?"},
+      "hint": {
+        "face": "hush",
+        "act": "Tracing along the line from the flag, letting the count hang.",
+        "en": "Start at the flag. First, then...",
+        "ne": "झन्डाबाट सुरु गर। पहिलो, अनि..."
+      },
+      "options": [
+        {
+          "id": "goat",
+          "thing": "goat",
+          "reply": {
+            "face": "warm",
+            "act": "Showing which end is the front, a hand on the flag.",
+            "en": "The goat is fourth. Start at the flag.",
+            "ne": "बाख्रा त चौथो हो। झन्डाबाट सुरु गर।"
+          }
+        },
+        {
+          "id": "chick",
+          "thing": "chick",
+          "reply": {
+            "face": "warm",
+            "act": "Agreeing about the winner, then looking just behind.",
+            "en": "The chick is first. Who came next?",
+            "ne": "चल्ला त पहिलो हो। त्यसपछि को आयो?"
+          }
+        },
+        {"id": "cat", "thing": "cat", "right": true}
+      ]
+    },
+    {
+      "id": "line-up",
+      "type": "order",
+      "help": "together",
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Announcing the second race through cupped hands.",
+          "en": "Race two! The goat is first.",
+          "ne": "अर्को दौड! बाख्रा पहिलो।"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Still announcing, a little breathless.",
+          "en": "The cat is second. The snail is third.",
+          "ne": "बिरालो दोस्रो। शङ्खेकिरो तेस्रो।"
+        }
+      ],
+      "ask": {
+        "face": "warm",
+        "act": "Pointing to three empty places beside the flag.",
+        "en": "Put them in order, first to third.",
+        "ne": "पहिलोदेखि तेस्रोसम्म मिलाएर राख।"
+      },
+      "hint": {
+        "face": "hush",
+        "act": "Reminding a friend of the winner, softly.",
+        "en": "The goat goes next to the flag.",
+        "ne": "बाख्रालाई झन्डाको छेउमा राख।"
+      },
+      "items": [{"id": "goat", "thing": "goat"}, {"id": "cat", "thing": "cat"}, {"id": "snail", "thing": "snail"}],
+      "reply": {
+        "face": "warm",
+        "act": "Going through it once more, one runner at a time.",
+        "en": "First the goat. Then the cat. Then the snail.",
+        "ne": "पहिले बाख्रा। अनि बिरालो। अनि शङ्खेकिरो।"
+      }
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "finish-flag"}, {"thing": "goat"}, {"thing": "ant"}, {"thing": "cat"}, {"thing": "chick"}, {"thing": "snail"}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Patting a very small shell, proud of the progress.",
+          "en": "Third! The snail is getting faster.",
+          "ne": "तेस्रो! शङ्खेकिरो छिटो हुँदै छ।"
+        },
+        "alone",
+        {
+          "face": "warm",
+          "act": "Everybody is in again. Showing the flag, no more than that.",
+          "en": "A new race. Here is the flag.",
+          "ne": "नयाँ दौड। झन्डा यहाँ छ।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Eyes on the line, leaving the thinking to the friend.", "en": "Who came fourth?", "ne": "चौथो को आयो?"},
+      "options": [
+        {
+          "id": "ant",
+          "thing": "ant",
+          "reply": {
+            "face": "warm",
+            "act": "Walking back to the flag to begin there.",
+            "en": "The ant is second. Start at the flag.",
+            "ne": "कमिला त दोस्रो हो। झन्डाबाट सुरु गर।"
+          }
+        },
+        {"id": "chick", "thing": "chick", "right": true},
+        {
+          "id": "snail",
+          "thing": "snail",
+          "reply": {
+            "face": "warm",
+            "act": "A kind pat for the last runner, then one step forward.",
+            "en": "The snail is fifth. Who is just before it?",
+            "ne": "शङ्खेकिरो त पाँचौँ हो। त्यसको ठीक अगाडि को?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "goat"}, {"thing": "snail"}, {"thing": "cat"}, {"thing": "ant"}, {"thing": "chick"}, {"thing": "finish-flag"}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Spinning round to look the other way, playful surprise.",
+          "en": "Now they run the other way!",
+          "ne": "अब त उल्टोतिर दौडिए!"
+        },
+        {
+          "face": "warm",
+          "act": "Pointing across to the far side, plain and helpful.",
+          "en": "Look, the flag is on this side.",
+          "ne": "हेर, झन्डा यता छ।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Leaning on the place word, giving nothing away.", "en": "Who came fifth?", "ne": "पाँचौँ को आयो?"},
+      "options": [
+        {"id": "goat", "thing": "goat", "right": true},
+        {
+          "id": "chick",
+          "thing": "chick",
+          "reply": {
+            "face": "warm",
+            "act": "Following the line to the flag to show where first is.",
+            "en": "The chick is by the flag. It is first.",
+            "ne": "चल्ला त झन्डाकै छेउमा छ। त्यो पहिलो हो।"
+          }
+        },
+        {
+          "id": "snail",
+          "thing": "snail",
+          "reply": {
+            "face": "glad",
+            "act": "Delighted for the snail, then a glance behind it.",
+            "en": "The snail is fourth now! Who is after it?",
+            "ne": "शङ्खेकिरो त चौथो भयो! त्यसको पछि को?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "order",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "face": "hush",
+          "act": "Whispering, because the cat has curled up on the track.",
+          "en": "The last race. The cat fell asleep!",
+          "ne": "अन्तिम दौड। बिरालो त निदायो!"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Shouting over the noise, barely believing the news. A gap after each place.",
+          "en": "The goat is third. The snail is first!",
+          "ne": "बाख्रा तेस्रो। शङ्खेकिरो पहिलो!"
+        },
+        {"by": "friend", "face": "glad", "act": "Adding the last result, clear and quick.", "en": "The ant is second.", "ne": "कमिला दोस्रो।"}
+      ],
+      "ask": {
+        "face": "warm",
+        "act": "Pointing to the three places by the flag, trusting.",
+        "en": "Put them in order, first to third.",
+        "ne": "पहिलोदेखि तेस्रोसम्म मिलाएर राख।"
+      },
+      "items": [{"id": "snail", "thing": "snail"}, {"id": "ant", "thing": "ant"}, {"id": "goat", "thing": "goat"}],
+      "reply": {
+        "face": "warm",
+        "act": "Repeating the news calmly, a pause after each runner.",
+        "en": "Snail first. Ant second. Goat third.",
+        "ne": "शङ्खेकिरो पहिलो। कमिला दोस्रो। बाख्रा तेस्रो।"
+      }
+    },
+    {
+      "id": "row",
+      "type": "do",
+      "help": "together",
+      "materials": [{"en": "Five different small things", "ne": "पाँच वटा फरक-फरक साना चिज"}],
+      "say": [
+        {"face": "glad", "act": "Looking around the room for runners.", "en": "Put five things in a line.", "ne": "पाँच वटा चिज लहरै राख।"},
+        {
+          "face": "warm",
+          "act": "Choosing a starting end with a tap on the floor.",
+          "en": "Choose the front. Touch the first one.",
+          "ne": "अगाडि कुन हो, छान। पहिलो चिज छोऊ।"
+        },
+        {
+          "face": "curious",
+          "act": "Testing playfully, rising at the end.",
+          "en": "Now touch the third. And the fifth?",
+          "ne": "अब तेस्रो छोऊ। अनि पाँचौँ?"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Lifting the winner very gently onto one palm.",
+          "en": "The snail is first! Hooray!",
+          "ne": "शङ्खेकिरो पहिलो! हुर्रे!"
+        },
+        {
+          "face": "hush",
+          "act": "Whispering beside the sleeping cat, a giggle held back.",
+          "en": "Shh. The cat still thinks it's winning.",
+          "ne": "श्श! बिरालो सपनामा अझै दौडिँदै छ।"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: first, second and third tell the place in a line, not how many. The place depends on which end you start from.",
+      "ne": "एउटै कुरा: पहिलो, दोस्रो, तेस्रोले लहरमा कुन ठाउँमा छ भन्ने बताउँछ, कति वटा भन्ने होइन। कुन छेउबाट सुरु गर्ने भन्नेले ठाउँ बदलिन्छ।"
+    },
+    "tryIt": {
+      "en": "Line up five kitchen things. Agree which end is the front. Ask for the second, then the fourth. Now start from the other end and ask again.",
+      "ne": "भान्साका पाँच वटा चिज लहरै राख्नुहोस्। कुन छेउ अगाडि हो, सँगै तय गर्नुहोस्। दोस्रो, अनि चौथो माग्नुहोस्। अब अर्को छेउबाट सुरु गरेर फेरि सोध्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Scope: curriculum, places from first to tenth. This lesson takes first to fifth. Next lessons: sixth to tenth; “three” against “third”; reading and writing १औँ-style forms if the school uses them.",
+    "Checked against the pictures. Race 1: chick, cat, ant, goat, snail. Race 3: goat, ant, cat, chick, snail. Race 4 from the flag: chick, ant, cat, snail, goat.",
+    "Misconception: counting from the wrong end. The option goat in second, ant in alone1 and chick in alone2 are what that gives.",
+    "The show row must be drawn left to right in the order written. The flag marks the front.",
+    "शङ्खेकिरो is the word used for snail; check that children know it (चिप्लेकिरा is the slug, and in some places also the snail)."
+  ]
+}

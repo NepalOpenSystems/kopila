@@ -1,0 +1,145 @@
+{
+ "grade": 8,
+ "subject": "english",
+ "title": {
+  "en": "English",
+  "ne": "अङ्ग्रेजी"
+ },
+ "status": "mirror",
+ "source": "CDC English Curriculum, Grades 6-8, no year shown, https://drmathnp.com/wp-content/uploads/2023/10/Nepali-1.pdf",
+ "chapters": [
+  {
+   "id": "g8-english-01",
+   "title": {
+    "en": "Asking for information and repetition"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-english-02",
+   "title": {
+    "en": "Permission"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-english-03",
+   "title": {
+    "en": "Requesting and responding"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-english-04",
+   "title": {
+    "en": "Talking about personal experiences"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-english-05",
+   "title": {
+    "en": "Persuading"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-english-06",
+   "title": {
+    "en": "Getting things done"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-english-07",
+   "title": {
+    "en": "Expressing predictions"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-english-08",
+   "title": {
+    "en": "Talking about the past"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-english-09",
+   "title": {
+    "en": "Making comparison and contrast"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-english-10",
+   "title": {
+    "en": "Making an invitation and responding"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-english-11",
+   "title": {
+    "en": "Describing places, people and objects"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-english-12",
+   "title": {
+    "en": "Expressing likes, dislikes and preferences"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-english-13",
+   "title": {
+    "en": "Interpreting charts, graphs and tables"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-english-14",
+   "title": {
+    "en": "Expressing conditions"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-english-15",
+   "title": {
+    "en": "Giving explanation"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-english-16",
+   "title": {
+    "en": "Narrating a sequence of events"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-english-17",
+   "title": {
+    "en": "Making and accepting offers"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-english-18",
+   "title": {
+    "en": "Asking for and giving opinion"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-english-19",
+   "title": {
+    "en": "Reporting"
+   },
+   "topics": []
+  }
+ ]
+}

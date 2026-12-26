@@ -1,0 +1,156 @@
+{
+ "grade": 12,
+ "subject": "applied-maths",
+ "title": {
+  "en": "Applied Mathematics",
+  "ne": "प्रयोगात्मक गणित"
+ },
+ "status": "official",
+ "source": "CDC Secondary Curriculum, Part 5 (optional subjects), 2076 BS, https://giwmscdnone.gov.np/media/pdf_upload/Secondary%20Education%20Curriculum,%202076%20Grade%2011-12%20Part%205%20(Optional%20Subject)_txyddsj.pdf",
+ "chapters": [
+  {
+   "id": "g12-applied-maths-01",
+   "title": {
+    "en": "Data Handling"
+   },
+   "topics": [
+    {
+     "id": "g12-applied-maths-01-01",
+     "title": {
+      "en": "Correlation"
+     }
+    },
+    {
+     "id": "g12-applied-maths-01-02",
+     "title": {
+      "en": "Regression"
+     }
+    },
+    {
+     "id": "g12-applied-maths-01-03",
+     "title": {
+      "en": "Skewness"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-applied-maths-02",
+   "title": {
+    "en": "Measurement"
+   },
+   "topics": [
+    {
+     "id": "g12-applied-maths-02-01",
+     "title": {
+      "en": "Length"
+     }
+    },
+    {
+     "id": "g12-applied-maths-02-02",
+     "title": {
+      "en": "Volume"
+     }
+    },
+    {
+     "id": "g12-applied-maths-02-03",
+     "title": {
+      "en": "Area"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-applied-maths-03",
+   "title": {
+    "en": "Consumer Mathematics"
+   },
+   "topics": [
+    {
+     "id": "g12-applied-maths-03-01",
+     "title": {
+      "en": "Loans and investment"
+     }
+    },
+    {
+     "id": "g12-applied-maths-03-02",
+     "title": {
+      "en": "Insurance"
+     }
+    },
+    {
+     "id": "g12-applied-maths-03-03",
+     "title": {
+      "en": "Taxation and VAT"
+     }
+    },
+    {
+     "id": "g12-applied-maths-03-04",
+     "title": {
+      "en": "Stock market and dividends"
+     }
+    },
+    {
+     "id": "g12-applied-maths-03-05",
+     "title": {
+      "en": "Inflation"
+     }
+    },
+    {
+     "id": "g12-applied-maths-03-06",
+     "title": {
+      "en": "Budgeting"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-applied-maths-04",
+   "title": {
+    "en": "Selecting the Best Value/Alternative"
+   },
+   "topics": [
+    {
+     "id": "g12-applied-maths-04-01",
+     "title": {
+      "en": "Linear programming"
+     }
+    },
+    {
+     "id": "g12-applied-maths-04-02",
+     "title": {
+      "en": "Decision making under uncertainty"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-applied-maths-05",
+   "title": {
+    "en": "Selection and Arrangements"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-applied-maths-06",
+   "title": {
+    "en": "Probability and Prediction"
+   },
+   "topics": [
+    {
+     "id": "g12-applied-maths-06-01",
+     "title": {
+      "en": "Conditional probability"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-applied-maths-07",
+   "title": {
+    "en": "Linear Modeling"
+   },
+   "topics": []
+  }
+ ]
+}

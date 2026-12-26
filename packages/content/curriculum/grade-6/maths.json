@@ -1,0 +1,206 @@
+{
+ "grade": 6,
+ "subject": "maths",
+ "title": {
+  "en": "Mathematics",
+  "ne": "गणित"
+ },
+ "status": "official",
+ "source": "Ganit, Grade 6, 2078 BS, https://moecdc.gov.np/category/textbook--g-/?page=7",
+ "chapters": [
+  {
+   "id": "g6-maths-01",
+   "title": {
+    "en": "Sets",
+    "ne": "समूह"
+   },
+   "topics": [
+    {
+     "id": "g6-maths-01-01",
+     "title": {
+      "en": "Sets",
+      "ne": "समूह"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-maths-02",
+   "title": {
+    "en": "Arithmetic",
+    "ne": "अङ्क गणित"
+   },
+   "topics": [
+    {
+     "id": "g6-maths-02-01",
+     "title": {
+      "en": "Whole numbers",
+      "ne": "पूर्ण सङ्ख्या"
+     }
+    },
+    {
+     "id": "g6-maths-02-02",
+     "title": {
+      "en": "Integers",
+      "ne": "पूर्णाङ्कहरू"
+     }
+    },
+    {
+     "id": "g6-maths-02-03",
+     "title": {
+      "en": "Fractions",
+      "ne": "भिन्न"
+     }
+    },
+    {
+     "id": "g6-maths-02-04",
+     "title": {
+      "en": "Decimals",
+      "ne": "दशमलव"
+     }
+    },
+    {
+     "id": "g6-maths-02-05",
+     "title": {
+      "en": "Percentage",
+      "ne": "प्रतिशत"
+     }
+    },
+    {
+     "id": "g6-maths-02-06",
+     "title": {
+      "en": "Profit and loss",
+      "ne": "नाफा र नोक्सान"
+     }
+    },
+    {
+     "id": "g6-maths-02-07",
+     "title": {
+      "en": "Unitary method",
+      "ne": "ऐकिक नियम"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-maths-03",
+   "title": {
+    "en": "Mensuration",
+    "ne": "क्षेत्रमिति"
+   },
+   "topics": [
+    {
+     "id": "g6-maths-03-01",
+     "title": {
+      "en": "Distance",
+      "ne": "दुरी"
+     }
+    },
+    {
+     "id": "g6-maths-03-02",
+     "title": {
+      "en": "Perimeter, area and volume",
+      "ne": "परिमिति, क्षेत्रफल र आयतन"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-maths-04",
+   "title": {
+    "en": "Algebra",
+    "ne": "बीजगणित"
+   },
+   "topics": [
+    {
+     "id": "g6-maths-04-01",
+     "title": {
+      "en": "Indices",
+      "ne": "घाताङ्क"
+     }
+    },
+    {
+     "id": "g6-maths-04-02",
+     "title": {
+      "en": "Algebraic expressions",
+      "ne": "बीजीय अभिव्यञ्जक"
+     }
+    },
+    {
+     "id": "g6-maths-04-03",
+     "title": {
+      "en": "Equations, inequalities and graphs",
+      "ne": "समीकरण, असमानता र लेखाचित्र"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-maths-05",
+   "title": {
+    "en": "Geometry",
+    "ne": "ज्यामिति"
+   },
+   "topics": [
+    {
+     "id": "g6-maths-05-01",
+     "title": {
+      "en": "Lines and angles",
+      "ne": "रेखा र कोणहरू"
+     }
+    },
+    {
+     "id": "g6-maths-05-02",
+     "title": {
+      "en": "Plane figures",
+      "ne": "समतलीय आकृति"
+     }
+    },
+    {
+     "id": "g6-maths-05-03",
+     "title": {
+      "en": "Circle",
+      "ne": "वृत्त"
+     }
+    },
+    {
+     "id": "g6-maths-05-04",
+     "title": {
+      "en": "Solid objects",
+      "ne": "ठोस वस्तुहरू"
+     }
+    },
+    {
+     "id": "g6-maths-05-05",
+     "title": {
+      "en": "Coordinate geometry",
+      "ne": "निर्देशाङ्क ज्यामिति"
+     }
+    },
+    {
+     "id": "g6-maths-05-06",
+     "title": {
+      "en": "Symmetry and tessellation",
+      "ne": "सममिति र टेसेलेसन"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-maths-06",
+   "title": {
+    "en": "Statistics",
+    "ne": "तथ्याङ्क शास्त्र"
+   },
+   "topics": [
+    {
+     "id": "g6-maths-06-01",
+     "title": {
+      "en": "Statistics",
+      "ne": "तथ्याङ्क शास्त्र"
+     }
+    }
+   ]
+  }
+ ]
+}

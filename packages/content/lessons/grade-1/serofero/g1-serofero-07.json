@@ -1,0 +1,352 @@
+{
+  "format": 1,
+  "id": "g1-serofero-07",
+  "chapterId": "g1-serofero-07",
+  "topics": ["g1-serofero-07-01"],
+  "grade": 1,
+  "subject": "serofero",
+  "title": {"en": "A letter with no words", "ne": "अक्षर नभएको चिठी"},
+  "goal": {"en": "Draw straight, round and wavy lines and use them to make a picture.", "ne": "सिधा, गोलो र बाङ्गोटिङ्गो रेखा कोर्ने र तिनैले चित्र बनाउने।"},
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "lines": {
+    "which-line": {"face": "curious", "act": "Pencil in the air, about to draw; no hint.", "en": "Which line shall I draw?", "ne": "म कुन रेखा कोरूँ?"}
+  },
+  "things": {
+    "river": {"en": "River", "ne": "खोला", "describe": "One blue river winding through green land, seen from above, with two clear smooth bends."},
+    "straight-line": {"en": "Straight line", "ne": "सिधा रेखा", "describe": "One thick, perfectly straight line lying flat from left to right. Nothing else."},
+    "round-line": {"en": "Round line", "ne": "गोलो रेखा", "describe": "One thick line that goes round and closes into a circle, empty inside."},
+    "wavy-line": {"en": "Wavy line", "ne": "बाङ्गोटिङ्गो रेखा", "describe": "One thick line with three smooth waves. No sharp corners. Nothing else."},
+    "house": {"en": "House", "ne": "घर", "describe": "One small house with a door, a window and a tin roof, seen from the front."},
+    "orange": {"en": "Orange", "ne": "सुन्तला", "describe": "One round, ripe orange with a short stem and one green leaf."},
+    "bamboo-stick": {"en": "Bamboo stick", "ne": "बाँसको लट्ठी", "describe": "One plain, perfectly straight bamboo stick standing upright, no handle or hook."},
+    "picture-note": {
+      "en": "Picture note",
+      "ne": "चित्रको चिठी",
+      "describe": "A sheet of paper with a child’s simple pencil drawing: a house, a sun, a winding river, an orange and an upright stick. No letters."
+    }
+  },
+  "steps": [
+    {
+      "id": "going",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "river"}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Basket on the arm, ready to set off.",
+          "en": "Come, let’s go to the river.",
+          "ne": "हिँड, खोलातिर जाऔँ।"
+        },
+        {
+          "face": "curious",
+          "act": "Stopping short at the door, a real worry.",
+          "en": "{friend} comes later with Father. How will they find us?",
+          "ne": "{friend} बुबासँग पछि आउँछ। हामीलाई कसरी भेट्टाउने?"
+        },
+        {
+          "face": "glad",
+          "act": "The idea arrives like a lamp being lit.",
+          "en": "I can’t write it yet. I’ll draw it!",
+          "ne": "मलाई लेख्न आउँदैन। चित्र बनाउँछु!"
+        }
+      ]
+    },
+    {
+      "id": "lines",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "straight-line",
+          "say": {
+            "face": "warm",
+            "act": "Drawing it in one quick stroke while talking.",
+            "en": "This line is straight, like a tight rope.",
+            "ne": "यो सिधा रेखा। तन्काएको डोरीजस्तो।"
+          }
+        },
+        {
+          "thing": "round-line",
+          "say": {
+            "face": "glad",
+            "act": "The voice goes round with the pencil and lands where it began.",
+            "en": "This one is round, like a full moon.",
+            "ne": "यो गोलो रेखा। पूर्णिमाको जूनजस्तो।"
+          }
+        },
+        {
+          "thing": "wavy-line",
+          "say": {
+            "face": "hush",
+            "act": "Slithering the words along, playful.",
+            "en": "This one is wavy, like a snake.",
+            "ne": "यो बाङ्गोटिङ्गो रेखा। सर्प हिँडेजस्तो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wall",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "house"}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Smoothing the paper flat, setting to work.",
+          "en": "First, our house. I’ll draw its wall.",
+          "ne": "पहिले हाम्रो घर। म भित्ता बनाउँछु।"
+        }
+      ],
+      "ask": "which-line",
+      "options": [
+        {
+          "id": "wavy-line",
+          "thing": "wavy-line",
+          "text": {"face": "warm", "act": "Naming one line: wobbling up and down along it.", "en": "Wavy line", "ne": "बाङ्गोटिङ्गो रेखा"},
+          "reply": {
+            "face": "shy",
+            "act": "Swaying as if the house were about to tip over.",
+            "en": "Oh no, a wobbly wall! It may fall down!",
+            "ne": "अबुई, हल्लिने भित्ता! घर ढल्छ कि!"
+          }
+        },
+        {
+          "id": "round-line",
+          "thing": "round-line",
+          "text": {"face": "warm", "act": "Naming one line: the voice makes a loop.", "en": "Round line", "ne": "गोलो रेखा"},
+          "reply": {
+            "face": "glad",
+            "act": "Giggling as the house rolls off down the hill.",
+            "en": "A round wall? The house will roll away!",
+            "ne": "गोलो भित्ता? घर त गुडेर जान्छ!"
+          }
+        },
+        {
+          "id": "straight-line",
+          "thing": "straight-line",
+          "text": {"face": "warm", "act": "Naming one line: quick and firm, like a taut string.", "en": "Straight line", "ne": "सिधा रेखा"},
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": "draw-wall",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"en": "|", "ne": "|"},
+      "say": [
+        {
+          "face": "warm",
+          "act": "Side by side over the paper, slow and steady.",
+          "en": "You draw it. Go from top to bottom.",
+          "ne": "तिमी कोर। माथिबाट तल आऊ।"
+        }
+      ]
+    },
+    {
+      "id": "draw-sun",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"en": "○", "ne": "○"},
+      "say": [
+        {"face": "glad", "act": "Squinting up at the bright sky.", "en": "Now the sun above the house!", "ne": "अब घरमाथि घाम!"},
+        {
+          "face": "warm",
+          "act": "Following the finger all the way round, finishing pleased.",
+          "en": "Go round, back to where you began.",
+          "ne": "गोलो घुमेर सुरु गरेकै ठाउँमा आऊ।"
+        }
+      ]
+    },
+    {
+      "id": "alone-river",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "river"}],
+      "say": [
+        "alone",
+        {
+          "face": "hush",
+          "act": "Listening to the water, tracing its bends in the air.",
+          "en": "Now the river. That’s where we are going.",
+          "ne": "अब खोला। हामी त्यहीँ जाने हो।"
+        }
+      ],
+      "ask": "which-line",
+      "options": [
+        {
+          "id": "straight-line",
+          "thing": "straight-line",
+          "text": {"face": "warm", "act": "Naming one line: quick and firm, like a taut string.", "en": "Straight line", "ne": "सिधा रेखा"},
+          "reply": {
+            "face": "curious",
+            "act": "Following the bank with a finger, surprised at each bend.",
+            "en": "Look at the river. Does it bend?",
+            "ne": "खोला हेर त। कतै मोडिएको छ?"
+          }
+        },
+        {
+          "id": "wavy-line",
+          "thing": "wavy-line",
+          "text": {"face": "warm", "act": "Naming one line: wobbling up and down along it.", "en": "Wavy line", "ne": "बाङ्गोटिङ्गो रेखा"},
+          "right": true
+        },
+        {
+          "id": "round-line",
+          "thing": "round-line",
+          "text": {"face": "warm", "act": "Naming one line: the voice makes a loop.", "en": "Round line", "ne": "गोलो रेखा"},
+          "reply": {
+            "face": "glad",
+            "act": "Walking in circles, getting dizzy.",
+            "en": "Then the water goes round and round! Look again.",
+            "ne": "पानी त घुमेको घुम्यै हुन्छ! फेरि हेर।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone-orange",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "orange"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Sniffing the fruit in the basket, mouth watering.",
+          "en": "We are taking oranges. I’ll draw one!",
+          "ne": "सुन्तला पनि लैजाँदै छौँ। एउटा बनाउँछु!"
+        }
+      ],
+      "ask": "which-line",
+      "options": [
+        {
+          "id": "round-line",
+          "thing": "round-line",
+          "text": {"face": "warm", "act": "Naming one line: the voice makes a loop.", "en": "Round line", "ne": "गोलो रेखा"},
+          "right": true
+        },
+        {
+          "id": "straight-line",
+          "thing": "straight-line",
+          "text": {"face": "warm", "act": "Naming one line: quick and firm, like a taut string.", "en": "Straight line", "ne": "सिधा रेखा"},
+          "reply": {
+            "face": "curious",
+            "act": "Turning the orange about, hunting for a flat side.",
+            "en": "Run your finger around an orange. Is it straight?",
+            "ne": "सुन्तलाको वरिपरि औँला घुमाऊ। सिधा छ र?"
+          }
+        },
+        {
+          "id": "wavy-line",
+          "thing": "wavy-line",
+          "text": {"face": "warm", "act": "Naming one line: wobbling up and down along it.", "en": "Wavy line", "ne": "बाङ्गोटिङ्गो रेखा"},
+          "reply": {
+            "face": "curious",
+            "act": "Feeling the smooth edge, amused.",
+            "en": "That goes up and down. Is an orange like that?",
+            "ne": "यो त तलमाथि गर्छ। सुन्तला त्यस्तो हुन्छ र?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone-stick",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "bamboo-stick"}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Already outside, tapping about for it.",
+          "en": "Wait, my bamboo stick! Draw that too.",
+          "ne": "पर्ख, मेरो बाँसको लट्ठी! त्यो पनि बनाऊ।"
+        }
+      ],
+      "ask": "which-line",
+      "options": [
+        {
+          "id": "round-line",
+          "thing": "round-line",
+          "text": {"face": "warm", "act": "Naming one line: the voice makes a loop.", "en": "Round line", "ne": "गोलो रेखा"},
+          "reply": {
+            "face": "glad",
+            "act": "Laughing at a stick bent into a hoop.",
+            "en": "A round stick is a wheel! Look at it again.",
+            "ne": "गोलो लट्ठी त पाङ्ग्रा भयो! फेरि हेर।"
+          }
+        },
+        {
+          "id": "wavy-line",
+          "thing": "wavy-line",
+          "text": {"face": "warm", "act": "Naming one line: wobbling up and down along it.", "en": "Wavy line", "ne": "बाङ्गोटिङ्गो रेखा"},
+          "reply": {
+            "face": "shy",
+            "act": "Pretending to lean on a wobbly stick and tipping over.",
+            "en": "I leaned on it and it bent! Look again.",
+            "ne": "टेक्यो कि लच्किने लट्ठी! फेरि हेर।"
+          }
+        },
+        {
+          "id": "straight-line",
+          "thing": "straight-line",
+          "text": {"face": "warm", "act": "Naming one line: quick and firm, like a taut string.", "en": "Straight line", "ne": "सिधा रेखा"},
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [{"thing": "picture-note"}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Arriving with Father, waving the paper from far off.",
+          "en": "Found you! House, sun, river. I read it all!",
+          "ne": "भेट्टाएँ! घर, घाम, खोला। सबै बुझेँ!"
+        },
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Turning the paper upside down, embarrassed grin.",
+          "en": "But why did you draw a toothpick?",
+          "ne": "तर यो सिन्का किन बनाएको?"
+        },
+        {"face": "glad", "act": "Helpless giggles at the poor stick.", "en": "That’s {elder}’s stick!", "ne": "त्यो त {elder}को लट्ठी हो!"},
+        {
+          "face": "warm",
+          "act": "Handing over the pencil, then curious what will appear.",
+          "en": "Now draw your own letter with no words.",
+          "ne": "अब तिमी पनि अक्षर नभएको चिठी बनाऊ।"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: every drawing starts with a few kinds of line. A child who cannot write yet can already tell someone something by drawing.",
+      "ne": "एउटै कुरा: जुनसुकै चित्र केही थरी रेखाबाटै बन्छ। लेख्न नजान्ने बच्चाले पनि चित्र बनाएर आफ्नो कुरा भन्न सक्छ।"
+    },
+    "tryIt": {
+      "en": "With chalk, a pencil, or a stick in the dust, draw straight, round and wavy lines big enough to use the whole arm. Then let the child draw a message and guess what it says. Ask about it; don’t correct it.",
+      "ne": "चक, पेन्सिल वा धुलोमा सिन्काले सिधा, गोलो र बाङ्गोटिङ्गो रेखा ठूला-ठूला कोर्नुहोस्। अनि बच्चालाई चित्रको चिठी बनाउन दिनुहोस् र के भनेको होला, अनुमान गर्नुहोस्। नसच्याउनुहोस्, बरु चित्रबारे सोध्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Scope: the topic “Line drawing” and the Grade 1 scope item on drawing thick, thin, straight and crooked lines and drawing freely.",
+    "The guide goes to the river with {elder}, and {friend} comes with Father; no child is at the water alone. The spoken Father is not a cast role.",
+    "The two trace steps use | and ○ as glyphs. The app needs stroke paths for them; ○ starts and ends at the top.",
+    "Check: “गोलो रेखा” for a closed round line, and “तलमाथि गर्छ” for a wave.",
+    "Next lessons: drawing our house and colouring it; making things from clay or dough; printing and pressing shapes; circle and chasing games; clapping, singing, local instruments and dancing."
+  ]
+}

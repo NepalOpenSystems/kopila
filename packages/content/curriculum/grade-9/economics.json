@@ -1,0 +1,178 @@
+{
+ "grade": 9,
+ "subject": "economics",
+ "title": {
+  "en": "Economics",
+  "ne": "अर्थशास्त्र"
+ },
+ "status": "official",
+ "source": "Economics, Grade 9, 2081 BS, https://moecdc.gov.np/category/textbook--g-/?page=14",
+ "chapters": [
+  {
+   "id": "g9-economics-01",
+   "title": {
+    "en": "Basic Concepts of Economics and Allocation of Resources",
+    "ne": "अर्थशास्त्रको आधारभूत अवधारणा र साधनको बाँडफाँट"
+   },
+   "topics": [
+    {
+     "id": "g9-economics-01-01",
+     "title": {
+      "en": "Meaning and Definition of Economics",
+      "ne": "अर्थशास्त्रको अर्थ र परिभाषा"
+     }
+    },
+    {
+     "id": "g9-economics-01-02",
+     "title": {
+      "en": "Subject Matter and Nature of Economics",
+      "ne": "अर्थशास्त्रको विषयवस्तु र प्रकृति"
+     }
+    },
+    {
+     "id": "g9-economics-01-03",
+     "title": {
+      "en": "Goods and Services",
+      "ne": "वस्तु तथा सेवा"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-economics-02",
+   "title": {
+    "en": "Micro Economics",
+    "ne": "व्यष्टि अर्थशास्त्र"
+   },
+   "topics": [
+    {
+     "id": "g9-economics-02-01",
+     "title": {
+      "en": "Utility",
+      "ne": "उपयोगिता"
+     }
+    },
+    {
+     "id": "g9-economics-02-02",
+     "title": {
+      "en": "Demand and Supply",
+      "ne": "माग र पूर्ति"
+     }
+    },
+    {
+     "id": "g9-economics-02-03",
+     "title": {
+      "en": "Factors of Production",
+      "ne": "उत्पादनका साधन"
+     }
+    },
+    {
+     "id": "g9-economics-02-04",
+     "title": {
+      "en": "Production",
+      "ne": "उत्पादन"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-economics-03",
+   "title": {
+    "en": "Macroeconomics",
+    "ne": "समष्टि अर्थशास्त्र"
+   },
+   "topics": [
+    {
+     "id": "g9-economics-03-01",
+     "title": {
+      "en": "National Income",
+      "ne": "राष्ट्रिय आय"
+     }
+    },
+    {
+     "id": "g9-economics-03-02",
+     "title": {
+      "en": "Money",
+      "ne": "मुद्रा"
+     }
+    },
+    {
+     "id": "g9-economics-03-03",
+     "title": {
+      "en": "Bank and Financial Institutions",
+      "ne": "बैङ्क तथा वित्तीय संस्था"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-economics-04",
+   "title": {
+    "en": "Development Economics",
+    "ne": "विकास अर्थशास्त्र"
+   },
+   "topics": [
+    {
+     "id": "g9-economics-04-01",
+     "title": {
+      "en": "Economic Growth and Development",
+      "ne": "आर्थिक वृद्धि र विकास"
+     }
+    },
+    {
+     "id": "g9-economics-04-02",
+     "title": {
+      "en": "Contemporary Issues of Economic Development",
+      "ne": "आर्थिक विकासका समसामयिक मुद्दा"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-economics-05",
+   "title": {
+    "en": "Nepal's Economy",
+    "ne": "नेपालको अर्थतन्त्र"
+   },
+   "topics": [
+    {
+     "id": "g9-economics-05-01",
+     "title": {
+      "en": "Nepal's Economy and Economic Activities",
+      "ne": "नेपालको अर्थतन्त्र र आर्थिक क्रियाकलाप"
+     }
+    },
+    {
+     "id": "g9-economics-05-02",
+     "title": {
+      "en": "Potential Sectors of Nepal's Economic Development",
+      "ne": "नेपालको आर्थिक विकासका सम्भावनाका क्षेत्रहरू"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-economics-06",
+   "title": {
+    "en": "Quantitative Technique in Economics",
+    "ne": "अर्थशास्त्रमा परिमाणात्मक पद्धति"
+   },
+   "topics": [
+    {
+     "id": "g9-economics-06-01",
+     "title": {
+      "en": "Introduction to Statistics",
+      "ne": "तथ्याङ्कको परिचय"
+     }
+    },
+    {
+     "id": "g9-economics-06-02",
+     "title": {
+      "en": "Classification and Tabulation of Data",
+      "ne": "तथ्याङ्कको वर्गीकरण र तालिकीकरण"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "grade": 5,
+ "subject": "nepali",
+ "title": {
+  "en": "Nepali",
+  "ne": "नेपाली"
+ },
+ "status": "official",
+ "source": "Nepali, Grade 5, 2080 BS, https://moecdc.gov.np/category/textbook--g-/?page=5",
+ "chapters": [
+  {
+   "id": "g5-nepali-01",
+   "title": {
+    "en": "Nepali is good",
+    "ne": "नेपाली नै राम्रो"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-nepali-02",
+   "title": {
+    "en": "Nanisobha Nursery",
+    "ne": "नानीशोभा नर्सरी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-nepali-03",
+   "title": {
+    "en": "Means of communication",
+    "ne": "सञ्चारका साधन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-nepali-04",
+   "title": {
+    "en": "An application to the headteacher",
+    "ne": "प्रधानाध्यापकलाई निवेदन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-nepali-05",
+   "title": {
+    "en": "Playwright Balkrishna Sama",
+    "ne": "नाटककार बालकृष्ण सम"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-nepali-06",
+   "title": {
+    "en": "Credit",
+    "ne": "जस"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-nepali-07",
+   "title": {
+    "en": "Shared property",
+    "ne": "साझा सम्पत्ति"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-nepali-08",
+   "title": {
+    "en": "The one who feeds us",
+    "ne": "अन्नदाता"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-nepali-09",
+   "title": {
+    "en": "Health and lifestyle",
+    "ne": "स्वास्थ्य र जीवनशैली"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-nepali-10",
+   "title": {
+    "en": "Jambiyang's birthday",
+    "ne": "जम्बियाङको जन्मदिन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-nepali-11",
+   "title": {
+    "en": "A letter to a niece",
+    "ne": "भान्जीलाई चिठी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-nepali-12",
+   "title": {
+    "en": "Matsya Pokhari in memory",
+    "ne": "सम्झनामा मत्स्यपोखरी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-nepali-13",
+   "title": {
+    "en": "Two days of competition",
+    "ne": "प्रतियोगिताका दुई दिन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-nepali-14",
+   "title": {
+    "en": "Butterfly or doll",
+    "ne": "पुतली"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-nepali-15",
+   "title": {
+    "en": "Robot village",
+    "ne": "रोबोट गाउँ"
+   },
+   "topics": []
+  }
+ ]
+}

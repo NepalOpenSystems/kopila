@@ -1,0 +1,513 @@
+{
+ "grade": 7,
+ "subject": "social",
+ "title": {
+  "en": "Social Studies and Human Values",
+  "ne": "सामाजिक अध्ययन तथा मानवमूल्य शिक्षा"
+ },
+ "status": "mirror",
+ "source": "Social Studies and Human Values, Grade 7, 2079 BS, https://media.edusanjal.com/u/grade-7-social-studies.pdf",
+ "chapters": [
+  {
+   "id": "g7-social-01",
+   "title": {
+    "en": "We and our society",
+    "ne": "हामी र हाम्रो समाज"
+   },
+   "topics": [
+    {
+     "id": "g7-social-01-01",
+     "title": {
+      "en": "Origin and development of society",
+      "ne": "समाजको उत्पत्ति र विकासक्रम"
+     }
+    },
+    {
+     "id": "g7-social-01-02",
+     "title": {
+      "en": "Socialisation",
+      "ne": "सामाजिकीकरण"
+     }
+    },
+    {
+     "id": "g7-social-01-03",
+     "title": {
+      "en": "Infrastructure for development: education and health",
+      "ne": "विकासका पूर्वाधार : शिक्षा र स्वास्थ्य"
+     }
+    },
+    {
+     "id": "g7-social-01-04",
+     "title": {
+      "en": "Infrastructure for development: transport and communication",
+      "ne": "विकासका पूर्वाधार : यातायात र सञ्चार"
+     }
+    },
+    {
+     "id": "g7-social-01-05",
+     "title": {
+      "en": "District coordination committee",
+      "ne": "जिल्ला समन्वय समिति"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-social-02",
+   "title": {
+    "en": "Our human values",
+    "ne": "हाम्रा मानव मूल्य मान्यता"
+   },
+   "topics": [
+    {
+     "id": "g7-social-02-01",
+     "title": {
+      "en": "Human values",
+      "ne": "मानव मूल्य"
+     }
+    },
+    {
+     "id": "g7-social-02-02",
+     "title": {
+      "en": "Our social customs",
+      "ne": "हाम्रा सामाजिक संस्कारहरू"
+     }
+    },
+    {
+     "id": "g7-social-02-03",
+     "title": {
+      "en": "Our religious customs",
+      "ne": "हाम्रा धार्मिक संस्कार"
+     }
+    },
+    {
+     "id": "g7-social-02-04",
+     "title": {
+      "en": "Our festivals",
+      "ne": "हाम्रा चाडपर्वहरू"
+     }
+    },
+    {
+     "id": "g7-social-02-05",
+     "title": {
+      "en": "Our cultural traditions",
+      "ne": "हाम्रा सांस्कृतिक रीतिरिवाज"
+     }
+    },
+    {
+     "id": "g7-social-02-06",
+     "title": {
+      "en": "Our dress and dishes",
+      "ne": "हाम्रा पहिरन र परिकार"
+     }
+    },
+    {
+     "id": "g7-social-02-07",
+     "title": {
+      "en": "Respect for the nation and protecting nationality",
+      "ne": "राष्ट्रको सम्मान र राष्ट्रियताको जगेर्ना"
+     }
+    },
+    {
+     "id": "g7-social-02-08",
+     "title": {
+      "en": "Our inspiring national figures",
+      "ne": "हाम्रा प्रेरणादायी राष्ट्रिय व्यक्तित्व"
+     }
+    },
+    {
+     "id": "g7-social-02-09",
+     "title": {
+      "en": "Child clubs",
+      "ne": "बालक्लब"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-social-03",
+   "title": {
+    "en": "Civic awareness, rights and duties",
+    "ne": "नागरिक चेतना, अधिकार र कर्तव्य"
+   },
+   "topics": [
+    {
+     "id": "g7-social-03-01",
+     "title": {
+      "en": "Basic elements of a state",
+      "ne": "राज्यका आधारभूत तत्त्व"
+     }
+    },
+    {
+     "id": "g7-social-03-02",
+     "title": {
+      "en": "Democratic culture",
+      "ne": "लोकतान्त्रिक संस्कार"
+     }
+    },
+    {
+     "id": "g7-social-03-03",
+     "title": {
+      "en": "Our constitution",
+      "ne": "हाम्रो संविधान"
+     }
+    },
+    {
+     "id": "g7-social-03-04",
+     "title": {
+      "en": "Human rights and fundamental rights",
+      "ne": "मानव अधिकार र मौलिक हक"
+     }
+    },
+    {
+     "id": "g7-social-03-05",
+     "title": {
+      "en": "Women's rights",
+      "ne": "महिला अधिकार"
+     }
+    },
+    {
+     "id": "g7-social-03-06",
+     "title": {
+      "en": "Work of the provincial government",
+      "ne": "प्रदेश सरकारका कार्य"
+     }
+    },
+    {
+     "id": "g7-social-03-07",
+     "title": {
+      "en": "Security bodies",
+      "ne": "सुरक्षा निकाय"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-social-04",
+   "title": {
+    "en": "Social problems and solutions",
+    "ne": "सामाजिक समस्या र समाधान"
+   },
+   "topics": [
+    {
+     "id": "g7-social-04-01",
+     "title": {
+      "en": "A civil society",
+      "ne": "सभ्य समाज"
+     }
+    },
+    {
+     "id": "g7-social-04-02",
+     "title": {
+      "en": "Solving social ills and problems",
+      "ne": "सामाजिक विकृति र समस्या समाधान"
+     }
+    },
+    {
+     "id": "g7-social-04-03",
+     "title": {
+      "en": "How to avoid social ills and problems",
+      "ne": "सामाजिक विकृति र समस्याबाट बच्ने उपाय"
+     }
+    },
+    {
+     "id": "g7-social-04-04",
+     "title": {
+      "en": "Role of organisations in solving social problems",
+      "ne": "सामाजिक समस्या समाधानमा सङ्घसंस्थाको भूमिका"
+     }
+    },
+    {
+     "id": "g7-social-04-05",
+     "title": {
+      "en": "Conflict management",
+      "ne": "द्वन्द्व व्यवस्थापन"
+     }
+    },
+    {
+     "id": "g7-social-04-06",
+     "title": {
+      "en": "Making peace",
+      "ne": "शान्ति स्थापना"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-social-05",
+   "title": {
+    "en": "Our past",
+    "ne": "हाम्रो विगत"
+   },
+   "topics": [
+    {
+     "id": "g7-social-05-01",
+     "title": {
+      "en": "Medieval Nepal",
+      "ne": "मध्यकालीन नेपाल"
+     }
+    },
+    {
+     "id": "g7-social-05-02",
+     "title": {
+      "en": "Medieval Nepal: Baise, Chaubise and Sen states",
+      "ne": "मध्यकालीन नेपाल : बाइसी, चौबिसी र सेन राज्य"
+     }
+    },
+    {
+     "id": "g7-social-05-03",
+     "title": {
+      "en": "Political, social and economic conditions of medieval Nepal",
+      "ne": "मध्यकालीन नेपालको राजनीतिक, सामाजिक र आर्थिक अवस्था"
+     }
+    },
+    {
+     "id": "g7-social-05-04",
+     "title": {
+      "en": "National luminary: Gautam Buddha",
+      "ne": "राष्ट्रिय विभूति : गौतम बुद्ध"
+     }
+    },
+    {
+     "id": "g7-social-05-05",
+     "title": {
+      "en": "National luminary: Araniko",
+      "ne": "राष्ट्रिय विभूति : अरनिको"
+     }
+    },
+    {
+     "id": "g7-social-05-06",
+     "title": {
+      "en": "National luminary: Prithvi Narayan Shah",
+      "ne": "राष्ट्रिय विभूति : पृथ्वीनारायण शाह"
+     }
+    },
+    {
+     "id": "g7-social-05-07",
+     "title": {
+      "en": "Our Sinja: our civilisation",
+      "ne": "हाम्रो सिँजा : हाम्रो सभ्यता"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-social-06",
+   "title": {
+    "en": "Our economic activities",
+    "ne": "हाम्रा आर्थिक क्रियाकलाप"
+   },
+   "topics": [
+    {
+     "id": "g7-social-06-01",
+     "title": {
+      "en": "Basis of economic development: agriculture and industry",
+      "ne": "आर्थिक विकासको आधार : कृषि र उद्योग"
+     }
+    },
+    {
+     "id": "g7-social-06-02",
+     "title": {
+      "en": "Our water resources",
+      "ne": "हाम्रो जल सम्पदा"
+     }
+    },
+    {
+     "id": "g7-social-06-03",
+     "title": {
+      "en": "How agriculture, industry and trade are linked",
+      "ne": "कृषि, उद्योग र व्यापारको सम्बन्ध"
+     }
+    },
+    {
+     "id": "g7-social-06-04",
+     "title": {
+      "en": "We are consumers: our rights",
+      "ne": "हामी उपभोक्ता : हाम्रो अधिकार"
+     }
+    },
+    {
+     "id": "g7-social-06-05",
+     "title": {
+      "en": "Government income and spending",
+      "ne": "सरकारी आय तथा व्यय"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-social-07",
+   "title": {
+    "en": "Our Earth",
+    "ne": "हाम्रो पृथ्वी"
+   },
+   "topics": [
+    {
+     "id": "g7-social-07-01",
+     "title": {
+      "en": "Daily and yearly motion of the Earth",
+      "ne": "पृथ्वीको दैनिक गति र वार्षिक गति"
+     }
+    },
+    {
+     "id": "g7-social-07-02",
+     "title": {
+      "en": "Landforms of the Earth",
+      "ne": "पृथ्वीको धरातलीय स्वरूप"
+     }
+    },
+    {
+     "id": "g7-social-07-03",
+     "title": {
+      "en": "What changes landforms",
+      "ne": "धरातलीय स्वरूपमा परिवर्तन ल्याउने तत्त्व"
+     }
+    },
+    {
+     "id": "g7-social-07-04",
+     "title": {
+      "en": "Landforms and people",
+      "ne": "धरातलीय स्वरूप र मानवबिचको सम्बन्ध"
+     }
+    },
+    {
+     "id": "g7-social-07-05",
+     "title": {
+      "en": "Climate of Nepal",
+      "ne": "नेपालको हावापानी"
+     }
+    },
+    {
+     "id": "g7-social-07-06",
+     "title": {
+      "en": "Landforms, climate, economic activity and social life",
+      "ne": "धरातलीय स्वरूप, हावापानी र आर्थिक गतिविधिहरू एवम् सामाजिक रहनसहन"
+     }
+    },
+    {
+     "id": "g7-social-07-07",
+     "title": {
+      "en": "The seven provinces of Nepal",
+      "ne": "नेपालका सात प्रदेश"
+     }
+    },
+    {
+     "id": "g7-social-07-08",
+     "title": {
+      "en": "Climate change",
+      "ne": "जलवायु परिवर्तन"
+     }
+    },
+    {
+     "id": "g7-social-07-09",
+     "title": {
+      "en": "Disasters",
+      "ne": "विपत्"
+     }
+    },
+    {
+     "id": "g7-social-07-10",
+     "title": {
+      "en": "Map work",
+      "ne": "नक्सा कार्य"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-social-08",
+   "title": {
+    "en": "Population and its management",
+    "ne": "जनसङ्ख्या र यसको व्यवस्थापन"
+   },
+   "topics": [
+    {
+     "id": "g7-social-08-01",
+     "title": {
+      "en": "Demographic structure",
+      "ne": "जनसाङ्ख्यिक बनोट"
+     }
+    },
+    {
+     "id": "g7-social-08-02",
+     "title": {
+      "en": "Structure of Nepal's population",
+      "ne": "नेपालको जनसङ्ख्याको बनोट"
+     }
+    },
+    {
+     "id": "g7-social-08-03",
+     "title": {
+      "en": "Causes of population change",
+      "ne": "जनसङ्ख्या परिवर्तनका कारण"
+     }
+    },
+    {
+     "id": "g7-social-08-04",
+     "title": {
+      "en": "Demographic conditions and quality of life",
+      "ne": "जनसाङ्ख्यिक अवस्था र गुणस्तरीय जीवन"
+     }
+    },
+    {
+     "id": "g7-social-08-05",
+     "title": {
+      "en": "Population management",
+      "ne": "जनसङ्ख्या व्यवस्थापन"
+     }
+    },
+    {
+     "id": "g7-social-08-06",
+     "title": {
+      "en": "Role of different bodies in population management",
+      "ne": "जनसङ्ख्या व्यवस्थापनमा विभिन्न निकायहरूको भूमिका"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g7-social-09",
+   "title": {
+    "en": "Our international relations and cooperation",
+    "ne": "हाम्रो अन्तर्राष्ट्रिय सम्बन्ध र सहयोग"
+   },
+   "topics": [
+    {
+     "id": "g7-social-09-01",
+     "title": {
+      "en": "Landlocked countries",
+      "ne": "भूपरिवेष्टित राष्ट्र"
+     }
+    },
+    {
+     "id": "g7-social-09-02",
+     "title": {
+      "en": "Activities of SAARC",
+      "ne": "सार्कका गतिविधि"
+     }
+    },
+    {
+     "id": "g7-social-09-03",
+     "title": {
+      "en": "Information and technology",
+      "ne": "सूचना र प्रविधि"
+     }
+    },
+    {
+     "id": "g7-social-09-04",
+     "title": {
+      "en": "Proper use of social media",
+      "ne": "सामाजिक सञ्जालको उचित प्रयोग"
+     }
+    },
+    {
+     "id": "g7-social-09-05",
+     "title": {
+      "en": "Current world events",
+      "ne": "विश्वका समसामायिक घटना"
+     }
+    }
+   ]
+  }
+ ]
+}

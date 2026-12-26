@@ -1,0 +1,339 @@
+{
+  "format": 1,
+  "id": "g1-nepali-06",
+  "chapterId": "g1-nepali-06",
+  "grade": 1,
+  "subject": "nepali",
+  "title": {"en": "Guess what I made: ख and ग", "ne": "के बनाएँ, भन त: ख र ग"},
+  "goal": {"en": "Hear whether a word starts with ख or ग, and find its letter.", "ne": "शब्द ख बाट सुरु हुन्छ कि ग बाट, सुनेर चिन्ने र अक्षर छान्ने।"},
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "ne",
+  "lines": {
+    "which-letter": {
+      "face": "curious",
+      "act": "Like a detective on a clay mystery. Rise at the end.",
+      "en": "Which letter starts this word?",
+      "ne": "यो शब्द कुन अक्षरबाट सुरु हुन्छ?"
+    },
+    "which-picture": {
+      "face": "curious",
+      "act": "Finger on the letter, then a slow look along the things on the shelf.",
+      "en": "Which picture starts with this letter?",
+      "ne": "कुन चित्र यही अक्षरबाट सुरु हुन्छ?"
+    }
+  },
+  "things": {
+    "clay-lump": {"en": "Lump of clay", "ne": "माटाको डल्लो", "describe": "One wet brown lump of clay on a small wooden board."},
+    "rabbit": {"en": "Rabbit", "ne": "खरायो", "describe": "One white rabbit with long ears, sitting, seen from the side."},
+    "flowerpot": {"en": "Flowerpot", "ne": "गमला", "describe": "One empty clay flowerpot, seen from the side."},
+    "chilli": {"en": "Chilli", "ne": "खुर्सानी", "describe": "One thin, shiny green chilli with a short stalk."},
+    "carrot": {"en": "Carrot", "ne": "गाजर", "describe": "One orange carrot with green leaves on top."},
+    "foot": {"en": "Leg and foot", "ne": "खुट्टा", "describe": "One bare human leg from the knee down, with the foot."},
+    "cot": {"en": "Wooden bed", "ne": "खाट", "describe": "One simple wooden bed frame with four legs and no bedding on it."},
+    "rose": {
+      "en": "Red rose",
+      "ne": "रातो गुलाफ",
+      "describe": "One open, bright red rose with a very short stem. No leaves, so that red is the only strong colour."
+    },
+    "tortoise": {"en": "Tortoise", "ne": "कछुवा", "describe": "One friendly tortoise with a patterned shell, walking, seen from the side."},
+    "rhino": {
+      "en": "Rhinoceros",
+      "ne": "गैँडा",
+      "describe": "One grey one-horned rhinoceros, standing, seen from the side, with the horn on its nose clear to see."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "clay-lump", "count": 1}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Clay up to the elbows, bursting with a secret.",
+          "en": "I made something from clay. It’s a secret!",
+          "ne": "माटोले एउटा चिज बनाएँ। भन्दिनँ!"
+        },
+        {"face": "curious", "act": "Trying to peek under the wet cloth, amused.", "en": "Then show us your other things.", "ne": "अरू चिज त देखाऊ न।"}
+      ]
+    },
+    {
+      "id": "sounds",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "rabbit",
+          "text": {"all": "ख", "silent": true},
+          "say": {"face": "curious", "act": "Say the animal’s name, breathe out hard on its first sound, then the name again.", "all": "खरायो। ख... खरायो।"}
+        },
+        {
+          "text": {"all": "ख", "silent": true},
+          "say": {
+            "face": "warm",
+            "act": "Palm held up before the lips, surprised by the warm puff. Leave time for the child to try.",
+            "en": "Say it on your palm. Feel the air!",
+            "ne": "हत्केला मुखअगाडि राखेर भन। हावा लाग्यो?"
+          }
+        },
+        {
+          "thing": "flowerpot",
+          "text": {"all": "ग", "silent": true},
+          "say": {"face": "curious", "act": "Say the pot’s name, hum low on its first sound with no puff, then the name again.", "all": "गमला। ग... गमला।"}
+        },
+        {
+          "text": {"all": "ग", "silent": true},
+          "say": {
+            "face": "warm",
+            "act": "Two fingers on the throat, feeling it buzz. Leave time for the child to try.",
+            "en": "Touch your throat. Say it. Feel it buzz!",
+            "ne": "घाँटी छोएर भन। थर्कियो?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trace-kha",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"act": "With a clear puff of air, like warming cold fingers.", "all": "ख"},
+      "say": [
+        {
+          "face": "warm",
+          "act": "As if drawing in soft wet clay, slow and smooth.",
+          "en": "Trace this letter, like drawing in clay.",
+          "ne": "माटोमा कोरेजस्तै यो अक्षर पछ्याऊ।"
+        }
+      ]
+    },
+    {
+      "id": "trace-ga",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"act": "Low and humming in the throat, no puff.", "all": "ग"},
+      "say": [
+        {
+          "face": "glad",
+          "act": "Relieved and cheerful: this one is easier.",
+          "en": "This one is short. Trace it too.",
+          "ne": "यो सजिलो छ। यो पनि पछ्याऊ।"
+        }
+      ]
+    },
+    {
+      "id": "chilli",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "chilli", "count": 1}],
+      "say": [
+        {
+          "face": "curious",
+          "act": "Holding up a clay chilli and pretending it burns. A puff on the first sound.",
+          "all": "खुर्सानी। खुर्सानी।",
+          "hidden": true
+        }
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "kha",
+          "text": {"act": "With a clear puff of air, like warming cold fingers.", "all": "ख"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Fanning the mouth with one hand, laughing.", "all": "ख, खुर्सानी!"}
+        },
+        {
+          "id": "ka",
+          "text": {"act": "Short and quick, with no puff of air.", "all": "क"},
+          "reply": {"face": "curious", "act": "Palm up: no air on the first pair, a warm puff on the second.", "all": "क, कमल। ख, खुर्सानी।"}
+        },
+        {
+          "id": "ga",
+          "text": {"act": "Low and humming in the throat, no puff.", "all": "ग"},
+          "reply": {"face": "curious", "act": "A low hum on the first pair, a puff of air on the second.", "all": "ग, गमला। ख, खुर्सानी।"}
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "type": "sort",
+      "help": "together",
+      "say": [
+        {
+          "face": "warm",
+          "act": "Setting four clay things down gently, still damp, a pause after each name.",
+          "all": "गाजर। खरायो। गमला। खुर्सानी।",
+          "hidden": true
+        }
+      ],
+      "ask": {
+        "face": "glad",
+        "act": "Making room on the shelf in the sun.",
+        "en": "Put each one with its letter to dry.",
+        "ne": "हरेकलाई आफ्नो अक्षरसँग सुकाऊ।"
+      },
+      "bins": [
+        {"id": "kha", "text": {"act": "With a clear puff of air, like warming cold fingers.", "all": "ख"}},
+        {"id": "ga", "text": {"act": "Low and humming in the throat, no puff.", "all": "ग"}}
+      ],
+      "items": [
+        {"id": "carrot", "thing": "carrot", "bin": "ga"},
+        {"id": "rabbit", "thing": "rabbit", "bin": "kha"},
+        {"id": "flowerpot", "thing": "flowerpot", "bin": "ga"},
+        {"id": "chilli", "thing": "chilli", "bin": "kha"}
+      ],
+      "reply": {
+        "face": "curious",
+        "act": "Speaking onto your own palm to test it.",
+        "en": "Say it on your palm. Did air come?",
+        "ne": "हत्केलामा भन। हावा लाग्यो कि लागेन?"
+      }
+    },
+    {
+      "id": "foot",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "foot", "count": 1}],
+      "say": [
+        "alone",
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Pulling one leg out of the clay with a squelch, giggling.",
+          "en": "Oops! I stepped in the clay.",
+          "ne": "लौ! मैले माटो टेकेछु।"
+        },
+        {"face": "warm", "act": "Trying not to laugh. Plain and clear.", "all": "खुट्टा।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "ga",
+          "text": {"act": "Low and humming in the throat, no puff.", "all": "ग"},
+          "reply": {"face": "curious", "act": "A low hum, then a puff, looking at the muddy toes.", "all": "ग, गमला। ख, खुट्टा।"}
+        },
+        {
+          "id": "ka",
+          "text": {"act": "Short and quick, with no puff of air.", "all": "क"},
+          "reply": {"face": "curious", "act": "Palm up: nothing on the first pair, air on the second.", "all": "क, कमल। ख, खुट्टा।"}
+        },
+        {
+          "id": "kha",
+          "text": {"act": "With a clear puff of air, like warming cold fingers.", "all": "ख"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Stamping one clean foot, pleased.", "all": "ख, खुट्टा!"}
+        }
+      ]
+    },
+    {
+      "id": "rose",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"text": {"all": "ग"}}],
+      "say": [{"face": "warm", "act": "Going along the shelf at an even pace, giving nothing away.", "all": "खाट। गुलाफ। कछुवा। चल्ला।", "hidden": true}],
+      "ask": "which-picture",
+      "options": [
+        {
+          "id": "cot",
+          "thing": "cot",
+          "reply": {"face": "curious", "act": "A puff on the first pair, a low hum on the second.", "all": "ख, खाट। ग, गमला।"}
+        },
+        {
+          "id": "rose",
+          "thing": "rose",
+          "right": true,
+          "reply": {"face": "glad", "act": "Sniffing it before remembering it is clay.", "all": "ग, गुलाफ!"}
+        },
+        {
+          "id": "tortoise",
+          "thing": "tortoise",
+          "reply": {"face": "curious", "act": "A dry little tap, then a hum you can feel in the throat.", "all": "क, कछुवा। ग, गमला।"}
+        },
+        {
+          "id": "chick",
+          "thing": "chick",
+          "reply": {"face": "curious", "act": "Chirpy on the first pair, low and humming on the second.", "all": "च, चल्ला। ग, गमला।"}
+        }
+      ]
+    },
+    {
+      "id": "rhino",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "rhino", "count": 1}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Whisking off the wet cloth at last, very proud.",
+          "en": "Now look! This was my secret.",
+          "ne": "अब हेर! मैले बनाएको यही हो।"
+        },
+        {"face": "curious", "act": "Leaning in, spotting the horn on the nose. Plain on the first sound.", "all": "गैँडा।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "kha",
+          "text": {"act": "With a clear puff of air, like warming cold fingers.", "all": "ख"},
+          "reply": {"face": "curious", "act": "A puff on the first pair, a low hum on the second.", "all": "ख, खरायो। ग, गैँडा।"}
+        },
+        {
+          "id": "ga",
+          "text": {"act": "Low and humming in the throat, no puff.", "all": "ग"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Stomping slowly and heavily, thrilled.", "all": "ग, गैँडा!"}
+        },
+        {
+          "id": "ka",
+          "text": {"act": "Short and quick, with no puff of air.", "all": "क"},
+          "reply": {"face": "curious", "act": "A dry tap first, then a hum as deep as a big animal.", "all": "क, कमल। ग, गैँडा।"}
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [{"thing": "rhino", "count": 1}],
+      "say": [
+        {"face": "glad", "act": "Admiring it from every side.", "en": "A rhino, with a horn on its nose!", "ne": "गैँडा पो रहेछ! नाकमा सिङ पनि छ!"},
+        {
+          "face": "warm",
+          "act": "Rolling up sleeves, passing on the fun.",
+          "en": "Make something from clay or dough.",
+          "ne": "तिमी पनि माटो वा पिठोले केही बनाऊ।"
+        },
+        {
+          "face": "hush",
+          "act": "Sharing the trick of the game, finger to lips.",
+          "en": "Tell a friend only its first sound.",
+          "ne": "साथीलाई पहिलो आवाज मात्र भन।"
+        },
+        {"face": "curious", "act": "Eyes sparkling at the thought of the guesses.", "en": "Can your friend guess it?", "ne": "साथीले चिन्छ कि, हेर।"}
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: ख and ग are two sounds with two letters. ख sends a puff of air onto the palm. ग has no puff, and the throat buzzes.",
+      "ne": "एउटै कुरा: ख र ग दुई आवाज हुन्, अक्षर पनि दुई वटा छन्। ख भन्दा हत्केलामा हावा लाग्छ। ग भन्दा हावा त्यति लाग्दैन, घाँटी थर्किन्छ।"
+    },
+    "tryIt": {
+      "en": "Hold a thin strip of paper in front of the mouth. Say क, then ख. The paper jumps for ख. Then feel the throat for ग.",
+      "ne": "मुखअगाडि कागजको पातलो धर्को समाउनुहोस्। क भन्नुहोस्, अनि ख। ख भन्दा कागज हल्लिन्छ। त्यसपछि घाँटी छोएर ग भन्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Table 21, theme 9 (My creations): recognise and say ख, ग, घ with and without vowel signs; tell them apart inside words; first and last sounds. Taken here: ख and ग, with क mixed in.",
+    "Next lessons: घ beside ग (घर, घोडा, घडी); खा गा घा and the other signs; the last sound of a word; talking about a picture I made; a local song.",
+    "Children may be asked for ग when the word starts गा or गै. The question is about the letter, not the sign, and no option shows the sign.",
+    "In गैँडा only the vowel is nasal; ग itself is plain.",
+    "The unhelped words are खुट्टा, गुलाफ, गैँडा. चल्ला is only a wrong picture and its letter is never shown."
+  ]
+}

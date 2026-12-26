@@ -1,0 +1,439 @@
+{
+  "format": 1,
+  "id": "g1-maths-07-ten",
+  "chapterId": "g1-maths-07",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "Which bus goes first?", "ne": "कुन बस पहिले जान्छ?"},
+  "goal": {
+    "en": "Find how many there are altogether by counting on from the first group, with totals from 6 to 10.",
+    "ne": "पहिलो समूहको सङ्ख्याबाट अगाडि गन्दै जम्मा कति भयो भन्ने, योगफल ६ देखि १० सम्म।"
+  },
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "minibus": {
+      "en": "Small bus",
+      "ne": "सानो बस",
+      "describe": "A small, bright passenger bus seen from the side, door open. The windows are dark, so nobody inside can be seen. A clear plain space on its side for a numeral label. No writing."
+    },
+    "passenger": {
+      "en": "Passenger",
+      "ne": "यात्रु",
+      "describe": "One ordinary passenger standing with a cloth bag, seen from the front, plain everyday clothes. If copies can vary, vary age, clothes and sex, and let one use a wheelchair or a crutch."
+    },
+    "basket": {
+      "en": "Basket",
+      "ne": "डालो",
+      "describe": "A low, round bamboo basket covered with a cloth, so what is inside cannot be seen. A clear plain space on the front for a numeral label."
+    },
+    "orange": {"en": "Orange", "ne": "सुन्तला", "describe": "One round, ripe orange with a short stem and one green leaf."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "minibus"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Bag packed, bursting with the news of a trip.",
+          "en": "We are going to see {elder}!",
+          "ne": "हामी {elder}लाई भेट्न जाँदै छौँ!"
+        },
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Turning round and round at the busy bus stop, impatient to be off.",
+          "en": "So many buses! Which one goes first?",
+          "ne": "कति धेरै बस! कुन बस पहिले जान्छ?"
+        },
+        {
+          "face": "warm",
+          "act": "Sharing a clever discovery, clear on the number.",
+          "en": "The bus with ten people goes first.",
+          "ne": "दश जना पुगेको बस पहिले जान्छ।"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "show": [{"thing": "minibus", "count": 1, "label": {"en": "5", "ne": "५"}}, {"thing": "passenger", "count": 2}],
+      "say": [
+        {
+          "face": "curious",
+          "act": "Peering at the first bus, nodding at the bus and then at the two people.",
+          "en": "Five are in. Two are getting in.",
+          "ne": "पाँच जना भित्र छन्। दुई जना चढ्दै छन्।"
+        }
+      ],
+      "lines": [
+        {
+          "text": {"en": "5", "ne": "५"},
+          "say": {"face": "hush", "act": "Tapping the head, letting the friend in on a trick.", "en": "I keep five in my head.", "ne": "म पाँच मनमा राख्छु।"}
+        },
+        {
+          "text": {"en": "6", "ne": "६"},
+          "say": {"face": "warm", "act": "Pointing at the first person getting in. Moving on smoothly from five.", "en": "Six.", "ne": "छ।"}
+        },
+        {
+          "text": {"en": "7", "ne": "७"},
+          "say": {"face": "warm", "act": "Pointing at the second person, then stopping.", "en": "Seven.", "ne": "सात।"}
+        },
+        {
+          "text": {"en": "7", "ne": "७"},
+          "say": {
+            "face": "glad",
+            "act": "Pleased with the total, then a comic little sigh: still waiting.",
+            "en": "Altogether, seven people. Not ten yet!",
+            "ne": "जम्मा सात जना। दश पुगेन!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "board",
+      "type": "join",
+      "play": "send",
+      "help": "together",
+      "show": [{"thing": "minibus"}],
+      "thing": "passenger",
+      "groups": [4, 2],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Playing the bus conductor, waving everyone on board.",
+          "en": "Another bus! Tap the people. Send them in.",
+          "ne": "अर्को बस आयो! मान्छेलाई छोऊ। भित्र पठाऊ।"
+        }
+      ]
+    },
+    {
+      "id": "board-total",
+      "type": "choose",
+      "about": "board",
+      "help": "together",
+      "show": [{"thing": "minibus", "count": 1, "label": {"en": "4", "ne": "४"}}, {"thing": "passenger", "count": 2}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Looking back over what just happened, one group and then the other.",
+          "en": "Four got in first. Then two more.",
+          "ne": "पहिले चार जना चढे। अनि अरू दुई जना।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Hoping this is the one, rising at the end.", "en": "How many people altogether?", "ne": "जम्मा कति जना?"},
+      "hint": {
+        "face": "hush",
+        "act": "Tapping the head again, reminding a friend of the trick.",
+        "en": "Keep four in your head. Count on.",
+        "ne": "चार मनमा राख। अनि अगाडि गन।"
+      },
+      "options": [
+        {
+          "id": "n4",
+          "text": {"en": "4", "ne": "४"},
+          "reply": {
+            "face": "warm",
+            "act": "Agreeing about the first group, then welcoming the other two in.",
+            "en": "Four got in first. Two more came too.",
+            "ne": "पहिले चार जना चढे। अरू दुई जना पनि छन्।"
+          }
+        },
+        {
+          "id": "n5",
+          "text": {"en": "5", "ne": "५"},
+          "reply": {
+            "face": "warm",
+            "act": "Slowly touching the first new person, then letting the count hang in the air.",
+            "en": "Say five for the first new person. Next?",
+            "ne": "चढ्ने पहिलो मान्छेमा पाँच भन। अनि अर्को?"
+          }
+        },
+        {"id": "n6", "text": {"en": "6", "ne": "६"}, "right": true}
+      ]
+    },
+    {
+      "id": "three-more",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "minibus", "count": 1, "label": {"en": "6", "ne": "६"}}, {"thing": "passenger", "count": 3}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "A quick groan, then at once spotting the next bus.",
+          "en": "Only six. Look, another bus!",
+          "ne": "छ जना मात्र। हेर, अर्को बस!"
+        },
+        {
+          "face": "warm",
+          "act": "Checking the bus, then the people at the door.",
+          "en": "Six are in. Three are getting in.",
+          "ne": "छ जना भित्र छन्। तीन जना चढ्दै छन्।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Getting hopeful now, rising at the end.", "en": "How many people altogether?", "ne": "जम्मा कति जना?"},
+      "hint": {
+        "face": "hush",
+        "act": "Starting the count and handing it over, voice left hanging.",
+        "en": "Six in your head. Next is seven...",
+        "ne": "छ मनमा राख। त्यसपछि सात..."
+      },
+      "options": [
+        {
+          "id": "n8",
+          "text": {"en": "8", "ne": "८"},
+          "reply": {
+            "face": "warm",
+            "act": "Kindly showing where the counting on begins.",
+            "en": "Six are already in. Seven comes next. Then?",
+            "ne": "छ जना त भित्रै छन्। त्यसपछि सात। अनि?"
+          }
+        },
+        {"id": "n9", "text": {"en": "9", "ne": "९"}, "right": true},
+        {
+          "id": "n10",
+          "text": {"en": "10", "ne": "१०"},
+          "reply": {
+            "face": "warm",
+            "act": "Wishing it were ten too. Then a calm, helpful count of the people.",
+            "en": "Only three are getting in. Count each one once.",
+            "ne": "तीन जना मात्र चढ्दै छन्। हरेकलाई एक पटक गन।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "minibus", "count": 1, "label": {"en": "5", "ne": "५"}}, {"thing": "passenger", "count": 3}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Head in hands: so nearly there!",
+          "en": "Nine! One more and it goes!",
+          "ne": "नौ जना! अरू एक जना भए पुग्थ्यो!"
+        },
+        "alone",
+        {
+          "face": "warm",
+          "act": "Turning to a new bus, plain and clear on both numbers.",
+          "en": "Five are in here. Three are getting in.",
+          "ne": "यहाँ पाँच जना भित्र छन्। तीन जना चढ्दै छन्।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Open and patient, leaving the thinking to the friend.", "en": "How many people altogether?", "ne": "जम्मा कति जना?"},
+      "options": [
+        {
+          "id": "n3",
+          "text": {"en": "3", "ne": "३"},
+          "reply": {
+            "face": "warm",
+            "act": "Agreeing about the three, then knocking softly on the side of the bus.",
+            "en": "Three are getting in. Five are inside too.",
+            "ne": "तीन जना चढ्दै छन्। भित्र पनि पाँच जना छन्।"
+          }
+        },
+        {
+          "id": "n7",
+          "text": {"en": "7", "ne": "७"},
+          "reply": {
+            "face": "warm",
+            "act": "Kindly showing where to begin, a finger on the first new person.",
+            "en": "Five are already in. Six comes next. Then?",
+            "ne": "पाँच जना त भित्रै छन्। पाँचपछि छ। अनि?"
+          }
+        },
+        {"id": "n8", "text": {"en": "8", "ne": "८"}, "right": true},
+        {
+          "id": "n9",
+          "text": {"en": "9", "ne": "९"},
+          "reply": {
+            "face": "warm",
+            "act": "Light and helpful, slowing down on the last word.",
+            "en": "Point to each new person only once.",
+            "ne": "चढ्ने हरेक मान्छेलाई एक पटक मात्र गन।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "minibus", "count": 1, "label": {"en": "7", "ne": "७"}}, {"thing": "passenger", "count": 3}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Hopping from foot to foot, trying hard to be patient.",
+          "en": "Eight people. Let's check that bus!",
+          "ne": "आठ जना। ऊ त्यो बस हेरौँ!"
+        },
+        {
+          "face": "warm",
+          "act": "Reading the bus and then the queue, giving nothing away.",
+          "en": "Seven are in. Three are getting in.",
+          "ne": "सात जना भित्र छन्। तीन जना चढ्दै छन्।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Holding the breath, careful not to hint.", "en": "How many people altogether?", "ne": "जम्मा कति जना?"},
+      "options": [
+        {
+          "id": "n8",
+          "text": {"en": "8", "ne": "८"},
+          "reply": {
+            "face": "warm",
+            "act": "Touching one person and waving toward the others still at the door.",
+            "en": "Say eight for the first new person. Next?",
+            "ne": "चढ्ने पहिलो मान्छेमा आठ भन। अनि अर्को?"
+          }
+        },
+        {
+          "id": "n9",
+          "text": {"en": "9", "ne": "९"},
+          "reply": {
+            "face": "warm",
+            "act": "Kindly showing where to begin, a finger on the first new person.",
+            "en": "Seven are already in. Eight comes next. Then?",
+            "ne": "सात जना त भित्रै छन्। त्यसपछि आठ। अनि?"
+          }
+        },
+        {"id": "n10", "text": {"en": "10", "ne": "१०"}, "right": true}
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "basket", "count": 1, "label": {"en": "4", "ne": "४"}}, {"thing": "orange", "count": 3}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Exploding with joy and already reaching for the bag.",
+          "en": "Ten! That's our bus! Let's go!",
+          "ne": "दश जना! यही हो हाम्रो बस! हिँड!"
+        },
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "At the door, arms open, as if knowing the exact minute they would come.",
+          "en": "You are here! Look, fresh oranges!",
+          "ne": "आइपुग्यौ! हेर, ताजा सुन्तला!"
+        },
+        {
+          "face": "glad",
+          "act": "Sniffing the oranges, delighted, clear on both numbers.",
+          "en": "Four in the basket. Three outside.",
+          "ne": "डालोभित्र चार वटा। बाहिर तीन वटा।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Mouth watering, rising at the end.", "en": "How many oranges altogether?", "ne": "जम्मा कति वटा सुन्तला?"},
+      "options": [
+        {
+          "id": "n6",
+          "text": {"en": "6", "ne": "६"},
+          "reply": {
+            "face": "warm",
+            "act": "Patting the covered basket, showing where to begin.",
+            "en": "Four are in the basket. Five comes next. Then?",
+            "ne": "डालोभित्र चार वटा छन्। त्यसपछि पाँच। अनि?"
+          }
+        },
+        {"id": "n7", "text": {"en": "7", "ne": "७"}, "right": true},
+        {
+          "id": "n8",
+          "text": {"en": "8", "ne": "८"},
+          "reply": {
+            "face": "warm",
+            "act": "Light and helpful, rolling one orange aside in the voice.",
+            "en": "Three are outside. Touch each one only once.",
+            "ne": "बाहिर तीन वटा छन्। एक पटक मात्र छोऊ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stones",
+      "type": "do",
+      "help": "alone",
+      "materials": [{"en": "Eight stones", "ne": "आठ वटा ढुङ्गा"}, {"en": "One bowl", "ne": "एउटा कचौरा"}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Mouth nearly full already, proposing a game.",
+          "en": "Seven oranges! Let's play with stones too.",
+          "ne": "सात वटा सुन्तला! अब ढुङ्गाले पनि खेलौँ।"
+        },
+        {
+          "face": "hush",
+          "act": "Sly, as if setting up a magic trick. Pause after it.",
+          "en": "Hide six stones under a bowl.",
+          "ne": "छ वटा ढुङ्गा कचौराले छोप।"
+        },
+        {
+          "face": "warm",
+          "act": "Simple and clear. Pause after it.",
+          "en": "Put two stones beside the bowl.",
+          "ne": "दुई वटा ढुङ्गा कचौराको छेउमा राख।"
+        },
+        {
+          "face": "curious",
+          "act": "The magic question, playful, rising at the end.",
+          "en": "How many stones altogether?",
+          "ne": "जम्मा कति वटा ढुङ्गा?"
+        },
+        {"face": "glad", "act": "Eager to find out, ready for the reveal.", "en": "Lift the bowl. Count and check!", "ne": "कचौरा उठाऊ। गनेर हेर!"}
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Peeling the first orange, fond and dryly amused at the two of them.",
+          "en": "Enough counting! Come and eat.",
+          "ne": "गन्न पुग्यो! आऊ, अब सुन्तला खाऔँ।"
+        },
+        {
+          "face": "glad",
+          "act": "A cheerful goodbye with one last cheeky challenge.",
+          "en": "On your next bus, count the people!",
+          "ne": "अर्को पटक बस चढ्दा मान्छे गन है!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: when we know the first group, we need not count it again. Say its number, then count on. Five, and then six, seven.",
+      "ne": "एउटै कुरा: पहिलो समूह कति छ थाहा भएपछि त्यसलाई फेरि गन्नु पर्दैन। त्यो सङ्ख्या मनमा राखेर अगाडि गन्ने। पाँच, अनि छ, सात।"
+    },
+    "tryIt": {
+      "en": "Hide six stones under a bowl and tell the child there are six. Put two beside it and ask how many altogether. Lift the bowl and check. Try other numbers up to 10.",
+      "ne": "छ वटा ढुङ्गा कचौराले छोपेर भित्र छ वटा छन् भन्नुहोस्। छेउमा दुई वटा राखेर जम्मा कति वटा भनी सोध्नुहोस्। कचौरा उठाएर जाँच्नुहोस्। १० सम्मका अरू सङ्ख्यामा पनि गर्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Follows g1-maths-07-doko (totals to 5). The first group is hidden on purpose, so counting everything again is not possible and counting on makes sense.",
+    "Sums in order: 5+2=7, 4+2=6, 6+3=9, then unhelped 5+3=8, 7+3=10, 4+3=7. Off screen 6+2=8.",
+    "The option one below the answer is the common slip of counting the first group's number again (five, six, seven for 5+3).",
+    "Next lessons: starting from the bigger group; writing with + and =; adding zero; pairs that make 10; written sums. Signs are left out here on purpose.",
+    "The driver is not counted. Ten people is the story's rule, not a real bus rule.",
+    "Check with a fluent reader: मनमा राख for holding a number in mind; अगाडि गन for counting on; त्यसपछि सात। अनि? as a prompt to carry on counting."
+  ]
+}

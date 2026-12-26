@@ -1,0 +1,96 @@
+{
+ "grade": 9,
+ "subject": "opt-maths",
+ "title": {
+  "en": "Optional Mathematics",
+  "ne": "ऐच्छिक गणित"
+ },
+ "status": "official",
+ "source": "Optional Mathematics, Grade 9 (CDC English edition), 2082 BS, https://moecdc.gov.np/category/textbook--g-/?page=13",
+ "chapters": [
+  {
+   "id": "g9-opt-maths-01",
+   "title": {
+    "en": "Algebra",
+    "ne": "बीजगणित"
+   },
+   "topics": [
+    {
+     "id": "g9-opt-maths-01-01",
+     "title": {
+      "en": "Relation and Function",
+      "ne": "सम्बन्ध र फलन"
+     }
+    },
+    {
+     "id": "g9-opt-maths-01-02",
+     "title": {
+      "en": "Polynomials",
+      "ne": "बहुपदीय"
+     }
+    },
+    {
+     "id": "g9-opt-maths-01-03",
+     "title": {
+      "en": "Equation and Inequality",
+      "ne": "समीकरण र असमानता"
+     }
+    },
+    {
+     "id": "g9-opt-maths-01-04",
+     "title": {
+      "en": "Number System",
+      "ne": "सङ्ख्या प्रणाली"
+     }
+    },
+    {
+     "id": "g9-opt-maths-01-05",
+     "title": {
+      "en": "Matrix",
+      "ne": "म्याट्रिक्स"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-opt-maths-02",
+   "title": {
+    "en": "Trigonometry",
+    "ne": "त्रिकोणमिति"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-opt-maths-03",
+   "title": {
+    "en": "Geometry",
+    "ne": "ज्यामिति"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-opt-maths-04",
+   "title": {
+    "en": "Vector",
+    "ne": "भेक्टर"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-opt-maths-05",
+   "title": {
+    "en": "Statistics",
+    "ne": "तथ्याङ्क शास्त्र"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-opt-maths-06",
+   "title": {
+    "en": "Limit",
+    "ne": "सीमा"
+   },
+   "topics": []
+  }
+ ]
+}

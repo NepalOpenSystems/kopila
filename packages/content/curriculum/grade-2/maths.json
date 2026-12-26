@@ -1,0 +1,212 @@
+{
+ "grade": 2,
+ "subject": "maths",
+ "title": {
+  "en": "Mathematics",
+  "ne": "गणित"
+ },
+ "status": "official",
+ "source": "Mero Ganit, Grade 2, 2078 BS, https://moecdc.gov.np/content/143/my-math-class-2/",
+ "chapters": [
+  {
+   "id": "g2-maths-01",
+   "title": {
+    "en": "Me and my family",
+    "ne": "म र मेरो परिवार"
+   },
+   "topics": [
+    {
+     "id": "g2-maths-01-01",
+     "title": {
+      "en": "Capacity",
+      "ne": "क्षमता"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-maths-02",
+   "title": {
+    "en": "My daily life",
+    "ne": "मेरो दैनिक जीवन"
+   },
+   "topics": [
+    {
+     "id": "g2-maths-02-01",
+     "title": {
+      "en": "Time",
+      "ne": "समय"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-maths-03",
+   "title": {
+    "en": "Number sense",
+    "ne": "सङ्ख्याको ज्ञान"
+   },
+   "topics": [
+    {
+     "id": "g2-maths-03-01",
+     "title": {
+      "en": "Numbers up to 1000",
+      "ne": "१००० सम्मका सङ्ख्याहरू"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-maths-04",
+   "title": {
+    "en": "Our community",
+    "ne": "हाम्रो समुदाय"
+   },
+   "topics": [
+    {
+     "id": "g2-maths-04-01",
+     "title": {
+      "en": "Comparing numbers",
+      "ne": "सङ्ख्याहरूको तुलना"
+     }
+    },
+    {
+     "id": "g2-maths-04-02",
+     "title": {
+      "en": "Even and odd numbers",
+      "ne": "जोर र बिजोर सङ्ख्याहरू"
+     }
+    },
+    {
+     "id": "g2-maths-04-03",
+     "title": {
+      "en": "Weight",
+      "ne": "तौल"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-maths-05",
+   "title": {
+    "en": "Basic operations of mathematics 1",
+    "ne": "गणितका आधारभूत क्रिया १"
+   },
+   "topics": [
+    {
+     "id": "g2-maths-05-01",
+     "title": {
+      "en": "Addition",
+      "ne": "जोड"
+     }
+    },
+    {
+     "id": "g2-maths-05-02",
+     "title": {
+      "en": "Subtraction",
+      "ne": "घटाउ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-maths-06",
+   "title": {
+    "en": "My school",
+    "ne": "मेरो विद्यालय"
+   },
+   "topics": [
+    {
+     "id": "g2-maths-06-01",
+     "title": {
+      "en": "Length",
+      "ne": "लम्बाइ"
+     }
+    },
+    {
+     "id": "g2-maths-06-02",
+     "title": {
+      "en": "Area",
+      "ne": "क्षेत्रफल"
+     }
+    },
+    {
+     "id": "g2-maths-06-03",
+     "title": {
+      "en": "Multiplication 1",
+      "ne": "गुणन १"
+     }
+    },
+    {
+     "id": "g2-maths-06-04",
+     "title": {
+      "en": "Fractions",
+      "ne": "भिन्न"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-maths-07",
+   "title": {
+    "en": "My creations",
+    "ne": "मेरो सिर्जना"
+   },
+   "topics": [
+    {
+     "id": "g2-maths-07-01",
+     "title": {
+      "en": "Geometric shapes",
+      "ne": "ज्यामितीय आकारहरू"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-maths-08",
+   "title": {
+    "en": "Communication technology and market",
+    "ne": "सञ्चार प्रविधि र बजार"
+   },
+   "topics": [
+    {
+     "id": "g2-maths-08-01",
+     "title": {
+      "en": "Picture graphs and tables",
+      "ne": "चित्रग्राफ र तालिका"
+     }
+    },
+    {
+     "id": "g2-maths-08-02",
+     "title": {
+      "en": "Money",
+      "ne": "मुद्रा"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-maths-09",
+   "title": {
+    "en": "Basic operations of mathematics 2",
+    "ne": "गणितका आधारभूत क्रिया २"
+   },
+   "topics": [
+    {
+     "id": "g2-maths-09-01",
+     "title": {
+      "en": "Multiplication 2",
+      "ne": "गुणन २"
+     }
+    },
+    {
+     "id": "g2-maths-09-02",
+     "title": {
+      "en": "Division",
+      "ne": "भाग"
+     }
+    }
+   ]
+  }
+ ]
+}

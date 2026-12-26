@@ -1,0 +1,632 @@
+{
+ "grade": 12,
+ "subject": "chemistry",
+ "title": {
+  "en": "Chemistry",
+  "ne": "रसायन विज्ञान"
+ },
+ "status": "mirror",
+ "source": "CDC Secondary Curriculum: Chemistry, 2076 BS, https://chemistnotes.com/wp-content/uploads/2021/12/Chemistry-Complete-Curriculum-11-12.pdf",
+ "chapters": [
+  {
+   "id": "g12-chemistry-01",
+   "title": {
+    "en": "Volumetric Analysis"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-01-01",
+     "title": {
+      "en": "Concentration units"
+     }
+    },
+    {
+     "id": "g12-chemistry-01-02",
+     "title": {
+      "en": "Equivalent weight"
+     }
+    },
+    {
+     "id": "g12-chemistry-01-03",
+     "title": {
+      "en": "Titrations"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-02",
+   "title": {
+    "en": "Ionic Equilibrium"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-02-01",
+     "title": {
+      "en": "Acid-base theories"
+     }
+    },
+    {
+     "id": "g12-chemistry-02-02",
+     "title": {
+      "en": "pH and pOH"
+     }
+    },
+    {
+     "id": "g12-chemistry-02-03",
+     "title": {
+      "en": "Buffers"
+     }
+    },
+    {
+     "id": "g12-chemistry-02-04",
+     "title": {
+      "en": "Solubility product"
+     }
+    },
+    {
+     "id": "g12-chemistry-02-05",
+     "title": {
+      "en": "Salt hydrolysis"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-03",
+   "title": {
+    "en": "Chemical Kinetics"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-03-01",
+     "title": {
+      "en": "Rate laws"
+     }
+    },
+    {
+     "id": "g12-chemistry-03-02",
+     "title": {
+      "en": "Order and molecularity"
+     }
+    },
+    {
+     "id": "g12-chemistry-03-03",
+     "title": {
+      "en": "Half-life"
+     }
+    },
+    {
+     "id": "g12-chemistry-03-04",
+     "title": {
+      "en": "Arrhenius equation"
+     }
+    },
+    {
+     "id": "g12-chemistry-03-05",
+     "title": {
+      "en": "Catalysis"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-04",
+   "title": {
+    "en": "Thermodynamics"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-04-01",
+     "title": {
+      "en": "Internal energy and enthalpy"
+     }
+    },
+    {
+     "id": "g12-chemistry-04-02",
+     "title": {
+      "en": "Hess's law"
+     }
+    },
+    {
+     "id": "g12-chemistry-04-03",
+     "title": {
+      "en": "Entropy"
+     }
+    },
+    {
+     "id": "g12-chemistry-04-04",
+     "title": {
+      "en": "Gibbs free energy"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-05",
+   "title": {
+    "en": "Electrochemistry"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-05-01",
+     "title": {
+      "en": "Electrode potentials"
+     }
+    },
+    {
+     "id": "g12-chemistry-05-02",
+     "title": {
+      "en": "Electrochemical series"
+     }
+    },
+    {
+     "id": "g12-chemistry-05-03",
+     "title": {
+      "en": "Cells and batteries"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-06",
+   "title": {
+    "en": "Transition Metals"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-06-01",
+     "title": {
+      "en": "Oxidation states"
+     }
+    },
+    {
+     "id": "g12-chemistry-06-02",
+     "title": {
+      "en": "Complex ions"
+     }
+    },
+    {
+     "id": "g12-chemistry-06-03",
+     "title": {
+      "en": "Crystal field theory"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-07",
+   "title": {
+    "en": "Studies of Heavy Metals"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-07-01",
+     "title": {
+      "en": "Copper"
+     }
+    },
+    {
+     "id": "g12-chemistry-07-02",
+     "title": {
+      "en": "Zinc"
+     }
+    },
+    {
+     "id": "g12-chemistry-07-03",
+     "title": {
+      "en": "Mercury"
+     }
+    },
+    {
+     "id": "g12-chemistry-07-04",
+     "title": {
+      "en": "Iron"
+     }
+    },
+    {
+     "id": "g12-chemistry-07-05",
+     "title": {
+      "en": "Silver"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-08",
+   "title": {
+    "en": "Haloalkanes"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-08-01",
+     "title": {
+      "en": "Preparation and properties"
+     }
+    },
+    {
+     "id": "g12-chemistry-08-02",
+     "title": {
+      "en": "SN1 and SN2"
+     }
+    },
+    {
+     "id": "g12-chemistry-08-03",
+     "title": {
+      "en": "Chloroform"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-09",
+   "title": {
+    "en": "Haloarenes"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-09-01",
+     "title": {
+      "en": "Preparation"
+     }
+    },
+    {
+     "id": "g12-chemistry-09-02",
+     "title": {
+      "en": "Low reactivity"
+     }
+    },
+    {
+     "id": "g12-chemistry-09-03",
+     "title": {
+      "en": "Uses"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-10",
+   "title": {
+    "en": "Alcohols"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-10-01",
+     "title": {
+      "en": "Classification"
+     }
+    },
+    {
+     "id": "g12-chemistry-10-02",
+     "title": {
+      "en": "Preparation"
+     }
+    },
+    {
+     "id": "g12-chemistry-10-03",
+     "title": {
+      "en": "Reactions"
+     }
+    },
+    {
+     "id": "g12-chemistry-10-04",
+     "title": {
+      "en": "Tests for ethanol"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-11",
+   "title": {
+    "en": "Phenols"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-11-01",
+     "title": {
+      "en": "Acidity"
+     }
+    },
+    {
+     "id": "g12-chemistry-11-02",
+     "title": {
+      "en": "Preparation"
+     }
+    },
+    {
+     "id": "g12-chemistry-11-03",
+     "title": {
+      "en": "Reactions and tests"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-12",
+   "title": {
+    "en": "Ethers"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-12-01",
+     "title": {
+      "en": "Williamson synthesis"
+     }
+    },
+    {
+     "id": "g12-chemistry-12-02",
+     "title": {
+      "en": "Reactions and uses"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-13",
+   "title": {
+    "en": "Aldehydes and Ketones"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-13-01",
+     "title": {
+      "en": "Preparation"
+     }
+    },
+    {
+     "id": "g12-chemistry-13-02",
+     "title": {
+      "en": "Addition and condensation"
+     }
+    },
+    {
+     "id": "g12-chemistry-13-03",
+     "title": {
+      "en": "Distinguishing tests"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-14",
+   "title": {
+    "en": "Carboxylic Acids and Derivatives"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-14-01",
+     "title": {
+      "en": "Preparation and acidity"
+     }
+    },
+    {
+     "id": "g12-chemistry-14-02",
+     "title": {
+      "en": "Acid derivatives"
+     }
+    },
+    {
+     "id": "g12-chemistry-14-03",
+     "title": {
+      "en": "Named reactions"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-15",
+   "title": {
+    "en": "Nitro Compounds"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-15-01",
+     "title": {
+      "en": "Nitroalkanes"
+     }
+    },
+    {
+     "id": "g12-chemistry-15-02",
+     "title": {
+      "en": "Nitrobenzene"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-16",
+   "title": {
+    "en": "Amines"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-16-01",
+     "title": {
+      "en": "Aliphatic amines"
+     }
+    },
+    {
+     "id": "g12-chemistry-16-02",
+     "title": {
+      "en": "Aromatic amines"
+     }
+    },
+    {
+     "id": "g12-chemistry-16-03",
+     "title": {
+      "en": "Aniline"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-17",
+   "title": {
+    "en": "Organometallic Compounds"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-17-01",
+     "title": {
+      "en": "Grignard reagents"
+     }
+    },
+    {
+     "id": "g12-chemistry-17-02",
+     "title": {
+      "en": "Organolithium and organocopper"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-18",
+   "title": {
+    "en": "Chemistry in the Service of Mankind"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-18-01",
+     "title": {
+      "en": "Polymers"
+     }
+    },
+    {
+     "id": "g12-chemistry-18-02",
+     "title": {
+      "en": "Dyes"
+     }
+    },
+    {
+     "id": "g12-chemistry-18-03",
+     "title": {
+      "en": "Drugs"
+     }
+    },
+    {
+     "id": "g12-chemistry-18-04",
+     "title": {
+      "en": "Pesticides"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-19",
+   "title": {
+    "en": "Modern Chemical Manufactures"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-19-01",
+     "title": {
+      "en": "Haber process"
+     }
+    },
+    {
+     "id": "g12-chemistry-19-02",
+     "title": {
+      "en": "Ostwald process"
+     }
+    },
+    {
+     "id": "g12-chemistry-19-03",
+     "title": {
+      "en": "Contact process"
+     }
+    },
+    {
+     "id": "g12-chemistry-19-04",
+     "title": {
+      "en": "Solvay process"
+     }
+    },
+    {
+     "id": "g12-chemistry-19-05",
+     "title": {
+      "en": "Fertilizers"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-20",
+   "title": {
+    "en": "Cement"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-20-01",
+     "title": {
+      "en": "Raw materials"
+     }
+    },
+    {
+     "id": "g12-chemistry-20-02",
+     "title": {
+      "en": "Production"
+     }
+    },
+    {
+     "id": "g12-chemistry-20-03",
+     "title": {
+      "en": "Cement industry in Nepal"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-21",
+   "title": {
+    "en": "Paper and Pulp"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-21-01",
+     "title": {
+      "en": "Raw materials"
+     }
+    },
+    {
+     "id": "g12-chemistry-21-02",
+     "title": {
+      "en": "Production"
+     }
+    },
+    {
+     "id": "g12-chemistry-21-03",
+     "title": {
+      "en": "Quality"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-22",
+   "title": {
+    "en": "Nuclear Chemistry and Radioactivity"
+   },
+   "topics": [
+    {
+     "id": "g12-chemistry-22-01",
+     "title": {
+      "en": "Natural and artificial radioactivity"
+     }
+    },
+    {
+     "id": "g12-chemistry-22-02",
+     "title": {
+      "en": "Fission and fusion"
+     }
+    },
+    {
+     "id": "g12-chemistry-22-03",
+     "title": {
+      "en": "Radiocarbon dating"
+     }
+    }
+   ]
+  }
+ ]
+}

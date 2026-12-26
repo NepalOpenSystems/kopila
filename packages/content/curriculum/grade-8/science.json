@@ -1,0 +1,100 @@
+{
+ "grade": 8,
+ "subject": "science",
+ "title": {
+  "en": "Science and Technology",
+  "ne": "विज्ञान तथा प्रविधि"
+ },
+ "status": "mirror",
+ "source": "Science and Technology, Grade 8, 2080 BS, https://media.edusanjal.com/u/grade-8-bigyan-tatha-prabidhi-part-i.pdf",
+ "chapters": [
+  {
+   "id": "g8-science-01",
+   "title": {
+    "en": "Scientific Learning",
+    "ne": "वैज्ञानिक सिकाइ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-science-02",
+   "title": {
+    "en": "Information and Communication Technology",
+    "ne": "सूचना तथा सञ्चार प्रविधि"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-science-03",
+   "title": {
+    "en": "Living Beings and Their Structure",
+    "ne": "जीव र तिनीहरूको बनोट"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-science-04",
+   "title": {
+    "en": "Biodiversity and Environment",
+    "ne": "जैविक विविधता र वातावरण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-science-05",
+   "title": {
+    "en": "Life Process",
+    "ne": "जीवन प्रक्रिया"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-science-06",
+   "title": {
+    "en": "Force and Motion",
+    "ne": "बल र चाल"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-science-07",
+   "title": {
+    "en": "Energy in Daily Life",
+    "ne": "दैनिक जीवनमा शक्ति"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-science-08",
+   "title": {
+    "en": "Electricity and Magnetism",
+    "ne": "विद्युत् र चुम्बकत्व"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-science-09",
+   "title": {
+    "en": "Matter",
+    "ne": "पदार्थ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-science-10",
+   "title": {
+    "en": "Materials Used in Daily Life",
+    "ne": "दैनिक उपयोगका पदार्थ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-science-11",
+   "title": {
+    "en": "The Earth and Universe",
+    "ne": "पृथ्वी र अन्तरिक्ष"
+   },
+   "topics": []
+  }
+ ]
+}

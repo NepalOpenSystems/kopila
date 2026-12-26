@@ -1,0 +1,356 @@
+{
+ "grade": 2,
+ "subject": "english",
+ "title": {
+  "en": "English",
+  "ne": "अङ्ग्रेजी"
+ },
+ "status": "official",
+ "source": "My English, Grade 2, 2078 BS, https://moecdc.gov.np/content/144/my-english-class-2--2078-/",
+ "chapters": [
+  {
+   "id": "g2-english-01",
+   "title": {
+    "en": "Me and My Family"
+   },
+   "topics": [
+    {
+     "id": "g2-english-01-01",
+     "title": {
+      "en": "Birendra's Family"
+     }
+    },
+    {
+     "id": "g2-english-01-02",
+     "title": {
+      "en": "I Love My Family"
+     }
+    },
+    {
+     "id": "g2-english-01-03",
+     "title": {
+      "en": "Uncle Shiva's Family"
+     }
+    },
+    {
+     "id": "g2-english-01-04",
+     "title": {
+      "en": "It's Me"
+     }
+    },
+    {
+     "id": "g2-english-01-05",
+     "title": {
+      "en": "My Body"
+     }
+    },
+    {
+     "id": "g2-english-01-06",
+     "title": {
+      "en": "I Take Care of My Body"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-english-02",
+   "title": {
+    "en": "My Daily Life"
+   },
+   "topics": [
+    {
+     "id": "g2-english-02-01",
+     "title": {
+      "en": "Before School"
+     }
+    },
+    {
+     "id": "g2-english-02-02",
+     "title": {
+      "en": "At School"
+     }
+    },
+    {
+     "id": "g2-english-02-03",
+     "title": {
+      "en": "After School"
+     }
+    },
+    {
+     "id": "g2-english-02-04",
+     "title": {
+      "en": "On Saturdays"
+     }
+    },
+    {
+     "id": "g2-english-02-05",
+     "title": {
+      "en": "At the Zoo"
+     }
+    },
+    {
+     "id": "g2-english-02-06",
+     "title": {
+      "en": "At a Fair"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-english-03",
+   "title": {
+    "en": "My School"
+   },
+   "topics": [
+    {
+     "id": "g2-english-03-01",
+     "title": {
+      "en": "Lunch Box Surprise"
+     }
+    },
+    {
+     "id": "g2-english-03-02",
+     "title": {
+      "en": "Dentist at School"
+     }
+    },
+    {
+     "id": "g2-english-03-03",
+     "title": {
+      "en": "Homework"
+     }
+    },
+    {
+     "id": "g2-english-03-04",
+     "title": {
+      "en": "Durbar High School"
+     }
+    },
+    {
+     "id": "g2-english-03-05",
+     "title": {
+      "en": "Unit Test"
+     }
+    },
+    {
+     "id": "g2-english-03-06",
+     "title": {
+      "en": "We Are at School"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-english-04",
+   "title": {
+    "en": "Our Environment"
+   },
+   "topics": [
+    {
+     "id": "g2-english-04-01",
+     "title": {
+      "en": "My House"
+     }
+    },
+    {
+     "id": "g2-english-04-02",
+     "title": {
+      "en": "My Garden"
+     }
+    },
+    {
+     "id": "g2-english-04-03",
+     "title": {
+      "en": "My Village"
+     }
+    },
+    {
+     "id": "g2-english-04-04",
+     "title": {
+      "en": "Weather"
+     }
+    },
+    {
+     "id": "g2-english-04-05",
+     "title": {
+      "en": "Keeping Clean"
+     }
+    },
+    {
+     "id": "g2-english-04-06",
+     "title": {
+      "en": "Using Numbers"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-english-05",
+   "title": {
+    "en": "My Belongings"
+   },
+   "topics": [
+    {
+     "id": "g2-english-05-01",
+     "title": {
+      "en": "Things I Have"
+     }
+    },
+    {
+     "id": "g2-english-05-02",
+     "title": {
+      "en": "Colours and Objects"
+     }
+    },
+    {
+     "id": "g2-english-05-03",
+     "title": {
+      "en": "My Clothes"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-english-06",
+   "title": {
+    "en": "Our Culture"
+   },
+   "topics": [
+    {
+     "id": "g2-english-06-01",
+     "title": {
+      "en": "Our Festivals"
+     }
+    },
+    {
+     "id": "g2-english-06-02",
+     "title": {
+      "en": "Children's Day"
+     }
+    },
+    {
+     "id": "g2-english-06-03",
+     "title": {
+      "en": "Months of the Year"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-english-07",
+   "title": {
+    "en": "Communication Technology and Market"
+   },
+   "topics": [
+    {
+     "id": "g2-english-07-01",
+     "title": {
+      "en": "Shopping"
+     }
+    },
+    {
+     "id": "g2-english-07-02",
+     "title": {
+      "en": "Talking on the Telephone"
+     }
+    },
+    {
+     "id": "g2-english-07-03",
+     "title": {
+      "en": "What's this?"
+     }
+    },
+    {
+     "id": "g2-english-07-04",
+     "title": {
+      "en": "Making a List"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-english-08",
+   "title": {
+    "en": "Fruits and Vegetables"
+   },
+   "topics": [
+    {
+     "id": "g2-english-08-01",
+     "title": {
+      "en": "Fruits at the Market"
+     }
+    },
+    {
+     "id": "g2-english-08-02",
+     "title": {
+      "en": "Vegetables at the Market"
+     }
+    },
+    {
+     "id": "g2-english-08-03",
+     "title": {
+      "en": "Buying Fruits and Vegetables"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-english-09",
+   "title": {
+    "en": "Hobbies and Interests"
+   },
+   "topics": [
+    {
+     "id": "g2-english-09-01",
+     "title": {
+      "en": "I Like..."
+     }
+    },
+    {
+     "id": "g2-english-09-02",
+     "title": {
+      "en": "We are on a Holiday"
+     }
+    },
+    {
+     "id": "g2-english-09-03",
+     "title": {
+      "en": "Playing Games"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g2-english-10",
+   "title": {
+    "en": "Birds and Animals"
+   },
+   "topics": [
+    {
+     "id": "g2-english-10-01",
+     "title": {
+      "en": "Chicken Little"
+     }
+    },
+    {
+     "id": "g2-english-10-02",
+     "title": {
+      "en": "Helpful Animals"
+     }
+    },
+    {
+     "id": "g2-english-10-03",
+     "title": {
+      "en": "Birds and Animals"
+     }
+    },
+    {
+     "id": "g2-english-10-04",
+     "title": {
+      "en": "What do Animals Eat?"
+     }
+    }
+   ]
+  }
+ ]
+}

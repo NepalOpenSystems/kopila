@@ -1,0 +1,164 @@
+{
+ "grade": 10,
+ "subject": "science",
+ "title": {
+  "en": "Science and Technology",
+  "ne": "विज्ञान तथा प्रविधि"
+ },
+ "status": "official",
+ "source": "Science and Technology, Grade 10, 2082 BS, https://moecdc.gov.np/category/textbook--g-/?page=17",
+ "chapters": [
+  {
+   "id": "g10-science-01",
+   "title": {
+    "en": "Scientific study",
+    "ne": "वैज्ञानिक अध्ययन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-science-02",
+   "title": {
+    "en": "Classification of living beings",
+    "ne": "सजीवहरूको वर्गीकरण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-science-03",
+   "title": {
+    "en": "Honey bee",
+    "ne": "मौरी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-science-04",
+   "title": {
+    "en": "Heredity",
+    "ne": "वंशानुक्रम"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-science-05",
+   "title": {
+    "en": "Body structure and life processes",
+    "ne": "शारीरिक संरचना र जीवन प्रक्रिया"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-science-06",
+   "title": {
+    "en": "Nature and environment",
+    "ne": "प्रकृति र वातावरण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-science-07",
+   "title": {
+    "en": "Force and motion",
+    "ne": "बल र चाल"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-science-08",
+   "title": {
+    "en": "Pressure",
+    "ne": "चाप"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-science-09",
+   "title": {
+    "en": "Heat",
+    "ne": "ताप"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-science-10",
+   "title": {
+    "en": "Waves",
+    "ne": "तरङ्ग"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-science-11",
+   "title": {
+    "en": "Electricity and magnetism",
+    "ne": "विद्युत् र चुम्बकत्व"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-science-12",
+   "title": {
+    "en": "The universe",
+    "ne": "ब्रह्माण्ड"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-science-13",
+   "title": {
+    "en": "Information and communication technology",
+    "ne": "सूचना तथा सञ्चार प्रविधि"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-science-14",
+   "title": {
+    "en": "Classification of elements",
+    "ne": "तत्त्वको वर्गीकरण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-science-15",
+   "title": {
+    "en": "Chemical reactions",
+    "ne": "रासायनिक प्रतिक्रिया"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-science-16",
+   "title": {
+    "en": "Gases",
+    "ne": "ग्यास"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-science-17",
+   "title": {
+    "en": "Metals and non-metals",
+    "ne": "धातु र अधातु"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-science-18",
+   "title": {
+    "en": "Hydrocarbons and their compounds",
+    "ne": "हाइड्रोकार्बन र यसका यौगिकहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g10-science-19",
+   "title": {
+    "en": "Chemicals used in daily life",
+    "ne": "दैनिक जीवनमा प्रयोग हुने रसायनहरू"
+   },
+   "topics": []
+  }
+ ]
+}

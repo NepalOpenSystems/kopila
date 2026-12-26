@@ -1,0 +1,304 @@
+{
+ "grade": 12,
+ "subject": "english",
+ "title": {
+  "en": "English",
+  "ne": "अङ्ग्रेजी"
+ },
+ "status": "check",
+ "source": "Class 12 English notes (education website), https://nebplus2notes.com/class-12/english/",
+ "chapters": [
+  {
+   "id": "g12-english-01",
+   "title": {
+    "en": "Critical Thinking"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-02",
+   "title": {
+    "en": "Family"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-03",
+   "title": {
+    "en": "Sports"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-04",
+   "title": {
+    "en": "Technology"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-05",
+   "title": {
+    "en": "Education"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-06",
+   "title": {
+    "en": "Money and Economy"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-07",
+   "title": {
+    "en": "Humour"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-08",
+   "title": {
+    "en": "Human Culture"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-09",
+   "title": {
+    "en": "Ecology and Environment"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-10",
+   "title": {
+    "en": "Career Opportunities"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-11",
+   "title": {
+    "en": "Hobbies"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-12",
+   "title": {
+    "en": "Animal World"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-13",
+   "title": {
+    "en": "History"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-14",
+   "title": {
+    "en": "Human Rights"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-15",
+   "title": {
+    "en": "Leisure and Entertainment"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-16",
+   "title": {
+    "en": "Fantasy"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-17",
+   "title": {
+    "en": "War and Peace"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-18",
+   "title": {
+    "en": "Music and Creation"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-19",
+   "title": {
+    "en": "Migration and Diaspora"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-20",
+   "title": {
+    "en": "Power and Politics"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-english-21",
+   "title": {
+    "en": "Literature: short stories"
+   },
+   "topics": [
+    {
+     "id": "g12-english-21-01",
+     "title": {
+      "en": "Neighbours"
+     }
+    },
+    {
+     "id": "g12-english-21-02",
+     "title": {
+      "en": "A Respectable Woman"
+     }
+    },
+    {
+     "id": "g12-english-21-03",
+     "title": {
+      "en": "A Devoted Son"
+     }
+    },
+    {
+     "id": "g12-english-21-04",
+     "title": {
+      "en": "The Treasure in the Forest"
+     }
+    },
+    {
+     "id": "g12-english-21-05",
+     "title": {
+      "en": "My Old Home"
+     }
+    },
+    {
+     "id": "g12-english-21-06",
+     "title": {
+      "en": "The Half-closed Eyes of the Buddha and the Slowly Sinking Sun"
+     }
+    },
+    {
+     "id": "g12-english-21-07",
+     "title": {
+      "en": "A Very Old Man with Enormous Wings"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-english-22",
+   "title": {
+    "en": "Literature: poems"
+   },
+   "topics": [
+    {
+     "id": "g12-english-22-01",
+     "title": {
+      "en": "A Day"
+     }
+    },
+    {
+     "id": "g12-english-22-02",
+     "title": {
+      "en": "Every Morning I Wake"
+     }
+    },
+    {
+     "id": "g12-english-22-03",
+     "title": {
+      "en": "I Was My Own Route"
+     }
+    },
+    {
+     "id": "g12-english-22-04",
+     "title": {
+      "en": "The Awakening Age"
+     }
+    },
+    {
+     "id": "g12-english-22-05",
+     "title": {
+      "en": "Soft Storm"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-english-23",
+   "title": {
+    "en": "Literature: essays"
+   },
+   "topics": [
+    {
+     "id": "g12-english-23-01",
+     "title": {
+      "en": "On Libraries"
+     }
+    },
+    {
+     "id": "g12-english-23-02",
+     "title": {
+      "en": "Marriage as a Social Institution"
+     }
+    },
+    {
+     "id": "g12-english-23-03",
+     "title": {
+      "en": "Knowledge and Wisdom"
+     }
+    },
+    {
+     "id": "g12-english-23-04",
+     "title": {
+      "en": "Humility"
+     }
+    },
+    {
+     "id": "g12-english-23-05",
+     "title": {
+      "en": "Human Rights and the Age of Inequality"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-english-24",
+   "title": {
+    "en": "Literature: one-act plays"
+   },
+   "topics": [
+    {
+     "id": "g12-english-24-01",
+     "title": {
+      "en": "A Matter of Husbands"
+     }
+    },
+    {
+     "id": "g12-english-24-02",
+     "title": {
+      "en": "Facing Death"
+     }
+    },
+    {
+     "id": "g12-english-24-03",
+     "title": {
+      "en": "The Bull"
+     }
+    }
+   ]
+  }
+ ]
+}

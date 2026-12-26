@@ -1,0 +1,334 @@
+{
+  "format": 1,
+  "id": "g1-nepali-08",
+  "chapterId": "g1-nepali-08",
+  "grade": 1,
+  "subject": "nepali",
+  "title": {"en": "Music tonight: ट and त", "ne": "आज साँझ नाचगान: ट र त"},
+  "goal": {"en": "Hear whether a word starts with ट or त, and find its letter.", "ne": "शब्द ट बाट सुरु हुन्छ कि त बाट, सुनेर चिन्ने र अक्षर छान्ने।"},
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "ne",
+  "lines": {
+    "which-letter": {
+      "face": "curious",
+      "act": "Tongue ready, as if about to play a rhythm. Rise at the end.",
+      "en": "Which letter starts this word?",
+      "ne": "यो शब्द कुन अक्षरबाट सुरु हुन्छ?"
+    },
+    "which-picture": {
+      "face": "curious",
+      "act": "Finger on the letter, looking round the busy yard for a match.",
+      "en": "Which picture starts with this letter?",
+      "ne": "कुन चित्र यही अक्षरबाट सुरु हुन्छ?"
+    }
+  },
+  "things": {
+    "tabla": {"en": "Tabla", "ne": "तबला", "describe": "A pair of small hand drums, one a little bigger than the other, standing side by side."},
+    "dhaka-topi": {
+      "en": "Nepali cap",
+      "ne": "टोपी",
+      "describe": "One Nepali cap of patterned dhaka cloth, taller on one side, no peak. It must not look like a cap with a peak."
+    },
+    "table": {"en": "Table", "ne": "टेबुल", "describe": "One plain wooden table with four legs and nothing on it."},
+    "watermelon": {"en": "Watermelon", "ne": "तरबुजा", "describe": "One round green watermelon with a red slice beside it."},
+    "torch": {"en": "Torch", "ne": "टर्च", "describe": "One hand torch, switched on, with a beam of light coming from it."},
+    "padlock": {"en": "Padlock", "ne": "ताला", "describe": "One closed metal padlock, no key."},
+    "telephone": {"en": "Telephone", "ne": "टेलिफोन", "describe": "One plain desk telephone with its handset resting on top. No numbers or writing."},
+    "kite": {"en": "Kite", "ne": "चङ्गा", "describe": "One simple diamond-shaped paper kite lying flat, with a spool of thread beside it. No letters."},
+    "umbrella": {"en": "Umbrella", "ne": "छाता", "describe": "One open umbrella with a curved handle like a hook."},
+    "star": {"en": "Star", "ne": "तारा", "describe": "One bright yellow star in a dark blue sky."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "tabla", "count": 1}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Tapping out a rhythm on the knees, full of evening excitement.",
+          "en": "There is music and dancing here tonight.",
+          "ne": "आज साँझ टोलमा नाचगान छ।"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Tugging at a sleeve, keen to be useful.",
+          "en": "Let’s help everyone get ready!",
+          "ne": "तयारी गर्न हामी पनि सघाऔँ!"
+        }
+      ]
+    },
+    {
+      "id": "sounds",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "dhaka-topi",
+          "text": {"all": "ट", "silent": true},
+          "say": {"face": "curious", "act": "Say the word, tap out its first sound hard and high, then the word again.", "all": "टोपी। ट... टोपी।"}
+        },
+        {
+          "text": {"all": "ट", "silent": true},
+          "say": {
+            "face": "warm",
+            "act": "Pointing up into your own mouth. Leave time for the child to try.",
+            "en": "Tongue up high. Now tap: copy me.",
+            "ne": "जिब्रो माथि तालुमा लगाऊ। म जस्तै भन।"
+          }
+        },
+        {
+          "thing": "tabla",
+          "text": {"all": "त", "silent": true},
+          "say": {"face": "curious", "act": "Say the word, let its first sound be soft against the teeth, then the word again.", "all": "तबला। त... तबला।"}
+        },
+        {
+          "text": {"all": "त", "silent": true},
+          "say": {
+            "face": "warm",
+            "act": "Showing the teeth in a grin, tongue just behind them. Leave time for the child to try.",
+            "en": "Now touch your teeth. Copy me.",
+            "ne": "अब जिब्रोले दाँत छोऊ। म जस्तै भन।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trace-tta",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"act": "Tongue curled up high, a hard little tap.", "all": "ट"},
+      "say": [
+        {
+          "face": "warm",
+          "act": "In time with a slow beat, one smooth curve.",
+          "en": "Trace this letter with your finger.",
+          "ne": "यो अक्षर औँलाले पछ्याऊ।"
+        }
+      ]
+    },
+    {
+      "id": "trace-ta",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"act": "Tongue on the back of the teeth, soft and flat.", "all": "त"},
+      "say": [
+        {
+          "face": "warm",
+          "act": "Same slow beat, finger curling round and then down.",
+          "en": "Now trace the tabla’s letter.",
+          "ne": "अब तबलाको अक्षर पछ्याऊ।"
+        }
+      ]
+    },
+    {
+      "id": "table",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "table", "count": 1}],
+      "say": [
+        {
+          "face": "curious",
+          "act": "Arms full of plates, looking about for a place to put them.",
+          "en": "Where can we put the food?",
+          "ne": "खानेकुरा कहाँ राखौँ?"
+        },
+        {"face": "glad", "act": "Patting the top of it. A hard little tap on the first sound.", "all": "टेबुल। टेबुल।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "ta",
+          "text": {"act": "Tongue on the back of the teeth, soft and flat.", "all": "त"},
+          "reply": {"face": "curious", "act": "Tongue on the teeth for the first pair, up high for the second.", "all": "त, तबला। ट, टेबुल।"}
+        },
+        {
+          "id": "cha",
+          "text": {"act": "Light and quick, no puff of air.", "all": "च"},
+          "reply": {"face": "curious", "act": "Light and breathy first, then one clean tap up high.", "all": "च, चरा। ट, टेबुल।"}
+        },
+        {
+          "id": "tta",
+          "text": {"act": "Tongue curled up high, a hard little tap.", "all": "ट"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Knocking on the wood, it stands firm.", "all": "ट, टेबुल!"}
+        }
+      ]
+    },
+    {
+      "id": "ready",
+      "type": "sort",
+      "help": "together",
+      "say": [{"face": "warm", "act": "Reading a list for the evening, a pause after each name.", "all": "तरबुजा। टेबुल। टोपी। तबला।", "hidden": true}],
+      "ask": {
+        "face": "glad",
+        "act": "Clapping twice to hurry things along, cheerful.",
+        "en": "Put each thing with its letter.",
+        "ne": "हरेकलाई आफ्नो अक्षरसँग राख।"
+      },
+      "bins": [
+        {"id": "tta", "text": {"act": "Tongue curled up high, a hard little tap.", "all": "ट"}},
+        {"id": "ta", "text": {"act": "Tongue on the back of the teeth, soft and flat.", "all": "त"}}
+      ],
+      "items": [
+        {"id": "watermelon", "thing": "watermelon", "bin": "ta"},
+        {"id": "table", "thing": "table", "bin": "tta"},
+        {"id": "dhaka-topi", "thing": "dhaka-topi", "bin": "tta"},
+        {"id": "tabla", "thing": "tabla", "bin": "ta"}
+      ],
+      "reply": {
+        "face": "curious",
+        "act": "Feeling about with your own tongue, eyes half closed.",
+        "en": "Say it slowly. Where is your tongue?",
+        "ne": "बिस्तारै भन। जिब्रोले दाँत छोयो कि तालु?"
+      }
+    },
+    {
+      "id": "torch",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "torch", "count": 1}],
+      "say": [
+        "alone",
+        {"face": "hush", "act": "Looking up as the light fades over the yard.", "en": "It is getting dark.", "ne": "अँध्यारो हुन लाग्यो।"},
+        {"face": "warm", "act": "Clicking it on. Plain and clear, no hint.", "all": "टर्च।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "ta",
+          "text": {"act": "Tongue on the back of the teeth, soft and flat.", "all": "त"},
+          "reply": {"face": "curious", "act": "Teeth first, then up high, shining a light on the difference.", "all": "त, तबला। ट, टर्च।"}
+        },
+        {
+          "id": "tta",
+          "text": {"act": "Tongue curled up high, a hard little tap.", "all": "ट"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Sweeping the beam across the yard.", "all": "ट, टर्च!"}
+        },
+        {
+          "id": "chha",
+          "text": {"act": "With a strong puff, like blowing away a feather.", "all": "छ"},
+          "reply": {"face": "curious", "act": "A big puff first, then one hard tap with no puff.", "all": "छ, छाता। ट, टर्च।"}
+        }
+      ]
+    },
+    {
+      "id": "padlock",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"text": {"all": "त"}}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "In a steady beat, the same weight on all four, giving nothing away.",
+          "all": "ताला। टेलिफोन। चङ्गा। छाता।",
+          "hidden": true
+        }
+      ],
+      "ask": "which-picture",
+      "options": [
+        {"id": "padlock", "thing": "padlock", "right": true, "reply": {"face": "glad", "act": "A neat click as it shuts.", "all": "त, ताला!"}},
+        {
+          "id": "telephone",
+          "thing": "telephone",
+          "reply": {"face": "curious", "act": "Up high on the first pair, on the teeth for the second.", "all": "ट, टेलिफोन। त, तबला।"}
+        },
+        {
+          "id": "kite",
+          "thing": "kite",
+          "reply": {"face": "curious", "act": "Light and breathy, then soft on the teeth.", "all": "च, चङ्गा। त, तबला।"}
+        },
+        {
+          "id": "umbrella",
+          "thing": "umbrella",
+          "reply": {"face": "curious", "act": "A whoosh of air, then soft on the teeth with no whoosh.", "all": "छ, छाता। त, तबला।"}
+        }
+      ]
+    },
+    {
+      "id": "star",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "star", "count": 1}],
+      "say": [
+        {
+          "face": "hush",
+          "act": "Head back, voice dropping at the first light in the sky.",
+          "en": "Look up. What has come out?",
+          "ne": "माथि हेर। आकाशमा के देखियो?"
+        },
+        {"face": "warm", "act": "Full of quiet wonder, but plain on the first sound.", "all": "तारा।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "tta",
+          "text": {"act": "Tongue curled up high, a hard little tap.", "all": "ट"},
+          "reply": {"face": "curious", "act": "Up high first, then down on the teeth, still looking at the sky.", "all": "ट, टोपी। त, तारा।"}
+        },
+        {
+          "id": "ka",
+          "text": {"act": "Short and quick, with no puff of air.", "all": "क"},
+          "reply": {"face": "curious", "act": "A tap at the back, then a soft touch on the teeth.", "all": "क, कमल। त, तारा।"}
+        },
+        {
+          "id": "ta",
+          "text": {"act": "Tongue on the back of the teeth, soft and flat.", "all": "त"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Bright and small, like a twinkle.", "all": "त, तारा!"}
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [{"thing": "tabla", "count": 1}, {"thing": "dhaka-topi", "count": 1}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "The first beat lands and feet cannot keep still.",
+          "en": "It has started! Listen to the drums and sticks.",
+          "ne": "नाच सुरु भयो! तबला र लट्ठीको ताल सुन।"
+        },
+        {"face": "glad", "act": "A real rhythm: soft drum sounds on the teeth, then hard stick clacks up high.", "all": "त, त, ट! त, त, ट!"},
+        {
+          "face": "warm",
+          "act": "Sincere and open. No one way is the right way.",
+          "en": "Every home has its own songs and festivals.",
+          "ne": "घरपिच्छे गीत र चाडपर्व फरक हुन्छन्।"
+        },
+        {
+          "face": "curious",
+          "act": "Turning to the child, ready to join in. Leave time to sing.",
+          "en": "Which song does your family like? Sing it!",
+          "ne": "तिम्रो परिवारलाई कुन गीत मन पर्छ? गाऊ न!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: ट and त are two sounds with two letters. The tongue goes up to the roof of the mouth for ट and touches the teeth for त.",
+      "ne": "एउटै कुरा: ट र त दुई आवाज हुन्, अक्षर पनि दुई वटा छन्। ट भन्दा जिब्रो माथि तालुमा लाग्छ, त भन्दा दाँतमा लाग्छ।"
+    },
+    "tryIt": {
+      "en": "Tap a rhythm together: a soft pat for त and a hard knock for ट. Say the sounds as you play. Then tell the child about a festival your own family keeps.",
+      "ne": "सँगै ताल बजाउनुहोस्: त मा बिस्तारै थप्की, ट मा टकटक। बजाउँदै आवाज भन्नुहोस्। अनि तपाईंको परिवारले मनाउने एउटा चाडको कुरा सुनाउनुहोस्।"
+    }
+  },
+  "notes": [
+    "Table 21, theme 10 (Our culture): recognise and say ट, ठ, ड, ढ, त, थ with and without vowel signs; first and last sounds; split and change letters in words; recognise and copy ण; polite words. Taken here: ट and त, which children mix up most easily.",
+    "Next lessons: ठ, ड, ढ and थ, each beside its near neighbour; ण inside a word; respectful words for guests; telling others about a festival at home.",
+    "The evening belongs to no single festival or community. A teacher can swap in a local dance.",
+    "Many Nepali speakers say ट with the tongue just behind the gum rather than curled far back. Check तालु as the hint word for six-year-olds.",
+    "New in the checks: टर्च, ताला, तारा."
+  ]
+}

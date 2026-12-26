@@ -1,0 +1,384 @@
+{
+  "format": 1,
+  "id": "g1-maths-02",
+  "chapterId": "g1-maths-02",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "Why won't the kite fly?", "ne": "चङ्गा किन उडेन?"},
+  "goal": {"en": "Tell a straight line from a curved line.", "ne": "सिधा रेखा र बाङ्गो रेखा छुट्याउने।"},
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "kite-loose": {
+      "en": "Kite on a loose string",
+      "ne": "खुकुलो धागोको चङ्गा",
+      "describe": "A small paper kite sagging low over an open field. Its string hangs in one big, clear, thick curve down to a stick in the ground. No people, wires or trees."
+    },
+    "kite-tight": {
+      "en": "Kite on a tight string",
+      "ne": "तन्किएको धागोको चङ्गा",
+      "describe": "The same kite high over the same field. Its string is one perfectly straight, thick slanting line down to the same stick. No people, wires or trees."
+    },
+    "slanted-line": {"en": "Slanting straight line", "ne": "ढल्किएको सिधा रेखा", "describe": "One thick, perfectly straight line leaning to the right. Nothing else."},
+    "curved-line": {"en": "Curved line", "ne": "बाङ्गो रेखा", "describe": "One thick line with a single smooth bend, like a wide bow. Nothing else."},
+    "straight-line": {"en": "Straight line", "ne": "सिधा रेखा", "describe": "One thick, perfectly straight line lying flat from left to right. Nothing else."},
+    "river": {"en": "River", "ne": "खोला", "describe": "One blue river winding through green land, seen from above, with two clear smooth bends."},
+    "rainbow": {
+      "en": "Rainbow",
+      "ne": "इन्द्रेणी",
+      "describe": "A clear rainbow over green hills and a few tin roofs just after rain. The red band is on the outside (top). No writing."
+    },
+    "bamboo-pole": {"en": "Bamboo pole", "ne": "बाँसको लट्ठी", "describe": "One perfectly straight bamboo pole standing upright in the ground, without leaves."},
+    "sugarcane": {"en": "Sugarcane", "ne": "उखु", "describe": "Three cut stalks of sugarcane lying together, with clear joints and a few leaves."},
+    "banana": {"en": "Banana", "ne": "केरा", "describe": "One ripe yellow banana, clearly curved."},
+    "toothbrush": {"en": "Toothbrush", "ne": "दाँत माझ्ने ब्रस", "describe": "One toothbrush with a little toothpaste on the bristles, lying at a slant."},
+    "wavy-line": {"en": "Wavy line", "ne": "बाङ्गोटिङ्गो रेखा", "describe": "One thick line with three smooth waves. No sharp corners. Nothing else."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "kite-loose"}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Panting after running up and down the field, cross with the kite.",
+          "en": "My kite just won't fly!",
+          "ne": "मेरो चङ्गा त उड्दै उड्दैन!"
+        },
+        {
+          "face": "curious",
+          "act": "Following the string down with the eyes, spotting the trouble.",
+          "en": "Look at the string. It is loose.",
+          "ne": "धागो हेर त। खुकुलो छ।"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "kite-loose",
+          "say": {
+            "face": "warm",
+            "act": "Drawing the sagging bend with the voice, slow on the word for curved.",
+            "en": "The string bends. It is a curved line.",
+            "ne": "धागो बाङ्गिएको छ। यो बाङ्गो रेखा हो।"
+          }
+        },
+        {
+          "thing": "kite-tight",
+          "say": {
+            "face": "glad",
+            "act": "A little grunt of effort while pulling, then crisp on the word for straight.",
+            "en": "Pull it tight! Now it is a straight line.",
+            "ne": "धागो तन्काऔँ! अब यो सिधा रेखा भयो।"
+          }
+        },
+        {
+          "thing": "slanted-line",
+          "say": {
+            "by": "friend",
+            "face": "curious",
+            "act": "Head tilted right over, not convinced.",
+            "en": "But this line leans. Is it still straight?",
+            "ne": "यो रेखा त ढल्किएको छ। यो पनि सिधा?"
+          }
+        },
+        {
+          "thing": "slanted-line",
+          "say": {
+            "face": "glad",
+            "act": "Pleased with a good question, running a finger smoothly up the line.",
+            "en": "Yes! It leans, but it does not bend.",
+            "ne": "हो! ढल्किएको छ, तर कतै बाङ्गिएको छैन।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trace-straight",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"en": "/", "ne": "/"},
+      "say": [
+        {
+          "face": "warm",
+          "act": "Steady and quiet, like pulling a thread through cloth.",
+          "en": "Trace this straight line with your finger.",
+          "ne": "यो सिधा रेखा औँलाले पछ्याऊ।"
+        }
+      ]
+    },
+    {
+      "id": "trace-curved",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"en": "(", "ne": "("},
+      "say": [
+        {
+          "face": "glad",
+          "act": "Swinging gently round the bend with the voice.",
+          "en": "Now a curved line. Follow the bend.",
+          "ne": "अब बाङ्गो रेखा। घुम्दै-घुम्दै पछ्याऊ।"
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "help": "together",
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Dusting off both hands, proud of the drawings on the ground.",
+          "en": "I drew three lines in the dust!",
+          "ne": "मैले धुलोमा तीन वटा रेखा कोरेँ!"
+        },
+        {
+          "face": "warm",
+          "act": "Pointing to the kite with the tight string, then pausing.",
+          "en": "Straight lines go with the tight string.",
+          "ne": "सिधा रेखा तन्किएको धागोसँग राख।"
+        },
+        {
+          "face": "warm",
+          "act": "Pointing across to the sagging string.",
+          "en": "Curved lines go with the loose string.",
+          "ne": "बाङ्गो रेखा खुकुलो धागोसँग राख।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Handing the job over, interested to see where each one goes.",
+        "en": "Straight or curved? Put each line away.",
+        "ne": "सिधा कि बाङ्गो? हरेक रेखा मिलाएर राख।"
+      },
+      "bins": [
+        {"id": "straight", "thing": "kite-tight", "text": {"en": "Straight", "ne": "सिधा"}},
+        {"id": "curved", "thing": "kite-loose", "text": {"en": "Curved", "ne": "बाङ्गो"}}
+      ],
+      "items": [
+        {"id": "slanted", "thing": "slanted-line", "bin": "straight"},
+        {"id": "bow", "thing": "curved-line", "bin": "curved"},
+        {"id": "flat", "thing": "straight-line", "bin": "straight"}
+      ],
+      "reply": {
+        "face": "warm",
+        "act": "Sliding a finger slowly along the line, feeling for a bend.",
+        "en": "Slide your finger along. Does it bend?",
+        "ne": "रेखामा औँला सार। कतै बाङ्गिन्छ?"
+      }
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Flopping down on the grass, looking about for something to do.",
+          "en": "The wind stopped. Let's look around.",
+          "ne": "हावा रोकियो। वरिपरि हेरौँ।"
+        },
+        "alone",
+        {
+          "face": "warm",
+          "act": "Naming each sight in turn, a small pause after each.",
+          "en": "A river. A rainbow. A bamboo pole.",
+          "ne": "खोला। इन्द्रेणी। बाँसको लट्ठी।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Looking slowly from one to the next, giving nothing away.",
+        "en": "Which one is straight?",
+        "ne": "कुनचाहिँ सिधा छ?"
+      },
+      "options": [
+        {
+          "id": "river",
+          "thing": "river",
+          "reply": {
+            "face": "warm",
+            "act": "Winding the voice left and right with the water.",
+            "en": "The river bends this way and that.",
+            "ne": "खोला त यता र उता घुमेको छ।"
+          }
+        },
+        {
+          "id": "rainbow",
+          "thing": "rainbow",
+          "reply": {
+            "face": "warm",
+            "act": "Gazing up and over with admiration.",
+            "en": "The rainbow bends over the hill.",
+            "ne": "इन्द्रेणी त डाँडामाथि बाङ्गिएको छ।"
+          }
+        },
+        {"id": "bamboo-pole", "thing": "bamboo-pole", "right": true}
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Emptying a very full bag, a bit sheepish about the toothbrush.",
+          "en": "Look what is in my bag!",
+          "ne": "मेरो झोलामा के-के छ, हेर!"
+        },
+        {
+          "face": "glad",
+          "act": "Holding up each odd thing, amused.",
+          "en": "Sugarcane. A banana. A toothbrush.",
+          "ne": "उखु। केरा। दाँत माझ्ने ब्रस।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Trying not to laugh, leaning a little on the word for curved.",
+        "en": "Which one is curved?",
+        "ne": "कुनचाहिँ बाङ्गो छ?"
+      },
+      "options": [
+        {
+          "id": "sugarcane",
+          "thing": "sugarcane",
+          "reply": {"face": "warm", "act": "Running a hand along a long stalk.", "en": "The sugarcane is long and straight.", "ne": "उखु त लामो र सिधा छ।"}
+        },
+        {"id": "banana", "thing": "banana", "right": true},
+        {
+          "id": "toothbrush",
+          "thing": "toothbrush",
+          "reply": {
+            "face": "warm",
+            "act": "Laying a finger along the handle, kind and clear.",
+            "en": "The toothbrush leans, but it does not bend.",
+            "ne": "ब्रस ढल्किएको छ, तर बाङ्गिएको छैन।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Leaping up as the kite tugs, thrilled.",
+          "en": "The wind is back! The tail is waving!",
+          "ne": "हावा आयो! चङ्गाको पुच्छर हल्लियो!"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Eyes on the dancing tail, wondering.",
+        "en": "Which line is curved, like the tail?",
+        "ne": "पुच्छर जस्तै बाङ्गो रेखा कुन हो?"
+      },
+      "options": [
+        {"id": "wavy-line", "thing": "wavy-line", "right": true},
+        {
+          "id": "straight-line",
+          "thing": "straight-line",
+          "reply": {
+            "face": "warm",
+            "act": "Sliding flat along the line, no ups or downs in the voice.",
+            "en": "This line lies flat. It has no bend.",
+            "ne": "यो रेखा तेर्सो छ। कतै बाङ्गिएको छैन।"
+          }
+        },
+        {
+          "id": "slanted-line",
+          "thing": "slanted-line",
+          "reply": {
+            "face": "warm",
+            "act": "Leaning along with the line, friendly.",
+            "en": "This line leans, but it has no bend.",
+            "ne": "यो रेखा ढल्किएको छ। बाङ्गिएको त छैन।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "string",
+      "type": "do",
+      "help": "alone",
+      "materials": [{"en": "One short piece of string", "ne": "धागोको एउटा छोटो टुक्रा"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Bright, already looking for one too. Pause after it.",
+          "en": "Find a short piece of string.",
+          "ne": "धागोको एउटा छोटो टुक्रा खोज।"
+        },
+        {
+          "face": "curious",
+          "act": "Hands apart, pulling. Long pause so there is time to answer.",
+          "en": "Pull both ends. Straight or curved?",
+          "ne": "दुवै छेउ तान। सिधा भयो कि बाङ्गो?"
+        },
+        {
+          "face": "curious",
+          "act": "Letting the arms go floppy, playful.",
+          "en": "Now let it hang loose. What now?",
+          "ne": "अब खुकुलो छोड। अब कस्तो भयो?"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [{"thing": "kite-tight"}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Head thrown back, shouting up at the sky.",
+          "en": "Look! It is higher than the houses!",
+          "ne": "हेर! चङ्गा घरभन्दा माथि पुग्यो!"
+        },
+        {
+          "face": "glad",
+          "act": "Holding the string proudly, a happy tug in the voice.",
+          "en": "See the string? It is straight!",
+          "ne": "धागो हेर त! सिधा छ!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: a straight line has no bend, even when it leans. A curved line bends. Leaning is not bending.",
+      "ne": "एउटै कुरा: सिधा रेखा ढल्किए पनि कतै बाङ्गिँदैन। बाङ्गो रेखा घुम्छ। पाठ्यक्रममा बाङ्गो रेखालाई वक्र रेखा भनिएको छ।"
+    },
+    "tryIt": {
+      "en": "Look for lines at home: the edge of a door, a hanging clothes line, the rim of a cup. Ask, “Straight or curved?” Keep string away from the neck, and fly kites far from electric wires.",
+      "ne": "घरमा रेखा खोज्नुहोस्: ढोकाको किनार, झुन्डिएको डोरी, कपको मुख। “सिधा कि बाङ्गो?” भनी सोध्नुहोस्। धागो घाँटीमा बेर्न नदिनुहोस्। चङ्गा बिजुलीका तारबाट टाढा उडाउनुहोस्।"
+    }
+  },
+  "notes": [
+    "Scope: the Grade 1 outcome is to recognise, trace and draw straight and curved lines. Next lessons: drawing straight and curved lines freehand; standing, lying and slanting lines; joining dots.",
+    "Likely mistake: a leaning line is thought not to be straight. The slanting line in watch, sort and alone3 and the toothbrush in alone2 are there for it.",
+    "Wording to check: बाङ्गो रेखा is used in speech and वक्र रेखा, the curriculum term, only in the grown-up panel. A teacher should say whether the child should hear वक्र too.",
+    "Zigzag lines are left out on purpose: they are made of straight pieces and would confuse this first lesson.",
+    "Check with a fluent reader: चङ्गाको पुच्छर, तन्काऔँ, and कुनचाहिँ.",
+    "The trace glyphs / and ( stand for a drawn line and curve."
+  ]
+}

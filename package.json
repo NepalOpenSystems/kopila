@@ -1,0 +1,40 @@
+{
+  "name": "kopila",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "postinstall": "npm run player",
+    "player": "npm run build -w @kopila/player",
+    "prestart": "npm run player",
+    "start": "npm start -w @kopila/learn --",
+    "preandroid": "npm run player",
+    "android": "npm run android -w @kopila/learn --",
+    "preios": "npm run player",
+    "ios": "npm run ios -w @kopila/learn --",
+    "preweb": "npm run player",
+    "web": "npm run web -w @kopila/learn --",
+    "prebuild:web": "npm run player",
+    "build:web": "npm run build:web -w @kopila/learn --",
+    "lesson": "node packages/tools/src/export-lesson.ts",
+    "review": "node packages/tools/src/export-review.ts",
+    "curriculum": "npm run build -w @kopila/curriculum-database && node packages/tools/src/import-curriculum.ts",
+    "voices": "node packages/tools/src/make-voices.ts",
+    "stand-ins": "node packages/tools/src/make-stand-ins.ts",
+    "pictures": "node packages/tools/src/list-pictures.ts",
+    "check:lessons": "node packages/tools/src/check-lessons.ts",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "check": "node packages/tools/src/check.ts && npm run player && npm run typecheck"
+  },
+  "devDependencies": {
+    "typescript": "~7.1.2"
+  }
+}

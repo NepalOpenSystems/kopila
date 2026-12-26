@@ -1,0 +1,331 @@
+{
+  "format": 1,
+  "id": "g1-maths-12",
+  "chapterId": "g1-maths-12",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "Everyone needs a partner", "ne": "सबैलाई जोडी चाहिन्छ"},
+  "goal": {"en": "Put things in twos and say whether the number is even or odd.", "ne": "वस्तुलाई दुई-दुई वटा मिलाएर सङ्ख्या जोर हो कि बिजोर हो भन्ने।"},
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "dancer": {
+      "en": "Dancing child",
+      "ne": "नाच्ने बच्चा",
+      "describe": "One happy child standing alone with one hand held out, ready to dance. Plain everyday clothes. If copies can vary, vary clothes and sex, and let one use a crutch."
+    },
+    "dancing-pair": {"en": "Dancing pair", "ne": "नाच्ने जोडी", "describe": "Two happy children facing each other and holding hands, dancing. Everyday clothes."},
+    "slipper": {"en": "Slipper", "ne": "चप्पल", "describe": "One plain rubber slipper, seen from above."},
+    "orange": {"en": "Orange", "ne": "सुन्तला", "describe": "One round, ripe orange with a short stem and one green leaf."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "dancing-pair"}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Hearing the drum start up, already bouncing on both feet.",
+          "en": "Listen, a drum! Let's dance!",
+          "ne": "सुन त, मादल बज्यो! नाचौँ!"
+        },
+        {
+          "face": "warm",
+          "act": "Explaining the rule of the dance, holding out a hand.",
+          "en": "We dance in twos. Everyone needs a partner.",
+          "ne": "यो नाच दुई-दुई जना मिलेर नाचिन्छ। सबैलाई जोडी चाहिन्छ।"
+        }
+      ]
+    },
+    {
+      "id": "watch-even",
+      "type": "example",
+      "help": "show",
+      "show": [{"thing": "dancer", "count": 2}, {"thing": "dancer", "count": 2}, {"thing": "dancer", "count": 2}],
+      "say": [
+        {
+          "face": "curious",
+          "act": "Looking over the group as they take hands.",
+          "en": "Six children came. They make twos.",
+          "ne": "छ जना आए। दुई-दुई जनाको जोडी बनाए।"
+        }
+      ],
+      "lines": [
+        {
+          "text": {"en": "6", "ne": "६"},
+          "thing": "dancing-pair",
+          "say": {
+            "face": "glad",
+            "act": "Looking for anyone standing alone and finding nobody.",
+            "en": "Everyone has a partner.",
+            "ne": "सबैको जोडी मिल्यो।"
+          }
+        },
+        {
+          "text": {"en": "Even", "ne": "जोर"},
+          "thing": "dancing-pair",
+          "say": {"face": "warm", "act": "Giving a new word as a small gift, slow on the last word.", "en": "So six is even.", "ne": "त्यसैले छ जोर हो।"}
+        }
+      ]
+    },
+    {
+      "id": "watch-odd",
+      "type": "example",
+      "help": "show",
+      "show": [{"thing": "dancer", "count": 2}, {"thing": "dancer", "count": 2}, {"thing": "dancer", "count": 1}],
+      "say": [{"face": "curious", "act": "A new group runs in, following them with the eyes.", "en": "Now five children came.", "ne": "अब पाँच जना आए।"}],
+      "lines": [
+        {
+          "text": {"en": "5", "ne": "५"},
+          "thing": "dancer",
+          "say": {
+            "face": "shy",
+            "act": "Noticing the one left standing, tender and a little concerned.",
+            "en": "One child has no partner.",
+            "ne": "एक जनाको जोडी मिलेन।"
+          }
+        },
+        {
+          "text": {"en": "Odd", "ne": "बिजोर"},
+          "thing": "dancer",
+          "say": {"face": "warm", "act": "Naming it calmly, slow on the new word.", "en": "So five is odd.", "ne": "त्यसैले पाँच बिजोर हो।"}
+        },
+        {
+          "thing": "dancing-pair",
+          "say": {
+            "face": "glad",
+            "act": "Jumping in with a hand held out, nobody will be left out today.",
+            "en": "I will dance with you!",
+            "ne": "आऊ, म तिमीसँग नाच्छु!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair-up",
+      "type": "count",
+      "help": "together",
+      "thing": "dancer",
+      "groups": [2, 2, 2, 2],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Making way for the friend, like a cheerful dance teacher.",
+          "en": "Eight children are here, in twos. Count them.",
+          "ne": "यहाँ आठ जना छन्, दुई-दुई जना मिलेर। गन त।"
+        }
+      ]
+    },
+    {
+      "id": "seven",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "dancer", "count": 7}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "A happy little clap: it worked out for all of them.",
+          "en": "Nobody is alone. Eight is even!",
+          "ne": "कोही एक्लै छैन। आठ जोर हो!"
+        },
+        {
+          "face": "glad",
+          "act": "Waving in the next lot over the drum beat.",
+          "en": "Seven more children! Count them in twos.",
+          "ne": "अरू सात जना आए! दुई-दुई गरेर गन।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Head on one side, leaning a little on each choice.", "en": "Is it even, or odd?", "ne": "जोर हो कि बिजोर?"},
+      "hint": {
+        "face": "hush",
+        "act": "Showing the trick by joining two fingers.",
+        "en": "Look at two together. Then two more.",
+        "ne": "दुई जनालाई सँगै हेर। अनि अर्को दुई।"
+      },
+      "options": [
+        {"id": "odd", "text": {"en": "Odd", "ne": "बिजोर"}, "thing": "dancer", "right": true},
+        {
+          "id": "even",
+          "text": {"en": "Even", "ne": "जोर"},
+          "thing": "dancing-pair",
+          "reply": {
+            "face": "warm",
+            "act": "Kindly pointing to the child at the end of the line.",
+            "en": "Even means nobody is alone. Look at the last child.",
+            "ne": "जोरमा कोही एक्लै हुँदैन। अन्तिम बच्चा हेर त।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "slipper", "count": 9}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Hopping on one foot at the edge of the circle, half laughing.",
+          "en": "I'll dance too. Where is my other slipper?",
+          "ne": "म पनि नाच्छु। मेरो अर्को चप्पल खोइ?"
+        },
+        "alone",
+        {
+          "face": "warm",
+          "act": "Lining up the slippers by the door, plain about the number.",
+          "en": "Nine slippers are here. Count them in twos.",
+          "ne": "यहाँ नौ वटा चप्पल छन्। दुई-दुई गरेर गन।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Curious about the pile, equal weight on both words.", "en": "Is it even, or odd?", "ne": "जोर हो कि बिजोर?"},
+      "options": [
+        {
+          "id": "even",
+          "text": {"en": "Even", "ne": "जोर"},
+          "thing": "dancing-pair",
+          "reply": {
+            "face": "warm",
+            "act": "Holding up one lonely slipper to show it.",
+            "en": "Count in twos again. One slipper stays alone.",
+            "ne": "फेरि दुई-दुई गरेर गन। एउटा चप्पल एक्लै रहन्छ।"
+          }
+        },
+        {"id": "odd", "text": {"en": "Odd", "ne": "बिजोर"}, "thing": "dancer", "right": true}
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "dancer", "count": 10}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Triumphant, waving the lost slipper that was under the mat.",
+          "en": "Found it! It was under the mat.",
+          "ne": "भेटियो! गुन्द्रीमुनि पो रहेछ।"
+        },
+        {
+          "face": "warm",
+          "act": "Looking round as the biggest circle yet forms.",
+          "en": "Now ten children want to dance.",
+          "ne": "अब दश जना नाच्न आए।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Waiting for the drum, leaving time to look.", "en": "Is it even, or odd?", "ne": "जोर हो कि बिजोर?"},
+      "options": [
+        {"id": "even", "text": {"en": "Even", "ne": "जोर"}, "thing": "dancing-pair", "right": true},
+        {
+          "id": "odd",
+          "text": {"en": "Odd", "ne": "बिजोर"},
+          "thing": "dancer",
+          "reply": {
+            "face": "warm",
+            "act": "Walking past each pair in turn, showing that all have a hand to hold.",
+            "en": "Five pairs, and nobody is alone. Look again.",
+            "ne": "पाँच जोडी बने। कोही एक्लै छैन। फेरि हेर।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "orange", "count": 11}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Putting down a basket, puffed from drumming, kind to the tired dancers.",
+          "en": "You must be tired. Eat some oranges!",
+          "ne": "थाक्यौ होला। सुन्तला खाऊ!"
+        },
+        {
+          "face": "warm",
+          "act": "Setting the oranges out on a mat, plain about the number.",
+          "en": "Eleven oranges. Count them in twos.",
+          "ne": "एघार वटा सुन्तला छन्। दुई-दुई गरेर गन।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Licking the lips but patient, both words the same weight.", "en": "Is it even, or odd?", "ne": "जोर हो कि बिजोर?"},
+      "options": [
+        {
+          "id": "even",
+          "text": {"en": "Even", "ne": "जोर"},
+          "thing": "dancing-pair",
+          "reply": {
+            "face": "warm",
+            "act": "Lifting the one orange that is left on the mat.",
+            "en": "Five twos, and one more. Does it have a partner?",
+            "ne": "पाँच जोडी, अनि अर्को एउटा। त्यसको जोडी छ?"
+          }
+        },
+        {"id": "odd", "text": {"en": "Odd", "ne": "बिजोर"}, "thing": "dancer", "right": true}
+      ]
+    },
+    {
+      "id": "body",
+      "type": "do",
+      "help": "together",
+      "say": [
+        {
+          "face": "glad",
+          "act": "Holding up both hands, ready for a finger game.",
+          "en": "Put up seven fingers. Make twos.",
+          "ne": "सात वटा औँला उठाऊ। दुई-दुई वटा मिलाऊ।"
+        },
+        {
+          "face": "curious",
+          "act": "Wiggling one finger that has no partner, rising at the end.",
+          "en": "Is one finger left alone?",
+          "ne": "एउटा औँला एक्लै रह्यो?"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        {
+          "face": "glad",
+          "act": "Giving the last orange to the drummer with both hands.",
+          "en": "One orange is left. It's for {elder}!",
+          "ne": "एउटा सुन्तला बढी भयो। यो {elder}लाई!"
+        },
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Touched by the gift, then picking the drum up again.",
+          "en": "Thank you! Now, one more dance together!",
+          "ne": "स्याबास! ल, अब फेरि सँगै नाचौँ!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: put things in twos. If every one has a partner, the number is even. If one is left alone, it is odd.",
+      "ne": "एउटै कुरा: दुई-दुई वटा मिलाउने। सबैको जोडी मिले सङ्ख्या जोर हुन्छ। एउटा एक्लै रहे बिजोर हुन्छ।"
+    },
+    "tryIt": {
+      "en": "Take a handful of beans. Put them in twos together. Is one left alone? Say “even” or “odd”. Take a new handful and try again.",
+      "ne": "एक मुठी सिमी लिनुहोस्। सँगै दुई-दुई वटा मिलाउनुहोस्। एउटा एक्लै रह्यो? “जोर” वा “बिजोर” भन्नुहोस्। अर्को मुठी लिएर फेरि गर्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Scope: curriculum, sort 1 to 20 into even and odd with objects. This lesson uses numbers up to 11. Next lessons: 12 to 20; the pattern even, odd, even, odd along the number line.",
+    "Checked: 5, 7, 9, 11 are odd; 6, 8, 10 are even; 10 is five twos; 11 is five twos and one.",
+    "Misconception in alone2: ten makes five pairs, and children who count the pairs may call it odd.",
+    "The even and odd cards always carry the same two pictures, so a child who cannot read can tell them apart."
+  ]
+}

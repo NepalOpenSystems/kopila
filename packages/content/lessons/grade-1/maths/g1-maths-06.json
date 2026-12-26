@@ -1,0 +1,327 @@
+{
+  "format": 1,
+  "id": "g1-maths-06",
+  "chapterId": "g1-maths-06",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "Ten flowers for the guest", "ne": "पाहुनालाई दश फूल"},
+  "goal": {"en": "Count ten things and pick the numeral 10.", "ne": "दश वटा चिज गन्ने र १० सङ्ख्या चिन्ने।"},
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "marigold": {"en": "Marigold", "ne": "सयपत्री", "describe": "One round orange marigold flower head, seen from the front."},
+    "cup": {"en": "Cup", "ne": "कप", "describe": "One plain steel or china teacup with a handle, seen from the side."},
+    "chair": {"en": "Chair", "ne": "कुर्सी", "describe": "One simple wooden school chair, seen from the front and a little to one side."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "marigold"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Out of breath with big news.",
+          "en": "A guest is coming to our school today!",
+          "ne": "आज हाम्रो विद्यालयमा पाहुना आउनुहुन्छ!"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Already up to the elbows in flowers.",
+          "en": "Let's make a garland. Ten marigolds!",
+          "ne": "माला बनाऔँ। दश वटा सयपत्री!"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "show": [{"thing": "marigold", "count": 9}],
+      "lines": [
+        {
+          "text": {"en": "9", "ne": "९"},
+          "say": {
+            "face": "warm",
+            "act": "Patting the garland along its thread, a quick proud count.",
+            "en": "Nine flowers are on the thread.",
+            "ne": "धागोमा नौ वटा फूल भए।"
+          }
+        },
+        {
+          "thing": "marigold",
+          "say": {"face": "warm", "act": "Tongue between the teeth, threading carefully.", "en": "Here comes one more.", "ne": "अब अर्को एउटा थपौँ।"}
+        },
+        {
+          "text": {"en": "10", "ne": "१०"},
+          "say": {"face": "glad", "act": "The last flower slides on: there!", "en": "Nine and one more. That is ten!", "ne": "नौ वटामा एउटा थप्दा दश वटा!"}
+        },
+        {
+          "text": {"en": "10", "ne": "१०"},
+          "say": {
+            "face": "hush",
+            "act": "Pointing at each figure, sharing something neat.",
+            "en": "We write a one, then a zero.",
+            "ne": "पहिले एक, अनि शून्य लेख्छौँ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "write-ten",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"en": "10", "ne": "१०"},
+      "say": [
+        {
+          "face": "warm",
+          "act": "Two clear parts, a small rest between them.",
+          "en": "Trace ten. First one, then zero.",
+          "ne": "दश पछ्याऊ। पहिले एक, अनि शून्य।"
+        }
+      ]
+    },
+    {
+      "id": "garland",
+      "type": "make",
+      "help": "together",
+      "show": [{"text": {"en": "10", "ne": "१०"}}],
+      "thing": "marigold",
+      "groups": [6, 6],
+      "target": 10,
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Admiring the first garland around the neck.",
+          "en": "Can we make one more garland?",
+          "ne": "अर्को माला पनि बनाऔँ न?"
+        },
+        {
+          "face": "glad",
+          "act": "Handing over the thread, clear on the number.",
+          "en": "You make it! Put on ten flowers.",
+          "ne": "तिमी बनाऊ! दश वटा फूल उन।"
+        }
+      ],
+      "hint": {
+        "face": "hush",
+        "act": "Side by side, slowly moving a flower at a time.",
+        "en": "Say the number as you add each flower.",
+        "ne": "एउटा फूल थप्दै, एक-एक गरी गन।"
+      }
+    },
+    {
+      "id": "almost",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "marigold", "count": 8}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Holding up a garland, a little too quickly satisfied.",
+          "en": "Mine is finished too!",
+          "ne": "मेरो माला पनि तयार भयो!"
+        }
+      ],
+      "ask": {"face": "curious", "act": "One eyebrow up, wanting to be sure.", "en": "How many flowers are on it?", "ne": "यसमा कति वटा फूल छन्?"},
+      "hint": {"face": "hush", "act": "Giving the trick away kindly.", "en": "Touch each flower and count.", "ne": "हरेक फूल छोएर गन।"},
+      "options": [
+        {
+          "id": "n10",
+          "text": {"en": "10", "ne": "१०"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the numeral, wishing the garland were done.",
+            "en": "This is ten. Count again, one by one.",
+            "ne": "यो दश हो। एक-एक गरी फेरि गन।"
+          }
+        },
+        {"id": "n8", "text": {"en": "8", "ne": "८"}, "right": true},
+        {
+          "id": "n9",
+          "text": {"en": "9", "ne": "९"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the numeral, tracing the thread slowly.",
+            "en": "This is nine. Touch each flower only once.",
+            "ne": "यो नौ हो। हरेक फूल एक पटक मात्र छोऊ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "cup", "count": 10}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Giggling, reaching for two more flowers.",
+          "en": "Eight! I need two more flowers.",
+          "ne": "आठ वटा पो! अझै दुई वटा चाहियो।"
+        },
+        "alone",
+        {"face": "warm", "act": "Setting down a tray with great care.", "en": "Now cups, for tea.", "ne": "अब चियाका कप।"}
+      ],
+      "ask": {"face": "curious", "act": "Steadying the tray, rising at the end.", "en": "How many cups are here?", "ne": "यहाँ कति वटा कप छन्?"},
+      "options": [
+        {
+          "id": "n1",
+          "text": {"en": "1", "ne": "१"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the numeral, then sweeping a hand over all the cups.",
+            "en": "This is just one. Ten has a zero too.",
+            "ne": "यो एक मात्र हो। दशमा शून्य पनि हुन्छ।"
+          }
+        },
+        {"id": "n10", "text": {"en": "10", "ne": "१०"}, "right": true},
+        {
+          "id": "n9",
+          "text": {"en": "9", "ne": "९"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the numeral, checking behind the last cup.",
+            "en": "This is nine. One cup was missed.",
+            "ne": "यो नौ हो। एउटा कप छुट्यो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "chair", "count": 9}],
+      "say": [{"face": "warm", "act": "Hurrying to the yard, checking the seats.", "en": "Next, chairs for everyone.", "ne": "अब बस्ने कुर्सी।"}],
+      "ask": {"face": "curious", "act": "Pointing along the row, careful not to help.", "en": "How many chairs are here?", "ne": "यहाँ कति वटा कुर्सी छन्?"},
+      "options": [
+        {"id": "n9", "text": {"en": "9", "ne": "९"}, "right": true},
+        {
+          "id": "n8",
+          "text": {"en": "8", "ne": "८"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the numeral, glancing at the end of the row.",
+            "en": "This is eight. One chair was missed.",
+            "ne": "यो आठ हो। एउटा कुर्सी छुट्यो।"
+          }
+        },
+        {
+          "id": "n10",
+          "text": {"en": "10", "ne": "१०"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the numeral, one tap per chair in the voice.",
+            "en": "This is ten. Touch each chair only once.",
+            "ne": "यो दश हो। हरेक कुर्सी एक पटक मात्र छोऊ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Dragging a heavy chair across the ground, puffing.",
+          "en": "One more chair. Now there are ten!",
+          "ne": "अर्को एउटा कुर्सी। अब दश वटा पुग्यो!"
+        },
+        {
+          "face": "warm",
+          "act": "Choosing the best chair by the tree.",
+          "en": "The guest will sit on chair ten.",
+          "ne": "पाहुना दश नम्बरको कुर्सीमा बस्नुहुन्छ।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Card in hand, ready to pin it on the chair.", "en": "Which card says ten?", "ne": "दश लेखेको कार्ड कुन हो?"},
+      "options": [
+        {
+          "id": "n9",
+          "text": {"en": "9", "ne": "९"},
+          "reply": {"face": "warm", "act": "Naming the numeral, friendly.", "en": "This is nine. Ten is one more.", "ne": "यो नौ हो। दश त एक बढी हो।"}
+        },
+        {
+          "id": "n01",
+          "text": {"en": "01", "ne": "०१"},
+          "reply": {
+            "face": "warm",
+            "act": "Finger on the zero, then on the one.",
+            "en": "Here zero came first. One should come first.",
+            "ne": "यहाँ शून्य पहिले आयो। पहिले एक चाहिन्छ।"
+          }
+        },
+        {"id": "n10", "text": {"en": "10", "ne": "१०"}, "right": true}
+      ]
+    },
+    {
+      "id": "leaves",
+      "type": "do",
+      "help": "alone",
+      "materials": [{"en": "Ten fallen leaves", "ne": "दश वटा झरेका पात"}],
+      "say": [
+        {"face": "glad", "act": "Ready to dash outside. Pause after it.", "en": "Find ten fallen leaves.", "ne": "झरेका दश वटा पात खोज।"},
+        {"face": "warm", "act": "Walking a finger along a row. A long pause after it.", "en": "Put them in a row and count.", "ne": "लहरै राखेर गन।"},
+        {
+          "face": "curious",
+          "act": "Sneaky, like a magician hiding a coin.",
+          "en": "Hide one behind you. How many now?",
+          "ne": "एउटा पछाडि लुकाऊ। अब कति वटा?"
+        },
+        {"face": "glad", "act": "Popping the leaf back with a flourish.", "en": "Put it back. Is it ten again?", "ne": "फेरि राख। दश वटा भयो?"}
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Jaw dropping at the gate.",
+          "en": "It's {elder}! {elder} is our guest!",
+          "ne": "ए, {elder} पो! आजको पाहुना {elder}!"
+        },
+        {
+          "by": "elder",
+          "face": "glad",
+          "act": "Bending down for the garland, deeply touched, sniffing the flowers.",
+          "en": "Ten flowers, all for me? How lovely!",
+          "ne": "दश वटै फूल मलाई? कति राम्रो!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: ten is nine and one more. We write it with two figures, a one and then a zero.",
+      "ne": "एउटै कुरा: नौमा एक थप्दा दश हुन्छ। दश लेख्न दुई वटा अङ्क चाहिन्छ, पहिले एक, अनि शून्य।"
+    },
+    "tryIt": {
+      "en": "Count ten of anything while you work: potatoes, clothes on the line, steps to the tap. Take one away and ask how many there are now.",
+      "ne": "काम गर्दै दश वटा चिज गन्नुहोस्: आलु, सुकाएका लुगा, धारासम्मका पाइला। एउटा हटाएर अब कति वटा छन् भनी सोध्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Answers in order: garland 9 and 1 more is 10; make 10; almost 8 (2 more needed for 10); then unhelped 10, 9, 10. Off screen: 10 leaves, hide 1, 9 are left.",
+    "Likely mistakes: writing or reading ten as 01, or stopping at the figure 1.",
+    "The + sign is not used. It comes in chapter 10, after plain joining in chapter 7.",
+    "The garlands are a welcome for a school guest, not tied to one festival or faith.",
+    "Next lessons: ten as a bundle; all the pairs that make ten; counting back from ten; ten in Hindu-Arabic numerals.",
+    "Check with a fluent reader: उन (thread the flowers), नौ वटामा एउटा थप्दा दश वटा."
+  ]
+}
