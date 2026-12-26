@@ -1,0 +1,264 @@
+{
+ "grade": 9,
+ "subject": "english",
+ "title": {
+  "en": "English",
+  "ne": "अङ्ग्रेजी"
+ },
+ "status": "mirror",
+ "source": "CDC English Curriculum, Grades 9-10, 2078 BS, https://drmathnp.com/wp-content/uploads/2026/07/English-Syllabus-Grade-9-and-10-2078.pdf",
+ "chapters": [
+  {
+   "id": "g9-english-01",
+   "title": {
+    "en": "Travel and holidays"
+   },
+   "topics": [
+    {
+     "id": "g9-english-01-01",
+     "title": {
+      "en": "Making plans and expressing intentions"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-english-02",
+   "title": {
+    "en": "Health and hygiene"
+   },
+   "topics": [
+    {
+     "id": "g9-english-02-01",
+     "title": {
+      "en": "Suggesting, advising and warning"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-english-03",
+   "title": {
+    "en": "Family, market and public place"
+   },
+   "topics": [
+    {
+     "id": "g9-english-03-01",
+     "title": {
+      "en": "Making requests and responding"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-english-04",
+   "title": {
+    "en": "Life and death"
+   },
+   "topics": [
+    {
+     "id": "g9-english-04-01",
+     "title": {
+      "en": "Expressing condolence and sympathy"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-english-05",
+   "title": {
+    "en": "Ethics, norms and values"
+   },
+   "topics": [
+    {
+     "id": "g9-english-05-01",
+     "title": {
+      "en": "Apologising and responding to an apology"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-english-06",
+   "title": {
+    "en": "Custom and culture"
+   },
+   "topics": [
+    {
+     "id": "g9-english-06-01",
+     "title": {
+      "en": "Asking for permission"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-english-07",
+   "title": {
+    "en": "Ecology and environment"
+   },
+   "topics": [
+    {
+     "id": "g9-english-07-01",
+     "title": {
+      "en": "Making, accepting and rejecting offers"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-english-08",
+   "title": {
+    "en": "Science and technology"
+   },
+   "topics": [
+    {
+     "id": "g9-english-08-01",
+     "title": {
+      "en": "Describing people, places and objects"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-english-09",
+   "title": {
+    "en": "Work and leisure"
+   },
+   "topics": [
+    {
+     "id": "g9-english-09-01",
+     "title": {
+      "en": "Getting things done"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-english-10",
+   "title": {
+    "en": "The earth and space"
+   },
+   "topics": [
+    {
+     "id": "g9-english-10-01",
+     "title": {
+      "en": "Locating places"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-english-11",
+   "title": {
+    "en": "Gadgets and instruments"
+   },
+   "topics": [
+    {
+     "id": "g9-english-11-01",
+     "title": {
+      "en": "Giving instructions"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-english-12",
+   "title": {
+    "en": "People and places"
+   },
+   "topics": [
+    {
+     "id": "g9-english-12-01",
+     "title": {
+      "en": "Giving directions"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-english-13",
+   "title": {
+    "en": "Organization profile"
+   },
+   "topics": [
+    {
+     "id": "g9-english-13-01",
+     "title": {
+      "en": "Describing purpose and function"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-english-14",
+   "title": {
+    "en": "History and civilization"
+   },
+   "topics": [
+    {
+     "id": "g9-english-14-01",
+     "title": {
+      "en": "Narrating past events"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-english-15",
+   "title": {
+    "en": "People and lifestyle"
+   },
+   "topics": [
+    {
+     "id": "g9-english-15-01",
+     "title": {
+      "en": "Talking about past actions with present significance"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-english-16",
+   "title": {
+    "en": "Games and sports"
+   },
+   "topics": [
+    {
+     "id": "g9-english-16-01",
+     "title": {
+      "en": "Expressing ability"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-english-17",
+   "title": {
+    "en": "Global warming and climate change"
+   },
+   "topics": [
+    {
+     "id": "g9-english-17-01",
+     "title": {
+      "en": "Expressing degrees of certainty"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-english-18",
+   "title": {
+    "en": "Transportation and communication"
+   },
+   "topics": [
+    {
+     "id": "g9-english-18-01",
+     "title": {
+      "en": "Making comparisons"
+     }
+    }
+   ]
+  }
+ ]
+}

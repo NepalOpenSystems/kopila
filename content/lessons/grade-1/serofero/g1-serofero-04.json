@@ -1,0 +1,559 @@
+{
+  "format": 1,
+  "id": "g1-serofero-04",
+  "chapterId": "g1-serofero-04",
+  "topics": [
+    "g1-serofero-04-01"
+  ],
+  "grade": 1,
+  "subject": "serofero",
+  "title": {
+    "en": "A visitor at school",
+    "ne": "विद्यालयमा पाहुना"
+  },
+  "goal": {
+    "en": "Name the places in a school and say what we do in each.",
+    "ne": "विद्यालयका ठाउँको नाम र कहाँ के गर्ने भन्ने।"
+  },
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "lines": {
+    "where-go": {
+      "face": "curious",
+      "act": "Turning on the spot, looking round the whole school; no hint in the voice.",
+      "en": "Where should we go?",
+      "ne": "अब कता जाने?"
+    }
+  },
+  "things": {
+    "school-gate": {
+      "en": "School gate",
+      "ne": "विद्यालयको ढोका",
+      "describe": "An open school gate with a path leading up to a small tin-roofed school. No people and no writing."
+    },
+    "classroom": {
+      "en": "Classroom",
+      "ne": "कक्षाकोठा",
+      "describe": "A bright classroom with low benches in rows, a plain blackboard and one window. No people and no writing."
+    },
+    "playground": {
+      "en": "Playground",
+      "ne": "खेल्ने चौर",
+      "describe": "A flat, open grassy ground with two bamboo goal posts. No people, no ball, no buildings."
+    },
+    "book-corner": {
+      "en": "Book corner",
+      "ne": "किताब कुना",
+      "describe": "A small corner with a straw mat on the floor and two low shelves of plain coloured books. No benches and no writing."
+    },
+    "toilet": {
+      "en": "Toilet",
+      "ne": "शौचालय",
+      "describe": "A small, clean school toilet block with two closed doors and a ramp, a water bucket beside it. No writing or symbols."
+    },
+    "water-tap": {
+      "en": "Water tap",
+      "ne": "धारा",
+      "describe": "A village standpipe on a small stone base, with water running from it."
+    },
+    "ball": {
+      "en": "Ball",
+      "ne": "बल",
+      "describe": "One child's ball, two bright colours, no words or letters on it."
+    },
+    "bell": {
+      "en": "Bell",
+      "ne": "घण्टी",
+      "describe": "One small brass goat bell on a short loop of rope."
+    }
+  },
+  "steps": [
+    {
+      "id": "visitor",
+      "type": "tell",
+      "help": "show",
+      "show": [
+        {
+          "thing": "school-gate"
+        }
+      ],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Coming in at the school gate a little out of breath, delighted to see them.",
+          "en": "Namaste, children! I will tell your class a story.",
+          "ne": "नमस्ते, नानीहरू! आज तिमीहरूको कक्षामा कथा सुनाउँछु।"
+        },
+        {
+          "face": "glad",
+          "act": "Bursting with pride at having a guest; already tugging at a sleeve.",
+          "en": "It’s {elder}’s first time here! Let’s show our school.",
+          "ne": "{elder} यहाँ पहिलो पटक! हाम्रो विद्यालय घुमाऔँ।"
+        }
+      ]
+    },
+    {
+      "id": "places",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "classroom",
+          "say": {
+            "face": "warm",
+            "act": "Throwing open the door of our very own room.",
+            "en": "This is our classroom. The whole class sits here.",
+            "ne": "यो हाम्रो कक्षाकोठा। सबै साथी यहीँ बस्छौँ।"
+          }
+        },
+        {
+          "thing": "playground",
+          "say": {
+            "face": "glad",
+            "act": "Feet already itching to run across the grass.",
+            "en": "This is the playground. We run and play here.",
+            "ne": "यो खेल्ने चौर। यहाँ दौडिन्छौँ, खेल्छौँ।"
+          }
+        },
+        {
+          "thing": "book-corner",
+          "say": {
+            "face": "hush",
+            "act": "Dropping to the quiet voice people use around books.",
+            "en": "This is the book corner. We look at books here.",
+            "ne": "यो किताब कुना। यहाँ किताब हेर्छौँ।"
+          }
+        },
+        {
+          "thing": "toilet",
+          "say": {
+            "face": "warm",
+            "act": "Pointing across the yard, matter of fact and helpful.",
+            "en": "And the toilet is over there.",
+            "ne": "अनि शौचालय ऊ त्यहाँ छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "thirsty",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Fanning a hot face after the climb, with a dry little laugh.",
+          "en": "That was a steep climb! I am thirsty.",
+          "ne": "कति उकालो बाटो! मलाई त तिर्खा लाग्यो।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "A host with a thirsty guest, looking about quickly.",
+        "en": "Where can {elder} drink water?",
+        "ne": "{elder}ले पानी कहाँ पिउने?"
+      },
+      "options": [
+        {
+          "id": "classroom",
+          "thing": "classroom",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: proud, this is our own room.",
+            "en": "Classroom",
+            "ne": "कक्षाकोठा"
+          },
+          "reply": {
+            "face": "curious",
+            "act": "Peeking under the benches, finding nothing to drink.",
+            "en": "Benches, a blackboard... I see no water here.",
+            "ne": "बेन्च छ, कालोपाटी छ। पानी त छैन।"
+          }
+        },
+        {
+          "id": "water-tap",
+          "thing": "water-tap",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: fresh and cool, like the first splash.",
+            "en": "Drinking water tap",
+            "ne": "पिउने पानीको धारा"
+          },
+          "right": true,
+          "reply": {
+            "by": "elder",
+            "face": "glad",
+            "act": "After a long, cool drink; a happy sigh.",
+            "en": "Ahh! Cool water!",
+            "ne": "आहा! कति चिसो पानी!"
+          }
+        },
+        {
+          "id": "playground",
+          "thing": "playground",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: bouncy, ready to run.",
+            "en": "Playground",
+            "ne": "खेल्ने चौर"
+          },
+          "reply": {
+            "face": "warm",
+            "act": "Shading eyes and looking over the bare grass.",
+            "en": "Only grass here. Where does water come out?",
+            "ne": "यहाँ त घाँस मात्र छ। पानी कहाँबाट आउँछ?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "type": "match",
+      "help": "together",
+      "say": [
+        {
+          "by": "elder",
+          "face": "curious",
+          "act": "Looking about with real interest, one hand on the walking stick.",
+          "en": "And what do you do in these places?",
+          "ne": "अनि यी ठाउँमा के-के गर्छौ?"
+        }
+      ],
+      "ask": {
+        "face": "warm",
+        "act": "Letting a friend be the tour guide for a while.",
+        "en": "Tell {elder}. Match each one to its place.",
+        "ne": "{elder}लाई भनिदेऊ। मिल्ने ठाउँ खोज।"
+      },
+      "pairs": [
+        {
+          "id": "read",
+          "a": {
+            "text": {
+              "face": "hush",
+              "act": "Quiet and cosy, a finger on the page.",
+              "en": "Look at a picture book",
+              "ne": "चित्र भएको किताब हेर्न"
+            }
+          },
+          "b": {
+            "thing": "book-corner"
+          }
+        },
+        {
+          "id": "pee",
+          "a": {
+            "text": {
+              "face": "warm",
+              "act": "Everyday and unembarrassed.",
+              "en": "Go for a pee",
+              "ne": "पिसाब गर्न"
+            }
+          },
+          "b": {
+            "thing": "toilet"
+          }
+        },
+        {
+          "id": "race",
+          "a": {
+            "text": {
+              "face": "glad",
+              "act": "On the starting line, about to shoot off.",
+              "en": "Run a race",
+              "ne": "दौडेर खेल्न"
+            }
+          },
+          "b": {
+            "thing": "playground"
+          }
+        }
+      ],
+      "reply": {
+        "face": "curious",
+        "act": "Picturing it together, amused at the thought of doing it in the wrong spot.",
+        "en": "Imagine doing it there. Is there room for it?",
+        "ne": "त्यहाँ त्यसो गरेको सोच त। मिल्छ?"
+      }
+    },
+    {
+      "id": "school-name",
+      "type": "do",
+      "help": "together",
+      "say": [
+        {
+          "by": "elder",
+          "face": "curious",
+          "act": "Bending down to listen closely, truly wanting to know.",
+          "en": "And your school? What is its name?",
+          "ne": "अनि तिम्रो विद्यालयको नाम के हो?"
+        },
+        {
+          "face": "glad",
+          "act": "Whispering loudly to egg a friend on.",
+          "en": "Say it loud, so {elder} can hear!",
+          "ne": "ठूलो स्वरले भन, {elder}ले सुन्नुहुन्छ!"
+        }
+      ]
+    },
+    {
+      "id": "alone-toilet",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        "alone",
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Hopping from foot to foot, squeaky, trying to laugh about it.",
+          "en": "Oh no! I really need to pee!",
+          "ne": "अबुई! मलाई त जोडले पिसाब लाग्यो!"
+        }
+      ],
+      "ask": {
+        "face": "urgent",
+        "act": "Hurrying along beside a hopping friend; quick and clear.",
+        "en": "Quick! Where should {friend} go?",
+        "ne": "छिटो! {friend} कहाँ जाने?"
+      },
+      "options": [
+        {
+          "id": "book-corner",
+          "thing": "book-corner",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: soft, as if a book is already open.",
+            "en": "Book corner",
+            "ne": "किताब कुना"
+          },
+          "reply": {
+            "face": "shy",
+            "act": "A horrified giggle, snatching the books away.",
+            "en": "Oh no, the books would get wet!",
+            "ne": "अहो, किताब पो भिज्छन् त!"
+          }
+        },
+        {
+          "id": "playground",
+          "thing": "playground",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: bouncy, ready to run.",
+            "en": "Playground",
+            "ne": "खेल्ने चौर"
+          },
+          "reply": {
+            "face": "warm",
+            "act": "Wrinkling a nose, kind and sensible.",
+            "en": "We play on that grass. Find a door to close.",
+            "ne": "त्यहाँ त हामी खेल्छौँ। ढोका भएको ठाउँ खोज।"
+          }
+        },
+        {
+          "id": "toilet",
+          "thing": "toilet",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: plain and easy, nothing to be shy about.",
+            "en": "Toilet",
+            "ne": "शौचालय"
+          },
+          "right": true,
+          "reply": {
+            "by": "friend",
+            "face": "glad",
+            "act": "Coming back slowly, hugely relieved.",
+            "en": "Phew! Just in time.",
+            "ne": "बल्ल ढुक्क भयो!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone-ball",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [
+        {
+          "thing": "ball"
+        },
+        {
+          "thing": "bell"
+        }
+      ],
+      "say": [
+        {
+          "face": "glad",
+          "act": "The bell rings and everything lifts; words tumbling out.",
+          "en": "Ding ding! Break time! {friend} has a ball.",
+          "ne": "टिङटिङ! खाजा छुट्टी भयो! {friend}सँग बल छ।"
+        }
+      ],
+      "ask": "where-go",
+      "options": [
+        {
+          "id": "playground",
+          "thing": "playground",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: bouncy, ready to run.",
+            "en": "Playground",
+            "ne": "खेल्ने चौर"
+          },
+          "right": true
+        },
+        {
+          "id": "classroom",
+          "thing": "classroom",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: proud, this is our own room.",
+            "en": "Classroom",
+            "ne": "कक्षाकोठा"
+          },
+          "reply": {
+            "face": "curious",
+            "act": "Eyeing the window, wincing at the thought.",
+            "en": "Kick a ball in here? The window could break!",
+            "ne": "यहाँ बल हाने झ्याल फुट्छ कि!"
+          }
+        },
+        {
+          "id": "book-corner",
+          "thing": "book-corner",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: soft, as if a book is already open.",
+            "en": "Book corner",
+            "ne": "किताब कुना"
+          },
+          "reply": {
+            "face": "hush",
+            "act": "Whispering, with a finger on the lips.",
+            "en": "Shh, friends are reading here. We need open space.",
+            "ne": "श्श, साथी पढ्दै छन्। खुला ठाउँ चाहिन्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone-story",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Tapping the stick on the ground, a storyteller gathering listeners.",
+          "en": "Break is over. Now a story for the whole class!",
+          "ne": "छुट्टी सकियो। अब पूरै कक्षालाई कथा!"
+        }
+      ],
+      "ask": "where-go",
+      "options": [
+        {
+          "id": "book-corner",
+          "thing": "book-corner",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: soft, as if a book is already open.",
+            "en": "Book corner",
+            "ne": "किताब कुना"
+          },
+          "reply": {
+            "face": "warm",
+            "act": "Squashing up on a tiny mat, elbows everywhere.",
+            "en": "This mat is small. Where do we all fit?",
+            "ne": "यो गुन्द्री त सानो छ। सबै कहाँ अटाउँछौँ?"
+          }
+        },
+        {
+          "id": "classroom",
+          "thing": "classroom",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: proud, this is our own room.",
+            "en": "Classroom",
+            "ne": "कक्षाकोठा"
+          },
+          "right": true
+        },
+        {
+          "id": "toilet",
+          "thing": "toilet",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: plain and easy, nothing to be shy about.",
+            "en": "Toilet",
+            "ne": "शौचालय"
+          },
+          "reply": {
+            "face": "glad",
+            "act": "Bursting into giggles at the very idea.",
+            "en": "A story in the toilet? Find the benches!",
+            "ne": "शौचालयमा कथा? बेन्च भएको ठाउँ खोज!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [
+        {
+          "thing": "classroom"
+        }
+      ],
+      "say": [
+        {
+          "by": "elder",
+          "face": "hush",
+          "act": "Settling on the bench, letting the room go quiet, eyes twinkling.",
+          "en": "Once, a goat went to school...",
+          "ne": "एकादेशमा, एउटा बाख्रो विद्यालय गयो..."
+        },
+        {
+          "by": "elder",
+          "face": "glad",
+          "act": "A long dry pause first, then the punch line.",
+          "en": "And it ate the teacher’s book!",
+          "ne": "अनि शिक्षकको किताबै खाइदियो!"
+        },
+        {
+          "face": "warm",
+          "act": "Still laughing, then handing over a fun new job.",
+          "en": "Now show someone around your home.",
+          "ne": "अब कसैलाई आफ्नो घर घुमाऊ।"
+        },
+        {
+          "face": "curious",
+          "act": "Playing the visitor who has never seen a kitchen.",
+          "en": "What do we do in each place?",
+          "ne": "कुन ठाउँमा के गर्छौँ?"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: a school has different places, and each is for something. Knowing them helps a child feel at home and find the toilet or water without worry.",
+      "ne": "एउटै कुरा: विद्यालयमा फरक-फरक ठाउँ हुन्छन् र हरेकको आफ्नै काम हुन्छ। यो थाहा भए बच्चा ढुक्क हुन्छ, शौचालय र पानी आफैँ खोज्न सक्छ।"
+    },
+    "tryIt": {
+      "en": "Ask your child to show you around the school, or to tell you about it: where is the toilet, where is the water, who is the teacher? Practise the school’s name and where it is.",
+      "ne": "बच्चालाई आफ्नो विद्यालय घुमाउन वा त्यसबारे सुनाउन भन्नुहोस्: शौचालय कहाँ छ, पानी कहाँ छ, शिक्षक को हुनुहुन्छ? विद्यालयको नाम र ठेगाना भन्ने अभ्यास पनि गराउनुहोस्।"
+    }
+  },
+  "notes": [
+    "Scope: Grade 1 outcomes for “My school”: tell the school’s name and address and name what is there.",
+    "Not every school has a book corner or a playground. The grown-up can say which places the child’s school has.",
+    "Check: “किताब कुना” for a class book corner, and “खेल्ने चौर” or “खेलमैदान”, whichever children say.",
+    "Next lessons: names of friends and teachers and things in the classroom; warm-ups, jumping and simple exercises; staying safe at home, on the road and near unknown objects; what to do in an earthquake, fire, flood or storm; caring for plants in the school garden; keeping our classroom in order."
+  ]
+}

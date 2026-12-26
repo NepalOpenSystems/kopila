@@ -1,0 +1,418 @@
+{
+  "format": 1,
+  "id": "g1-serofero-03",
+  "chapterId": "g1-serofero-03",
+  "topics": ["g1-serofero-03-01"],
+  "grade": 1,
+  "subject": "serofero",
+  "title": {"en": "Whose turn at the tap?", "ne": "धारामा कसको पालो?"},
+  "goal": {"en": "Wait in a line, know whose turn is next, and join at the back.", "ne": "लाइनमा पालो पर्खने, अब कसको पालो हो भन्ने र पछाडि गएर उभिने।"},
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "lines": {
+    "whose-turn": {
+      "face": "curious",
+      "act": "Looking along the line, truly wanting to be fair; rises at the end.",
+      "en": "Whose turn is it now?",
+      "ne": "अब कसको पालो?"
+    }
+  },
+  "things": {
+    "water-tap": {"en": "Water tap", "ne": "धारा", "describe": "A village standpipe on a small stone base, with water running from it."},
+    "water-pot": {"en": "Water pot", "ne": "गाग्री", "describe": "One round copper water pot with a narrow neck."},
+    "bucket": {"en": "Bucket", "ne": "बाल्टिन", "describe": "One blue plastic bucket with a handle, clearly larger than a bottle."},
+    "water-bottle": {"en": "Bottle", "ne": "बोतल", "describe": "One small steel drinking bottle with a lid."},
+    "kettle": {"en": "Kettle", "ne": "किट्ली", "describe": "One dented metal tea kettle with a spout and handle."},
+    "swing": {"en": "Swing", "ne": "पिङ", "describe": "A rope swing with a wooden seat, hanging from bamboo poles. Nobody on it."}
+  },
+  "steps": [
+    {
+      "id": "pushing",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "water-tap"}],
+      "say": [
+        {
+          "face": "urgent",
+          "act": "Excited news shouted down the lane, breathless from running.",
+          "en": "The water has come! Everyone ran to the tap.",
+          "ne": "धारामा पानी आयो! सबै दौडिए।"
+        },
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Squeezing through a crowd, elbows out, playful but pushy.",
+          "en": "Me first! Me first!",
+          "ne": "पहिले म! पहिले म!"
+        },
+        {
+          "face": "shy",
+          "act": "A gasp at the splash, then looking down at wet feet.",
+          "en": "Oh no! The water spilled.",
+          "ne": "अबुई! पानी त पोखियो।"
+        }
+      ]
+    },
+    {
+      "id": "line",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "water-tap"}, {"thing": "water-pot"}, {"thing": "bucket"}, {"thing": "water-bottle"}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Calm and friendly in the middle of the fuss, a good idea offered to everybody.",
+          "en": "Let’s make a line.",
+          "ne": "लाइनमा बसौँ न।"
+        },
+        {
+          "face": "warm",
+          "act": "Pointing along the line one by one, a tiny pause at each.",
+          "en": "The pot came first. Then the bucket. Then the bottle.",
+          "ne": "पहिले गाग्री आयो। अनि बाल्टिन। अनि बोतल।"
+        },
+        {
+          "face": "glad",
+          "act": "The simple rule, said with satisfaction, as if it has solved everything.",
+          "en": "Who came first fills first.",
+          "ne": "जो पहिले आयो, उसैले पहिले भर्छ।"
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "water-tap"}, {"thing": "water-pot"}, {"thing": "bucket"}, {"thing": "water-bottle"}],
+      "say": [{"face": "glad", "act": "Watching the water reach the brim, just in time.", "en": "The pot is full!", "ne": "गाग्री भरियो!"}],
+      "ask": "whose-turn",
+      "options": [
+        {
+          "id": "water-bottle",
+          "thing": "water-bottle",
+          "text": {"face": "warm", "act": "Naming one card: small and light.", "en": "Bottle", "ne": "बोतल"},
+          "reply": {
+            "face": "warm",
+            "act": "Pointing gently past the bottle, on the side of the one who waits.",
+            "en": "Look in front of the bottle. Someone is waiting.",
+            "ne": "बोतलको अगाडि हेर। कोही पर्खँदै छ।"
+          }
+        },
+        {
+          "id": "water-pot",
+          "thing": "water-pot",
+          "text": {"face": "warm", "act": "Naming one card: round and full, like the pot.", "en": "Water pot", "ne": "गाग्री"},
+          "reply": {
+            "face": "glad",
+            "act": "Patting the full pot, then looking along the line.",
+            "en": "The pot is full now. Who is behind it?",
+            "ne": "गाग्री त भरिसक्यो। त्यसको पछाडि के छ?"
+          }
+        },
+        {
+          "id": "bucket",
+          "thing": "bucket",
+          "text": {"face": "warm", "act": "Naming one card: plain and sturdy.", "en": "Bucket", "ne": "बाल्टिन"},
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "order",
+      "help": "together",
+      "say": [
+        {
+          "face": "warm",
+          "act": "Turning the page of a story, a fresh morning.",
+          "en": "Next day, the water comes again.",
+          "ne": "भोलिपल्ट फेरि पानी आयो।"
+        },
+        {
+          "face": "warm",
+          "act": "Slow and clear, watching each one arrive up the path.",
+          "en": "The bottle came first. Then the bucket. Then the pot.",
+          "ne": "पहिले बोतल आयो। अनि बाल्टिन। अनि गाग्री।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Handing over an important job with trust.",
+        "en": "You make the line. Who stands first?",
+        "ne": "अब तिमी लाइन मिलाऊ। पहिले को?"
+      },
+      "items": [
+        {
+          "id": "water-bottle",
+          "thing": "water-bottle",
+          "text": {"face": "warm", "act": "Naming one card: small and light.", "en": "Bottle", "ne": "बोतल"}
+        },
+        {"id": "bucket", "thing": "bucket", "text": {"face": "warm", "act": "Naming one card: plain and sturdy.", "en": "Bucket", "ne": "बाल्टिन"}},
+        {
+          "id": "water-pot",
+          "thing": "water-pot",
+          "text": {"face": "warm", "act": "Naming one card: round and full, like the pot.", "en": "Water pot", "ne": "गाग्री"}
+        }
+      ],
+      "reply": {
+        "face": "warm",
+        "act": "Replaying the morning in order, one finger for each arrival.",
+        "en": "Hear again. First bottle, then bucket, then pot.",
+        "ne": "फेरि सुन। पहिले बोतल, अनि बाल्टिन, अनि गाग्री।"
+      }
+    },
+    {
+      "id": "join-back",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "water-tap"}, {"thing": "water-bottle"}, {"thing": "bucket"}, {"thing": "water-pot"}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Jogging up late, puffing; willing to do it properly this time.",
+          "en": "I’ve just come. Where do I stand?",
+          "ne": "म भर्खर आएँ। कहाँ उभिऊँ?"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Passing the question on, looking up and down the line.",
+        "en": "Where should {friend} stand?",
+        "ne": "{friend} कहाँ उभिने?"
+      },
+      "options": [
+        {
+          "id": "front",
+          "text": {"face": "warm", "act": "Offering one place, voice close and forward.", "en": "In front of everyone", "ne": "सबैको अगाडि"},
+          "reply": {
+            "face": "curious",
+            "act": "Thinking of the ones already waiting; a real question, no scolding.",
+            "en": "Then those who came early wait longer. Is that fair?",
+            "ne": "अनि पहिले आएकाले झन् पर्खनुपर्छ। ठिक भयो र?"
+          }
+        },
+        {
+          "id": "back",
+          "text": {"face": "warm", "act": "Offering one place, voice trailing off towards the far end.", "en": "Behind everyone", "ne": "सबैको पछाडि"},
+          "right": true
+        },
+        {
+          "id": "middle",
+          "text": {"face": "warm", "act": "Offering one place, as if peeking into a gap.", "en": "In the middle", "ne": "बिचमा"},
+          "reply": {
+            "face": "shy",
+            "act": "Feeling a little sorry for the pot left behind.",
+            "en": "The pot was here already. Now it must wait more.",
+            "ne": "गाग्री त पहिल्यै आएको थियो। अब झन् पर्खनुपर्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "clap",
+      "type": "do",
+      "help": "together",
+      "say": [
+        {
+          "face": "glad",
+          "act": "A comic sigh of boredom, then a sudden happy idea.",
+          "en": "Waiting is long! Let’s clap together.",
+          "ne": "पर्खँदा दिक्क लाग्छ! ताली बजाऔँ।"
+        },
+        {
+          "face": "glad",
+          "act": "Steady clapping beat, easy to join, a smile growing in the second round.",
+          "en": "One, two, three! One, two, three!",
+          "ne": "एक, दुई, तीन! एक, दुई, तीन!"
+        }
+      ]
+    },
+    {
+      "id": "alone-swing",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "swing"}],
+      "say": [
+        "alone",
+        {
+          "face": "warm",
+          "act": "Counting off the line, tickled that a grown-up wants a swing too.",
+          "en": "At the swing: {friend}, then {elder}, then me.",
+          "ne": "पिङमा पहिले {friend}, अनि {elder}, अनि म।"
+        },
+        {"face": "warm", "act": "Watching the swing slow down and stop.", "en": "{friend} has finished.", "ne": "{friend}को पालो सकियो।"}
+      ],
+      "ask": "whose-turn",
+      "options": [
+        {
+          "id": "friend",
+          "who": "friend",
+          "text": {"face": "warm", "act": "Just the name, light and neutral.", "en": "{friend}’s turn", "ne": "{friend}को पालो"},
+          "reply": {
+            "face": "warm",
+            "act": "Remembering together, going back over the line.",
+            "en": "{friend} has just had a turn. Who came after {friend}?",
+            "ne": "{friend}ले भर्खर खेलिसक्यो। {friend}पछि को आयो?"
+          }
+        },
+        {
+          "id": "elder",
+          "who": "elder",
+          "text": {"face": "warm", "act": "Just the name, fond and neutral.", "en": "{elder}’s turn", "ne": "{elder}को पालो"},
+          "right": true
+        },
+        {
+          "id": "guide",
+          "who": "guide",
+          "text": {"face": "warm", "act": "Just the name, light and neutral.", "en": "{guide}’s turn", "ne": "{guide}को पालो"},
+          "reply": {
+            "face": "shy",
+            "act": "Longing for the swing, then owning up with a small laugh.",
+            "en": "I want to! But {elder} came before me.",
+            "ne": "मलाई मन त छ! तर {elder} मभन्दा अगाडि हुनुहुन्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone-toilet",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "face": "warm",
+          "act": "Matter-of-fact, an everyday school moment, nothing embarrassing in it.",
+          "en": "At school, two friends wait for the toilet. You come.",
+          "ne": "विद्यालयमा दुई साथी शौचालय जान पर्खँदै छन्। अनि तिमी आयौ।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Simple and open, no hint towards any answer.", "en": "Where do you stand?", "ne": "तिमी कहाँ उभिन्छौ?"},
+      "options": [
+        {
+          "id": "back",
+          "text": {"face": "warm", "act": "Offering one place, voice trailing off towards the far end.", "en": "Behind everyone", "ne": "सबैको पछाडि"},
+          "right": true
+        },
+        {
+          "id": "middle",
+          "text": {"face": "warm", "act": "Offering one place, as if peeking into a gap.", "en": "In the middle", "ne": "बिचमा"},
+          "reply": {
+            "face": "warm",
+            "act": "Noticing the friend who gets pushed back; a soft question.",
+            "en": "One friend was waiting there. Who came last?",
+            "ne": "त्यहाँ त एक जना पर्खँदै थियो। सबैभन्दा पछि को आयो?"
+          }
+        },
+        {
+          "id": "front",
+          "text": {"face": "warm", "act": "Offering one place, voice close and forward.", "en": "In front of everyone", "ne": "सबैको अगाडि"},
+          "reply": {
+            "face": "warm",
+            "act": "Going back over who arrived, side by side with the listener.",
+            "en": "Two friends came before you. Who came last?",
+            "ne": "तिमीभन्दा पहिले दुई साथी आए। सबैभन्दा पछि को आयो?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone-tap",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "water-tap"}, {"thing": "kettle"}, {"thing": "water-bottle"}, {"thing": "bucket"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Hearing the water gurgle up to the lid; a cheerful report.",
+          "en": "Back at the tap, the kettle is full.",
+          "ne": "फेरि धारामा आयौँ। किट्ली भरियो।"
+        }
+      ],
+      "ask": "whose-turn",
+      "options": [
+        {
+          "id": "bucket",
+          "thing": "bucket",
+          "text": {"face": "warm", "act": "Naming one card: plain and sturdy.", "en": "Bucket", "ne": "बाल्टिन"},
+          "reply": {
+            "face": "warm",
+            "act": "Admiring the big bucket, then fair about it.",
+            "en": "The bucket is big, but it came later.",
+            "ne": "बाल्टिन ठूलो छ, तर पछि आयो।"
+          }
+        },
+        {
+          "id": "kettle",
+          "thing": "kettle",
+          "text": {"face": "warm", "act": "Naming one card: neat and a little proud.", "en": "Kettle", "ne": "किट्ली"},
+          "reply": {
+            "face": "curious",
+            "act": "Lifting the heavy kettle aside to see what comes after.",
+            "en": "The kettle is full. Who is just behind it?",
+            "ne": "किट्ली भरिसक्यो। त्यसको ठ्याक्कै पछाडि के छ?"
+          }
+        },
+        {
+          "id": "water-bottle",
+          "thing": "water-bottle",
+          "text": {"face": "warm", "act": "Naming one card: small and light.", "en": "Bottle", "ne": "बोतल"},
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [{"thing": "water-tap"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Looking round at full pots and dry feet, quietly delighted.",
+          "en": "Everyone has water. And nothing spilled!",
+          "ne": "सबैले पानी पाए। पोखिएन पनि!"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "The one who pushed most is the most impressed; laughing.",
+          "en": "And nobody stepped on my foot!",
+          "ne": "कसैले मेरो खुट्टा पनि कुल्चेन!"
+        },
+        {
+          "face": "warm",
+          "act": "Proposing a new game, already looking about for good flat stones.",
+          "en": "Now stack stones with someone at home.",
+          "ne": "अब घरमा कसैसँग ढुङ्गा खप्ट्याऊ।"
+        },
+        {
+          "face": "curious",
+          "act": "Setting an easy back-and-forth rhythm, teasing on the final question.",
+          "en": "One for you, one for them. Whose turn now?",
+          "ne": "एउटा तिमीले, अर्को उहाँले। अब कसको पालो?"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: when many people want one thing, a line makes it fair. Who came first goes first, and who comes late joins at the back.",
+      "ne": "एउटै कुरा: एउटै चिज धेरैलाई चाहिँदा लाइन बस्दा सबैलाई ठिक हुन्छ। पहिले आउनेको पालो पहिले। पछि आउने पछाडि उभिने।"
+    },
+    "tryIt": {
+      "en": "Take turns stacking small stones, and let the child say whose turn it is. Talk about when we let someone go ahead: a person who is ill, or a small child who badly needs the toilet.",
+      "ne": "पालैपालो साना ढुङ्गा खप्ट्याउनुहोस्। कसको पालो हो, बच्चालाई भन्न दिनुहोस्। कहिलेकाहीँ अरूलाई अगाडि जान दिन्छौँ, जस्तै बिरामीलाई वा शौचालय जान हतार भएको सानो बच्चालाई। यसबारे पनि कुरा गर्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Scope: Grade 1 outcomes for “Our community”: getting along and cooperating, and waiting for your turn at the tap and the toilet. It also leads into the topic “Following rules”.",
+    "In each row the tap comes first and the line runs away from it, so the thing nearest the tap is first. The app must keep the order of `show`.",
+    "The last check tests a likely mistake: thinking the biggest one goes next.",
+    "Check: “लाइन बसौँ” or “लाइन लागौँ”, whichever sounds more natural to a Grade 1 child. The curriculum itself uses लाइन.",
+    "Next lessons: helping and sharing work at home; following rules; saying when we feel unwell and whom to tell; animals, their food and their young; printing with leaves and coins; circle games; acting out animals."
+  ]
+}

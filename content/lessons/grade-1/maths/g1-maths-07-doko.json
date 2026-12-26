@@ -1,0 +1,208 @@
+{
+  "format": 1,
+  "id": "g1-maths-07-doko",
+  "chapterId": "g1-maths-07",
+  "grade": 1,
+  "subject": "maths",
+  "title": { "en": "Everyone under the doko", "ne": "सबै डोकोभित्र" },
+  "goal": { "en": "Join two groups and say how many there are altogether, with totals up to 5.", "ne": "दुई समूह जोडेर जम्मा कति वटा भयो भन्ने, योगफल ५ सम्म।" },
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "scene": "doko",
+  "cards": [1, 2, 3, 4, 5, 6],
+  "intro": ["hello", "rain"],
+  "replayFrom": "join",
+  "lines": {
+    "rain": {
+      "face": "urgent",
+      "act": "First raindrops! Quick, thrilled and conspiratorial: we have a rescue to do, and it is fun.",
+      "en": "It's raining! Let's keep the chicks dry till {parent} comes.",
+      "ne": "पानी पर्न लाग्यो! {parent} नआउन्जेल चल्लालाई भित्र राखौँ।"
+    },
+    "ready": {
+      "face": "glad",
+      "act": "Eager and bright, leaning in, a tiny pause between the two sentences.",
+      "en": "Let's count the chicks. Tap each one.",
+      "ne": "चल्ला गनौँ। एक-एक गरेर छोऊ।"
+    },
+    "howmany": {
+      "face": "curious",
+      "act": "Truly curious, pitch rising at the end, as if she does not know either.",
+      "en": "How many chicks?",
+      "ne": "कति वटा चल्ला छन्?"
+    },
+    "watch": {
+      "face": "warm",
+      "act": "Calling a friend over to see something, then pointing here and there with the voice.",
+      "en": "Watch! {A} here, and {b} there.",
+      "ne": "हेर है! यहाँ {ac}, त्यहाँ {bc}।"
+    },
+    "join": {
+      "face": "warm",
+      "act": "Playful coaxing, as if shooing small chicks along. A cosy feeling on the basket.",
+      "en": "Tap the chicks. Send them under the basket.",
+      "ne": "चल्लालाई छोऊ। डोकोभित्र पठाऔँ।"
+    },
+    "out": {
+      "face": "glad",
+      "act": "Surprised squeak on the first word, then trying not to laugh at the naughty chicks.",
+      "en": "Oh! They ran out again.",
+      "ne": "ए! फेरि बाहिर निस्किए।"
+    },
+    "mangoes": {
+      "face": "curious",
+      "act": "Looking one way, then the other, amused; then a curious question that rises at the end.",
+      "en": "Mangoes here, mangoes there. How many altogether?",
+      "ne": "यता पनि आँप, उता पनि आँप। जम्मा कति वटा?"
+    },
+    "corn": {
+      "face": "curious",
+      "act": "Looking one way, then the other, amused; then a curious question that rises at the end.",
+      "en": "Corn here, corn there. How many altogether?",
+      "ne": "यता पनि मकै, उता पनि मकै। जम्मा कति वटा?"
+    },
+    "make": {
+      "face": "glad",
+      "act": "Mischievous dare to a friend. Bouncy, and clear on the number.",
+      "en": "Your turn! Put {t} mangoes inside.",
+      "ne": "अब तिम्रो पालो! {tc} आँप भित्र राख।"
+    },
+    "end": {
+      "face": "glad",
+      "act": "Soft wonder at the sunshine, tender about Mother Hen, then a happy glow: everybody is home safe.",
+      "en": "The sun is out. {parent} is back. Everyone is here!",
+      "ne": "घाम लाग्यो। {parent} पनि आइपुग्यो। सबै यहीँ छन्!"
+    },
+    "stones": {
+      "face": "curious",
+      "act": "Inviting a friend into a new game outdoors, a little mischievous on the question.",
+      "en": "Now make two little piles of stones. How many stones altogether?",
+      "ne": "अब ढुङ्गाका दुई वटा साना थुप्रा बनाऊ। जम्मा कति वटा ढुङ्गा?"
+    }
+  },
+  "steps": [
+    {
+      "id": "ready",
+      "type": "count",
+      "help": "together",
+      "thing": "chick",
+      "groups": [5],
+      "say": ["ready"],
+      "ask": "howmany"
+    },
+    {
+      "id": "watch",
+      "type": "join",
+      "play": "watch",
+      "help": "show",
+      "thing": "chick",
+      "groups": [3, 1],
+      "say": ["watch"]
+    },
+    {
+      "id": "join",
+      "type": "join",
+      "play": "send",
+      "help": "together",
+      "thing": "chick",
+      "groups": [4, 1],
+      "say": ["join"],
+      "ask": "ask",
+      "arrive": true,
+      "touch": "aloud"
+    },
+    {
+      "id": "apart",
+      "type": "join",
+      "play": "apart",
+      "help": "together",
+      "thing": "chick",
+      "groups": [1, 3],
+      "say": ["out"],
+      "ask": "ask",
+      "touch": "silent",
+      "firstIn": true
+    },
+    {
+      "id": "make",
+      "type": "make",
+      "help": "together",
+      "thing": "mango",
+      "groups": [4, 4],
+      "target": 5,
+      "say": ["make"]
+    },
+    {
+      "id": "alone1",
+      "type": "join",
+      "play": "apart",
+      "help": "alone",
+      "check": true,
+      "say": ["alone"],
+      "touch": "silent",
+      "draws": [
+        { "thing": "corn", "groups": [2, 2], "ask": "corn" },
+        { "thing": "corn", "groups": [2, 1], "ask": "corn" },
+        { "thing": "mango", "groups": [1, 1], "ask": "ask" }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "join",
+      "play": "apart",
+      "help": "alone",
+      "check": true,
+      "touch": "silent",
+      "draws": [
+        { "thing": "mango", "groups": [1, 2], "ask": "ask" },
+        { "thing": "mango", "groups": [2, 2], "ask": "mangoes" },
+        { "thing": "corn", "groups": [2, 2], "ask": "corn" }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "join",
+      "play": "apart",
+      "help": "alone",
+      "check": true,
+      "touch": "silent",
+      "draws": [
+        { "thing": "chick", "groups": [3, 2], "ask": "ask" },
+        { "thing": "chick", "groups": [2, 3], "ask": "ask" }
+      ]
+    },
+    {
+      "id": "alone4",
+      "type": "join",
+      "play": "apart",
+      "help": "alone",
+      "check": true,
+      "touch": "silent",
+      "tieBreak": true,
+      "draws": [
+        { "thing": "mango", "groups": [3, 1], "ask": "ask" },
+        { "thing": "corn", "groups": [1, 3], "ask": "corn" }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "thing": "chick",
+      "groups": [5],
+      "say": ["end", "stones"]
+    }
+  ],
+  "grownups": {
+    "idea": { "en": "One idea: when two groups come together, “altogether” means all of them, each counted once. Totals go up to 5.", "ne": "एउटै कुरा: दुई समूह सँगै आउँदा “जम्मा” भनेको सबै हो, हरेकलाई एक पटक गनेर। यहाँ जम्मा सङ्ख्या ५ सम्म मात्र छ।" },
+    "tryIt": { "en": "Make two small piles of stones or beans. Ask “How many altogether?” Let the child touch each one once.", "ne": "ढुङ्गा वा सिमीका दुई साना थुप्रा बनाउनुहोस्। “जम्मा कति वटा?” भनी सोध्नुहोस्। बच्चालाई हरेक ढुङ्गा एक-एक पटक छुन दिनुहोस्।" },
+    "honest": [
+      { "en": "It is our first step towards the adding chapter of Grade 1 maths. It is not approved by any curriculum office.", "ne": "यो कक्षा १ गणितको जोड पाठतर्फको हाम्रो पहिलो पाइला हो। कुनै पाठ्यक्रम कार्यालयले स्वीकृत गरेको होइन।" }
+    ]
+  },
+  "notes": [
+    "Nepali wording is a draft and needs a fluent check.",
+    "Keep alone3 as five chicks: they stay on screen and walk into the ending.",
+    "The answers run 4 3 5, then 3 4 5, then 2 4 5, so the order never helps on a replay."
+  ]
+}

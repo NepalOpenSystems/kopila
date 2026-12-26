@@ -1,0 +1,80 @@
+{
+  "n": {
+    "face": null,
+    "act": "One single counting word, said while touching a chick. Short, crisp and cheerful, light upward lift. No drawn-out vowel.",
+    "en": "{n}",
+    "ne": "{n}"
+  },
+  "hello": {
+    "face": "warm",
+    "act": "Popping up, delighted to see a friend. Big smile on the greeting, proud of her name, then a hopeful little plea on the question.",
+    "en": "Namaste! I'm {guide}. Will you help me?",
+    "ne": "नमस्ते! म {guide}। मलाई सघाउँछौ?"
+  },
+  "ask": {
+    "face": "curious",
+    "act": "Wondering aloud, soft and intrigued, rising at the end and leaving the question hanging.",
+    "en": "How many altogether?",
+    "ne": "जम्मा कति वटा?"
+  },
+  "lift": {
+    "face": "hush",
+    "act": "Almost a whisper, sharing a secret. Breathless excitement just before a surprise.",
+    "en": "Let's look! Lift the basket.",
+    "ne": "हेरौँ त! डोको उचाल।"
+  },
+  "right": {
+    "face": "glad",
+    "act": "Putting it together step by step, a small breath of anticipation, then the last number lands bright and pleased. Glad, not loud.",
+    "en": "{A} and {b}. Altogether, {n}!",
+    "ne": "{a} र {b}। जम्मा {n}!"
+  },
+  "rightone": {
+    "face": "glad",
+    "act": "Quick happy yes, then the number with a warm, satisfied smile.",
+    "en": "Yes, {n}!",
+    "ne": "हो, {n}!"
+  },
+  "miss": {
+    "face": "shy",
+    "act": "Smiling and sheepish at herself, no disappointment at all, then cheerfully ready to try again.",
+    "en": "Oh, I got mixed up too. Let's count them again.",
+    "ne": "ए, म पनि झुक्किएँ। फेरि गनौँ।"
+  },
+  "miss2": {
+    "face": "shy",
+    "act": "Thinking aloud and puzzled on the first word, then warm and willing.",
+    "en": "Hmm. Let's count them again.",
+    "ne": "हँ... फेरि गनौँ त।"
+  },
+  "miss3": {
+    "face": "warm",
+    "act": "Slow, gentle and close, side by side with the friend.",
+    "en": "Let's touch each one and count.",
+    "ne": "एक-एक गरेर छोऊ, अनि गनौँ।"
+  },
+  "these": {
+    "face": "warm",
+    "act": "Noticing, gentle; then a little spark of discovery on the second sentence.",
+    "en": "{A} here. And these too!",
+    "ne": "यहाँ {ac}। अनि यी पनि!"
+  },
+  "alone": {
+    "face": "warm",
+    "act": "In a proud, trusting voice, as if handing the friend something special.",
+    "en": "Now you do it by yourself.",
+    "ne": "अब तिमी आफैँ गर।"
+  },
+  "more": {
+    "face": "warm",
+    "act": "Light and friendly, not a correction. Encouraging, as if saying nearly there.",
+    "en": "Only {n}. We need {t}.",
+    "ne": "{nc} मात्र। {tc} चाहिन्छ।"
+  },
+  "fewer": {
+    "face": "shy",
+    "act": "Amused surprise at one too many, a giggle in the voice, then helpful and clear on the number.",
+    "en": "Oh, {n}! We only need {t}.",
+    "ne": "ए, {nc}! {tc} मात्र चाहिन्छ।"
+  }
+}

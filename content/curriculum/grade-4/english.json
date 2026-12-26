@@ -1,0 +1,124 @@
+{
+ "grade": 4,
+ "subject": "english",
+ "title": {
+  "en": "English",
+  "ne": "अङ्ग्रेजी"
+ },
+ "status": "mirror",
+ "source": "CDC Basic Level Curriculum, Grades 4-5, 2078 BS, https://drmathnp.com/wp-content/uploads/2025/10/Basic-Education-Curriculum-2078-Grade-4-5-Compulsory-Subjects.pdf",
+ "chapters": [
+  {
+   "id": "g4-english-01",
+   "title": {
+    "en": "Greetings, introductions and leave-taking"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-english-02",
+   "title": {
+    "en": "Possession"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-english-03",
+   "title": {
+    "en": "Asking for information"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-english-04",
+   "title": {
+    "en": "Requesting and responding"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-english-05",
+   "title": {
+    "en": "Expressing quantity"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-english-06",
+   "title": {
+    "en": "Comparison"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-english-07",
+   "title": {
+    "en": "Describing location"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-english-08",
+   "title": {
+    "en": "Stating facts"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-english-09",
+   "title": {
+    "en": "Giving directions"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-english-10",
+   "title": {
+    "en": "Narrating past events"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-english-11",
+   "title": {
+    "en": "Giving reasons"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-english-12",
+   "title": {
+    "en": "Describing people and places"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-english-13",
+   "title": {
+    "en": "Likes and dislikes"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-english-14",
+   "title": {
+    "en": "Ability"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-english-15",
+   "title": {
+    "en": "Agreeing and disagreeing"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-english-16",
+   "title": {
+    "en": "Future plans"
+   },
+   "topics": []
+  }
+ ]
+}

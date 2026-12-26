@@ -1,0 +1,304 @@
+{
+ "grade": 11,
+ "subject": "english",
+ "title": {
+  "en": "English",
+  "ne": "अङ्ग्रेजी"
+ },
+ "status": "check",
+ "source": "Class 11 English notes (education website), https://nebplus2notes.com/class-11-english-notes",
+ "chapters": [
+  {
+   "id": "g11-english-01",
+   "title": {
+    "en": "Education and Humanity"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-02",
+   "title": {
+    "en": "Communication"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-03",
+   "title": {
+    "en": "Media and Society"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-04",
+   "title": {
+    "en": "History and Culture"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-05",
+   "title": {
+    "en": "Life and Love"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-06",
+   "title": {
+    "en": "Health and Exercise"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-07",
+   "title": {
+    "en": "Ecology and Development"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-08",
+   "title": {
+    "en": "Humour and Satire"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-09",
+   "title": {
+    "en": "Democracy and Human Rights"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-10",
+   "title": {
+    "en": "Home Life and Family Relationship"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-11",
+   "title": {
+    "en": "Arts and Creations"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-12",
+   "title": {
+    "en": "Fantasy"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-13",
+   "title": {
+    "en": "Career and Entrepreneurship"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-14",
+   "title": {
+    "en": "Power and Politics"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-15",
+   "title": {
+    "en": "War and Peace"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-16",
+   "title": {
+    "en": "Critical Thinking"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-17",
+   "title": {
+    "en": "Globalisation and Diaspora"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-18",
+   "title": {
+    "en": "Immigration and Identity"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-19",
+   "title": {
+    "en": "Travel and Tourism"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-20",
+   "title": {
+    "en": "Science and Technology"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-english-21",
+   "title": {
+    "en": "Literature: short stories"
+   },
+   "topics": [
+    {
+     "id": "g11-english-21-01",
+     "title": {
+      "en": "The Selfish Giant"
+     }
+    },
+    {
+     "id": "g11-english-21-02",
+     "title": {
+      "en": "The Oval Portrait"
+     }
+    },
+    {
+     "id": "g11-english-21-03",
+     "title": {
+      "en": "God Sees the Truth but Waits"
+     }
+    },
+    {
+     "id": "g11-english-21-04",
+     "title": {
+      "en": "The Wish"
+     }
+    },
+    {
+     "id": "g11-english-21-05",
+     "title": {
+      "en": "Civil Peace"
+     }
+    },
+    {
+     "id": "g11-english-21-06",
+     "title": {
+      "en": "Two Little Soldiers"
+     }
+    },
+    {
+     "id": "g11-english-21-07",
+     "title": {
+      "en": "An Astrologer's Day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-english-22",
+   "title": {
+    "en": "Literature: poems"
+   },
+   "topics": [
+    {
+     "id": "g11-english-22-01",
+     "title": {
+      "en": "Corona Says"
+     }
+    },
+    {
+     "id": "g11-english-22-02",
+     "title": {
+      "en": "A Red, Red Rose"
+     }
+    },
+    {
+     "id": "g11-english-22-03",
+     "title": {
+      "en": "All the World's a Stage"
+     }
+    },
+    {
+     "id": "g11-english-22-04",
+     "title": {
+      "en": "Who are you, little i?"
+     }
+    },
+    {
+     "id": "g11-english-22-05",
+     "title": {
+      "en": "The Gift in Wartime"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-english-23",
+   "title": {
+    "en": "Literature: essays"
+   },
+   "topics": [
+    {
+     "id": "g11-english-23-01",
+     "title": {
+      "en": "Sharing Tradition"
+     }
+    },
+    {
+     "id": "g11-english-23-02",
+     "title": {
+      "en": "How to Live Before You Die"
+     }
+    },
+    {
+     "id": "g11-english-23-03",
+     "title": {
+      "en": "What I Require from Life"
+     }
+    },
+    {
+     "id": "g11-english-23-04",
+     "title": {
+      "en": "What is Poverty?"
+     }
+    },
+    {
+     "id": "g11-english-23-05",
+     "title": {
+      "en": "Scientific Research is a Token of Humankind's Survival"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-english-24",
+   "title": {
+    "en": "Literature: one-act plays"
+   },
+   "topics": [
+    {
+     "id": "g11-english-24-01",
+     "title": {
+      "en": "Trifles"
+     }
+    },
+    {
+     "id": "g11-english-24-02",
+     "title": {
+      "en": "A Sunny Morning"
+     }
+    },
+    {
+     "id": "g11-english-24-03",
+     "title": {
+      "en": "Refund"
+     }
+    }
+   ]
+  }
+ ]
+}

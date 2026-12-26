@@ -1,0 +1,200 @@
+{
+ "en-corn": {
+  "text": "Corn here, corn there. How many altogether?",
+  "act": "Looking one way, then the other, amused; then a curious question that rises at the end.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "d2887eaff5ea"
+ },
+ "en-end": {
+  "text": "The sun is out. Mother Hen is back. Everyone is here!",
+  "act": "Soft wonder at the sunshine, tender about Mother Hen, then a happy glow: everybody is home safe.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "6146ec3baf88"
+ },
+ "en-howmany": {
+  "text": "How many chicks?",
+  "act": "Truly curious, pitch rising at the end, as if she does not know either.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "eaba0fb9d398"
+ },
+ "en-join": {
+  "text": "Tap the chicks. Send them under the basket.",
+  "act": "Playful coaxing, as if shooing small chicks along. A cosy feeling on the basket.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "388fdda10088"
+ },
+ "en-make-5": {
+  "text": "Your turn! Put five mangoes inside.",
+  "act": "Mischievous dare to a friend. Bouncy, and clear on the number.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "6c2e71aa18c0"
+ },
+ "en-mangoes": {
+  "text": "Mangoes here, mangoes there. How many altogether?",
+  "act": "Looking one way, then the other, amused; then a curious question that rises at the end.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "d2887eaff5ea"
+ },
+ "en-out": {
+  "text": "Oh! They ran out again.",
+  "act": "Surprised squeak on the first word, then trying not to laugh at the naughty chicks.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "30296b10a08e"
+ },
+ "en-rain": {
+  "text": "It's raining! Let's keep the chicks dry till Mother Hen comes.",
+  "act": "First raindrops! Quick, thrilled and conspiratorial: we have a rescue to do, and it is fun.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "e14cf97afee1"
+ },
+ "en-ready": {
+  "text": "Let's count the chicks. Tap each one.",
+  "act": "Eager and bright, leaning in, a tiny pause between the two sentences.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "1602f60255d1"
+ },
+ "en-stones": {
+  "text": "Now make two little piles of stones. How many stones altogether?",
+  "act": "Inviting a friend into a new game outdoors, a little mischievous on the question.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "1c40e3584781"
+ },
+ "en-watch-3-1": {
+  "text": "Watch! Three here, and one there.",
+  "act": "Calling a friend over to see something, then pointing here and there with the voice.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "6feb98799255"
+ },
+ "ne-corn": {
+  "text": "यता पनि मकै, उता पनि मकै। जम्मा कति वटा?",
+  "act": "Looking one way, then the other, amused; then a curious question that rises at the end.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "edfb287ea129"
+ },
+ "ne-end": {
+  "text": "घाम लाग्यो। माउ पनि आइपुग्यो। सबै यहीँ छन्!",
+  "act": "Soft wonder at the sunshine, tender about Mother Hen, then a happy glow: everybody is home safe.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "907e209b0ef5"
+ },
+ "ne-howmany": {
+  "text": "कति वटा चल्ला छन्?",
+  "act": "Truly curious, pitch rising at the end, as if she does not know either.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "99ba546dfa93"
+ },
+ "ne-join": {
+  "text": "चल्लालाई छोऊ। डोकोभित्र पठाऔँ।",
+  "act": "Playful coaxing, as if shooing small chicks along. A cosy feeling on the basket.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "2e6d1b34f84a"
+ },
+ "ne-make-5": {
+  "text": "अब तिम्रो पालो! पाँच वटा आँप भित्र राख।",
+  "act": "Mischievous dare to a friend. Bouncy, and clear on the number.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "3f3841d832d1"
+ },
+ "ne-mangoes": {
+  "text": "यता पनि आँप, उता पनि आँप। जम्मा कति वटा?",
+  "act": "Looking one way, then the other, amused; then a curious question that rises at the end.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "edfb287ea129"
+ },
+ "ne-out": {
+  "text": "ए! फेरि बाहिर निस्किए।",
+  "act": "Surprised squeak on the first word, then trying not to laugh at the naughty chicks.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "9165ed6e0ec1"
+ },
+ "ne-rain": {
+  "text": "पानी पर्न लाग्यो! माउ नआउन्जेल चल्लालाई भित्र राखौँ।",
+  "act": "First raindrops! Quick, thrilled and conspiratorial: we have a rescue to do, and it is fun.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "e3195fa326ca"
+ },
+ "ne-ready": {
+  "text": "चल्ला गनौँ। एक-एक गरेर छोऊ।",
+  "act": "Eager and bright, leaning in, a tiny pause between the two sentences.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "fe2aecfeba57"
+ },
+ "ne-stones": {
+  "text": "अब ढुङ्गाका दुई वटा साना थुप्रा बनाऊ। जम्मा कति वटा ढुङ्गा?",
+  "act": "Inviting a friend into a new game outdoors, a little mischievous on the question.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "310dbca95a88"
+ },
+ "ne-watch-3-1": {
+  "text": "हेर है! यहाँ तीन वटा, त्यहाँ एउटा।",
+  "act": "Calling a friend over to see something, then pointing here and there with the voice.",
+  "provider": "openai",
+  "model": "gpt-audio-1.5",
+  "voice": "marin",
+  "recorded": "2026-12-26",
+  "brief": "c44f24871742"
+ }
+}

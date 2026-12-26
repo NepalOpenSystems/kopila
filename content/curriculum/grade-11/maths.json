@@ -1,0 +1,212 @@
+{
+ "grade": 11,
+ "subject": "maths",
+ "title": {
+  "en": "Mathematics",
+  "ne": "गणित"
+ },
+ "status": "official",
+ "source": "CDC Secondary Curriculum, Part 5 (optional subjects), 2076 BS, https://giwmscdnone.gov.np/media/pdf_upload/Secondary%20Education%20Curriculum,%202076%20Grade%2011-12%20Part%205%20(Optional%20Subject)_txyddsj.pdf",
+ "chapters": [
+  {
+   "id": "g11-maths-01",
+   "title": {
+    "en": "Algebra"
+   },
+   "topics": [
+    {
+     "id": "g11-maths-01-01",
+     "title": {
+      "en": "Logic and sets"
+     }
+    },
+    {
+     "id": "g11-maths-01-02",
+     "title": {
+      "en": "Real numbers"
+     }
+    },
+    {
+     "id": "g11-maths-01-03",
+     "title": {
+      "en": "Functions"
+     }
+    },
+    {
+     "id": "g11-maths-01-04",
+     "title": {
+      "en": "Curve sketching"
+     }
+    },
+    {
+     "id": "g11-maths-01-05",
+     "title": {
+      "en": "Sequences and series"
+     }
+    },
+    {
+     "id": "g11-maths-01-06",
+     "title": {
+      "en": "Matrices and determinants"
+     }
+    },
+    {
+     "id": "g11-maths-01-07",
+     "title": {
+      "en": "Quadratic equations"
+     }
+    },
+    {
+     "id": "g11-maths-01-08",
+     "title": {
+      "en": "Complex numbers"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-maths-02",
+   "title": {
+    "en": "Trigonometry"
+   },
+   "topics": [
+    {
+     "id": "g11-maths-02-01",
+     "title": {
+      "en": "Inverse circular functions"
+     }
+    },
+    {
+     "id": "g11-maths-02-02",
+     "title": {
+      "en": "Trigonometric equations"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-maths-03",
+   "title": {
+    "en": "Analytic Geometry"
+   },
+   "topics": [
+    {
+     "id": "g11-maths-03-01",
+     "title": {
+      "en": "Straight lines"
+     }
+    },
+    {
+     "id": "g11-maths-03-02",
+     "title": {
+      "en": "Pairs of straight lines"
+     }
+    },
+    {
+     "id": "g11-maths-03-03",
+     "title": {
+      "en": "Coordinates in space"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-maths-04",
+   "title": {
+    "en": "Vectors"
+   },
+   "topics": [
+    {
+     "id": "g11-maths-04-01",
+     "title": {
+      "en": "Collinear and coplanar vectors"
+     }
+    },
+    {
+     "id": "g11-maths-04-02",
+     "title": {
+      "en": "Linear combinations"
+     }
+    },
+    {
+     "id": "g11-maths-04-03",
+     "title": {
+      "en": "Linear dependence"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-maths-05",
+   "title": {
+    "en": "Statistics and Probability"
+   },
+   "topics": [
+    {
+     "id": "g11-maths-05-01",
+     "title": {
+      "en": "Measures of dispersion"
+     }
+    },
+    {
+     "id": "g11-maths-05-02",
+     "title": {
+      "en": "Skewness"
+     }
+    },
+    {
+     "id": "g11-maths-05-03",
+     "title": {
+      "en": "Basic probability"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-maths-06",
+   "title": {
+    "en": "Calculus"
+   },
+   "topics": [
+    {
+     "id": "g11-maths-06-01",
+     "title": {
+      "en": "Limits and continuity"
+     }
+    },
+    {
+     "id": "g11-maths-06-02",
+     "title": {
+      "en": "Derivatives"
+     }
+    },
+    {
+     "id": "g11-maths-06-03",
+     "title": {
+      "en": "Anti-derivatives"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-maths-07",
+   "title": {
+    "en": "Computational Methods or Mechanics"
+   },
+   "topics": [
+    {
+     "id": "g11-maths-07-01",
+     "title": {
+      "en": "Numerical root-finding and integration"
+     }
+    },
+    {
+     "id": "g11-maths-07-02",
+     "title": {
+      "en": "Statics and dynamics"
+     }
+    }
+   ]
+  }
+ ]
+}

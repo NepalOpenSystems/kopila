@@ -1,0 +1,380 @@
+{
+  "format": 1,
+  "id": "g1-english-02",
+  "chapterId": "g1-english-02",
+  "topics": ["g1-english-02-01"],
+  "grade": 1,
+  "subject": "english",
+  "title": {"en": "Who dropped everything?", "ne": "कसले खसाल्यो?"},
+  "goal": {
+    "en": "Hear the first sound of an English word and find its letter: a, b or c.",
+    "ne": "अङ्ग्रेजी शब्दको पहिलो आवाज सुनेर त्यसको अक्षर चिन्ने: a, b वा c।"
+  },
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "en",
+  "things": {
+    "apple": {"en": "Apple", "ne": "स्याउ", "describe": "One round red apple with a short stem."},
+    "ball": {"en": "Ball", "ne": "बल", "describe": "One child's ball, two bright colours, no words or letters on it."},
+    "cup": {"en": "Cup", "ne": "कप", "describe": "One plain steel or china teacup with a handle, seen from the side."},
+    "cap": {"en": "Cap", "ne": "क्याप", "describe": "One plain cloth cap with a peak at the front, no logo or letters."},
+    "book": {"en": "Book", "ne": "किताब", "describe": "One closed book with a plain coloured cover, no words or letters."},
+    "bag": {"en": "Bag", "ne": "झोला", "describe": "One plain cloth shoulder bag, no words or letters."},
+    "ant": {"en": "Ant", "ne": "कमिला", "describe": "One friendly black ant, drawn large, from the side."},
+    "cat": {"en": "Cat", "ne": "बिरालो", "describe": "One small striped cat, sitting, looking innocent."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "apple"}, {"thing": "ball"}, {"thing": "cup"}],
+      "say": [
+        {
+          "face": "urgent",
+          "act": "A big crash behind you! Startled, then half laughing at the mess.",
+          "en": "Crash! Everything is on the floor!",
+          "ne": "ड्याङ! सबै सामान भुइँमा झर्‍यो!"
+        },
+        {"face": "curious", "act": "Narrowing the eyes like a detective.", "en": "Who dropped it all?", "ne": "कसले खसाल्यो होला?"},
+        {
+          "face": "warm",
+          "act": "Rolling up sleeves, cheerful, asking a friend to pitch in.",
+          "en": "First, let's put things back in the baskets.",
+          "ne": "पहिले सामान डालोमा राखौँ है।"
+        }
+      ]
+    },
+    {
+      "id": "sounds",
+      "type": "example",
+      "help": "show",
+      "say": [
+        {
+          "face": "curious",
+          "act": "Discovering the marks on the baskets one by one.",
+          "en": "Look, each basket has a letter.",
+          "ne": "हेर, हरेक डालोमा एउटा अक्षर छ।"
+        },
+        {
+          "face": "hush",
+          "act": "Finger to the lips, making it quiet enough to hear something small.",
+          "en": "Listen to its sound.",
+          "ne": "अक्षरको आवाज सुन है।"
+        }
+      ],
+      "lines": [
+        {
+          "text": {"all": "a", "silent": true},
+          "thing": "apple",
+          "say": {
+            "face": "glad",
+            "act": "Say the sound the letter makes, not its name. Short open \"a\" as at the start of apple, never \"ay\". Twice, then the whole word, joining on smoothly.",
+            "all": "a, a, apple."
+          }
+        },
+        {
+          "text": {"all": "b", "silent": true},
+          "thing": "ball",
+          "say": {
+            "face": "glad",
+            "act": "Say the sound the letter makes, not its name. A quick, clipped \"b\" with the lips popping, never \"bee\". Twice, bouncing, then the whole word.",
+            "all": "b, b, ball."
+          }
+        },
+        {
+          "text": {"all": "c", "silent": true},
+          "thing": "cup",
+          "say": {
+            "face": "glad",
+            "act": "Say the sound the letter makes, not its name. A crisp \"k\" from the back of the mouth, never \"see\". Twice, like tapping a cup, then the whole word.",
+            "all": "c, c, cup."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say-it",
+      "type": "tell",
+      "help": "together",
+      "show": [{"text": {"all": "a", "silent": true}}, {"text": {"all": "b", "silent": true}}, {"text": {"all": "c", "silent": true}}],
+      "say": [
+        {"face": "warm", "act": "Leaning in to do it side by side.", "en": "Say it with me.", "ne": "मसँगै भन है।"},
+        {
+          "face": "warm",
+          "act": "Say the sound the letter makes, not its name. Short open \"a\" as at the start of apple, never \"ay\". A little slower, leaving a gap for the child after the word.",
+          "all": "a, a, apple."
+        },
+        {
+          "face": "warm",
+          "act": "Say the sound the letter makes, not its name. A quick, clipped \"b\" with the lips popping, never \"bee\". A little slower, leaving a gap for the child after the word.",
+          "all": "b, b, ball."
+        },
+        {
+          "face": "warm",
+          "act": "Say the sound the letter makes, not its name. A crisp \"k\" from the back of the mouth, never \"see\". A little slower, leaving a gap for the child after the word.",
+          "all": "c, c, cup."
+        }
+      ]
+    },
+    {
+      "id": "cap",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "cap"}],
+      "say": [
+        {
+          "face": "curious",
+          "act": "Holding the cap over the baskets, not sure where to drop it.",
+          "en": "Which basket is this for?",
+          "ne": "यो कुन डालोमा राख्ने?"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Say the sound the letter makes, not its name. A crisp \"k\" from the back of the mouth, never \"see\". Twice, then the whole word, rising as a question.",
+        "all": "c, c, cap?",
+        "hidden": true
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {"act": "Say the sound the letter makes, not its name. Short open \"a\" as at the start of apple, never \"ay\".", "all": "a"},
+          "reply": {
+            "face": "warm",
+            "act": "Hold up the apple first, then turn to the cap. Letter sounds, not names. Playful, so the two first sounds are heard to be different.",
+            "all": "a, a, apple. c, c, cap."
+          }
+        },
+        {
+          "id": "b",
+          "text": {"act": "Say the sound the letter makes, not its name. A quick, clipped \"b\" with the lips popping, never \"bee\".", "all": "b"},
+          "reply": {
+            "face": "warm",
+            "act": "Bounce the ball first, then turn to the cap. Letter sounds, not names. Playful, so the two first sounds are heard to be different.",
+            "all": "b, b, ball. c, c, cap."
+          }
+        },
+        {
+          "id": "c",
+          "text": {"act": "Say the sound the letter makes, not its name. A crisp \"k\" from the back of the mouth, never \"see\".", "all": "c"},
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": "baskets",
+      "type": "sort",
+      "help": "together",
+      "ask": {
+        "face": "warm",
+        "act": "Brisk and friendly, tidying up together.",
+        "en": "Listen to the first sound. Pick its basket.",
+        "ne": "नाम सुन। पहिलो आवाजको डालोमा राख।"
+      },
+      "bins": [
+        {
+          "id": "a",
+          "text": {"act": "Say the sound the letter makes, not its name. Short open \"a\" as at the start of apple, never \"ay\".", "all": "a"}
+        },
+        {
+          "id": "b",
+          "text": {"act": "Say the sound the letter makes, not its name. A quick, clipped \"b\" with the lips popping, never \"bee\".", "all": "b"}
+        },
+        {
+          "id": "c",
+          "text": {"act": "Say the sound the letter makes, not its name. A crisp \"k\" from the back of the mouth, never \"see\".", "all": "c"}
+        }
+      ],
+      "items": [
+        {"id": "book", "thing": "book", "bin": "b"},
+        {"id": "apple", "thing": "apple", "bin": "a"},
+        {"id": "cup", "thing": "cup", "bin": "c"},
+        {"id": "ball", "thing": "ball", "bin": "b"}
+      ],
+      "reply": {
+        "face": "shy",
+        "act": "Puzzled along with the child, then helpful, in no hurry.",
+        "en": "Say its name slowly. What sound comes first?",
+        "ne": "अङ्ग्रेजी नाम बिस्तारै भन। सुरुमा कुन आवाज आयो?"
+      }
+    },
+    {
+      "id": "write-c",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"act": "Say the sound the letter makes, not its name. A crisp \"k\" from the back of the mouth, never \"see\".", "all": "c"},
+      "say": [
+        {
+          "face": "curious",
+          "act": "Spotting a rubbed-out mark on the basket.",
+          "en": "Oh, this letter is fading. Let's write it.",
+          "ne": "ए, यो अक्षर त मेटिन लागेछ। लेखौँ!"
+        },
+        {"face": "warm", "act": "Slow and steady, as if drawing alongside.", "en": "Follow the line with your finger.", "ne": "औँलाले रेखा पछ्याऊ।"}
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "bag"}],
+      "say": ["alone"],
+      "ask": {"face": "curious", "act": "Only the word, said naturally twice. Do not stretch the first sound.", "all": "bag, bag", "hidden": true},
+      "options": [
+        {
+          "id": "a",
+          "text": {"act": "Say the sound the letter makes, not its name. Short open \"a\" as at the start of apple, never \"ay\".", "all": "a"},
+          "reply": {
+            "face": "warm",
+            "act": "Hold up the apple first, then turn to the bag. Letter sounds, not names. Playful, so the two first sounds are heard to be different.",
+            "all": "a, a, apple. b, b, bag."
+          }
+        },
+        {
+          "id": "b",
+          "text": {"act": "Say the sound the letter makes, not its name. A quick, clipped \"b\" with the lips popping, never \"bee\".", "all": "b"},
+          "right": true
+        },
+        {
+          "id": "c",
+          "text": {"act": "Say the sound the letter makes, not its name. A crisp \"k\" from the back of the mouth, never \"see\".", "all": "c"},
+          "reply": {
+            "face": "warm",
+            "act": "Tap the cup first, then turn to the bag. Letter sounds, not names. Playful, so the two first sounds are heard to be different.",
+            "all": "c, c, cup. b, b, bag."
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "ant"}],
+      "say": [
+        {
+          "face": "curious",
+          "act": "Bending close to the apple, tickled by the tiny visitor.",
+          "en": "Oh! Who is walking on the apple?",
+          "ne": "ए, स्याउमा को हिँडिरहेको छ?"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Only the word, said naturally twice. Do not stretch the first sound.", "all": "ant, ant", "hidden": true},
+      "options": [
+        {
+          "id": "a",
+          "text": {"act": "Say the sound the letter makes, not its name. Short open \"a\" as at the start of apple, never \"ay\".", "all": "a"},
+          "right": true
+        },
+        {
+          "id": "b",
+          "text": {"act": "Say the sound the letter makes, not its name. A quick, clipped \"b\" with the lips popping, never \"bee\".", "all": "b"},
+          "reply": {
+            "face": "warm",
+            "act": "Bounce the ball first, then turn to the ant. Letter sounds, not names. Playful, so the two first sounds are heard to be different.",
+            "all": "b, b, ball. a, a, ant."
+          }
+        },
+        {
+          "id": "c",
+          "text": {"act": "Say the sound the letter makes, not its name. A crisp \"k\" from the back of the mouth, never \"see\".", "all": "c"},
+          "reply": {
+            "face": "warm",
+            "act": "Tap the cup first, then turn to the ant. Letter sounds, not names. Playful, so the two first sounds are heard to be different.",
+            "all": "c, c, cup. a, a, ant."
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "cat"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "A tiny meow, a gasp, and the mystery is solved. Laughing, not cross.",
+          "en": "Meow! So you dropped everything!",
+          "ne": "म्याउँ! ए, खसाल्ने त यो पो रहेछ!"
+        }
+      ],
+      "ask": {"face": "warm", "act": "Only the word, said naturally twice, fondly. Do not stretch the first sound.", "all": "cat, cat", "hidden": true},
+      "options": [
+        {
+          "id": "a",
+          "text": {"act": "Say the sound the letter makes, not its name. Short open \"a\" as at the start of apple, never \"ay\".", "all": "a"},
+          "reply": {
+            "face": "warm",
+            "act": "Hold up the apple first, then turn to the cat. Letter sounds, not names. Playful, so the two first sounds are heard to be different.",
+            "all": "a, a, apple. c, c, cat."
+          }
+        },
+        {
+          "id": "b",
+          "text": {"act": "Say the sound the letter makes, not its name. A quick, clipped \"b\" with the lips popping, never \"bee\".", "all": "b"},
+          "reply": {
+            "face": "warm",
+            "act": "Bounce the ball first, then turn to the cat. Letter sounds, not names. Playful, so the two first sounds are heard to be different.",
+            "all": "b, b, ball. c, c, cat."
+          }
+        },
+        {
+          "id": "c",
+          "text": {"act": "Say the sound the letter makes, not its name. A crisp \"k\" from the back of the mouth, never \"see\".", "all": "c"},
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "thing": "cat",
+      "groups": [1],
+      "show": [{"text": {"all": "b", "silent": true}}],
+      "say": [
+        {
+          "face": "hush",
+          "act": "Whispering so as not to wake it, melting a little.",
+          "en": "Shh! The cat is asleep in its basket.",
+          "ne": "बिस्तारै बोल! बिरालो त डालोमै निदायो।"
+        },
+        {
+          "face": "curious",
+          "act": "Handing over a treasure hunt.",
+          "en": "Find this letter on a book or packet.",
+          "ne": "अब किताब वा पोकामा यो अक्षर खोज।"
+        },
+        {
+          "face": "glad",
+          "act": "Say the sound the letter makes, not its name. A quick, clipped \"b\" with the lips popping, never \"bee\". Twice, then the word, like a password for the hunt.",
+          "all": "b, b, ball."
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "An English letter stands for a sound, and we can hear that sound at the start of a word. Here: a as in apple, b as in ball, c as in cup. Say the sound, not the name: “b”, not “bee”.",
+      "ne": "अङ्ग्रेजी अक्षरले एउटा आवाज जनाउँछ। त्यो आवाज शब्दको सुरुमा सुनिन्छ: apple मा a, ball मा b, cup मा c। अक्षरको नाम (बी) होइन, आवाज (ब्) भन्नुहोस्।"
+    },
+    "tryIt": {
+      "en": "Say “b, b, ball”. Look around the room together for other things that start with the same sound, such as a bag, a book or a bottle.",
+      "ne": "“b, b, ball” भन्नुहोस्। त्यही आवाजबाट सुरु हुने अरू चिज कोठामा सँगै खोज्नुहोस्, जस्तै bag, book, bottle।"
+    }
+  },
+  "notes": [
+    "Nepali wording is a draft and needs a fluent check.",
+    "Next lessons: the letters d and e, with quick review of a, b, c; capital letters A to E; then f to j, k to o, p to t, u to z (small letters first, each set followed by its capitals); blending three sounds into a word; the whole alphabet in order.",
+    "Only small letters are used, so English words here are in small letters on purpose, even at the start of a line.",
+    "The voice must give the letter sounds, not the letter names. A computer voice may say \"bee\" for \"b\". Every clip with a single letter needs a human ear before release.",
+    "c is taught here only as in cup and cat. The sound in city comes much later.",
+    "The asks in cap and alone1 to alone3 are spoken and not shown, so the child listens instead of matching letter shapes.",
+    "Pictures must carry no letters. Names of pictures should be spoken in English here, also when the child has chosen Nepali."
+  ]
+}

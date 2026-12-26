@@ -1,0 +1,212 @@
+{
+ "grade": 9,
+ "subject": "tvet-computer",
+ "title": {
+  "en": "Computer Engineering (technical stream)",
+  "ne": "कम्प्युटर इन्जिनियरिङ (प्राविधिक धार)"
+ },
+ "status": "official",
+ "source": "CDC Technical Stream Curriculum: Computer Engineering, Grades 9-10, 2078 BS, https://www.moecdc.gov.np/storage/gallery/1674640066.pdf",
+ "chapters": [
+  {
+   "id": "g9-tvet-computer-01",
+   "title": {
+    "en": "Programming Principles and Concept in C Language"
+   },
+   "topics": [
+    {
+     "id": "g9-tvet-computer-01-01",
+     "title": {
+      "en": "Principles of Programming"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-01-02",
+     "title": {
+      "en": "Fundamentals of C"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-01-03",
+     "title": {
+      "en": "Control Flow Statements"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-01-04",
+     "title": {
+      "en": "Functions"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-01-05",
+     "title": {
+      "en": "Arrays & Strings"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-01-06",
+     "title": {
+      "en": "Structure and Union"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-01-07",
+     "title": {
+      "en": "Pointers"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-tvet-computer-02",
+   "title": {
+    "en": "Fundamentals of Computer and Application"
+   },
+   "topics": [
+    {
+     "id": "g9-tvet-computer-02-01",
+     "title": {
+      "en": "Introduction to Computer"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-02-02",
+     "title": {
+      "en": "Computer Components"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-02-03",
+     "title": {
+      "en": "Computer Software"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-02-04",
+     "title": {
+      "en": "Memory/Storage Unit"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-02-05",
+     "title": {
+      "en": "Internet and its Application"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-02-06",
+     "title": {
+      "en": "Multimedia"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-02-07",
+     "title": {
+      "en": "Emerging Technology"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-tvet-computer-03",
+   "title": {
+    "en": "Fundamentals of Electro-System"
+   },
+   "topics": [
+    {
+     "id": "g9-tvet-computer-03-01",
+     "title": {
+      "en": "Introduction to Electrostatics"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-03-02",
+     "title": {
+      "en": "Electric Fundamentals"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-03-03",
+     "title": {
+      "en": "Electric Circuit"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-03-04",
+     "title": {
+      "en": "Electrical Power and Theory"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-03-05",
+     "title": {
+      "en": "Cell and Capacitor"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-03-06",
+     "title": {
+      "en": "Magnetism and Electromagnetism"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-03-07",
+     "title": {
+      "en": "Fundamentals of Current and Phase Current"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-tvet-computer-04",
+   "title": {
+    "en": "Website Design"
+   },
+   "topics": [
+    {
+     "id": "g9-tvet-computer-04-01",
+     "title": {
+      "en": "Basics in Website Design"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-04-02",
+     "title": {
+      "en": "Website Design Principles"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-04-03",
+     "title": {
+      "en": "HTML Basics"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-04-04",
+     "title": {
+      "en": "HTML Elements"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-04-05",
+     "title": {
+      "en": "HTML5 Basics"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-04-06",
+     "title": {
+      "en": "Cascading Style Sheets (CSS)"
+     }
+    },
+    {
+     "id": "g9-tvet-computer-04-07",
+     "title": {
+      "en": "JavaScript Fundamentals"
+     }
+    }
+   ]
+  }
+ ]
+}

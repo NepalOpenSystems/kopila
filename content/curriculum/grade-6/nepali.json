@@ -1,0 +1,140 @@
+{
+ "grade": 6,
+ "subject": "nepali",
+ "title": {
+  "en": "Nepali",
+  "ne": "नेपाली"
+ },
+ "status": "official",
+ "source": "Nepali, Grade 6, 2082 BS, https://moecdc.gov.np/category/textbook--g-/?page=7",
+ "chapters": [
+  {
+   "id": "g6-nepali-01",
+   "title": {
+    "en": "Voice of the motherland",
+    "ne": "मातृभूमिको आवाज"
+   },
+   "topics": []
+  },
+  {
+   "id": "g6-nepali-02",
+   "title": {
+    "en": "Kumar Yavakrit",
+    "ne": "कुमार यवक्रीत"
+   },
+   "topics": []
+  },
+  {
+   "id": "g6-nepali-03",
+   "title": {
+    "en": "Nepali culture",
+    "ne": "नेपाली संस्कृति"
+   },
+   "topics": []
+  },
+  {
+   "id": "g6-nepali-04",
+   "title": {
+    "en": "A letter to a son",
+    "ne": "छोरालाई चिठी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g6-nepali-05",
+   "title": {
+    "en": "Musician Ambar Gurung",
+    "ne": "सङ्गीतकार अम्बर गुरुङ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g6-nepali-06",
+   "title": {
+    "en": "Shining faces",
+    "ne": "चम्किला अनुहारहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g6-nepali-07",
+   "title": {
+    "en": "Health is greater than wealth",
+    "ne": "सम्पत्तिभन्दा स्वास्थ्य ठुलो"
+   },
+   "topics": []
+  },
+  {
+   "id": "g6-nepali-08",
+   "title": {
+    "en": "My wishes",
+    "ne": "मेरा रहर"
+   },
+   "topics": []
+  },
+  {
+   "id": "g6-nepali-09",
+   "title": {
+    "en": "Wake up, wake up",
+    "ne": "जाग जाग"
+   },
+   "topics": []
+  },
+  {
+   "id": "g6-nepali-10",
+   "title": {
+    "en": "The lamp of hope",
+    "ne": "आशाको दियो"
+   },
+   "topics": []
+  },
+  {
+   "id": "g6-nepali-11",
+   "title": {
+    "en": "An application to take part",
+    "ne": "सहभागिताका लागि निवेदन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g6-nepali-12",
+   "title": {
+    "en": "Thomas Alva Edison",
+    "ne": "थोमस एल्भा एडिसन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g6-nepali-13",
+   "title": {
+    "en": "I find it delightful",
+    "ne": "लाग्दछ मलाई रमाइलो"
+   },
+   "topics": []
+  },
+  {
+   "id": "g6-nepali-14",
+   "title": {
+    "en": "Picnic",
+    "ne": "वनभोज"
+   },
+   "topics": []
+  },
+  {
+   "id": "g6-nepali-15",
+   "title": {
+    "en": "The story of water",
+    "ne": "पानीको कथा"
+   },
+   "topics": []
+  },
+  {
+   "id": "g6-nepali-16",
+   "title": {
+    "en": "House of love",
+    "ne": "मायाको घर"
+   },
+   "topics": []
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "grade": 12,
+ "subject": "computer",
+ "title": {
+  "en": "Computer Science",
+  "ne": "कम्प्युटर विज्ञान"
+ },
+ "status": "official",
+ "source": "CDC Computer Science Curriculum, Grades 11-12, revised, year not shown, https://giwmscdnone.gov.np/media/pdf_upload/Curriculum_11-12_computer%20sciecne_tajazvk.pdf",
+ "chapters": [
+  {
+   "id": "g12-computer-01",
+   "title": {
+    "en": "Concept of Digital Logic"
+   },
+   "topics": [
+    {
+     "id": "g12-computer-01-01",
+     "title": {
+      "en": "Number systems"
+     }
+    },
+    {
+     "id": "g12-computer-01-02",
+     "title": {
+      "en": "Boolean algebra"
+     }
+    },
+    {
+     "id": "g12-computer-01-03",
+     "title": {
+      "en": "Logic gates"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-computer-02",
+   "title": {
+    "en": "Computer Network"
+   },
+   "topics": [
+    {
+     "id": "g12-computer-02-01",
+     "title": {
+      "en": "Data communication"
+     }
+    },
+    {
+     "id": "g12-computer-02-02",
+     "title": {
+      "en": "Topologies"
+     }
+    },
+    {
+     "id": "g12-computer-02-03",
+     "title": {
+      "en": "Protocols and devices"
+     }
+    },
+    {
+     "id": "g12-computer-02-04",
+     "title": {
+      "en": "OSI and TCP/IP models"
+     }
+    },
+    {
+     "id": "g12-computer-02-05",
+     "title": {
+      "en": "Network security"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-computer-03",
+   "title": {
+    "en": "Web Development"
+   },
+   "topics": [
+    {
+     "id": "g12-computer-03-01",
+     "title": {
+      "en": "Client-server basics"
+     }
+    },
+    {
+     "id": "g12-computer-03-02",
+     "title": {
+      "en": "PHP"
+     }
+    },
+    {
+     "id": "g12-computer-03-03",
+     "title": {
+      "en": "MySQL"
+     }
+    },
+    {
+     "id": "g12-computer-03-04",
+     "title": {
+      "en": "Forms, sessions and authentication"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-computer-04",
+   "title": {
+    "en": "Computer Programming"
+   },
+   "topics": [
+    {
+     "id": "g12-computer-04-01",
+     "title": {
+      "en": "Python functions and modules"
+     }
+    },
+    {
+     "id": "g12-computer-04-02",
+     "title": {
+      "en": "Lists and dictionaries"
+     }
+    },
+    {
+     "id": "g12-computer-04-03",
+     "title": {
+      "en": "File handling"
+     }
+    },
+    {
+     "id": "g12-computer-04-04",
+     "title": {
+      "en": "NumPy, Pandas and Matplotlib"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-computer-05",
+   "title": {
+    "en": "Object Oriented Programming"
+   },
+   "topics": [
+    {
+     "id": "g12-computer-05-01",
+     "title": {
+      "en": "Classes and objects"
+     }
+    },
+    {
+     "id": "g12-computer-05-02",
+     "title": {
+      "en": "Inheritance"
+     }
+    },
+    {
+     "id": "g12-computer-05-03",
+     "title": {
+      "en": "Polymorphism"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-computer-06",
+   "title": {
+    "en": "Artificial Intelligence and Application"
+   },
+   "topics": [
+    {
+     "id": "g12-computer-06-01",
+     "title": {
+      "en": "Machine learning basics"
+     }
+    },
+    {
+     "id": "g12-computer-06-02",
+     "title": {
+      "en": "Neural networks"
+     }
+    },
+    {
+     "id": "g12-computer-06-03",
+     "title": {
+      "en": "IoT and robotics"
+     }
+    },
+    {
+     "id": "g12-computer-06-04",
+     "title": {
+      "en": "Generative AI"
+     }
+    },
+    {
+     "id": "g12-computer-06-05",
+     "title": {
+      "en": "AI ethics"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-computer-07",
+   "title": {
+    "en": "Software Development Process"
+   },
+   "topics": [
+    {
+     "id": "g12-computer-07-01",
+     "title": {
+      "en": "Waterfall and Agile"
+     }
+    },
+    {
+     "id": "g12-computer-07-02",
+     "title": {
+      "en": "Requirements"
+     }
+    },
+    {
+     "id": "g12-computer-07-03",
+     "title": {
+      "en": "Scheduling"
+     }
+    },
+    {
+     "id": "g12-computer-07-04",
+     "title": {
+      "en": "Testing"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-computer-08",
+   "title": {
+    "en": "Software Project"
+   },
+   "topics": []
+  }
+ ]
+}

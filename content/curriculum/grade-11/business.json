@@ -1,0 +1,68 @@
+{
+ "grade": 11,
+ "subject": "business",
+ "title": {
+  "en": "Business Studies",
+  "ne": "व्यवसाय अध्ययन"
+ },
+ "status": "check",
+ "source": "Class 11 Business Studies syllabus (education website), https://importantedunotes.com/?p=28172",
+ "chapters": [
+  {
+   "id": "g11-business-01",
+   "title": {
+    "en": "Introduction to Business"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-business-02",
+   "title": {
+    "en": "Business Idea"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-business-03",
+   "title": {
+    "en": "Resource Mobilization"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-business-04",
+   "title": {
+    "en": "Forms of Business Ownership"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-business-05",
+   "title": {
+    "en": "Business Ethics and Social Responsibility"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-business-06",
+   "title": {
+    "en": "Risk and Insurance"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-business-07",
+   "title": {
+    "en": "Taxation"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-business-08",
+   "title": {
+    "en": "Office Management"
+   },
+   "topics": []
+  }
+ ]
+}

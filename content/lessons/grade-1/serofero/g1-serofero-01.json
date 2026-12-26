@@ -1,0 +1,414 @@
+{
+  "format": 1,
+  "id": "g1-serofero-01",
+  "chapterId": "g1-serofero-01",
+  "topics": ["g1-serofero-01-01"],
+  "grade": 1,
+  "subject": "serofero",
+  "title": {"en": "A new friend", "ne": "नयाँ साथी"},
+  "goal": {"en": "When someone asks, say your name and where your home is.", "ne": "कसैले सोध्दा आफ्नो नाम र घर कहाँ हो भन्ने।"},
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "lines": {
+    "friend-asked": {
+      "face": "curious",
+      "act": "Leaning in to the listener, helping them catch the question. Weight on the asking word.",
+      "en": "What does {friend} want to know?",
+      "ne": "{friend}ले के सोधेको?"
+    },
+    "elder-asked": {
+      "face": "curious",
+      "act": "Quietly, aside to the listener, with respect for the grown-up. Rises at the end.",
+      "en": "What does {elder} want to know?",
+      "ne": "{elder}ले के सोध्नुभएको?"
+    }
+  },
+  "things": {
+    "school-yard": {
+      "en": "School yard",
+      "ne": "विद्यालयको चौर",
+      "describe": "A small school with a tin roof and a grassy yard. One child stands alone under a tree. A ball lies on the grass. No writing anywhere."
+    },
+    "name-tag": {"en": "Name tag", "ne": "नामको कार्ड", "describe": "A blank card on a loop of string, with one small smiling face drawn on it. No letters."},
+    "house": {"en": "House", "ne": "घर", "describe": "One small house with a door, a window and a tin roof, seen from the front."},
+    "bridge": {"en": "Bridge", "ne": "पुल", "describe": "A narrow hanging footbridge over a small river."},
+    "ball": {"en": "Ball", "ne": "बल", "describe": "One child's ball, two bright colours, no words or letters on it."}
+  },
+  "steps": [
+    {
+      "id": "someone-new",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "school-yard"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Spotting the new child across the yard; excited but keeping the voice low so as not to stare.",
+          "en": "Look! Someone new is here.",
+          "ne": "हेर त! एक जना नयाँ साथी आएको छ।"
+        },
+        {
+          "face": "curious",
+          "act": "Ball in hand, eager, then stuck: a real puzzle on the second sentence.",
+          "en": "I want to play. But what do I call out?",
+          "ne": "सँगै खेल्न मन छ। तर के भनेर बोलाऊँ?"
+        }
+      ]
+    },
+    {
+      "id": "meeting",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "bridge"}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Walking up to the new child. Open and a bit brave; clear on the name; the question soft.",
+          "en": "Namaste! My name is {guide}. What is your name?",
+          "ne": "नमस्ते! मेरो नाम {guide}। तिम्रो नाम के हो?"
+        },
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "First words at a new school. Quiet, eyes down, then a small smile on the name.",
+          "en": "My name is {friend}.",
+          "ne": "मेरो नाम {friend}।"
+        },
+        {
+          "face": "curious",
+          "act": "Delighted to have an answer, so the next question tumbles out.",
+          "en": "Where is your home?",
+          "ne": "तिम्रो घर कहाँ हो?"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Warming up, proud of the bridge.",
+          "en": "My home is near the hanging bridge.",
+          "ne": "मेरो घर झोलुङ्गे पुलनजिकै छ।"
+        }
+      ]
+    },
+    {
+      "id": "asks-name",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Turning to the listener for the first time, shyness nearly gone.",
+          "en": "And you? What is your name?",
+          "ne": "अनि तिमी? तिम्रो नाम के हो?"
+        }
+      ],
+      "ask": "friend-asked",
+      "options": [
+        {
+          "id": "home",
+          "thing": "house",
+          "text": {"face": "warm", "act": "One card being named: fond, as if pointing down the path to it.", "en": "My home", "ne": "मेरो घर"},
+          "reply": {
+            "face": "warm",
+            "act": "Kind and unhurried; lift the word for name so the ear catches it.",
+            "en": "A home is where we live. {friend} asked for a name.",
+            "ne": "घर त हामी बस्ने ठाउँ हो। {friend}ले त “नाम” सोधेको।"
+          }
+        },
+        {
+          "id": "name",
+          "thing": "name-tag",
+          "text": {"face": "warm", "act": "One card being named: hand on own chest, plain and friendly.", "en": "My name", "ne": "मेरो नाम"},
+          "right": true
+        },
+        {
+          "id": "fruit",
+          "thing": "mango",
+          "text": {"face": "warm", "act": "One card being named: a tiny hungry smile.", "en": "A fruit I like", "ne": "मलाई मन पर्ने फल"},
+          "reply": {
+            "face": "glad",
+            "act": "Giggling with the listener at the silly idea, never at them.",
+            "en": "Yum, a mango! But is your name Mango?",
+            "ne": "आहा, आँप! तर तिम्रो नाम आँप हो र?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "say-name",
+      "type": "do",
+      "help": "together",
+      "say": [
+        {
+          "face": "warm",
+          "act": "Coaxing, a half-whispered prompt to a friend; leave room after it for the child to speak.",
+          "en": "Tell {friend}. Say “My name is”, then your name.",
+          "ne": "{friend}लाई भन। “मेरो नाम”, अनि आफ्नो नाम।"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "match",
+      "help": "together",
+      "ask": {
+        "face": "curious",
+        "act": "Setting up a small hunt, ears pricked.",
+        "en": "Listen to each question. Find its picture.",
+        "ne": "प्रश्न सुन। मिल्ने चित्र खोज।"
+      },
+      "pairs": [
+        {
+          "id": "home",
+          "a": {
+            "text": {"face": "curious", "act": "Asking plainly; clear on the word for where.", "en": "Where is your home?", "ne": "तिम्रो घर कहाँ हो?"}
+          },
+          "b": {"thing": "house"}
+        },
+        {
+          "id": "fruit",
+          "a": {
+            "text": {
+              "face": "curious",
+              "act": "Asking with a hungry little smile; clear on the word for fruit.",
+              "en": "Which fruit do you like?",
+              "ne": "तिमीलाई कुन फल मन पर्छ?"
+            }
+          },
+          "b": {"thing": "mango"}
+        },
+        {
+          "id": "name",
+          "a": {
+            "text": {
+              "face": "curious",
+              "act": "Asking as if meeting for the first time; clear on the word for name.",
+              "en": "What is your name?",
+              "ne": "तिम्रो नाम के हो?"
+            }
+          },
+          "b": {"thing": "name-tag"}
+        }
+      ],
+      "reply": {
+        "face": "warm",
+        "act": "Slowly, setting out three things one by one on the fingers.",
+        "en": "Hear it again. A name, a home, or a fruit?",
+        "ne": "फेरि सुन। नाम, घर, कि फल?"
+      }
+    },
+    {
+      "id": "say-home",
+      "type": "do",
+      "help": "together",
+      "say": [
+        {
+          "face": "warm",
+          "act": "Interested, wanting to picture the place.",
+          "en": "Now tell {friend} where your home is.",
+          "ne": "अब {friend}लाई भन, तिम्रो घर कहाँ हो।"
+        },
+        {
+          "face": "curious",
+          "act": "Helping a friend think: three light suggestions, a short pause after each.",
+          "en": "What is near it? A tap? A shop? A tree?",
+          "ne": "नजिकै के छ? धारा? पसल? रुख?"
+        }
+      ]
+    },
+    {
+      "id": "alone-call",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        "alone",
+        {
+          "face": "glad",
+          "act": "Waving at someone dear at the gate, happy to introduce a new friend.",
+          "en": "{elder} has come to fetch me.",
+          "ne": "मलाई लिन {elder} आउनुभयो।"
+        },
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Arriving at the school gate, slightly out of breath, charmed to meet a new child.",
+          "en": "Little one, what shall I call you?",
+          "ne": "नानी, तिमीलाई के भनेर बोलाऊँ?"
+        }
+      ],
+      "ask": "elder-asked",
+      "options": [
+        {
+          "id": "fruit",
+          "thing": "mango",
+          "text": {"face": "warm", "act": "One card being named: a tiny hungry smile.", "en": "A fruit I like", "ne": "मलाई मन पर्ने फल"},
+          "reply": {
+            "face": "glad",
+            "act": "Trying out the funny nickname, trying not to laugh; then truly asking.",
+            "en": "Should we call you “Mango”? What do friends call you?",
+            "ne": "तिमीलाई “आँप” भनेर बोलाउने? साथीहरू तिमीलाई के भन्छन्?"
+          }
+        },
+        {
+          "id": "home",
+          "thing": "house",
+          "text": {"face": "warm", "act": "One card being named: fond, as if pointing down the path to it.", "en": "My home", "ne": "मेरो घर"},
+          "reply": {
+            "face": "warm",
+            "act": "Act out calling to a house, amused; then a gentle question.",
+            "en": "We don’t call out “Home!” What do friends call you?",
+            "ne": "“ए घर!” भनेर त बोलाउँदैनौँ। साथीहरू तिमीलाई के भन्छन्?"
+          }
+        },
+        {
+          "id": "name",
+          "thing": "name-tag",
+          "text": {"face": "warm", "act": "One card being named: hand on own chest, plain and friendly.", "en": "My name", "ne": "मेरो नाम"},
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": "alone-live",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "by": "elder",
+          "face": "curious",
+          "act": "Settling down on the step for a chat, in no hurry at all.",
+          "en": "And where do you live, little one?",
+          "ne": "अनि कहाँ बस्छौ, नानी?"
+        }
+      ],
+      "ask": "elder-asked",
+      "options": [
+        {
+          "id": "home",
+          "thing": "house",
+          "text": {"face": "warm", "act": "One card being named: fond, as if pointing down the path to it.", "en": "My home", "ne": "मेरो घर"},
+          "right": true
+        },
+        {
+          "id": "name",
+          "thing": "name-tag",
+          "text": {"face": "warm", "act": "One card being named: hand on own chest, plain and friendly.", "en": "My name", "ne": "मेरो नाम"},
+          "reply": {
+            "face": "warm",
+            "act": "Thinking it through together; a light tap on the word for where.",
+            "en": "That tells who you are. “Where” asks for a place.",
+            "ne": "नामले त तिमी को हौ भनेर बताउँछ। “कहाँ” ले ठाउँ सोध्छ।"
+          }
+        },
+        {
+          "id": "fruit",
+          "thing": "mango",
+          "text": {"face": "warm", "act": "One card being named: a tiny hungry smile.", "en": "A fruit I like", "ne": "मलाई मन पर्ने फल"},
+          "reply": {
+            "face": "glad",
+            "act": "Picturing it and giggling, then clear on the word for where.",
+            "en": "Do you live inside a mango? “Where” asks for a place.",
+            "ne": "आँपभित्र बस्छौ र? “कहाँ” ले ठाउँ सोध्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone-visit",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "face": "glad",
+          "act": "Calling across to a new friend, bubbling over with the idea.",
+          "en": "{friend}, come and play at my home tomorrow!",
+          "ne": "{friend}, भोलि मेरो घरमा खेल्न आऊ है!"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Suddenly noticing something is missing; a thinking frown in the voice.",
+        "en": "What must I tell {friend}?",
+        "ne": "मैले {friend}लाई के भन्नुपर्छ?"
+      },
+      "options": [
+        {
+          "id": "name",
+          "thing": "name-tag",
+          "text": {"face": "warm", "act": "Trying the idea out, pointing to self.", "en": "My name", "ne": "मेरो नाम"},
+          "reply": {
+            "face": "curious",
+            "act": "Agreeing, then picturing the friend lost on the path tomorrow.",
+            "en": "{friend} knows my name. How will {friend} find the way?",
+            "ne": "{friend}लाई मेरो नाम थाहा छ। तर बाटो कसरी थाहा पाउने?"
+          }
+        },
+        {
+          "id": "home",
+          "thing": "house",
+          "text": {"face": "warm", "act": "Trying the idea out, looking down the path.", "en": "Where my home is", "ne": "मेरो घर कहाँ हो"},
+          "right": true
+        },
+        {
+          "id": "fruit",
+          "thing": "mango",
+          "text": {"face": "warm", "act": "Trying the idea out, a little hungry.", "en": "A fruit I like", "ne": "मलाई मन पर्ने फल"},
+          "reply": {
+            "face": "glad",
+            "act": "Pleased at the thought of fruit, then comically puzzled about the way.",
+            "en": "{friend} might bring one! But which way to walk?",
+            "ne": "{friend}ले फल त ल्याउला! तर कता जाने?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [{"thing": "ball"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "At last, calling the name out loud across the yard, thrilled that it works.",
+          "en": "{friend}! Catch the ball!",
+          "ne": "{friend}! बल समात!"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Out of breath and laughing, no shyness left.",
+          "en": "Got it! Your turn, {guide}!",
+          "ne": "समातेँ! अब तिम्रो पालो, {guide}!"
+        },
+        {
+          "face": "warm",
+          "act": "Sending a friend on a small mission; the quoted question polite, as to a grown-up.",
+          "en": "Ask someone at home, “What is your name?”",
+          "ne": "अब घरमा कसैलाई सोध, “तपाईंको नाम के हो?”"
+        },
+        {"face": "warm", "act": "A soft, encouraging last nudge.", "en": "Then tell them yours.", "ne": "अनि आफ्नो नाम पनि भन।"}
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: when we meet, we listen to the question and tell about ourselves. “What is your name?” asks for a name. “Where is your home?” asks for a place.",
+      "ne": "एउटै कुरा: भेट हुँदा प्रश्न सुनेर आफ्नो परिचय दिने। “नाम के हो?” ले नाम सोध्छ। “घर कहाँ हो?” ले ठाउँ सोध्छ।"
+    },
+    "tryIt": {
+      "en": "Take turns being a new friend. Ask each other’s name and home. Also agree which people it is safe to tell where you live, such as a teacher or police officer.",
+      "ne": "पालैपालो नयाँ साथी बनेर नाम र घर सोध्नुहोस्। घर कहाँ हो भन्ने कुरा शिक्षक, प्रहरीजस्ता कुन-कुन मानिसलाई भन्न हुन्छ, त्यो पनि सँगै तय गर्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Scope: Grade 1 outcomes for “Me and my family”: tell your own name and address. Clothes and family members are left for later.",
+    "Here {friend} is new at school, so this is how the two become friends. Best placed before lessons where they already know each other.",
+    "The name-tag picture stands for “name”, because pictures may not hold words. Test whether children understand it.",
+    "Check: a fluent reader should confirm “के भनेर बोलाऊँ” and “घर त हामी बस्ने ठाउँ हो”.",
+    "Next lessons: our food (fresh and clean); our clothes; our toys; our family (names of relations and how to greet them); the work each person does; caring for things at home."
+  ]
+}

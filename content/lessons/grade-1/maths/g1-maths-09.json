@@ -1,0 +1,386 @@
+{
+  "format": 1,
+  "id": "g1-maths-09",
+  "chapterId": "g1-maths-09",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "A bundle of ten pencils", "ne": "दश पेन्सिलको मुठा"},
+  "goal": {"en": "See 11 to 15 as ten and some more, and pick the right numeral.", "ne": "११ देखि १५ सम्मलाई दश र केही थप भनेर बुझ्ने र सही सङ्ख्या छान्ने।"},
+  "minutes": 7,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "pencil": {"en": "Pencil", "ne": "पेन्सिल", "describe": "One plain yellow pencil, sharpened, the same size and colour as those in the bundle. No letters."},
+    "pencil-bundle": {
+      "en": "Bundle of ten pencils",
+      "ne": "दश पेन्सिलको मुठा",
+      "describe": "Exactly ten plain yellow pencils side by side in one flat row, all ten easy to count, tied with a red thread. No letters."
+    },
+    "basket": {
+      "en": "Basket",
+      "ne": "डालो",
+      "describe": "A low, round bamboo basket covered with a cloth, so what is inside cannot be seen. A clear plain space on the front for a numeral label."
+    },
+    "orange": {"en": "Orange", "ne": "सुन्तला", "describe": "One round, ripe orange with a short stem and one green leaf."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "pencil", "count": 15}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Peeking into the parcel, delighted.",
+          "en": "New pencils came for our school!",
+          "ne": "हाम्रो विद्यालयमा नयाँ पेन्सिल आए!"
+        },
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Counting fast, then faster, then giving up with a groan.",
+          "en": "Nine, ten... Oh! I lost count again.",
+          "ne": "नौ, दश... ए! गनेको फेरि बिर्सेँ।"
+        },
+        {
+          "face": "hush",
+          "act": "Holding up a red band, a trick up the sleeve.",
+          "en": "I know a trick. Tie ten together!",
+          "ne": "एउटा जुक्ति छ। दश वटा सँगै बाँधौँ!"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "show": [{"thing": "pencil-bundle"}],
+      "lines": [
+        {
+          "text": {"en": "10", "ne": "१०"},
+          "say": {
+            "face": "warm",
+            "act": "Snapping the band round, patting the bundle.",
+            "en": "Ten pencils in one bundle.",
+            "ne": "एउटा मुठामा दश वटा पेन्सिल।"
+          }
+        },
+        {
+          "thing": "pencil",
+          "text": {"en": "11", "ne": "११"},
+          "say": {"face": "warm", "act": "Laying one pencil beside the bundle.", "en": "Ten and one more. Eleven.", "ne": "दश र अर्को एक। एघार।"}
+        },
+        {
+          "thing": "pencil",
+          "text": {"en": "12", "ne": "१२"},
+          "say": {
+            "face": "warm",
+            "act": "Laying down the next pencil, the pattern is showing.",
+            "en": "Another one. Ten and two. Twelve.",
+            "ne": "अर्को पनि। दश र दुई। बाह्र।"
+          }
+        },
+        {
+          "text": {"en": "12", "ne": "१२"},
+          "say": {
+            "face": "hush",
+            "act": "Finger on the one, then on the two.",
+            "en": "One for the ten. Two for the two more.",
+            "ne": "एकले दश जनाउँछ। दुईले थप दुई।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "make-13",
+      "type": "make",
+      "help": "together",
+      "show": [{"text": {"en": "13", "ne": "१३"}}, {"thing": "pencil-bundle"}],
+      "thing": "pencil",
+      "groups": [6],
+      "target": 3,
+      "say": [
+        {
+          "face": "warm",
+          "act": "Reading a note from the teacher, businesslike.",
+          "en": "Grade Three needs thirteen pencils.",
+          "ne": "कक्षा तीनलाई तेह्र वटा पेन्सिल चाहियो।"
+        },
+        {
+          "face": "glad",
+          "act": "Setting down the bundle, then leaving space beside it.",
+          "en": "Ten are here. Add three more.",
+          "ne": "यहाँ दश वटा छन्। अरू तीन वटा थप।"
+        }
+      ],
+      "hint": {
+        "face": "hush",
+        "act": "Counting on from the bundle under the breath.",
+        "en": "Ten. Then eleven, twelve, thirteen.",
+        "ne": "दश। अनि एघार, बाह्र, तेह्र।"
+      }
+    },
+    {
+      "id": "grade-one",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "pencil-bundle"}, {"thing": "pencil", "count": 5}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Sitting up very straight. This is our class!",
+          "en": "These are for Grade One!",
+          "ne": "यी चाहिँ कक्षा एकका लागि!"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Pointing at the bundle and the loose ones, rising at the end.",
+        "en": "How many pencils altogether?",
+        "ne": "जम्मा कति वटा पेन्सिल?"
+      },
+      "hint": {
+        "face": "hush",
+        "act": "Tapping the bundle, starting the count and handing it on.",
+        "en": "Start at ten. Then eleven, twelve...",
+        "ne": "दशबाट सुरु गर। एघार, बाह्र..."
+      },
+      "options": [
+        {
+          "id": "n6",
+          "text": {"en": "6", "ne": "६"},
+          "reply": {
+            "face": "warm",
+            "act": "Squeezing the bundle, amused at how much is in it.",
+            "en": "One bundle is ten pencils, not one.",
+            "ne": "एउटा मुठामा एउटा होइन, दश वटा छन्।"
+          }
+        },
+        {"id": "n15", "text": {"en": "15", "ne": "१५"}, "right": true},
+        {
+          "id": "n105",
+          "text": {"en": "105", "ne": "१०५"},
+          "reply": {
+            "face": "warm",
+            "act": "Finger on the zero, giving its place to the five.",
+            "en": "Fifteen has no zero. Five takes that place.",
+            "ne": "पन्ध्रमा शून्य हुँदैन। त्यहाँ पाँच बस्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "line-up",
+      "type": "order",
+      "help": "together",
+      "say": [
+        {
+          "face": "glad",
+          "act": "Marching along the numbers, steady beat.",
+          "en": "Eleven, twelve, thirteen, fourteen, fifteen.",
+          "ne": "एघार, बाह्र, तेह्र, चौध, पन्ध्र।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Mixing the cards up with a grin, then handing them over.",
+        "en": "Put the numbers in order. Eleven goes first.",
+        "ne": "सङ्ख्या मिलाएर राख। पहिले एघार।"
+      },
+      "items": [
+        {"id": "n11", "text": {"en": "11", "ne": "११"}},
+        {"id": "n12", "text": {"en": "12", "ne": "१२"}},
+        {"id": "n13", "text": {"en": "13", "ne": "१३"}},
+        {"id": "n14", "text": {"en": "14", "ne": "१४"}},
+        {"id": "n15", "text": {"en": "15", "ne": "१५"}}
+      ],
+      "reply": {
+        "face": "warm",
+        "act": "Pointing at the second figure of each card.",
+        "en": "Look at the last figure. One, two, three...",
+        "ne": "पछाडिको अङ्क हेर। एक, दुई, तीन..."
+      }
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "pencil-bundle"}, {"thing": "pencil", "count": 4}],
+      "say": ["alone", {"face": "warm", "act": "Reading the next class off the list.", "en": "These are for Grade Two.", "ne": "यी कक्षा दुईका लागि।"}],
+      "ask": {
+        "face": "curious",
+        "act": "Leaving the thinking to the friend, unhurried.",
+        "en": "How many pencils altogether?",
+        "ne": "जम्मा कति वटा पेन्सिल?"
+      },
+      "options": [
+        {"id": "n14", "text": {"en": "14", "ne": "१४"}, "right": true},
+        {
+          "id": "n5",
+          "text": {"en": "5", "ne": "५"},
+          "reply": {
+            "face": "warm",
+            "act": "Weighing the bundle in one hand.",
+            "en": "The bundle has ten inside. Count on from ten.",
+            "ne": "मुठाभित्र दश वटा छन्। दशबाट अगाडि गन।"
+          }
+        },
+        {
+          "id": "n41",
+          "text": {"en": "41", "ne": "४१"},
+          "reply": {
+            "face": "warm",
+            "act": "Swapping two pretend cards around.",
+            "en": "Here the four came first. One comes first.",
+            "ne": "यहाँ चार पहिले आयो। पहिले एक चाहिन्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "pencil-bundle"}, {"thing": "pencil", "count": 3}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "One more pile on the table, for the grown-ups this time.",
+          "en": "And these are for the teachers.",
+          "ne": "अनि यी शिक्षकहरूका लागि।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Keeping a straight face, no hints.", "en": "How many pencils altogether?", "ne": "जम्मा कति वटा पेन्सिल?"},
+      "options": [
+        {
+          "id": "n4",
+          "text": {"en": "4", "ne": "४"},
+          "reply": {
+            "face": "warm",
+            "act": "Fanning out the ten pencils in the bundle.",
+            "en": "Look in the bundle. There are ten there.",
+            "ne": "मुठा हेर। त्यहाँ दश वटा छन्।"
+          }
+        },
+        {
+          "id": "n14",
+          "text": {"en": "14", "ne": "१४"},
+          "reply": {
+            "face": "warm",
+            "act": "Laying the loose pencils apart, one, two, three.",
+            "en": "This is fourteen. Only three are loose.",
+            "ne": "यो चौध हो। बाहिर तीन वटा मात्र छन्।"
+          }
+        },
+        {"id": "n13", "text": {"en": "13", "ne": "१३"}, "right": true}
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "basket", "count": 1, "label": {"en": "10", "ne": "१०"}}, {"thing": "orange", "count": 2}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "glad",
+          "act": "Coming in with a covered basket, a treat for the helpers.",
+          "en": "Good work! Ten oranges in here, two outside.",
+          "ne": "स्याबास! डालोभित्र दश, बाहिर दुई सुन्तला।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Eyes wide at the basket, rising at the end.", "en": "How many oranges altogether?", "ne": "जम्मा कति वटा सुन्तला?"},
+      "options": [
+        {
+          "id": "n3",
+          "text": {"en": "3", "ne": "३"},
+          "reply": {
+            "face": "warm",
+            "act": "Tapping the lid of the covered basket.",
+            "en": "Ten are hiding in the basket. Count on.",
+            "ne": "डालोभित्र दश वटा छन्। दशबाट अगाडि गन।"
+          }
+        },
+        {"id": "n12", "text": {"en": "12", "ne": "१२"}, "right": true},
+        {
+          "id": "n21",
+          "text": {"en": "21", "ne": "२१"},
+          "reply": {
+            "face": "warm",
+            "act": "Swapping the two figures with crossed hands.",
+            "en": "Here the two came first. One comes first.",
+            "ne": "यहाँ दुई पहिले आयो। पहिले एक चाहिन्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stones",
+      "type": "do",
+      "help": "alone",
+      "materials": [{"en": "Twelve stones", "ne": "बाह्र वटा ढुङ्गा"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Drawing a ring in the dust. Pause after it.",
+          "en": "Draw a ring. Put ten stones inside.",
+          "ne": "एउटा घेरा बनाऊ। भित्र दश वटा ढुङ्गा राख।"
+        },
+        {
+          "face": "curious",
+          "act": "Placing a single stone with care, then waiting.",
+          "en": "Put one stone outside. How many altogether?",
+          "ne": "बाहिर एउटा राख। जम्मा कति वटा?"
+        },
+        {
+          "face": "curious",
+          "act": "And again, a bit faster, waiting for the answer.",
+          "en": "One more outside. How many now?",
+          "ne": "बाहिर अर्को थप। अब कति वटा?"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Testing the new pencil on the back of a hand.",
+          "en": "Fifteen pencils, fifteen friends in our class!",
+          "ne": "पन्ध्र वटा पेन्सिल, हाम्रो कक्षामा पन्ध्र जना!"
+        },
+        {
+          "face": "glad",
+          "act": "Patting the red band, pleased the trick worked.",
+          "en": "Ten and some more. Easy to count!",
+          "ne": "दश र अरू केही। गन्न सजिलो!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: eleven to fifteen are ten and some more. In 13, the 1 stands for the ten and the 3 for the three more.",
+      "ne": "एउटै कुरा: एघारदेखि पन्ध्रसम्म दश र अरू केही हो। १३ मा १ ले एक दश र ३ ले थप तीन जनाउँछ।"
+    },
+    "tryIt": {
+      "en": "Tie ten sticks in a bundle. Put one to five loose sticks beside it and ask how many altogether. Say it together: “Ten and four, fourteen.”",
+      "ne": "दश वटा सिन्काको मुठा बाँध्नुहोस्। छेउमा एकदेखि पाँच वटा खुला सिन्का राखेर जम्मा कति भनी सोध्नुहोस्। सँगै भन्नुहोस्: “दश र चार, चौध।”"
+    }
+  },
+  "notes": [
+    "Scope: the chapter goes to 20. This lesson takes 11 to 15, because the Nepali names एघार to पन्ध्र must each be learnt by ear. Next lessons: 16 to 20, with 20 as two bundles; counting back from 20; comparing; writing the numerals; the same numbers in Hindu-Arabic numerals.",
+    "Answers in order: 11, 12, make 13 (3 loose), 15, then unhelped 14, 13, 12. Off screen 11, then 12.",
+    "Likely mistakes: counting the bundle as one (6, 5, 4, 3), writing 15 as 105, and turning the figures round (41 for 14, 21 for 12).",
+    "The + sign is not used yet, so the words say “ten and two”.",
+    "Class sizes are small on purpose, as in many village schools. They are story numbers only.",
+    "Check with a fluent reader: गनेको बिर्सेँ for losing count; मुठा for a tied bundle of pencils; दश or दस (the lessons use दश, as the shared number list does)."
+  ]
+}

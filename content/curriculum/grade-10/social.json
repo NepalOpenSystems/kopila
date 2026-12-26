@@ -1,0 +1,620 @@
+{
+ "grade": 10,
+ "subject": "social",
+ "title": {
+  "en": "Social Studies",
+  "ne": "सामाजिक अध्ययन"
+ },
+ "status": "official",
+ "source": "Social Studies, Grade 10, 2082 BS, https://moecdc.gov.np/category/textbook--g-/?page=17",
+ "chapters": [
+  {
+   "id": "g10-social-01",
+   "title": {
+    "en": "We and our society",
+    "ne": "हामी र हाम्रो समाज"
+   },
+   "topics": [
+    {
+     "id": "g10-social-01-01",
+     "title": {
+      "en": "Socialisation",
+      "ne": "सामाजिकीकरण"
+     }
+    },
+    {
+     "id": "g10-social-01-02",
+     "title": {
+      "en": "Our identities",
+      "ne": "हाम्रा पहिचान"
+     }
+    },
+    {
+     "id": "g10-social-01-03",
+     "title": {
+      "en": "Unity in diversity",
+      "ne": "विविधतामा एकता"
+     }
+    },
+    {
+     "id": "g10-social-01-04",
+     "title": {
+      "en": "Our national pride",
+      "ne": "हाम्रा राष्ट्रिय गौरव"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-social-02",
+   "title": {
+    "en": "Development and its infrastructure",
+    "ne": "विकास र विकासको पूर्वाधार"
+   },
+   "topics": [
+    {
+     "id": "g10-social-02-01",
+     "title": {
+      "en": "Human Development Index",
+      "ne": "मानव विकास सूचकाङ्क"
+     }
+    },
+    {
+     "id": "g10-social-02-02",
+     "title": {
+      "en": "Sustainable development",
+      "ne": "दिगो विकास"
+     }
+    },
+    {
+     "id": "g10-social-02-03",
+     "title": {
+      "en": "Federalism in Nepal",
+      "ne": "नेपालमा सङ्घीयता"
+     }
+    },
+    {
+     "id": "g10-social-02-04",
+     "title": {
+      "en": "National pride projects",
+      "ne": "राष्ट्रिय गौरवका आयोजनाहरू"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-social-03",
+   "title": {
+    "en": "Our social values",
+    "ne": "हाम्रा सामाजिक मूल्य र मान्यता"
+   },
+   "topics": [
+    {
+     "id": "g10-social-03-01",
+     "title": {
+      "en": "Our national heritage",
+      "ne": "हाम्रा राष्ट्रिय सम्पदा"
+     }
+    },
+    {
+     "id": "g10-social-03-02",
+     "title": {
+      "en": "Our folk songs",
+      "ne": "हाम्रा लोकगीत"
+     }
+    },
+    {
+     "id": "g10-social-03-03",
+     "title": {
+      "en": "Nepali folk instruments",
+      "ne": "नेपाली लोकबाजा"
+     }
+    },
+    {
+     "id": "g10-social-03-04",
+     "title": {
+      "en": "Our folk and classical dances",
+      "ne": "हाम्रा लोक तथा शास्त्रीय नृत्य"
+     }
+    },
+    {
+     "id": "g10-social-03-05",
+     "title": {
+      "en": "Our national days",
+      "ne": "हाम्रा राष्ट्रिय दिवसहरू"
+     }
+    },
+    {
+     "id": "g10-social-03-06",
+     "title": {
+      "en": "International figures",
+      "ne": "अन्तर्राष्ट्रिय व्यक्तित्वहरू"
+     }
+    },
+    {
+     "id": "g10-social-03-07",
+     "title": {
+      "en": "World fellowship and humanity",
+      "ne": "विश्वबन्धुत्व र मानवता"
+     }
+    },
+    {
+     "id": "g10-social-03-08",
+     "title": {
+      "en": "Our social responsibility",
+      "ne": "हाम्रो सामाजिक दायित्व"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-social-04",
+   "title": {
+    "en": "Social problems and solutions",
+    "ne": "सामाजिक समस्या र समाधान"
+   },
+   "topics": [
+    {
+     "id": "g10-social-04-01",
+     "title": {
+      "en": "Human trafficking",
+      "ne": "मानव बेचबिखन"
+     }
+    },
+    {
+     "id": "g10-social-04-02",
+     "title": {
+      "en": "Sexual misconduct and abuse",
+      "ne": "यौन विकृति र विसङ्गति"
+     }
+    },
+    {
+     "id": "g10-social-04-03",
+     "title": {
+      "en": "Domestic violence",
+      "ne": "घरेलु हिंसा"
+     }
+    },
+    {
+     "id": "g10-social-04-04",
+     "title": {
+      "en": "Corruption as a social ill",
+      "ne": "सामाजिक विकृतिका रूपमा भ्रष्टाचार"
+     }
+    },
+    {
+     "id": "g10-social-04-05",
+     "title": {
+      "en": "Let us end superstition",
+      "ne": "अन्धविश्वास हटाऔँ"
+     }
+    },
+    {
+     "id": "g10-social-04-06",
+     "title": {
+      "en": "Identifying social problems and problem-solving skills",
+      "ne": "सामाजिक समस्याको पहिचान र समस्या समाधान सिप"
+     }
+    },
+    {
+     "id": "g10-social-04-07",
+     "title": {
+      "en": "Role of international organisations in solving social problems",
+      "ne": "सामाजिक समस्या समाधानमा अन्तर्राष्ट्रिय सङ्घसंस्थाको भूमिका"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-social-05",
+   "title": {
+    "en": "Civic awareness",
+    "ne": "नागरिक चेतना"
+   },
+   "topics": [
+    {
+     "id": "g10-social-05-01",
+     "title": {
+      "en": "The legislature",
+      "ne": "व्यवस्थापिका"
+     }
+    },
+    {
+     "id": "g10-social-05-02",
+     "title": {
+      "en": "The federal executive",
+      "ne": "सङ्घीय कार्यपालिका"
+     }
+    },
+    {
+     "id": "g10-social-05-03",
+     "title": {
+      "en": "The judiciary",
+      "ne": "न्यायपालिका"
+     }
+    },
+    {
+     "id": "g10-social-05-04",
+     "title": {
+      "en": "Political parties",
+      "ne": "राजनीतिक दल"
+     }
+    },
+    {
+     "id": "g10-social-05-05",
+     "title": {
+      "en": "Elections and the role of citizens",
+      "ne": "निर्वाचन प्रक्रिया र नागरिकको भूमिका"
+     }
+    },
+    {
+     "id": "g10-social-05-06",
+     "title": {
+      "en": "Human rights",
+      "ne": "मानव अधिकार"
+     }
+    },
+    {
+     "id": "g10-social-05-07",
+     "title": {
+      "en": "Role of organisations in protecting human rights",
+      "ne": "मानव अधिकार संरक्षणमा सङ्घसंस्थाको भूमिका"
+     }
+    },
+    {
+     "id": "g10-social-05-08",
+     "title": {
+      "en": "Consumer rights",
+      "ne": "उपभोक्ता अधिकार"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-social-06",
+   "title": {
+    "en": "Our Earth",
+    "ne": "हाम्रो पृथ्वी"
+   },
+   "topics": [
+    {
+     "id": "g10-social-06-01",
+     "title": {
+      "en": "What affects climate",
+      "ne": "हावापानीमा प्रभाव पार्ने तत्त्वहरू"
+     }
+    },
+    {
+     "id": "g10-social-06-02",
+     "title": {
+      "en": "Types of climate in the world",
+      "ne": "विश्वका हावापानीका प्रकारहरू"
+     }
+    },
+    {
+     "id": "g10-social-06-03",
+     "title": {
+      "en": "The torrid zone",
+      "ne": "उष्ण मण्डल"
+     }
+    },
+    {
+     "id": "g10-social-06-04",
+     "title": {
+      "en": "The temperate zone",
+      "ne": "समशीतोष्ण मण्डल"
+     }
+    },
+    {
+     "id": "g10-social-06-05",
+     "title": {
+      "en": "The cold region",
+      "ne": "शीत प्रदेश"
+     }
+    },
+    {
+     "id": "g10-social-06-06",
+     "title": {
+      "en": "World climate",
+      "ne": "विश्वको हावापानी"
+     }
+    },
+    {
+     "id": "g10-social-06-07",
+     "title": {
+      "en": "North America",
+      "ne": "उत्तर अमेरिका महादेश"
+     }
+    },
+    {
+     "id": "g10-social-06-08",
+     "title": {
+      "en": "South America",
+      "ne": "दक्षिण अमेरिका महादेश"
+     }
+    },
+    {
+     "id": "g10-social-06-09",
+     "title": {
+      "en": "Africa",
+      "ne": "अफ्रिका महादेश"
+     }
+    },
+    {
+     "id": "g10-social-06-10",
+     "title": {
+      "en": "Natural disasters",
+      "ne": "प्राकृतिक प्रकोप"
+     }
+    },
+    {
+     "id": "g10-social-06-11",
+     "title": {
+      "en": "Map work",
+      "ne": "नक्सा कार्य"
+     }
+    },
+    {
+     "id": "g10-social-06-12",
+     "title": {
+      "en": "Modern mapping technology",
+      "ne": "नक्सासम्बन्धी आधुनिक प्रविधि"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-social-07",
+   "title": {
+    "en": "Our past",
+    "ne": "हाम्रो विगत"
+   },
+   "topics": [
+    {
+     "id": "g10-social-07-01",
+     "title": {
+      "en": "The revolution of 2007 BS and the Delhi agreement",
+      "ne": "वि.सं. २००७ सालको क्रान्ति र दिल्ली सम्झौता"
+     }
+    },
+    {
+     "id": "g10-social-07-02",
+     "title": {
+      "en": "A decade of democracy",
+      "ne": "प्रजातान्त्रिक व्यवस्थाको एक दशक"
+     }
+    },
+    {
+     "id": "g10-social-07-03",
+     "title": {
+      "en": "Political events from 2017 to 2046 BS",
+      "ne": "वि.सं. २०१७ देखि २०४६ सम्मका राजनीतिक घटनाहरू"
+     }
+    },
+    {
+     "id": "g10-social-07-04",
+     "title": {
+      "en": "Main political events from 2046 to 2063 BS",
+      "ne": "वि.सं. २०४६ देखि वि.सं. २०६३ सम्मका प्रमुख राजनीतिक घटनाहरू"
+     }
+    },
+    {
+     "id": "g10-social-07-05",
+     "title": {
+      "en": "Political events from 2063 to 2079 BS",
+      "ne": "वि.सं. २०६३ देखि २०७९ सम्मका राजनीतिक घटनाक्रम"
+     }
+    },
+    {
+     "id": "g10-social-07-06",
+     "title": {
+      "en": "First World War: causes and events",
+      "ne": "प्रथम विश्वयुद्ध : कारण र घटनाक्रम"
+     }
+    },
+    {
+     "id": "g10-social-07-07",
+     "title": {
+      "en": "Results of the First World War",
+      "ne": "प्रथम विश्वयुद्धका परिणाम"
+     }
+    },
+    {
+     "id": "g10-social-07-08",
+     "title": {
+      "en": "Second World War and its causes",
+      "ne": "दोस्रो विश्वयुद्ध र यसका कारण"
+     }
+    },
+    {
+     "id": "g10-social-07-09",
+     "title": {
+      "en": "Results of the Second World War and Nepal's role",
+      "ne": "दोस्रो विश्वयुद्धका परिणाम र नेपालको भूमिका"
+     }
+    },
+    {
+     "id": "g10-social-07-10",
+     "title": {
+      "en": "Identifying and protecting local historical sites",
+      "ne": "स्थानीय क्षेत्रका ऐतिहासिक स्थलको पहिचान र संरक्षण"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-social-08",
+   "title": {
+    "en": "Economic activities",
+    "ne": "आर्थिक क्रियाकलाप"
+   },
+   "topics": [
+    {
+     "id": "g10-social-08-01",
+     "title": {
+      "en": "Energy and development",
+      "ne": "ऊर्जा र विकास"
+     }
+    },
+    {
+     "id": "g10-social-08-02",
+     "title": {
+      "en": "Promoting tourism",
+      "ne": "पर्यटन प्रवर्धन"
+     }
+    },
+    {
+     "id": "g10-social-08-03",
+     "title": {
+      "en": "Employment",
+      "ne": "रोजगारी"
+     }
+    },
+    {
+     "id": "g10-social-08-04",
+     "title": {
+      "en": "Financial education",
+      "ne": "वित्तीय शिक्षा"
+     }
+    },
+    {
+     "id": "g10-social-08-05",
+     "title": {
+      "en": "Financial instruments",
+      "ne": "वित्तीय उपकरण"
+     }
+    },
+    {
+     "id": "g10-social-08-06",
+     "title": {
+      "en": "Cooperatives",
+      "ne": "सहकारी"
+     }
+    },
+    {
+     "id": "g10-social-08-07",
+     "title": {
+      "en": "Savings and insurance",
+      "ne": "बचत र बिमा"
+     }
+    },
+    {
+     "id": "g10-social-08-08",
+     "title": {
+      "en": "Revenue",
+      "ne": "राजस्व"
+     }
+    },
+    {
+     "id": "g10-social-08-09",
+     "title": {
+      "en": "Periodic plans",
+      "ne": "आवधिक योजना"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-social-09",
+   "title": {
+    "en": "Our international relations and cooperation",
+    "ne": "हाम्रो अन्तर्राष्ट्रिय सम्बन्ध र सहयोग"
+   },
+   "topics": [
+    {
+     "id": "g10-social-09-01",
+     "title": {
+      "en": "Nepal's foreign policy",
+      "ne": "नेपालको परराष्ट्र नीति"
+     }
+    },
+    {
+     "id": "g10-social-09-02",
+     "title": {
+      "en": "The United Nations",
+      "ne": "संयुक्त राष्ट्रसङ्घ"
+     }
+    },
+    {
+     "id": "g10-social-09-03",
+     "title": {
+      "en": "Specialised agencies of the United Nations",
+      "ne": "संयुक्त राष्ट्रसङ्घका विशिष्टीकृत संस्थाहरू"
+     }
+    },
+    {
+     "id": "g10-social-09-04",
+     "title": {
+      "en": "Globalisation and localisation",
+      "ne": "विश्वव्यापीकरण र स्थानीयकरण"
+     }
+    },
+    {
+     "id": "g10-social-09-05",
+     "title": {
+      "en": "Information and communication technology",
+      "ne": "सूचना तथा सञ्चार प्रविधि"
+     }
+    },
+    {
+     "id": "g10-social-09-06",
+     "title": {
+      "en": "Current events",
+      "ne": "समसामयिक घटना"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-social-10",
+   "title": {
+    "en": "Population and its management",
+    "ne": "जनसङ्ख्या र यसको व्यवस्थापन"
+   },
+   "topics": [
+    {
+     "id": "g10-social-10-01",
+     "title": {
+      "en": "Size and growth rate of Nepal's population",
+      "ne": "नेपालको जनसङ्ख्याको आकार र वृद्धिदर"
+     }
+    },
+    {
+     "id": "g10-social-10-02",
+     "title": {
+      "en": "Structure of Nepal's population",
+      "ne": "नेपालको जनसङ्ख्याको बनोट"
+     }
+    },
+    {
+     "id": "g10-social-10-03",
+     "title": {
+      "en": "Population distribution",
+      "ne": "जनसङ्ख्याको वितरण"
+     }
+    },
+    {
+     "id": "g10-social-10-04",
+     "title": {
+      "en": "Family planning and quality of life",
+      "ne": "पारिवारिक योजना र गुणस्तरीय जीवन"
+     }
+    },
+    {
+     "id": "g10-social-10-05",
+     "title": {
+      "en": "How population and environment are linked",
+      "ne": "जनसङ्ख्या र वातावरणबिचको अन्तरसम्बन्ध"
+     }
+    },
+    {
+     "id": "g10-social-10-06",
+     "title": {
+      "en": "Community health",
+      "ne": "सामुदायिक स्वास्थ्य"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "grade": 12,
+ "subject": "business",
+ "title": {
+  "en": "Business Studies",
+  "ne": "व्यवसाय अध्ययन"
+ },
+ "status": "check",
+ "source": "Class 12 Business Studies syllabus (education website), https://iswori.com.np/grade-12-business-studies-syllabus-2080/",
+ "chapters": [
+  {
+   "id": "g12-business-01",
+   "title": {
+    "en": "Nature of Management"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-business-02",
+   "title": {
+    "en": "Classical Management Perspective"
+   },
+   "topics": [
+    {
+     "id": "g12-business-02-01",
+     "title": {
+      "en": "Scientific management"
+     }
+    },
+    {
+     "id": "g12-business-02-02",
+     "title": {
+      "en": "Administrative management"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-business-03",
+   "title": {
+    "en": "Planning and Decision Making"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-business-04",
+   "title": {
+    "en": "Organizing"
+   },
+   "topics": [
+    {
+     "id": "g12-business-04-01",
+     "title": {
+      "en": "Departmentalization"
+     }
+    },
+    {
+     "id": "g12-business-04-02",
+     "title": {
+      "en": "Authority"
+     }
+    },
+    {
+     "id": "g12-business-04-03",
+     "title": {
+      "en": "Centralization and decentralization"
+     }
+    },
+    {
+     "id": "g12-business-04-04",
+     "title": {
+      "en": "Delegation"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-business-05",
+   "title": {
+    "en": "Leading"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-business-06",
+   "title": {
+    "en": "Controlling"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-business-07",
+   "title": {
+    "en": "Other Management Functions"
+   },
+   "topics": [
+    {
+     "id": "g12-business-07-01",
+     "title": {
+      "en": "Motivation"
+     }
+    },
+    {
+     "id": "g12-business-07-02",
+     "title": {
+      "en": "Supervision"
+     }
+    },
+    {
+     "id": "g12-business-07-03",
+     "title": {
+      "en": "Communication"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-business-08",
+   "title": {
+    "en": "Contemporary Issues on Management"
+   },
+   "topics": [
+    {
+     "id": "g12-business-08-01",
+     "title": {
+      "en": "Conflict"
+     }
+    },
+    {
+     "id": "g12-business-08-02",
+     "title": {
+      "en": "Talent"
+     }
+    },
+    {
+     "id": "g12-business-08-03",
+     "title": {
+      "en": "Quality"
+     }
+    },
+    {
+     "id": "g12-business-08-04",
+     "title": {
+      "en": "Supply chain"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-business-09",
+   "title": {
+    "en": "Business Letter Writing"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-business-10",
+   "title": {
+    "en": "Business Plan"
+   },
+   "topics": []
+  }
+ ]
+}

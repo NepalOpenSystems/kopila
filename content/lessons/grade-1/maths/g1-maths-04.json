@@ -1,0 +1,396 @@
+{
+  "format": 1,
+  "id": "g1-maths-04",
+  "chapterId": "g1-maths-04",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "Are all the goats home?", "ne": "सबै बाख्रा आए?"},
+  "goal": {"en": "Count up to 5 things and pick the numeral that says how many.", "ne": "५ वटासम्म चिज गनेर कति वटा छन् भन्ने अङ्क छान्ने।"},
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "goat-shed": {
+      "en": "Goat shed",
+      "ne": "बाख्राको खोर",
+      "describe": "A small village goat shed with a tin roof and an open wooden gate, in evening light. No goats in it and no writing."
+    },
+    "bell": {"en": "Bell", "ne": "घण्टी", "describe": "One small brass goat bell on a short loop of rope."},
+    "goat": {"en": "Goat", "ne": "बाख्रा", "describe": "One friendly brown and white goat, standing, seen from the side."},
+    "grass-bundle": {"en": "Bundle of grass", "ne": "घाँसको मुठा", "describe": "One hand-sized bundle of fresh green grass tied in the middle."},
+    "pumpkin": {"en": "Pumpkin", "ne": "फर्सी", "describe": "One round, ribbed orange pumpkin with a short stalk."},
+    "radish": {"en": "White radish", "ne": "मुला", "describe": "One long white radish with its green leaves on."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "goat-shed"}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "curious",
+          "act": "Looking up the path at dusk, shading the eyes with one hand. Unhurried, only a little worried.",
+          "en": "It's evening already. Where are my goats?",
+          "ne": "साँझ परिसक्यो। मेरा बाख्रा खोइ?"
+        },
+        {
+          "face": "glad",
+          "act": "Jumping up to help, proud to be useful, calling across the yard.",
+          "en": "We will count them for you, {elder}!",
+          "ne": "हामी गनिदिन्छौँ, {elder}!"
+        }
+      ]
+    },
+    {
+      "id": "bells",
+      "type": "example",
+      "help": "show",
+      "show": [{"thing": "bell", "count": 5}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Shaking a little bell, explaining a habit of many years.",
+          "en": "I have one bell for each goat.",
+          "ne": "हरेक बाख्राको एउटा घण्टी छ।"
+        },
+        {
+          "face": "glad",
+          "act": "Keen to go first, finger already in the air.",
+          "en": "Watch! I touch each bell once.",
+          "ne": "हेर है! म हरेक घण्टी एक पटक छुन्छु।"
+        }
+      ],
+      "lines": [
+        {"text": {"en": "1", "ne": "१"}, "say": {"face": "warm", "act": "Touching the first bell. Short and crisp.", "en": "One.", "ne": "एक।"}},
+        {"text": {"en": "2", "ne": "२"}, "say": {"face": "warm", "act": "Moving to the second bell, steady.", "en": "Two.", "ne": "दुई।"}},
+        {"text": {"en": "3", "ne": "३"}, "say": {"face": "warm", "act": "Third bell, enjoying the rhythm.", "en": "Three.", "ne": "तीन।"}},
+        {
+          "text": {"en": "4", "ne": "४"},
+          "say": {"face": "warm", "act": "Fourth bell, a little lift because the end is near.", "en": "Four.", "ne": "चार।"}
+        },
+        {"text": {"en": "5", "ne": "५"}, "say": {"face": "glad", "act": "Last bell. Land on it and stop.", "en": "Five.", "ne": "पाँच।"}},
+        {
+          "text": {"en": "5", "ne": "५"},
+          "say": {
+            "face": "glad",
+            "act": "A small discovery: the last number is the answer. Slow on the second sentence.",
+            "en": "I stopped at five. So, five bells!",
+            "ne": "गन्दा पाँचमा रोकिएँ। त्यसैले पाँच वटा घण्टी!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "goats",
+      "type": "count",
+      "help": "together",
+      "thing": "goat",
+      "groups": [4],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Working it out calmly, nodding at the bells.",
+          "en": "Five bells. So five goats must come.",
+          "ne": "पाँच वटा घण्टी। पाँच वटै बाख्रा आउनुपर्छ।"
+        },
+        {
+          "face": "glad",
+          "act": "Hearing hooves, excited, then clear on what to do.",
+          "en": "Here they come! Touch each goat once.",
+          "ne": "आए, आए! हरेक बाख्रालाई एक पटक छोऊ।"
+        }
+      ]
+    },
+    {
+      "id": "goats-number",
+      "type": "choose",
+      "about": "goats",
+      "help": "together",
+      "show": [{"thing": "goat", "count": 4}],
+      "ask": {
+        "face": "curious",
+        "act": "Truly wanting to know if they are all back, rising at the end.",
+        "en": "How many goats came? Tap the number.",
+        "ne": "कति वटा बाख्रा आए? अङ्क छोऊ।"
+      },
+      "hint": {"face": "hush", "act": "A friendly nudge, almost a secret.", "en": "Which number did you say last?", "ne": "अन्तिममा कुन सङ्ख्या भन्यौ?"},
+      "options": [
+        {
+          "id": "n3",
+          "text": {"en": "3", "ne": "३"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the numeral kindly, then looking for the goat that was passed over.",
+            "en": "This is three. Did we miss a goat?",
+            "ne": "यो तीन हो। कुनै बाख्रा छुट्यो कि?"
+          }
+        },
+        {"id": "n4", "text": {"en": "4", "ne": "४"}, "right": true},
+        {
+          "id": "n5",
+          "text": {"en": "5", "ne": "५"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the numeral kindly. Hoping for five as well.",
+            "en": "This is five. Touch each goat only once.",
+            "ne": "यो पाँच हो। हरेक बाख्रालाई एक पटक मात्र छोऊ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "grass",
+      "type": "make",
+      "help": "together",
+      "show": [{"text": {"en": "2", "ne": "२"}}],
+      "thing": "grass-bundle",
+      "groups": [5],
+      "target": 2,
+      "say": [
+        {
+          "face": "urgent",
+          "act": "The answer sinks in: a small gasp, then concern.",
+          "en": "Only four! One goat is missing.",
+          "ne": "चार वटा मात्र! एउटा बाख्रा आएन।"
+        },
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Dry and calm. This greedy goat is an old acquaintance.",
+          "en": "Goats love grass. Let's call it.",
+          "ne": "बाख्रालाई घाँस मन पर्छ। घाँस राखेर बोलाऔँ।"
+        },
+        {
+          "face": "glad",
+          "act": "Pointing at the numeral, then clear and bouncy on the job.",
+          "en": "This is two. Put out two bundles.",
+          "ne": "यो दुई हो। दुई मुठा घाँस राख।"
+        }
+      ],
+      "hint": {"face": "warm", "act": "Counting along quietly, stopping firmly but kindly.", "en": "One, two. Then stop.", "ne": "एक, दुई। अनि रोक।"}
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "pumpkin", "count": 5}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Bouncing on tiptoe, a detective with a case.",
+          "en": "It didn't come. Let's look in the field!",
+          "ne": "बाख्रा त आएन। बारीमा खोजौँ!"
+        },
+        "alone"
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Scanning the pumpkins for bite marks, rising at the end.",
+        "en": "How many pumpkins are here?",
+        "ne": "यहाँ कति वटा फर्सी छन्?"
+      },
+      "options": [
+        {
+          "id": "n3",
+          "text": {"en": "3", "ne": "३"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the numeral, then waving toward the rest of the pumpkins.",
+            "en": "This is three. There are more pumpkins.",
+            "ne": "यो तीन हो। फर्सी अझै छन्।"
+          }
+        },
+        {
+          "id": "n4",
+          "text": {"en": "4", "ne": "४"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the numeral, then spotting the last pumpkin with the voice.",
+            "en": "This is four. One pumpkin was missed.",
+            "ne": "यो चार हो। एउटा फर्सी छुट्यो।"
+          }
+        },
+        {"id": "n5", "text": {"en": "5", "ne": "५"}, "right": true}
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "corn", "count": 3}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Relieved about the pumpkins, giving one a pat.",
+          "en": "All five are here. None was eaten.",
+          "ne": "पाँच वटै छन्। फर्सी त खाएनछ।"
+        },
+        {
+          "by": "elder",
+          "face": "curious",
+          "act": "Narrowing both eyes at the corn, beginning to suspect.",
+          "en": "There were four corn cobs here.",
+          "ne": "यहाँ चार वटा मकै थिए।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Quiet and suspicious, a clue is close. Lean on the word for now.",
+        "en": "How many corn cobs are here now?",
+        "ne": "अहिले यहाँ कति वटा मकै छन्?"
+      },
+      "options": [
+        {"id": "n3", "text": {"en": "3", "ne": "३"}, "right": true},
+        {
+          "id": "n4",
+          "text": {"en": "4", "ne": "४"},
+          "reply": {
+            "face": "warm",
+            "act": "Agreeing about before, then turning attention to what is left.",
+            "en": "There were four before. Count them now.",
+            "ne": "पहिले चार वटा थिए। अहिले गन त।"
+          }
+        },
+        {
+          "id": "n5",
+          "text": {"en": "5", "ne": "५"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the numeral, light and helpful, showing one slow touch.",
+            "en": "This is five. Touch each cob only once.",
+            "ne": "यो पाँच हो। हरेक मकैलाई एक पटक मात्र छोऊ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "radish", "count": 4}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Case solved! Thrilled to have caught the thief's trail.",
+          "en": "Three! The goat ate one.",
+          "ne": "तीन वटा! एउटा त बाख्राले खाएछ।"
+        },
+        {
+          "face": "hush",
+          "act": "Freezing at a munching sound, whispering, eyes wide.",
+          "en": "Shh! Something is moving in the radishes.",
+          "ne": "श्श! मुलाबारीमा केही चल्दै छ।"
+        }
+      ],
+      "ask": {
+        "face": "hush",
+        "act": "Still whispering so the goat does not run off, rising at the end.",
+        "en": "How many radishes are here?",
+        "ne": "यहाँ कति वटा मुला छन्?"
+      },
+      "options": [
+        {
+          "id": "n2",
+          "text": {"en": "2", "ne": "२"},
+          "reply": {
+            "face": "hush",
+            "act": "Whispering, naming the numeral, nodding toward the others.",
+            "en": "This is two. There are more radishes.",
+            "ne": "यो दुई हो। मुला अझै छन्।"
+          }
+        },
+        {
+          "id": "n3",
+          "text": {"en": "3", "ne": "३"},
+          "reply": {
+            "face": "hush",
+            "act": "Whispering, naming the numeral, pointing at the one left out.",
+            "en": "This is three. One radish was missed.",
+            "ne": "यो तीन हो। एउटा मुला छुट्यो।"
+          }
+        },
+        {"id": "n4", "text": {"en": "4", "ne": "४"}, "right": true},
+        {
+          "id": "n5",
+          "text": {"en": "5", "ne": "५"},
+          "reply": {
+            "face": "hush",
+            "act": "Whispering, naming the numeral, one slow careful touch in the voice.",
+            "en": "This is five. Touch each radish only once.",
+            "ne": "यो पाँच हो। हरेक मुलालाई एक पटक मात्र छोऊ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "type": "count",
+      "help": "together",
+      "thing": "goat",
+      "groups": [5],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Bursting out laughing at the goat with leaves in its mouth.",
+          "en": "Found you! Come home, naughty goat!",
+          "ne": "भेटियो! हिँड घर, बदमास बाख्रा!"
+        },
+        {
+          "face": "glad",
+          "act": "Back at the gate, happy and out of breath, inviting one last count.",
+          "en": "Are they all here? Touch and count.",
+          "ne": "अब सबै आए त? छोएर गन।"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "thing": "goat",
+      "groups": [5],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "A long, contented breath as the gate shuts. Quietly grateful.",
+          "en": "Five bells, five goats. Everyone is home!",
+          "ne": "पाँच वटा घण्टी, पाँच वटा बाख्रा। सबै घर आए!"
+        },
+        {
+          "face": "curious",
+          "act": "A new game for outdoors, a little dare in the question.",
+          "en": "Now find five stones. Can you count them?",
+          "ne": "अब पाँच वटा ढुङ्गा खोज। गन्न सक्छौ?"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: touch each thing once while counting. The last number you say tells how many there are.",
+      "ne": "एउटै कुरा: गन्दा हरेक चिजलाई एक पटक मात्र छुने। अन्तिममा भनेको सङ्ख्याले कति वटा छन् भन्ने बताउँछ।"
+    },
+    "tryIt": {
+      "en": "Put five stones in a row and count them together. Then spread the same stones apart and ask, “How many now?”",
+      "ne": "पाँच वटा ढुङ्गा लहरै राखेर सँगै गन्नुहोस्। अनि तिनै ढुङ्गा छरेर राख्नुहोस् र “अब कति वटा?” भनी सोध्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Scope: the chapter goes to 9. This lesson takes counting and reading the numerals 1 to 5. Next lessons: counting and numerals 6 to 9; writing the numerals; comparing (more, fewer, as many); one more; the same numbers in Hindu-Arabic numerals.",
+    "Answers in order: count 4, make 2, then unhelped 5, 3, 4. The final count is 5.",
+    "In alone2 the four cobs of before is on purpose: a child who listens but does not count will pick 4.",
+    "The Nepali side shows Devanagari numerals and the English side 1 to 5. Do not show both at once in this lesson.",
+    "Check with a fluent reader: अङ्क for the numeral on the card; मुठा as the counter for grass; whether छन् sounds natural with फर्सी, मकै and मुला."
+  ]
+}

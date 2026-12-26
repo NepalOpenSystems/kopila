@@ -1,0 +1,443 @@
+{
+  "format": 1,
+  "id": "g1-serofero-06",
+  "chapterId": "g1-serofero-06",
+  "topics": ["g1-serofero-06-01"],
+  "grade": 1,
+  "subject": "serofero",
+  "title": {"en": "Lunch for the pumpkins", "ne": "फर्सीको खाजा"},
+  "goal": {
+    "en": "Put waste in its right place: peels and leaves in the pit, plastic in the bin.",
+    "ne": "फोहोर ठिक ठाउँमा राख्ने: बोक्रा र पात खाडलमा, प्लास्टिक डस्टबिनमा।"
+  },
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "lines": {
+    "where-put": {
+      "face": "curious",
+      "act": "Holding it up between two fingers, looking about; no hint.",
+      "en": "Where should we put this?",
+      "ne": "यो कहाँ राख्ने?"
+    }
+  },
+  "things": {
+    "pumpkin": {"en": "Pumpkin", "ne": "फर्सी", "describe": "One round, ribbed orange pumpkin with a short stalk."},
+    "banana-peel": {"en": "Banana peel", "ne": "केराको बोक्रा", "describe": "One yellow banana peel lying open, nothing inside."},
+    "compost-pit": {
+      "en": "Compost pit",
+      "ne": "मल बनाउने खाडल",
+      "describe": "A shallow square pit in a garden corner with leaves, peels and dark crumbly soil in it."
+    },
+    "snack-packet": {"en": "Empty noodle packet", "ne": "चाउचाउको खाली खोल", "describe": "One empty, crumpled, shiny plastic snack packet. No letters or logo."},
+    "footpath": {"en": "Footpath", "ne": "बाटो", "describe": "A clean dirt footpath between green fields, nobody on it."},
+    "dustbin": {"en": "Dustbin", "ne": "डस्टबिन", "describe": "One plain blue rubbish bin with a lid. No symbols or letters."},
+    "plastic-bag": {"en": "Plastic bag", "ne": "प्लास्टिकको झोला", "describe": "One thin, crumpled plastic carrier bag, empty. No letters."},
+    "dry-leaf": {"en": "Dry leaf", "ne": "सुकेको पात", "describe": "One curled brown dry leaf."},
+    "grass-bundle": {"en": "Bundle of grass", "ne": "घाँसको मुठा", "describe": "One hand-sized bundle of fresh green grass tied in the middle."},
+    "vegetable-peel": {"en": "Vegetable peels", "ne": "तरकारीका बोक्रा", "describe": "A small heap of potato and radish peels and bean ends."},
+    "school-bag": {"en": "School bag", "ne": "स्कुल झोला", "describe": "One plain blue school backpack, zipped up, no words or logo."},
+    "bridge": {"en": "Bridge", "ne": "पुल", "describe": "A narrow hanging footbridge over a small river."},
+    "comb": {"en": "Comb", "ne": "काइँयो", "describe": "One simple comb with wide teeth, lying at a slant."}
+  },
+  "steps": [
+    {
+      "id": "hungry",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "pumpkin"}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Hands on hips over the pumpkin patch, mock despair.",
+          "en": "My pumpkins stay so small. They need food!",
+          "ne": "मेरा फर्सी सानै छन्। मल पुगेन कि!"
+        },
+        {
+          "by": "elder",
+          "face": "hush",
+          "act": "Letting children in on an old gardening secret.",
+          "en": "Bring me some peels, will you?",
+          "ne": "मलाई अलिकति बोक्रा ल्याइदेऊ न।"
+        },
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Baffled, picturing a pumpkin with teeth.",
+          "en": "Do pumpkins eat peels?",
+          "ne": "फर्सीले पनि बोक्रा खान्छ र?"
+        }
+      ]
+    },
+    {
+      "id": "rots",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "banana-peel",
+          "say": {
+            "by": "elder",
+            "face": "warm",
+            "act": "Dropping it in with a soft plop, no hurry at all.",
+            "en": "The peel rots slowly in the pit.",
+            "ne": "बोक्रा खाडलमा बिस्तारै कुहिन्छ।"
+          }
+        },
+        {
+          "thing": "compost-pit",
+          "say": {
+            "by": "elder",
+            "face": "glad",
+            "act": "Crumbling dark soil in the fingers, pleased.",
+            "en": "It becomes food for plants.",
+            "ne": "अनि बोटबिरुवाको मल बन्छ।"
+          }
+        },
+        {
+          "thing": "snack-packet",
+          "say": {
+            "by": "elder",
+            "face": "warm",
+            "act": "Crackling the packet, then shaking the head.",
+            "en": "Plastic does not rot. It goes in the bin.",
+            "ne": "प्लास्टिक कुहिँदैन। यसलाई डस्टबिनमा राख्ने।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "banana",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "banana-peel"}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Mouth still full of banana.",
+          "en": "I ate a banana. Here is the peel!",
+          "ne": "मैले केरा खाएँ। लौ, बोक्रा!"
+        }
+      ],
+      "ask": "where-put",
+      "options": [
+        {
+          "id": "footpath",
+          "thing": "footpath",
+          "text": {"face": "warm", "act": "Naming one place: plain, like walking along.", "en": "On the path", "ne": "बाटोमा"},
+          "reply": {
+            "by": "friend",
+            "face": "shy",
+            "act": "A wobble and a yelp, then laughing on the ground.",
+            "en": "Whoa! I slipped! Not on the path.",
+            "ne": "अबुई! म त चिप्लिएँ! बाटोमा होइन।"
+          }
+        },
+        {
+          "id": "compost-pit",
+          "thing": "compost-pit",
+          "text": {"face": "warm", "act": "Naming one place: deep and earthy.", "en": "Compost pit", "ne": "मल बनाउने खाडल"},
+          "right": true,
+          "reply": {
+            "by": "elder",
+            "face": "glad",
+            "act": "Rubbing hands together, delighted for the pumpkins.",
+            "en": "Lunch for my pumpkins!",
+            "ne": "मेरा फर्सीलाई खाजा!"
+          }
+        },
+        {
+          "id": "dustbin",
+          "thing": "dustbin",
+          "text": {"face": "warm", "act": "Naming one place: a lid going clunk.", "en": "Dustbin", "ne": "डस्टबिन"},
+          "reply": {
+            "by": "elder",
+            "face": "warm",
+            "act": "Gently, thinking of the hungry pumpkins.",
+            "en": "Then my pumpkins get nothing. Where does it rot?",
+            "ne": "फर्सीले त केही पाएनन्। कहाँ कुहिन्छ?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "help": "together",
+      "say": [
+        {
+          "face": "urgent",
+          "act": "Chasing things blown about by a gust, laughing.",
+          "en": "The wind brought more! Let’s sort it.",
+          "ne": "हावाले अरू पनि ल्यायो! छुट्याऔँ।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Standing between the two places, ready to help.",
+        "en": "Into the pit, or into the bin?",
+        "ne": "खाडलमा कि डस्टबिनमा?"
+      },
+      "bins": [
+        {
+          "id": "pit",
+          "thing": "compost-pit",
+          "text": {"face": "warm", "act": "Naming one place: deep and earthy.", "en": "Compost pit", "ne": "मल बनाउने खाडल"}
+        },
+        {"id": "bin", "thing": "dustbin", "text": {"face": "warm", "act": "Naming one place: a lid going clunk.", "en": "Dustbin", "ne": "डस्टबिन"}}
+      ],
+      "items": [
+        {
+          "id": "plastic-bag",
+          "thing": "plastic-bag",
+          "text": {"face": "warm", "act": "Naming one card: thin and rustly.", "en": "Plastic bag", "ne": "प्लास्टिकको झोला"},
+          "bin": "bin"
+        },
+        {
+          "id": "dry-leaf",
+          "thing": "dry-leaf",
+          "text": {"face": "warm", "act": "Naming one card: dry and crackly.", "en": "Dry leaf", "ne": "सुकेको पात"},
+          "bin": "pit"
+        },
+        {
+          "id": "grass-bundle",
+          "thing": "grass-bundle",
+          "text": {"face": "warm", "act": "Naming one card: fresh and green.", "en": "Grass", "ne": "घाँस"},
+          "bin": "pit"
+        },
+        {
+          "id": "snack-packet",
+          "thing": "snack-packet",
+          "text": {"face": "warm", "act": "Naming one card: crackly and shiny.", "en": "Noodle packet", "ne": "चाउचाउको खोल"},
+          "bin": "bin"
+        }
+      ],
+      "reply": {
+        "face": "warm",
+        "act": "Weighing one in each hand, thinking it through together.",
+        "en": "Leaves and grass rot. Plastic stays the same.",
+        "ne": "पात र घाँस कुहिन्छन्। प्लास्टिक उस्तै रहन्छ।"
+      }
+    },
+    {
+      "id": "wash",
+      "type": "do",
+      "help": "together",
+      "say": [
+        {"face": "shy", "act": "Holding up grubby hands, making a face.", "en": "Oh! Look at our dirty hands.", "ne": "ए! हात त फोहोर भएछ।"},
+        {
+          "face": "glad",
+          "act": "Rubbing away in a brisk rhythm, humming.",
+          "en": "Rub soap between your fingers. Rub, rub!",
+          "ne": "साबुन दल। औँलाको बिचमा पनि दल!"
+        },
+        {"face": "warm", "act": "Shaking off the last drops, fresh and pleased.", "en": "Now rinse with water.", "ne": "अब पानीले पखाल।"}
+      ]
+    },
+    {
+      "id": "alone-peels",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "vegetable-peel"}],
+      "say": [
+        "alone",
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Calling from the kitchen, knife still busy.",
+          "en": "I cut some vegetables. Here are the peels.",
+          "ne": "तरकारी काटेँ। यी बोक्रा लैजाऊ।"
+        }
+      ],
+      "ask": "where-put",
+      "options": [
+        {
+          "id": "dustbin",
+          "thing": "dustbin",
+          "text": {"face": "warm", "act": "Naming one place: a lid going clunk.", "en": "Dustbin", "ne": "डस्टबिन"},
+          "reply": {
+            "face": "curious",
+            "act": "Lifting the lid, thinking again.",
+            "en": "Peels can rot. Where do they feed the plants?",
+            "ne": "बोक्रा त कुहिन्छ। मल कहाँ बन्छ?"
+          }
+        },
+        {
+          "id": "footpath",
+          "thing": "footpath",
+          "text": {"face": "warm", "act": "Naming one place: plain, like walking along.", "en": "On the path", "ne": "बाटोमा"},
+          "reply": {
+            "face": "shy",
+            "act": "Waving away imaginary flies.",
+            "en": "Flies will come! Where do peels become plant food?",
+            "ne": "झिँगा आउँछन् नि! बोक्राको मल कहाँ बन्छ?"
+          }
+        },
+        {
+          "id": "compost-pit",
+          "thing": "compost-pit",
+          "text": {"face": "warm", "act": "Naming one place: deep and earthy.", "en": "Compost pit", "ne": "मल बनाउने खाडल"},
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": "alone-packet",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "snack-packet"}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Turning the empty packet over, looking up and down the road.",
+          "en": "I ate my snack. But there is no bin here!",
+          "ne": "खाजा खाएँ। तर यहाँ डस्टबिन छैन!"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "A real puzzle, thinking hard beside a friend.",
+        "en": "What should {friend} do with the packet?",
+        "ne": "{friend}ले खोल के गर्ने?"
+      },
+      "options": [
+        {
+          "id": "school-bag",
+          "thing": "school-bag",
+          "text": {"face": "warm", "act": "Naming one choice: a zip closing.", "en": "Keep it in the bag", "ne": "झोलामा राख्ने"},
+          "right": true,
+          "reply": {
+            "by": "friend",
+            "face": "glad",
+            "act": "Zipping it up, proud of the plan.",
+            "en": "I’ll find a bin at home!",
+            "ne": "घर पुगेर डस्टबिनमा हाल्छु!"
+          }
+        },
+        {
+          "id": "bridge",
+          "thing": "bridge",
+          "text": {"face": "warm", "act": "Naming one choice: a fling of the arm.", "en": "Throw it in the river", "ne": "खोलामा फाल्ने"},
+          "reply": {
+            "face": "warm",
+            "act": "Leaning over the rail, sorry for the fish.",
+            "en": "Fish live there. Plastic will not rot.",
+            "ne": "त्यहाँ माछा बस्छन्। प्लास्टिक कुहिँदैन।"
+          }
+        },
+        {
+          "id": "footpath",
+          "thing": "footpath",
+          "text": {"face": "warm", "act": "Naming one choice: careless, dropping it.", "en": "Drop it on the path", "ne": "बाटोमा छोड्ने"},
+          "reply": {
+            "face": "warm",
+            "act": "Hand on heart, sad for a hungry goat.",
+            "en": "A goat may eat it and get sick.",
+            "ne": "बाख्राले खायो भने बिरामी पर्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone-comb",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "compost-pit"}],
+      "say": [
+        {
+          "face": "hush",
+          "act": "Poking about in the pit with a stick, puzzled.",
+          "en": "Something wrong fell into the pit!",
+          "ne": "खाडलमा नमिल्ने कुरा परेछ!"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Peering in, nose wrinkled; clear on not.",
+        "en": "Which one will not rot? Take it out.",
+        "ne": "कुन चाहिँ कुहिँदैन? निकाल।"
+      },
+      "options": [
+        {
+          "id": "banana-peel",
+          "thing": "banana-peel",
+          "text": {"face": "warm", "act": "Naming one card: slippery, a little smile.", "en": "Banana peel", "ne": "केराको बोक्रा"},
+          "reply": {
+            "face": "warm",
+            "act": "Lifting it with a stick; already going soft.",
+            "en": "Look, it is brown and soft. It is rotting.",
+            "ne": "हेर, खैरो र गिलो छ। कुहिँदै छ।"
+          }
+        },
+        {
+          "id": "comb",
+          "thing": "comb",
+          "text": {"face": "warm", "act": "Naming one card: light and plasticky.", "en": "Plastic comb", "ne": "प्लास्टिकको काइँयो"},
+          "right": true,
+          "reply": {
+            "by": "elder",
+            "face": "glad",
+            "act": "Astonished, then a dry chuckle.",
+            "en": "My comb! I looked everywhere for it!",
+            "ne": "मेरो काइँयो! कहाँ-कहाँ खोजेँ!"
+          }
+        },
+        {
+          "id": "dry-leaf",
+          "thing": "dry-leaf",
+          "text": {"face": "warm", "act": "Naming one card: dry and crackly.", "en": "Dry leaf", "ne": "सुकेको पात"},
+          "reply": {
+            "face": "warm",
+            "act": "Crumbling it between finger and thumb.",
+            "en": "The leaf breaks into bits. It becomes soil.",
+            "ne": "पात टुक्रिन्छ। अनि मल बन्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [{"thing": "pumpkin", "count": 3}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "glad",
+          "act": "Slapping a big round pumpkin like a drum.",
+          "en": "See how big they grew! They ate well.",
+          "ne": "हेर त, कति ठूला! मज्जाले खाएछन्।"
+        },
+        {"by": "friend", "face": "glad", "act": "Rubbing a hungry tummy.", "en": "Now it’s our turn to eat them!", "ne": "अब फर्सी खाने पालो हाम्रो!"},
+        {
+          "face": "curious",
+          "act": "Off on a small investigation at home.",
+          "en": "At home, ask where the peels go.",
+          "ne": "घरमा सोध, बोक्रा कहाँ फाल्नुहुन्छ?"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: waste has its place. Peels, leaves and grass rot and feed the soil. Plastic does not rot, so we carry it to a bin and never drop it.",
+      "ne": "एउटै कुरा: फोहोर राख्ने ठाउँ हुन्छ। बोक्रा, पात र घाँस कुहिएर मल बन्छन्। प्लास्टिक कुहिँदैन, त्यसैले जथाभाबी नफाली डस्टबिनमा राख्ने।"
+    },
+    "tryIt": {
+      "en": "Bury a peel and a bit of plastic in a corner or a flowerpot, and look again after some weeks. No pit at home? A bucket or pot of soil works. Please don’t burn plastic: its smoke is harmful.",
+      "ne": "बारीको कुना वा गमलामा एउटा बोक्रा र प्लास्टिकको एउटा टुक्रा गाड्नुहोस्। केही हप्तापछि सँगै खोलेर हेर्नुहोस्। घरमा खाडल नभए बाल्टिन वा गमलाको माटोमा पनि हुन्छ। प्लास्टिक नबाल्नुहोस्, त्यसको धुवाँ हानिकारक हुन्छ।"
+    }
+  },
+  "notes": [
+    "Scope: Grade 1 outcomes for “Our environment”: keep home and classroom clean and put waste in its set place.",
+    "“Does not rot” is a simplification: plastic breaks up over a very long time.",
+    "The start shows one ordinary pumpkin; the spoken line says it is small. The end shows three.",
+    "Check: डस्टबिन is what children say; the curriculum may prefer फोहोर फाल्ने भाँडो.",
+    "Next lessons: sweeping and tidying the classroom; natural and human-made things around us; shape and size; hot and cold, hard and soft, smell."
+  ]
+}

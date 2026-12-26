@@ -1,0 +1,108 @@
+{
+ "grade": 12,
+ "subject": "nepali",
+ "title": {
+  "en": "Nepali",
+  "ne": "नेपाली"
+ },
+ "status": "check",
+ "source": "Class 12 Nepali notes (education website), https://nebplus2notes.com/class-12/nepali/",
+ "chapters": [
+  {
+   "id": "g12-nepali-01",
+   "title": {
+    "en": "Mother's dream",
+    "ne": "आमाको सपना"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-nepali-02",
+   "title": {
+    "en": "Damayanti in separation",
+    "ne": "विरहिणी दमयन्ती"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-nepali-03",
+   "title": {
+    "en": "Climbing the Ghanghasya hill",
+    "ne": "घनघस्याको उकालो काट्ता"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-nepali-04",
+   "title": {
+    "en": "Business letter",
+    "ne": "व्यावसायिक पत्र"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-nepali-05",
+   "title": {
+    "en": "One grave",
+    "ne": "एक चिहान"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-nepali-06",
+   "title": {
+    "en": "Stephen William Hawking",
+    "ne": "स्टिफन विलियम हकिङ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-nepali-07",
+   "title": {
+    "en": "The snow peaks call us",
+    "ne": "हामीलाई बोलाउँछन् हिमचुली"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-nepali-08",
+   "title": {
+    "en": "Motherhood",
+    "ne": "मातृत्व"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-nepali-09",
+   "title": {
+    "en": "Gorkhe",
+    "ne": "गोर्खे"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-nepali-10",
+   "title": {
+    "en": "Nepali identity",
+    "ne": "नेपाली पहिचान"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-nepali-11",
+   "title": {
+    "en": "Cooperatives",
+    "ne": "सहकारी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g12-nepali-12",
+   "title": {
+    "en": "Path of life",
+    "ne": "जीवन मार्ग"
+   },
+   "topics": []
+  }
+ ]
+}

@@ -1,0 +1,277 @@
+# Pictures and models already asked for
+Reuse an id when the object is the same: copy its entry into your lesson. Existing drawings: chick, mango, corn.
+
+## Pictures
+- `afternoon` Afternoon / दिउँसो: The same yard in the afternoon: the sun high in a clear blue sky, very short shadows, washing drying in the sun. No people, no writing.
+- `ambulance` Ambulance / एम्बुलेन्स: A white ambulance van seen from the side, with a blue light on the roof and a red stripe. No letters on it.
+- `ant` Ant / कमिला: One friendly black ant, drawn large, from the side.
+- `apple` Apple / स्याउ: One round red apple with a short stem.
+- `bag` Bag / झोला: One plain cloth shoulder bag, no words or letters.
+- `ball` Ball / बल: One child's ball, two bright colours, no words or letters on it.
+- `ball-beside-bucket` Ball beside a bucket / बाल्टिनको छेउको बल: The same red ball on the ground right beside the same empty bucket, close but not touching.
+- `ball-in-basket` Ball in a basket / डालोभित्रको बल: The same red ball inside the same low bamboo basket, the top half of the ball showing above the rim.
+- `ball-in-bucket` Ball in a bucket / बाल्टिनभित्रको बल: A red ball inside a plain bucket, the top half of the ball showing above the rim.
+- `bamboo-pole` Bamboo pole / बाँसको लट्ठी: One perfectly straight bamboo pole standing upright in the ground, without leaves.
+- `bamboo-stick` Bamboo stick / बाँसको लट्ठी: One plain, perfectly straight bamboo stick standing upright, no handle or hook.
+- `banana` Banana / केरा: One ripe yellow banana, clearly curved.
+- `banana-peel` Banana peel / केराको बोक्रा: One yellow banana peel lying open, nothing inside.
+- `bangle` Bangle / चुरा: One plain red bangle seen straight from the front, so its outline is a perfect circle.
+- `bare-yard` Bare school yard / रुख नभएको चौर: A small school with a wide, bare yard and no trees at all, bright sun, grey rain clouds coming over the hills. No people, no writing.
+- `basket` Basket / डालो: A low, round bamboo basket covered with a cloth, so what is inside cannot be seen. A clear plain space on the front for a numeral label.
+- `bean-plant` Bean plant / सिमीको बोट: One young green bean plant growing up a thin stick, rooted in soil.
+- `bedding` Bedding / ओछ्यान: A mattress on the floor with a pillow and a folded quilt, neatly made.
+- `bell` Bell / घण्टी: One small brass goat bell on a short loop of rope.
+- `bird` Bird / चरा: One small bird flying, wings spread, seen from the side. A plain brown and blue bird, not a parrot or a hen.
+- `bird-shadow` Bird shadow / चराको छाया: A paper-puppet shadow on a plain, softly lit wall: a small bird flying, seen from the side, with both wings spread. Solid black, nothing else, no writing.
+- `birthday-boy` Birthday boy / जन्मदिन भएको भाइ: A small boy smiling shyly in clean everyday clothes, a dab of red tika on his forehead. No cake, no candles, no numbers.
+- `birthday-party` Birthday party / जन्मदिनको रमाइलो: Five children of different ages in a courtyard, each wearing an orange marigold garland, laughing. One uses a crutch. A plate of sel roti on a mat. No cake, no candles, no writing.
+- `blue-crayon` Blue crayon / निलो क्रेयोन: One wax crayon in plain, strong blue, lying at a slant beside a short thick scribble of the same blue. Same shape and size as the other crayons. No letters.
+- `blue-stick` Blue stick / निलो लट्ठी: One plain straight blue wooden stick lying at a slant. One end goes out of the picture, so its length cannot be seen.
+- `book` Book / किताब: One closed book with a plain coloured cover, no words or letters.
+- `book-corner` Book corner / किताब कुना: A small corner with a straw mat on the floor and two low shelves of plain coloured books. No benches and no writing.
+- `book-in-bag` Book in a bag / झोलाभित्रको किताब: An open blue school backpack standing on the ground, with the top half of a closed yellow book with no letters showing above the opening. No table. Drawn exactly like the other two pictures of this set, so only the place differs. No writing.
+- `book-on-table` Book on a table / टेबलमाथिको किताब: A plain low wooden table with four open legs, seen from the front, with a closed yellow book with no letters on top of it. Nothing under the table. Drawn exactly like the other two pictures of this set, so only the place differs. No writing.
+- `book-stack` Stack of ten books / दश वटा किताबको थाक: Exactly ten closed books in one neat stack, tied with string, the ten spines easy to see and count. No words or letters.
+- `book-under-table` Book under a table / टेबलमुनिको किताब: A plain low wooden table with four open legs, seen from the front, with a closed yellow book with no letters on the ground between its legs. Nothing on the table. Drawn exactly like the other two pictures of this set, so only the place differs. No writing.
+- `bowl` Bowl / कचौरा: One small steel bowl, seen straight from the side, so what is inside cannot be seen.
+- `bridge` Bridge / पुल: A narrow hanging footbridge over a small river.
+- `bucket` Bucket / बाल्टिन: One blue plastic bucket with a handle, clearly larger than a bottle.
+- `calling-child` Calling out / ठूलो स्वरले बोलाएको: One child on a hillside with both hands cupped around a wide-open mouth, calling out.
+- `camera` Camera / क्यामेरा: One small black camera with a round lens, seen from the front. No writing.
+- `candle` Candle / मैनबत्ती: One white candle standing on a small plate, not lit.
+- `cap` Cap / क्याप: One plain cloth cap with a peak at the front, no logo or letters.
+- `cap-in-bag` Cap in a bag / झोलाभित्रको क्याप: An open blue school backpack standing on the ground, with the top half of a plain red cloth cap showing above the opening. No table. Drawn exactly like the other two pictures of this set, so only the place differs. No writing.
+- `cap-on-table` Cap on a table / टेबलमाथिको क्याप: A plain low wooden table with four open legs, seen from the front, with a plain red cloth cap on top of it. Nothing under the table. Drawn exactly like the other two pictures of this set, so only the place differs. No writing.
+- `cap-under-table` Cap under a table / टेबलमुनिको क्याप: A plain low wooden table with four open legs, seen from the front, with a plain red cloth cap on the ground between its legs. Nothing on the table. Drawn exactly like the other two pictures of this set, so only the place differs. No writing.
+- `carrot` Carrot / गाजर: One orange carrot with green leaves on top.
+- `cat` Cat / बिरालो: One small striped cat, sitting, looking innocent.
+- `cauliflower` Cauliflower / काउली: One white cauliflower with green leaves around it.
+- `chair` Chair / कुर्सी: One simple wooden school chair, seen from the front and a little to one side.
+- `chhath-photo` Chhath photo / छठको फोटो: A framed snapshot: women and men stand knee-deep in calm water facing a low orange sun, holding bamboo trays of fruit.
+- `chilli` Chilli / खुर्सानी: One thin, shiny green chilli with a short stalk.
+- `christmas-photo` Christmas photo / क्रिसमसको फोटो: A framed snapshot: a group of people of all ages singing with a guitar and a madal under one large glowing paper star.
+- `circle` Circle / वृत्त: One flat circle of plain cloth.
+- `class-photo` Class photo / कक्षाको फोटो: A framed-looking class photo: seven smiling children in a school yard, some sitting in front, some standing behind, one in a wheelchair in the front row. A brown dog sits right in the middle, looking very pleased. No writing.
+- `classroom` Classroom / कक्षाकोठा: A bright classroom with low benches in rows, a plain blackboard and one window. No people and no writing.
+- `clay-lump` Lump of clay / माटाको डल्लो: One wet brown lump of clay on a small wooden board.
+- `clothes` Clothes / लुगा: A shirt and a pair of trousers hanging on a washing line.
+- `cloudy-day` Cloudy day / बादल लागेको दिन: The same field and house under a sky full of grey clouds. No sun, no shadows, ground dry, no rain, tree upright and still.
+- `coconut` Coconut / नरिवल: One brown hairy coconut, and one half beside it showing the white inside.
+- `comb` Comb / काइँयो: One simple comb with wide teeth, lying at a slant.
+- `compost-pit` Compost pit / मल बनाउने खाडल: A shallow square pit in a garden corner with leaves, peels and dark crumbly soil in it.
+- `cooking-pot` Pot of rice / भातको भाँडो: A round metal cooking pot full of steaming white rice.
+- `corn-bunch` Bunch of ten corn cobs / मकैको झुत्ता: Exactly ten ripe corn cobs tied together by their husks into one hanging bunch, all ten cobs easy to see and count. Clearly different from a single cob.
+- `corn-heap` Heap of corn / मकैको थुप्रो: A big untidy heap of ripe corn cobs in the yard of a village house, far too many to count at a glance. No people.
+- `cornfield` Cornfield / मकैबारी: A small terraced field of ripe corn. Three small brown birds peck at the cobs.
+- `cot` Wooden bed / खाट: One simple wooden bed frame with four legs and no bedding on it.
+- `crow` Crow / काग: One black and grey crow standing, seen from the side, beak open as if calling.
+- `cup` Cup / कप: One plain steel or china teacup with a handle, seen from the side.
+- `cup-phone` Cup telephone / कपको फोन: Two paper cups joined by a long string pulled tight, as a toy telephone. No writing.
+- `curved-line` Curved line / बाङ्गो रेखा: One thick line with a single smooth bend, like a wide bow. Nothing else.
+- `dancer` Dancing child / नाच्ने बच्चा: One happy child standing alone with one hand held out, ready to dance. Plain everyday clothes. If copies can vary, vary clothes and sex, and let one use a crutch.
+- `dancing-pair` Dancing pair / नाच्ने जोडी: Two happy children facing each other and holding hands, dancing. Everyday clothes.
+- `dashain-photo` Dashain photo / दसैँको फोटो: A framed snapshot: an old man puts a red tika on a girl’s forehead; both have yellow-green jamara behind an ear. Indoors.
+- `dhaka-topi` Nepali cap / टोपी: One Nepali cap of patterned dhaka cloth, taller on one side, no peak. It must not look like a cap with a peak.
+- `doctor` Doctor / डाक्टर: A woman in a white coat with a stethoscope round her neck, smiling.
+- `doll` Doll / पुतली: One home-made cloth doll with button eyes and a stitched smile, sitting limp, with visible seams.
+- `door` Door / ढोका: One plain wooden house door, closed, seen from the front, with a clear blank plate in the middle for a numeral. No writing.
+- `driver` Driver / ड्राइभर: A woman sitting at a big steering wheel in the open door of a small bus, both hands on the wheel. No writing.
+- `dry-leaf` Dry leaf / सुकेको पात: One curled brown dry leaf.
+- `dustbin` Dustbin / डस्टबिन: One plain blue rubbish bin with a lid. No symbols or letters.
+- `ear` Ear / कान: One human ear, seen from the side, nothing else.
+- `eid-photo` Eid photo / इदको फोटो: A framed snapshot: a Muslim family in fresh, neat clothes, some with caps or headscarves, smiling around a cloth on the floor with bowls of sewai.
+- `elephant` Elephant / हात्ती: One grey elephant with a long raised trunk, big ears and short tusks, seen from the side.
+- `elephant-shadow` Elephant shadow / हात्तीको छाया: A paper-puppet shadow on a plain, softly lit wall: an elephant seen from the side, with a long raised trunk and a big ear. Solid black, nothing else, no writing.
+- `empty-basket` Empty basket / खाली डालो: One open bamboo basket seen from slightly above, so its bare inside is clearly seen to be empty.
+- `empty-library` Empty library / खाली पुस्तकालय: A small, clean village room with empty wooden bookshelves, a mat on the floor and an open window. No books, no people, no writing.
+- `empty-plate` Empty plate / खाली थाल: One clean steel plate seen from slightly above, with nothing on it.
+- `evening` Evening / बेलुका: The same yard in the evening: the sun half down behind hills on the other side, deep orange sky, goats walking in through the gate, a light in the window. No people, no writing.
+- `eye` Eyes / आँखा: A pair of open, friendly brown eyes with eyebrows, nothing else.
+- `farmer` Farmer / किसान: A man in a work shirt and topi standing in a field with a hoe on his shoulder and a basket of corn at his feet.
+- `father` Father / बुबा: A man of about 40, head to knees, with a short moustache, a shirt and rolled-up sleeves. Clearly older than the older brother.
+- `fifty-rupee-note` Fifty-rupee note / पचास रुपियाँको नोट: A simplified drawing of Nepal's fifty rupee note, not a copy of the real one: mainly blue, with a snow leopard on it and a large clear blank space for the numeral. No writing, no portrait.
+- `finish-flag` Finish flag / दौड सकिने झन्डा: One plain red cloth flag on a short bamboo pole stuck in the ground. No writing or symbols.
+- `five-fingers` Five fingers / पाँच औँला: A child's one open hand with all five fingers up. No letters or numerals. Same hands and style in all pictures of this set.
+- `five-rupee-note` Five-rupee note / पाँच रुपियाँको नोट: A simplified drawing of Nepal's five rupee note, not a copy of the real one: mainly purple and brown, with a yak on it and a large clear blank space for the numeral. No writing, no portrait.
+- `flowerpot` Flowerpot / गमला: One empty clay flowerpot, seen from the side.
+- `flying-kite` Flying kite / उडिरहेको चङ्गा: The same kite high in the sky, thread curving down, over an open field with no wires or trees near.
+- `foot` Leg and foot / खुट्टा: One bare human leg from the knee down, with the foot.
+- `footpath` Footpath / बाटो: A clean dirt footpath between green fields, nobody on it.
+- `frog-under-cap` Frog under a cap / क्यापमुनिको भ्यागुतो: A plain red cloth cap on the ground, tipped up at the front. A small friendly green frog looks out from under it.
+- `fruit-shop` Fruit shop / फलफूल पसल: A small roadside fruit stall with a cloth roof and four baskets of fruit on a table. A small blank slate leans against each basket. No people and no writing.
+- `fruit-tray` Tray of fruit / फलफूलको नाङ्लो: One round bamboo tray with bananas, a coconut, a stalk of sugarcane and round fried sweets.
+- `garlic` Garlic / लसुन: One white bulb of garlic with two loose cloves beside it.
+- `gift` Gift / उपहार: One small box wrapped in plain paper and tied with a ribbon.
+- `ginger` Ginger / अदुवा: One knobbly piece of fresh ginger root.
+- `glasses` Glasses / चस्मा: One pair of round eyeglasses, open, seen from the front.
+- `goat` Goat / बाख्रा: One friendly brown and white goat, standing, seen from the side.
+- `goat-shed` Goat shed / बाख्राको खोर: A small village goat shed with a tin roof and an open wooden gate, in evening light. No goats in it and no writing.
+- `grandmother` Grandmother / हजुरआमा: An old woman with white hair in a bun, glasses, a shawl and a walking stick, smiling. Full figure, facing front.
+- `grass-bundle` Bundle of grass / घाँसको मुठा: One hand-sized bundle of fresh green grass tied in the middle.
+- `green-crayon` Green crayon / हरियो क्रेयोन: One wax crayon in plain, strong green, lying at a slant beside a short thick scribble of the same green. Same shape and size as the other crayons. No letters.
+- `guava` Guava / अम्बा: One whole green guava with a leaf.
+- `hand` Hand / हात: One open human hand, palm forward, five fingers.
+- `hand-span` Hand span / बित्ता: One child's hand seen from above, fingers stretched wide, thumb pointing left and little finger pointing right. Copies in a row must touch, thumb to little finger, with no gap.
+- `handkerchief` Handkerchief / रुमाल: One red cotton handkerchief held out flat by two corners.
+- `happy-face` Happy face / मन परेको अनुहार: The simple round face of a child with a big smile and bright eyes, licking the lips. No writing.
+- `honey` Honey / मह: One glass jar of golden honey with a wooden dipper. No label.
+- `house` House / घर: One small house with a door, a window and a tin roof, seen from the front.
+- `hundred-rupee-note` Hundred-rupee note / एक सय रुपियाँको नोट: A simplified drawing of Nepal's hundred rupee note, not a copy of the real one: mainly green, with a one-horned rhino on it and a large clear blank space for the numeral. No writing, no portrait.
+- `iron` Clothes iron / इस्त्री: One electric clothes iron standing upright, its cord neatly coiled and not plugged in.
+- `kettle` Kettle / किट्ली: One dented metal tea kettle with a spout and handle.
+- `kite` Kite / चङ्गा: One simple diamond-shaped paper kite lying flat, with a spool of thread beside it. No letters.
+- `kite-loose` Kite on a loose string / खुकुलो धागोको चङ्गा: A small paper kite sagging low over an open field. Its string hangs in one big, clear, thick curve down to a stick in the ground. No people, wires or trees.
+- `kite-tight` Kite on a tight string / तन्किएको धागोको चङ्गा: The same kite high over the same field. Its string is one perfectly straight, thick slanting line down to the same stick. No people, wires or trees.
+- `laddu` Laddu / लड्डु: One round yellow laddu.
+- `leaf` Leaf / पात: One broad green leaf, seen from above, with clear veins.
+- `lemon` Lemon / कागती: One small round lemon of the kind sold in Nepal (kagati), yellow-green, with one leaf, beside a cut half that shows the juicy inside.
+- `letter` Letter / चिठी: One plain paper envelope with a blank stamp in the corner and a folded page showing from the top. No writing.
+- `lips` Lips / ओठ: One pair of smiling human lips, closed, nothing else.
+- `lizard` Lizard / छेपारो: One brown garden lizard with a long tail, seen from the side.
+- `lotus` Lotus / कमल: One open pink lotus flower on a round green leaf in water.
+- `marigold` Marigold / सयपत्री: One round orange marigold flower head, seen from the front.
+- `minibus` Small bus / सानो बस: A small, bright passenger bus seen from the side, door open. The windows are dark, so nobody inside can be seen. A clear plain space on its side for a numeral label. No writing.
+- `mongoose` Mongoose / न्याउरी: One slim brown mongoose with a pointed nose and long tail, seen from the side.
+- `monkey` Monkey / बाँदर: One brown monkey hanging by one arm from a branch, with a long curled tail, looking cheeky.
+- `monkey-shadow` Monkey shadow / बाँदरको छाया: A paper-puppet shadow on a plain, softly lit wall: a monkey hanging by one arm from a branch, with a long curled tail. Solid black, nothing else, no writing.
+- `moon` Moon / जून: A full moon in a dark blue sky.
+- `morning` Morning / बिहान: A village yard in the morning: the sun half up behind hills, pale pink and yellow sky, a rooster crowing on a wall. No people, no writing.
+- `mother` Mother / आमा: A woman of about 35, head to knees, smiling, in a plain kurta and shawl. Clearly a grown-up, so she is not taken for the older sister.
+- `mushroom` Mushroom / च्याउ: One brown and white mushroom growing in grass.
+- `name-tag` Name tag / नामको कार्ड: A blank card on a loop of string, with one small smiling face drawn on it. No letters.
+- `night` Night / राति: The same yard at night: dark blue sky, moon and stars, the window dark, a dog curled up asleep. No people, no writing.
+- `nose` Nose / नाक: One human nose, seen from the front, nothing else.
+- `older-brother` Older brother / दाजु: A boy of about 14 in a school shirt, sitting in a wheelchair with a football on his lap, grinning. Clearly a teenager.
+- `older-sister` Older sister / दिदी: A girl of about fifteen in a school shirt and skirt, two long plaits, a school bag on her back. Clearly younger than the mother. Full figure, facing front.
+- `one-finger` One / एक: A child’s hand held up with only the first finger raised.
+- `one-mango-in-basket` One mango in a basket / एउटा आँप भएको डालो: The same open basket seen from slightly above, with exactly one mango inside.
+- `one-rupee-coin` One-rupee coin / एक रुपियाँको सिक्का: A simplified small round golden coin with a clear blank centre for the numeral. No writing.
+- `orange` Orange / सुन्तला: One round, ripe orange with a short stem and one green leaf.
+- `padlock` Padlock / ताला: One closed metal padlock, no key.
+- `paper` Paper / कागज: One blank white sheet of paper with one corner curled up. No writing.
+- `paper-star` Paper star / कागजको तारा: One large five-pointed paper star lantern, glowing.
+- `passenger` Passenger / यात्रु: One ordinary passenger standing with a cloth bag, seen from the front, plain everyday clothes. If copies can vary, vary age, clothes and sex, and let one use a wheelchair or a crutch.
+- `peach` Peach / आरु: One pinkish-yellow peach with a clear crease down the side and a leaf. It must not look like the guava.
+- `pear` Pear / नासपाती: One round brownish-yellow pear with a short stalk. It must not look like the guava or the peach.
+- `pen` Pen / कलम: One simple blue pen with its cap off, lying at a slant.
+- `pencil` Pencil / पेन्सिल: One plain yellow pencil, sharpened, the same size and colour as those in the bundle. No letters.
+- `pencil-bundle` Bundle of ten pencils / दश पेन्सिलको मुठा: Exactly ten plain yellow pencils side by side in one flat row, all ten easy to count, tied with a red thread. No letters.
+- `phone` Phone / फोन: One plain smartphone, held upright, the camera side facing us. No logo or letters.
+- `photo-album` Photo album / फोटो एल्बम: One open photo album with blank pages and a few loose photos face down beside it. No writing.
+- `pickle-jar` Pickle jar / अचारको बोतल: One glass jar full of orange-red pickle, with a lid and a clear blank label on the front for a numeral. No writing.
+- `picture-note` Picture note / चित्रको चिठी: A sheet of paper with a child’s simple pencil drawing: a house, a sun, a winding river, an orange and an upright stick. No letters.
+- `plastic-bag` Plastic bag / प्लास्टिकको झोला: One thin, crumpled plastic carrier bag, empty. No letters.
+- `playground` Playground / खेल्ने चौर: A flat, open grassy ground with two bamboo goal posts. No people, no ball, no buildings.
+- `pomegranate` Pomegranate / अनार: One whole red pomegranate with its little crown on top.
+- `potato` Potato / आलु: One round brown potato.
+- `prize` Prize / इनाम: One small golden prize cup with two handles and a ribbon tied on it. No writing.
+- `pumpkin` Pumpkin / फर्सी: One round, ribbed orange pumpkin with a short stalk.
+- `puppy` Puppy / छाउरो: One small brown puppy sitting on the ground, facing front.
+- `puppy-beside-basket` Puppy beside a basket / डालोको छेउको छाउरो: The same puppy sitting on the ground right beside the same empty bamboo basket, close but not touching.
+- `puppy-beside-box` Puppy beside a box / बाकसको छेउको छाउरो: The same puppy sitting on the ground right beside the same empty cardboard box, close but not touching.
+- `puppy-in-basket` Puppy in a basket / डालोभित्रको छाउरो: The same puppy sitting inside a low, round bamboo basket, head and front paws showing over the rim.
+- `puppy-in-box` Puppy in a box / बाकसभित्रको छाउरो: One small brown puppy sitting inside an open cardboard box. The front of the box is cut low, so its head and chest show, with box walls clearly behind it and on both sides.
+- `puppy-on-basket` Puppy on a basket / डालोमाथिको छाउरो: The same bamboo basket turned upside down, with the same puppy sitting on top of it.
+- `puppy-on-box` Puppy on a box / बाकसमाथिको छाउरो: The same puppy standing on top of the same box. The box is closed, so it is clear that nothing is around the puppy.
+- `quiet-child` Quiet child / चुप लागेको बच्चा: A child of about six in a school shirt, from the waist up, one finger on closed lips. The same child, clothes and plain ground as in the other three pictures of this set, so only the action differs.
+- `quilt` Quilt with holes / प्वाल परेको सिरक: A bright patchwork quilt hanging flat. Three patches are missing and show as plain dark holes: an ordinary triangle, a long thin triangle, and a square standing on one corner. No circle.
+- `rabbit` Rabbit / खरायो: One white rabbit with long ears, sitting, seen from the side.
+- `radio` Radio / रेडियो: One small portable radio with a round speaker, a dial and a raised aerial. No letters or numbers.
+- `radish` White radish / मुला: One long white radish with its green leaves on.
+- `rainbow` Rainbow / इन्द्रेणी: A clear rainbow over green hills and a few tin roofs just after rain. The red band is on the outside (top). No writing.
+- `rainbow-drawing` Drawing of a rainbow / इन्द्रेणीको चित्र: A child's crayon drawing on white paper: a rainbow with four thick bands, from the outside red, yellow, green, blue. Under it a small red rose, a yellow banana and a green leaf. No writing.
+- `rainy-day` Rainy day / पानी परेको दिन: The same field and house in steady rain: clear drops falling, puddles on the ground, tree upright.
+- `rainy-school` School in the rain / पानी परेको विद्यालय: A small school with a tin roof, seen from inside a classroom window. Heavy rain falls on an empty grassy yard. No writing anywhere.
+- `rectangle` Rectangle / आयत: One flat rectangle of plain cloth, twice as wide as it is tall.
+- `red-crayon` Red crayon / रातो क्रेयोन: One wax crayon in plain, strong red, lying at a slant beside a short thick scribble of the same red. Same shape and size as the other crayons. No letters.
+- `red-stick` Red stick / रातो लट्ठी: One plain straight red wooden stick lying at a slant. One end goes out of the picture, so its length cannot be seen.
+- `rhino` Rhinoceros / गैँडा: One grey one-horned rhinoceros, standing, seen from the side, with the horn on its nose clear to see.
+- `rice-plate` Plate of food / खानाको थाल: One steel plate with rice, a small bowl of dal and some greens, seen from slightly above.
+- `river` River / खोला: One blue river winding through green land, seen from above, with two clear smooth bends.
+- `roof` Roof / छाना: The sloping tin roof of a small house, drawn large. Only the top of the wall shows below it.
+- `rose` Red rose / रातो गुलाफ: One open, bright red rose with a very short stem. No leaves, so that red is the only strong colour.
+- `roti` Roti / रोटी: One round flat roti with brown spots on a plate, seen from above.
+- `round-line` Round line / गोलो रेखा: One thick line that goes round and closes into a circle, empty inside.
+- `salt` Salt / नुन: A small heap of white salt on a dark plate, with a little spoon.
+- `samosa` Samosa / समोसा: One golden samosa seen straight from the front, its outline a clear triangle.
+- `sapling` Sapling / बिरुवा: One small tree sapling with four green leaves, its roots in a little ball of soil.
+- `scarecrow` Scarecrow / बुख्याचा: A friendly straw scarecrow in an old shirt, on a pole. The round cloth face is blank: no eyes, ears, nose or mouth.
+- `school-bag` School bag / स्कुल झोला: One plain blue school backpack, zipped up, no words or logo.
+- `school-gate` School gate / विद्यालयको ढोका: An open school gate with a path leading up to a small tin-roofed school. No people and no writing.
+- `school-yard` School yard / विद्यालयको चौर: A small school with a tin roof and a grassy yard. One child stands alone under a tree. A ball lies on the grass. No writing anywhere.
+- `seedling` Seedling / बेर्ना: One small green vegetable seedling with four leaves in a little ball of soil.
+- `seven-fingers` Seven fingers / सात औँला: A child's two hands side by side: one open with five fingers up, the other with two fingers up. No letters or numerals. Same hands and style in all pictures of this set.
+- `sewai` Bowl of sewai / सेवईको कचौरा: One bowl of sweet milky vermicelli with raisins and nuts, seen from slightly above.
+- `shopping-bag` Shopping bag / झोला: A cloth shopping bag lying on its side, tipped over, open end facing us, empty.
+- `sitting-child` Child sitting / बसेको बच्चा: A child of about six in a school shirt, sitting cross-legged on the ground, hands on knees. The same child, clothes and plain ground as in the other three pictures of this set, so only the action differs.
+- `six-fingers` Six fingers / छ औँला: A child's two hands side by side: one open with five fingers up, the other with only one finger up. No letters or numerals. Same hands and style in all pictures of this set.
+- `slanted-line` Slanting straight line / ढल्किएको सिधा रेखा: One thick, perfectly straight line leaning to the right. Nothing else.
+- `slipper` Slipper / चप्पल: One plain rubber slipper, seen from above.
+- `slippers` Slippers / चप्पल: One pair of plain rubber slippers side by side.
+- `snack-packet` Empty noodle packet / चाउचाउको खाली खोल: One empty, crumpled, shiny plastic snack packet. No letters or logo.
+- `snail` Snail / शङ्खेकिरो: One small brown snail with a round shell, smiling, seen from the side.
+- `snail-shell` Snail hidden in its shell / खोलभित्र लुकेको शङ्खेकिरो: The same round brown shell as the snail picture, with the snail fully hidden inside. Seen from above, about the size and colour of the stone, so it is easily taken for one.
+- `socks` Socks / मोजा: One pair of striped woollen socks.
+- `spans-overlapping` Hand spans overlapping / खप्टिएका बित्ता: The same brown stick with three child's hand spans along it, each hand lying half on top of the one before.
+- `spans-touching` Hand spans touching / जोडिएका बित्ता: A brown stick lying flat with three child's hand spans along it from its left end, each touching the next, thumb to little finger.
+- `spans-with-gaps` Hand spans with gaps / खाली ठाउँ छोडिएका बित्ता: The same brown stick with three child's hand spans along it and a wide empty gap between each hand and the next.
+- `square` Square / वर्ग: One flat square of plain cloth, resting on one side.
+- `squirrel` Squirrel / लोखर्के: One small striped squirrel with a bushy tail, on a branch.
+- `standing-child` Child standing / उभिएको बच्चा: A child of about six in a school shirt, standing still and straight, arms at the sides, feet together. The same child, clothes and plain ground as in the other three pictures of this set, so only the action differs.
+- `star` Star / तारा: One bright yellow star in a dark blue sky.
+- `stone` Stone / ढुङ्गा: One smooth, round, brown stone.
+- `straight-line` Straight line / सिधा रेखा: One thick, perfectly straight line lying flat from left to right. Nothing else.
+- `sugarcane` Sugarcane / उखु: Three cut stalks of sugarcane lying together, with clear joints and a few leaves.
+- `sun` Sun / घाम: One warm yellow sun just above a low hill, with soft rays. No face.
+- `sunny-day` Sunny day / घाम लागेको दिन: An open field with a tin-roofed house under a clear blue sky and bright sun; sharp shadows, tree upright and still.
+- `sweet-box-10` Full sweet box / भरिएको बट्टा: The same box of ten places, completely full: ten laddus, five in each row.
+- `sweet-box-7` Sweet box with seven / सात लड्डु भएको बट्टा: An open flat sweet box seen from above, with ten round places in two rows of five. Exactly seven hold one round yellow laddu each: five in the top row, two in the bottom row. Three places are clearly empty. No writing.
+- `sweet-box-8` Sweet box with eight / आठ लड्डु भएको बट्टा: The same box of ten places with exactly eight laddus: five in the top row, three in the bottom row. Two places are clearly empty.
+- `sweet-box-9` Sweet box with nine / नौ लड्डु भएको बट्टा: The same box of ten places with exactly nine laddus: five in the top row, four in the bottom row. One place is clearly empty.
+- `swing` Swing / पिङ: A rope swing with a wooden seat, hanging from bamboo poles. Nobody on it.
+- `tabla` Tabla / तबला: A pair of small hand drums, one a little bigger than the other, standing side by side.
+- `table` Table / टेबुल: One plain wooden table with four legs and nothing on it.
+- `teacher` Teacher / शिक्षक: A man standing beside a blank blackboard with an open book in one hand and chalk in the other. No writing.
+- `telephone` Telephone / टेलिफोन: One plain desk telephone with its handset resting on top. No numbers or writing.
+- `ten-rupee-note` Ten-rupee note / दश रुपियाँको नोट: A simplified drawing of Nepal's ten rupee note, not a copy of the real one: mainly brown and pink, with a blackbuck on it and a large clear blank space for the numeral. No writing, no portrait.
+- `thin-triangle` Long thin triangle / लामो पातलो त्रिभुज: One flat, long, narrow triangle of plain cloth lying slightly tilted. Its three corners are easy to see.
+- `three-mangoes-in-basket` Three mangoes in a basket / तीन वटा आँप भएको डालो: The same open basket seen from slightly above, with exactly three mangoes inside, none hidden.
+- `tiger` Tiger / बाघ: One orange tiger with bold black stripes, walking, seen from the side, mouth a little open. Strong, not frightening.
+- `tiger-shadow` Tiger shadow / बाघको छाया: A paper-puppet shadow on a plain, softly lit wall: a tiger walking, seen from the side, with a long thick tail, round ears, heavy paws and white cut-out stripes. Solid black, nothing else, no writing.
+- `tika-and-jamara` Tika and jamara / टीका र जमरा: One brass plate with red rice tika and a bunch of long yellow barley shoots.
+- `tilted-square` Square on its corner / कुनामा उभिएको वर्ग: One flat square of plain cloth turned so that it stands on one corner.
+- `toilet` Toilet / शौचालय: A small, clean school toilet block with two closed doors and a ramp, a water bucket beside it. No writing or symbols.
+- `tomato` Tomato / गोलभेँडा: One round red tomato with a small green star of leaves on top.
+- `toothbrush` Toothbrush / दाँत माझ्ने ब्रस: One toothbrush with a little toothpaste on the bristles, lying at a slant.
+- `torch` Torch / टर्च: One hand torch, switched on, with a beam of light coming from it.
+- `tortoise` Tortoise / कछुवा: One friendly tortoise with a patterned shell, walking, seen from the side.
+- `toy-car` Toy car / खेलौना गाडी: One small bright toy car, seen from the side. No letters.
+- `tree` Tree / रुख: One big leafy tree with a thick trunk, rooted in the ground.
+- `triangle` Triangle / त्रिभुज: One flat triangle of plain cloth with three equal sides, resting on one side.
+- `twenty-rupee-note` Twenty-rupee note / बिस रुपियाँको नोट: A simplified drawing of Nepal's twenty rupee note, not a copy of the real one: mainly orange, with a swamp deer on it and a large clear blank space for the numeral. No writing, no portrait.
+- `two-rupee-coin` Two-rupee coin / दुई रुपियाँको सिक्का: A simplified round golden coin, a little larger than the one-rupee coin, with a clear blank centre for the numeral. No writing.
+- `umbrella` Umbrella / छाता: One open umbrella with a curved handle like a hook.
+- `uphill-road` Uphill road / उकालो: A narrow road climbing steeply up a green hillside, seen from the bottom.
+- `upside-down-triangle` Triangle pointing down / उल्टो त्रिभुज: One flat triangle of plain cloth with one corner pointing straight down.
+- `vegetable-bed` Vegetable bed / तरकारीको ड्याङ: A freshly dug vegetable bed beside a small house, brown and empty, with a little spade and a tray of green seedlings at its edge. No people and no writing.
+- `vegetable-peel` Vegetable peels / तरकारीका बोक्रा: A small heap of potato and radish peels and bean ends.
+- `walking-child` Child walking towards us / यता आउँदै गरेको बच्चा: A child of about six in a school shirt, walking straight towards us, one foot forward, smiling. The same child, clothes and plain ground as in the other three pictures of this set, so only the action differs.
+- `walking-stick` Walking stick / टेक्ने लट्ठी: One old brown wooden walking stick with a curved handle and a crack in the middle, lying at a slant. One end goes out of the picture, so its length cannot be seen.
+- `walnut` Walnut / ओखर: One whole brown walnut with a wrinkled shell, and half of one beside it showing the nut.
+- `water-bottle` Bottle / बोतल: One small steel drinking bottle with a lid.
+- `water-bucket` Bucket of water / पानीको बाल्टिन: One bucket full of clear water with a small mug hooked on its rim.
+- `water-glass` Glass of water / पानीको गिलास: One steel tumbler full of water.
+- `water-pot` Water pot / गाग्री: One round copper water pot with a narrow neck.
+- `water-tap` Water tap / धारा: A village standpipe on a small stone base, with water running from it.
+- `watermelon` Watermelon / तरबुजा: One round green watermelon with a red slice beside it.
+- `wavy-line` Wavy line / बाङ्गोटिङ्गो रेखा: One thick line with three smooth waves. No sharp corners. Nothing else.
+- `well` Well / इनार: One round stone well with a rope and a bucket on its rim.
+- `windy-day` Windy day / हावा चलेको दिन: The same field and house: the tree bends hard to one side, leaves fly past, washing streams out on a line. Pale sky, dry ground, no sun showing.
+- `yellow-crayon` Yellow crayon / पहेँलो क्रेयोन: One wax crayon in plain, strong yellow, lying at a slant beside a short thick scribble of the same yellow. Same shape and size as the other crayons. No letters.
+- `yellow-stick` Yellow stick / पहेँलो लट्ठी: One plain straight yellow wooden stick lying at a slant. One end goes out of the picture, so its length cannot be seen.
+- `younger-brother` Younger brother / भाइ: A small boy of about four in shorts and a T-shirt, holding a toy ball. Full figure, facing front.
+- `younger-sister` Younger sister / बहिनी: A small girl of about 3 in a red frock and slippers.
+- `yuck-face` Yuck face / मन नपरेको अनुहार: The same simple round face as happy-face, but with screwed-up eyes, a wrinkled nose and the tongue a little out. Funny, not sad or angry.
+
+## Models
+- `in-and-out`: One thing and one open container on the ground, drawn like the puppy and box in this lesson's pictures. The child drags the thing anywhere. Once let go inside the container it counts as inside; beside it or on its rim counts as outside. If it lands in the place asked for, the finding is spoken. If not, it stays where it was put and the ask is said again. Settings: thing, container, start (inside or outside) and goal (inside or outside).

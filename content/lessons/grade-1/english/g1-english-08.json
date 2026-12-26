@@ -1,0 +1,505 @@
+{
+  "format": 1,
+  "id": "g1-english-08",
+  "chapterId": "g1-english-08",
+  "topics": [
+    "g1-english-08-01"
+  ],
+  "grade": 1,
+  "subject": "english",
+  "title": {
+    "en": "Hello! Who is calling?",
+    "ne": "हेलो! को बोल्दै छ?"
+  },
+  "goal": {
+    "en": "Understand and say four job words in English: farmer, doctor, teacher, driver.",
+    "ne": "चार कामका अङ्ग्रेजी शब्द बुझ्ने र भन्ने: किसान, डाक्टर, शिक्षक, ड्राइभर।"
+  },
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "en",
+  "things": {
+    "cup-phone": {
+      "en": "Cup telephone",
+      "ne": "कपको फोन",
+      "describe": "Two paper cups joined by a long string pulled tight, as a toy telephone. No writing."
+    },
+    "farmer": {
+      "en": "Farmer",
+      "ne": "किसान",
+      "describe": "A man in a work shirt and topi standing in a field with a hoe on his shoulder and a basket of corn at his feet."
+    },
+    "doctor": {
+      "en": "Doctor",
+      "ne": "डाक्टर",
+      "describe": "A woman in a white coat with a stethoscope round her neck, smiling."
+    },
+    "teacher": {
+      "en": "Teacher",
+      "ne": "शिक्षक",
+      "describe": "A man standing beside a blank blackboard with an open book in one hand and chalk in the other. No writing."
+    },
+    "driver": {
+      "en": "Driver",
+      "ne": "ड्राइभर",
+      "describe": "A woman sitting at a big steering wheel in the open door of a small bus, both hands on the wheel. No writing."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [
+        {
+          "thing": "cup-phone"
+        }
+      ],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Showing off something made with own hands.",
+          "en": "Look! We made a phone from cups!",
+          "ne": "हेर! हामीले कपको फोन बनायौँ!"
+        },
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "From far away, a hollow voice in a paper cup.",
+          "all": "Hello, hello! Good morning!"
+        },
+        {
+          "face": "hush",
+          "act": "Hand over the cup, sharing the game.",
+          "en": "{friend} is playing grown-ups. Guess who it is!",
+          "ne": "{friend} ठूलो मान्छे बनेर बोल्छ रे। को हो, चिनौँ!"
+        }
+      ]
+    },
+    {
+      "id": "first-two",
+      "type": "example",
+      "help": "show",
+      "say": [
+        {
+          "face": "warm",
+          "act": "Fond, looking out at the fields.",
+          "en": "One of them grows our food.",
+          "ne": "एक जना खेतमा अन्न फलाउने किसान।"
+        },
+        {
+          "face": "warm",
+          "act": "A hand on the forehead, as if checking for fever.",
+          "en": "One helps us when we are ill.",
+          "ne": "अर्को बिरामी जाँच्ने डाक्टर।"
+        }
+      ],
+      "lines": [
+        {
+          "thing": "farmer",
+          "say": {
+            "by": "friend",
+            "face": "glad",
+            "act": "A deep, cheerful, out-of-doors voice. Lean on \"farmer\".",
+            "all": "Hello! I’m a farmer."
+          }
+        },
+        {
+          "thing": "doctor",
+          "say": {
+            "by": "friend",
+            "face": "warm",
+            "act": "A calm, careful grown-up voice. Lean on \"doctor\".",
+            "all": "Hello! I’m a doctor."
+          }
+        }
+      ]
+    },
+    {
+      "id": "farmer",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "curious",
+          "act": "Cup pressed to the ear, eyes wide.",
+          "en": "A call! Who is it? Touch.",
+          "ne": "फोन आयो! को होला? छोएर देखाऊ।"
+        }
+      ],
+      "ask": {
+        "by": "friend",
+        "face": "glad",
+        "act": "The big out-of-doors voice, a little breathless. Lean on \"farmer\".",
+        "all": "Hello! I’m a farmer. Good morning!"
+      },
+      "options": [
+        {
+          "id": "doctor",
+          "thing": "doctor",
+          "reply": {
+            "face": "warm",
+            "act": "Listening at the cup again, then shaking the head.",
+            "en": "That is a doctor. The caller grows our food.",
+            "ne": "उहाँ त डाक्टर। फोन गर्ने त किसान हुनुहुन्छ।"
+          }
+        },
+        {
+          "id": "farmer",
+          "thing": "farmer",
+          "right": true,
+          "reply": {
+            "face": "glad",
+            "act": "Waving at the far end of the string.",
+            "all": "Hello, farmer! Good morning!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "next-two",
+      "type": "example",
+      "help": "show",
+      "say": [
+        {
+          "face": "glad",
+          "act": "Sitting up straight, as if class had begun.",
+          "en": "Another one helps us learn.",
+          "ne": "अर्को, हामीलाई पढाउने शिक्षक।"
+        },
+        {
+          "face": "glad",
+          "act": "Rocking as if on a bumpy road.",
+          "en": "And this one drives the bus.",
+          "ne": "अनि, बस चलाउने ड्राइभर।"
+        }
+      ],
+      "lines": [
+        {
+          "thing": "teacher",
+          "say": {
+            "by": "friend",
+            "face": "warm",
+            "act": "A clear, patient classroom voice. Lean on \"teacher\".",
+            "all": "Hello! I’m a teacher."
+          }
+        },
+        {
+          "thing": "driver",
+          "say": {
+            "by": "friend",
+            "face": "glad",
+            "act": "A loud, jolly voice over an engine. Lean on \"driver\".",
+            "all": "Hello! I’m a driver."
+          }
+        }
+      ]
+    },
+    {
+      "id": "act",
+      "type": "do",
+      "help": "together",
+      "show": [
+        {
+          "thing": "farmer"
+        },
+        {
+          "thing": "doctor"
+        },
+        {
+          "thing": "teacher"
+        },
+        {
+          "thing": "driver"
+        }
+      ],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Jumping up, rolling up sleeves.",
+          "en": "Let’s be them! Say it, and act it.",
+          "ne": "अब हामी पनि बनौँ! भन, अनि नक्कल गर।"
+        },
+        {
+          "face": "glad",
+          "act": "Hearty, a swing of the hoe in it. A gap for the child.",
+          "all": "I’m a farmer!"
+        },
+        {
+          "face": "glad",
+          "act": "Digging, with a small puff.",
+          "en": "Dig the field.",
+          "ne": "खेत खनेजस्तो गर।"
+        },
+        {
+          "face": "warm",
+          "act": "Gentle, a gap for the child.",
+          "all": "I’m a doctor!"
+        },
+        {
+          "face": "hush",
+          "act": "Listening to a pretend heartbeat.",
+          "en": "Listen to a heart. Bump, bump!",
+          "ne": "मुटुको आवाज सुनेजस्तो गर। ढुकढुक!"
+        },
+        {
+          "face": "warm",
+          "act": "Proper and proud, a gap for the child.",
+          "all": "I’m a teacher!"
+        },
+        {
+          "face": "warm",
+          "act": "Turning a big pretend page.",
+          "en": "Open a book.",
+          "ne": "किताब खोलेजस्तो गर।"
+        },
+        {
+          "face": "glad",
+          "act": "Over the noise of the engine, a gap for the child.",
+          "all": "I’m a driver!"
+        },
+        {
+          "face": "glad",
+          "act": "Leaning into a bend.",
+          "en": "Turn the wheel. Beep, beep!",
+          "ne": "बस चलाएजस्तो गर। पिँ पिँ!"
+        }
+      ]
+    },
+    {
+      "id": "driver",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "urgent",
+          "act": "Snatching up the cup.",
+          "en": "Another call! Who is it now?",
+          "ne": "फेरि फोन! अब को होला?"
+        }
+      ],
+      "ask": {
+        "by": "friend",
+        "face": "glad",
+        "act": "Bumping along, jolly. Lean on \"driver\". No horn sound.",
+        "all": "Hello! I’m a driver. Let’s go!"
+      },
+      "options": [
+        {
+          "id": "driver",
+          "thing": "driver",
+          "right": true,
+          "reply": {
+            "face": "glad",
+            "act": "Bag on, ready to hop aboard.",
+            "all": "Hello, driver! Let’s go!"
+          }
+        },
+        {
+          "id": "teacher",
+          "thing": "teacher",
+          "reply": {
+            "face": "warm",
+            "act": "Thinking of the classroom, then pointing along the road.",
+            "en": "That is a teacher. Who drives the bus?",
+            "ne": "उहाँ त पढाउने शिक्षक। बस चलाउने को हुनुहुन्छ?"
+          }
+        },
+        {
+          "id": "farmer",
+          "thing": "farmer",
+          "reply": {
+            "face": "warm",
+            "act": "Hoe on the shoulder for a second, then hands on a wheel.",
+            "en": "That is a farmer. Who drives the bus?",
+            "ne": "उहाँ त किसान। बस चलाउने को हुनुहुन्छ?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        "alone"
+      ],
+      "ask": {
+        "by": "friend",
+        "face": "warm",
+        "act": "A tidy grown-up voice. Say the job plainly, with no extra hint.",
+        "all": "Good morning! I’m a teacher."
+      },
+      "options": [
+        {
+          "id": "farmer",
+          "thing": "farmer",
+          "reply": {
+            "face": "warm",
+            "act": "A look out to the field, then back to the blackboard.",
+            "en": "That is a farmer. Who helps us learn?",
+            "ne": "उहाँ त किसान। हामीलाई पढाउने को हुनुहुन्छ?"
+          }
+        },
+        {
+          "id": "driver",
+          "thing": "driver",
+          "reply": {
+            "face": "warm",
+            "act": "Hands on the wheel, then turning a page.",
+            "en": "That is a driver. Who helps us learn?",
+            "ne": "उहाँ त ड्राइभर। हामीलाई पढाउने को हुनुहुन्छ?"
+          }
+        },
+        {
+          "id": "teacher",
+          "thing": "teacher",
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "face": "curious",
+          "act": "This caller sounds worried. Leaning in to listen.",
+          "en": "Oh, who does {friend} want?",
+          "ne": "ए, {friend}लाई को चाहिएछ?"
+        }
+      ],
+      "ask": {
+        "by": "friend",
+        "face": "urgent",
+        "act": "A croaky, pretend-poorly voice, more funny than sad. Say the job plainly.",
+        "all": "Hello! I want a doctor, please!"
+      },
+      "options": [
+        {
+          "id": "teacher",
+          "thing": "teacher",
+          "reply": {
+            "face": "warm",
+            "act": "Closing the book gently, then a hand on the forehead.",
+            "en": "That is a teacher. Who helps ill people?",
+            "ne": "उहाँ त शिक्षक। बिरामी जाँच्ने को हुनुहुन्छ?"
+          }
+        },
+        {
+          "id": "doctor",
+          "thing": "doctor",
+          "right": true
+        },
+        {
+          "id": "farmer",
+          "thing": "farmer",
+          "reply": {
+            "face": "warm",
+            "act": "Offering a pretend cob of corn, then thinking again.",
+            "en": "That is a farmer. Who helps ill people?",
+            "ne": "उहाँ त किसान। बिरामी जाँच्ने को हुनुहुन्छ?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "ask": {
+        "face": "curious",
+        "act": "Speaking into the cup now, looking for someone in the fields. Say the job plainly.",
+        "all": "Hello! Where is the farmer?"
+      },
+      "options": [
+        {
+          "id": "farmer",
+          "thing": "farmer",
+          "right": true
+        },
+        {
+          "id": "driver",
+          "thing": "driver",
+          "reply": {
+            "face": "warm",
+            "act": "Beeping past the field and waving.",
+            "en": "That is a driver. Who works in the field?",
+            "ne": "उहाँ त ड्राइभर। खेतमा काम गर्ने को हुनुहुन्छ?"
+          }
+        },
+        {
+          "id": "doctor",
+          "thing": "doctor",
+          "reply": {
+            "face": "warm",
+            "act": "A polite nod to the white coat, then a look at the corn.",
+            "en": "That is a doctor. Who works in the field?",
+            "ne": "उहाँ त डाक्टर। खेतमा काम गर्ने को हुनुहुन्छ?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "thing": "cup-phone",
+      "groups": [
+        1
+      ],
+      "say": [
+        {
+          "face": "hush",
+          "act": "The string is trembling, but the friend has let go of the other cup.",
+          "en": "Another call! But {friend} is here beside me.",
+          "ne": "फेरि फोन! तर {friend} त यहीँ छ।"
+        },
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Into a paper cup, enjoying the joke very much.",
+          "all": "Hello! Come and eat your food!"
+        },
+        {
+          "face": "glad",
+          "act": "Bursting out laughing, already running.",
+          "en": "It’s {elder}! We’re coming!",
+          "ne": "ए, {elder} पो! आयौँ, आयौँ!"
+        },
+        {
+          "face": "curious",
+          "act": "Making a phone out of thumb and little finger.",
+          "en": "Make a phone with your hand. Say who you are!",
+          "ne": "हातको फोन बनाऊ। को बन्छौ? भन:"
+        },
+        {
+          "face": "glad",
+          "act": "A grand grown-up voice, a giggle just behind it.",
+          "all": "Hello! I’m a doctor!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "Four jobs in one short sentence: “I’m a farmer.” Women and men do all of these jobs, and the English word stays the same.",
+      "ne": "एउटै छोटो वाक्यमा चार काम: farmer (किसान), doctor (डाक्टर), teacher (शिक्षक), driver (ड्राइभर)। यी सबै काम महिला र पुरुष दुवैले गर्छन्। अङ्ग्रेजी शब्द एउटै रहन्छ।"
+    },
+    "tryIt": {
+      "en": "Pretend to phone each other. One says “Hello! I’m a driver.” The other acts it. Add the jobs of people your child knows.",
+      "ne": "फोन गरेजस्तो गरेर खेल्नुहोस्। एक जनाले “Hello! I’m a driver.” भन्ने, अर्कोले त्यसैको नक्कल गर्ने। बच्चाले चिनेका मान्छेका काम पनि थप्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Nepali wording is a draft and needs a fluent check.",
+    "Next lessons: He is a pilot, She is a nurse (he and she); shopkeeper and other jobs; rice and curry (food words); vehicles.",
+    "The jobs are shown by two women and two men on purpose. Keep it so when they are drawn.",
+    "The friend plays all the callers, so no new voices are needed. The hollow cup sound can be added later, but the words must stay clear.",
+    "If the friend's look changes to an adult, the line about playing grown-ups needs a change."
+  ]
+}

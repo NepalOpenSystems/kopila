@@ -1,0 +1,296 @@
+{
+ "grade": 11,
+ "subject": "biology",
+ "title": {
+  "en": "Biology",
+  "ne": "जीव विज्ञान"
+ },
+ "status": "official",
+ "source": "CDC Secondary Curriculum, Part 3 (optional subjects), 2076 BS, https://giwmscdnone.gov.np/media/pdf_upload/Secondary%20Education%20Curriculum,2076%20Grade%2011-12%20Part%203%20(Optional%20Subject)_va9njcf.pdf",
+ "chapters": [
+  {
+   "id": "g11-biology-01",
+   "title": {
+    "en": "Biomolecules & Cell Biology"
+   },
+   "topics": [
+    {
+     "id": "g11-biology-01-01",
+     "title": {
+      "en": "Biomolecules"
+     }
+    },
+    {
+     "id": "g11-biology-01-02",
+     "title": {
+      "en": "Prokaryotic and eukaryotic cells"
+     }
+    },
+    {
+     "id": "g11-biology-01-03",
+     "title": {
+      "en": "Cell cycle and division"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-biology-02",
+   "title": {
+    "en": "Floral Diversity"
+   },
+   "topics": [
+    {
+     "id": "g11-biology-02-01",
+     "title": {
+      "en": "Classification"
+     }
+    },
+    {
+     "id": "g11-biology-02-02",
+     "title": {
+      "en": "Fungi"
+     }
+    },
+    {
+     "id": "g11-biology-02-03",
+     "title": {
+      "en": "Algae"
+     }
+    },
+    {
+     "id": "g11-biology-02-04",
+     "title": {
+      "en": "Bryophytes"
+     }
+    },
+    {
+     "id": "g11-biology-02-05",
+     "title": {
+      "en": "Pteridophytes"
+     }
+    },
+    {
+     "id": "g11-biology-02-06",
+     "title": {
+      "en": "Gymnosperms"
+     }
+    },
+    {
+     "id": "g11-biology-02-07",
+     "title": {
+      "en": "Angiosperms"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-biology-03",
+   "title": {
+    "en": "Introductory Microbiology"
+   },
+   "topics": [
+    {
+     "id": "g11-biology-03-01",
+     "title": {
+      "en": "Bacteria"
+     }
+    },
+    {
+     "id": "g11-biology-03-02",
+     "title": {
+      "en": "Cyanobacteria"
+     }
+    },
+    {
+     "id": "g11-biology-03-03",
+     "title": {
+      "en": "Viruses"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-biology-04",
+   "title": {
+    "en": "Ecology"
+   },
+   "topics": [
+    {
+     "id": "g11-biology-04-01",
+     "title": {
+      "en": "Ecosystems"
+     }
+    },
+    {
+     "id": "g11-biology-04-02",
+     "title": {
+      "en": "Food chains and webs"
+     }
+    },
+    {
+     "id": "g11-biology-04-03",
+     "title": {
+      "en": "Biogeochemical cycles"
+     }
+    },
+    {
+     "id": "g11-biology-04-04",
+     "title": {
+      "en": "Adaptation"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-biology-05",
+   "title": {
+    "en": "Vegetation"
+   },
+   "topics": [
+    {
+     "id": "g11-biology-05-01",
+     "title": {
+      "en": "Vegetation types of Nepal"
+     }
+    },
+    {
+     "id": "g11-biology-05-02",
+     "title": {
+      "en": "In-situ and ex-situ conservation"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-biology-06",
+   "title": {
+    "en": "Introduction to Biology"
+   },
+   "topics": [
+    {
+     "id": "g11-biology-06-01",
+     "title": {
+      "en": "Scope of biology"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-biology-07",
+   "title": {
+    "en": "Evolutionary Biology"
+   },
+   "topics": [
+    {
+     "id": "g11-biology-07-01",
+     "title": {
+      "en": "Origin of life"
+     }
+    },
+    {
+     "id": "g11-biology-07-02",
+     "title": {
+      "en": "Evidence and theories of evolution"
+     }
+    },
+    {
+     "id": "g11-biology-07-03",
+     "title": {
+      "en": "Human evolution"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-biology-08",
+   "title": {
+    "en": "Faunal Diversity"
+   },
+   "topics": [
+    {
+     "id": "g11-biology-08-01",
+     "title": {
+      "en": "Protozoa"
+     }
+    },
+    {
+     "id": "g11-biology-08-02",
+     "title": {
+      "en": "Animal phyla"
+     }
+    },
+    {
+     "id": "g11-biology-08-03",
+     "title": {
+      "en": "Earthworm"
+     }
+    },
+    {
+     "id": "g11-biology-08-04",
+     "title": {
+      "en": "Frog"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-biology-09",
+   "title": {
+    "en": "Biota and Environment"
+   },
+   "topics": [
+    {
+     "id": "g11-biology-09-01",
+     "title": {
+      "en": "Animal adaptation"
+     }
+    },
+    {
+     "id": "g11-biology-09-02",
+     "title": {
+      "en": "Behaviour"
+     }
+    },
+    {
+     "id": "g11-biology-09-03",
+     "title": {
+      "en": "Migration"
+     }
+    },
+    {
+     "id": "g11-biology-09-04",
+     "title": {
+      "en": "Pollution"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-biology-10",
+   "title": {
+    "en": "Conservation Biology"
+   },
+   "topics": [
+    {
+     "id": "g11-biology-10-01",
+     "title": {
+      "en": "Biodiversity"
+     }
+    },
+    {
+     "id": "g11-biology-10-02",
+     "title": {
+      "en": "Conservation areas"
+     }
+    },
+    {
+     "id": "g11-biology-10-03",
+     "title": {
+      "en": "IUCN categories"
+     }
+    }
+   ]
+  }
+ ]
+}

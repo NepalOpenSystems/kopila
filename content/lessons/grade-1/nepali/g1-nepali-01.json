@@ -1,0 +1,434 @@
+{
+  "format": 1,
+  "id": "g1-nepali-01",
+  "chapterId": "g1-nepali-01",
+  "grade": 1,
+  "subject": "nepali",
+  "title": {"en": "Come and eat!", "ne": "खान आऊ!"},
+  "goal": {"en": "Hear a family word in Nepali and find that person.", "ne": "परिवारका शब्द (आमा, बुबा, दिदी, भाइ, हजुरआमा) सुनेर को हो, चिन्ने।"},
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "ne",
+  "lines": {
+    "who-called": {
+      "face": "curious",
+      "act": "A guessing game with a friend. Hold back a giggle, and rise at the end of the question.",
+      "en": "Who did I call? Tap the picture.",
+      "ne": "मैले कसलाई बोलाएँ? चित्र छोऊ।"
+    },
+    "who-for": {
+      "face": "curious",
+      "act": "Hands full with a warm dish, looking round for the right person. Light and quick.",
+      "en": "Who is it for? Tap the picture.",
+      "ne": "कसलाई दिने? चित्र छोऊ।"
+    }
+  },
+  "things": {
+    "mother": {
+      "en": "Mother",
+      "ne": "आमा",
+      "describe": "A woman of about 35, head to knees, smiling, in a plain kurta and shawl. Clearly a grown-up, so she is not taken for the older sister."
+    },
+    "father": {
+      "en": "Father",
+      "ne": "बुबा",
+      "describe": "A man of about 40, head to knees, with a short moustache, a shirt and rolled-up sleeves. Clearly older than the older brother."
+    },
+    "older-sister": {
+      "en": "Older sister",
+      "ne": "दिदी",
+      "describe": "A girl of about fifteen in a school shirt and skirt, two long plaits, a school bag on her back. Clearly younger than the mother. Full figure, facing front."
+    },
+    "younger-brother": {
+      "en": "Younger brother",
+      "ne": "भाइ",
+      "describe": "A small boy of about four in shorts and a T-shirt, holding a toy ball. Full figure, facing front."
+    },
+    "grandmother": {
+      "en": "Grandmother",
+      "ne": "हजुरआमा",
+      "describe": "An old woman with white hair in a bun, glasses, a shawl and a walking stick, smiling. Full figure, facing front."
+    },
+    "cooking-pot": {"en": "Pot of rice", "ne": "भातको भाँडो", "describe": "A round metal cooking pot full of steaming white rice."},
+    "bowl": {"en": "Bowl", "ne": "कचौरा", "describe": "One small steel bowl, seen straight from the side, so what is inside cannot be seen."},
+    "water-glass": {"en": "Glass of water", "ne": "पानीको गिलास", "describe": "One steel tumbler full of water."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "cooking-pot", "count": 1}],
+      "say": [
+        "hello",
+        {
+          "face": "urgent",
+          "act": "Smelling the hot rice and hopping with hunger. Happy hurry, not worry.",
+          "en": "The rice is ready! Let’s call everyone.",
+          "ne": "भात पाक्यो! सबैलाई बोलाऔँ।"
+        }
+      ]
+    },
+    {
+      "id": "at-home",
+      "type": "example",
+      "help": "show",
+      "say": [
+        {
+          "face": "warm",
+          "act": "Tugging a friend by the sleeve to come and meet everybody.",
+          "en": "Look who is at home. Say it with me.",
+          "ne": "घरमा को-को हुनुहुन्छ, हेरौँ। मसँगै भन।"
+        }
+      ],
+      "lines": [
+        {
+          "thing": "mother",
+          "say": {
+            "face": "warm",
+            "act": "Fond and proud. Say the first word slowly, wait a moment for the child to repeat it, then the sentence.",
+            "all": "आमा। उहाँ आमा हुनुहुन्छ।"
+          }
+        },
+        {
+          "thing": "father",
+          "say": {"face": "glad", "act": "Bright, as if waving to him. A small wait after the first word.", "all": "बुबा। उहाँ बुबा हुनुहुन्छ।"}
+        },
+        {
+          "thing": "older-sister",
+          "say": {"face": "warm", "act": "Looking up to her, admiring. A small wait after the first word.", "all": "दिदी। उहाँ दिदी हुनुहुन्छ।"}
+        },
+        {
+          "thing": "younger-brother",
+          "say": {"face": "glad", "act": "Amused by the little one and his ball. A small wait after the first word.", "all": "भाइ। ऊ भाइ हो।"}
+        }
+      ]
+    },
+    {
+      "id": "call-mother",
+      "type": "choose",
+      "help": "together",
+      "say": [{"face": "glad", "act": "Hands round the mouth, calling across the yard. Loving, and long on the first word.", "all": "आमा! खान आउनुहोस्!"}],
+      "ask": "who-called",
+      "options": [
+        {
+          "id": "father",
+          "thing": "father",
+          "reply": {
+            "face": "shy",
+            "act": "Smiling at the mix-up, then clear on the last person.",
+            "en": "That is Father. I called Mother.",
+            "ne": "उहाँ बुबा हुनुहुन्छ। मैले आमालाई बोलाएँ।"
+          }
+        },
+        {
+          "id": "mother",
+          "thing": "mother",
+          "right": true,
+          "reply": {"face": "glad", "act": "Pleased to see her walking over.", "all": "आमा आउनुभयो!"}
+        },
+        {
+          "id": "older-sister",
+          "thing": "older-sister",
+          "reply": {
+            "face": "warm",
+            "act": "Friendly, as if pointing her out in a crowd, then clear on the last person.",
+            "en": "That is Older Sister. I called Mother.",
+            "ne": "उहाँ दिदी हुनुहुन्छ। मैले आमालाई बोलाएँ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "call-brother",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "glad",
+          "act": "Calling a small boy who is busy with his ball. Playful, coaxing, a little sing-song on his word.",
+          "all": "भाइ! खान आऊ!"
+        }
+      ],
+      "ask": "who-called",
+      "options": [
+        {
+          "id": "older-sister",
+          "thing": "older-sister",
+          "reply": {
+            "face": "warm",
+            "act": "Gentle, tasting the difference between the two words.",
+            "en": "That is Older Sister. I called Younger Brother.",
+            "ne": "उहाँ दिदी हुनुहुन्छ। मैले भाइलाई बोलाएँ।"
+          }
+        },
+        {
+          "id": "father",
+          "thing": "father",
+          "reply": {
+            "face": "shy",
+            "act": "Trying not to laugh at a grown man being called little brother.",
+            "en": "That is Father. I called Younger Brother.",
+            "ne": "उहाँ बुबा हुनुहुन्छ। मैले भाइलाई बोलाएँ।"
+          }
+        },
+        {
+          "id": "younger-brother",
+          "thing": "younger-brother",
+          "right": true,
+          "reply": {"face": "glad", "act": "Laughing as he comes running, ball and all.", "all": "भाइ आयो!"}
+        }
+      ]
+    },
+    {
+      "id": "one-more",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "grandmother", "count": 1}],
+      "say": [
+        {
+          "face": "hush",
+          "act": "Hand to the mouth, suddenly remembering someone dear.",
+          "en": "Oh! There is one more person.",
+          "ne": "ए! अर्को एक जना हुनुहुन्छ।"
+        },
+        {
+          "face": "warm",
+          "act": "Tender and respectful. Say the word slowly, wait for the child to repeat it, then the sentence.",
+          "all": "हजुरआमा। उहाँ हजुरआमा हुनुहुन्छ।"
+        }
+      ]
+    },
+    {
+      "id": "call-grandmother",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "warm",
+          "act": "Calling softly at her door, full of respect. Let the first half of the word be heard well.",
+          "all": "हजुरआमा! खान आउनुहोस्!"
+        }
+      ],
+      "ask": "who-called",
+      "options": [
+        {
+          "id": "grandmother",
+          "thing": "grandmother",
+          "right": true,
+          "reply": {"face": "glad", "act": "Soft and happy, making room for her to sit.", "all": "हजुरआमा आउनुभयो!"}
+        },
+        {
+          "id": "mother",
+          "thing": "mother",
+          "reply": {
+            "face": "curious",
+            "act": "Sharing a small discovery: the long word hides the short one. Slow on the long word.",
+            "en": "That is Mother. I called Grandmother.",
+            "ne": "उहाँ आमा हुनुहुन्छ। फेरि सुन: हजुरआमा।"
+          }
+        },
+        {
+          "id": "older-sister",
+          "thing": "older-sister",
+          "reply": {
+            "face": "warm",
+            "act": "Kind and easy, then slow and clear on the last person.",
+            "en": "That is Older Sister. I called Grandmother.",
+            "ne": "उहाँ दिदी हुनुहुन्छ। मैले हजुरआमालाई बोलाएँ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lentils",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "bowl", "count": 1}],
+      "say": ["alone", {"face": "warm", "act": "Passing a full bowl with both hands, careful not to spill.", "all": "यो दाल बुबालाई देऊ।"}],
+      "ask": "who-for",
+      "options": [
+        {
+          "id": "mother",
+          "thing": "mother",
+          "reply": {
+            "face": "warm",
+            "act": "Holding on to the bowl a moment, friendly.",
+            "en": "That is Mother. The lentils are for Father.",
+            "ne": "उहाँ आमा हुनुहुन्छ। दाल त बुबालाई दिने हो।"
+          }
+        },
+        {
+          "id": "younger-brother",
+          "thing": "younger-brother",
+          "reply": {
+            "face": "shy",
+            "act": "Picturing the little one behind such a big bowl, amused.",
+            "en": "That is Younger Brother. The lentils are for Father.",
+            "ne": "ऊ भाइ हो। दाल त बुबालाई दिने हो।"
+          }
+        },
+        {
+          "id": "father",
+          "thing": "father",
+          "right": true,
+          "reply": {"face": "glad", "act": "Satisfied, the bowl has landed safely.", "all": "बुबालाई दाल!"}
+        },
+        {
+          "id": "older-sister",
+          "thing": "older-sister",
+          "reply": {
+            "face": "warm",
+            "act": "Easy and kind, turning the bowl towards the right place.",
+            "en": "That is Older Sister. The lentils are for Father.",
+            "ne": "उहाँ दिदी हुनुहुन्छ। दाल त बुबालाई दिने हो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "water-glass", "count": 1}],
+      "say": [{"face": "warm", "act": "Holding out a brimming glass, watching the edge of the water.", "all": "यो पानी दिदीलाई देऊ।"}],
+      "ask": "who-for",
+      "options": [
+        {
+          "id": "grandmother",
+          "thing": "grandmother",
+          "reply": {
+            "face": "warm",
+            "act": "Respectful, promising with the voice that her turn will come.",
+            "en": "That is Grandmother. The water is for Older Sister.",
+            "ne": "उहाँ हजुरआमा हुनुहुन्छ। पानी त दिदीलाई दिने हो।"
+          }
+        },
+        {
+          "id": "older-sister",
+          "thing": "older-sister",
+          "right": true,
+          "reply": {"face": "glad", "act": "She was thirsty. Happy for her.", "all": "दिदीलाई पानी!"}
+        },
+        {
+          "id": "mother",
+          "thing": "mother",
+          "reply": {
+            "face": "curious",
+            "act": "Comparing two people at a glance, light and interested.",
+            "en": "That is Mother. The water is for Older Sister.",
+            "ne": "उहाँ आमा हुनुहुन्छ। पानी त दिदीलाई दिने हो।"
+          }
+        },
+        {
+          "id": "younger-brother",
+          "thing": "younger-brother",
+          "reply": {
+            "face": "shy",
+            "act": "Giggling: he would spill it.",
+            "en": "That is Younger Brother. The water is for Older Sister.",
+            "ne": "ऊ भाइ हो। पानी त दिदीलाई दिने हो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "yoghurt",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "bowl", "count": 1}],
+      "say": [{"face": "hush", "act": "The best thing saved for last, almost a secret.", "all": "यो दही हजुरआमालाई देऊ।"}],
+      "ask": "who-for",
+      "options": [
+        {
+          "id": "mother",
+          "thing": "mother",
+          "reply": {
+            "face": "curious",
+            "act": "Letting the friend hear that the word was longer. Slow on the last word.",
+            "en": "That is Mother. The yoghurt is for Grandmother.",
+            "ne": "उहाँ आमा हुनुहुन्छ। दही त हजुरआमालाई दिने हो।"
+          }
+        },
+        {
+          "id": "younger-brother",
+          "thing": "younger-brother",
+          "reply": {
+            "face": "shy",
+            "act": "He is reaching for it already. Amused, whispering.",
+            "en": "That is Younger Brother. The yoghurt is for Grandmother.",
+            "ne": "ऊ भाइ हो। दही त हजुरआमालाई दिने हो।"
+          }
+        },
+        {
+          "id": "father",
+          "thing": "father",
+          "reply": {
+            "face": "warm",
+            "act": "Light and friendly, sliding the bowl along.",
+            "en": "That is Father. The yoghurt is for Grandmother.",
+            "ne": "उहाँ बुबा हुनुहुन्छ। दही त हजुरआमालाई दिने हो।"
+          }
+        },
+        {
+          "id": "grandmother",
+          "thing": "grandmother",
+          "right": true,
+          "reply": {"face": "glad", "act": "Warm all through, watching her smile at the bowl.", "all": "हजुरआमालाई दही!"}
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [{"thing": "cooking-pot", "count": 1}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Settling down cross-legged with a contented sigh. The house is full.",
+          "en": "Everyone came. Now we eat together!",
+          "ne": "सबै आउनुभयो। अब सँगै खाऔँ!"
+        },
+        {
+          "face": "warm",
+          "act": "Quiet and sincere: every kind of family is a good one.",
+          "en": "Some families are big. Some are small.",
+          "ne": "कुनै परिवार ठूलो हुन्छ। कुनै सानो हुन्छ।"
+        },
+        {
+          "face": "curious",
+          "act": "Turning to the friend, truly wanting to know. Leave time to answer.",
+          "en": "Who lives with you? Say it aloud.",
+          "ne": "तिमीसँग को-को बस्नुहुन्छ? ठूलो स्वरले भन।"
+        },
+        {
+          "face": "glad",
+          "act": "Wiggling fingers, making it a game.",
+          "en": "Put up one finger for each person.",
+          "ne": "एक-एक जनाका लागि एउटा औँला उठाऊ।"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: hearing a family word and knowing who it means. Listening comes first; letters start in the next chapter.",
+      "ne": "एउटै कुरा: परिवारको शब्द सुन्ने र त्यो को हो, चिन्ने। पहिले सुन्ने र बोल्ने। अक्षर अर्को पाठबाट सुरु हुन्छ।"
+    },
+    "tryIt": {
+      "en": "At a meal, ask the child to pass things: “Give this to your grandmother.” Use the words your own home uses.",
+      "ne": "खाना खाने बेला भन्नुहोस्: “यो हजुरआमालाई देऊ।” घरमा जसलाई जे भनेर बोलाउनुहुन्छ, त्यही शब्द प्रयोग गर्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Table 21, theme 2 (Me and my family): this theme sets no letters. Taken here: family words, heard and said. The three checks use each word inside a new sentence.",
+    "Next lessons: polite words and greetings (नमस्ते, धन्यवाद); respect in the verb (आउनुहोस् / आऊ); saying your own name and address; same and different pictures; slanting, straight and round strokes.",
+    "Homes differ: बुबा, बा, बाबा, ड्याडी. बुबा is used throughout. Check with a teacher.",
+    "The household on screen is never called {guide}’s own family, so the cast can change.",
+    "The right option also carries a reply. It is a small extra; the lesson works without it."
+  ]
+}

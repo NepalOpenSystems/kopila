@@ -1,0 +1,52 @@
+{
+ "grade": 0,
+ "subject": "ecd",
+ "title": {
+  "en": "Learning areas",
+  "ne": "सिकाइका क्षेत्र"
+ },
+ "status": "check",
+ "source": "Article on the Early Childhood Curriculum 2077, https://www.acharyaramg.com.np/2026/08/blog-post.html",
+ "chapters": [
+  {
+   "id": "ecd-01",
+   "title": {
+    "en": "Social and emotional development",
+    "ne": "सामाजिक-भावनात्मक विकास"
+   },
+   "topics": []
+  },
+  {
+   "id": "ecd-02",
+   "title": {
+    "en": "Physical development",
+    "ne": "शारीरिक विकास"
+   },
+   "topics": []
+  },
+  {
+   "id": "ecd-03",
+   "title": {
+    "en": "Language and literacy",
+    "ne": "भाषा र साक्षरता"
+   },
+   "topics": []
+  },
+  {
+   "id": "ecd-04",
+   "title": {
+    "en": "Cognitive development",
+    "ne": "संज्ञानात्मक विकास"
+   },
+   "topics": []
+  },
+  {
+   "id": "ecd-05",
+   "title": {
+    "en": "Creative arts",
+    "ne": "सिर्जनात्मक कला"
+   },
+   "topics": []
+  }
+ ]
+}

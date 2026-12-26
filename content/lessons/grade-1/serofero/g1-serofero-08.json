@@ -1,0 +1,434 @@
+{
+  "format": 1,
+  "id": "g1-serofero-08",
+  "chapterId": "g1-serofero-08",
+  "topics": ["g1-serofero-08-01"],
+  "grade": 1,
+  "subject": "serofero",
+  "title": {"en": "An album of festivals", "ne": "चाडपर्वको एल्बम"},
+  "goal": {
+    "en": "Know four festivals by what people do, and that families keep different ones.",
+    "ne": "चार वटा चाड के गरेर मनाउँछन्, चिन्ने। परिवारपिच्छे चाड फरक हुन्छन् भन्ने बुझ्ने।"
+  },
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "lines": {
+    "which-photo": {
+      "face": "curious",
+      "act": "Leaning over the spread-out photos; no hint.",
+      "en": "Which photo is {elder} talking about?",
+      "ne": "{elder}ले भनेको फोटो कुन हो?"
+    }
+  },
+  "things": {
+    "photo-album": {
+      "en": "Photo album",
+      "ne": "फोटो एल्बम",
+      "describe": "One open photo album with blank pages and a few loose photos face down beside it. No writing."
+    },
+    "dashain-photo": {
+      "en": "Dashain photo",
+      "ne": "दसैँको फोटो",
+      "describe": "A framed snapshot: an old man puts a red tika on a girl’s forehead; both have yellow-green jamara behind an ear. Indoors."
+    },
+    "eid-photo": {
+      "en": "Eid photo",
+      "ne": "इदको फोटो",
+      "describe": "A framed snapshot: a Muslim family in fresh, neat clothes, some with caps or headscarves, smiling around a cloth on the floor with bowls of sewai."
+    },
+    "chhath-photo": {
+      "en": "Chhath photo",
+      "ne": "छठको फोटो",
+      "describe": "A framed snapshot: women and men stand knee-deep in calm water facing a low orange sun, holding bamboo trays of fruit."
+    },
+    "christmas-photo": {
+      "en": "Christmas photo",
+      "ne": "क्रिसमसको फोटो",
+      "describe": "A framed snapshot: a group of people of all ages singing with a guitar and a madal under one large glowing paper star."
+    },
+    "fruit-tray": {
+      "en": "Tray of fruit",
+      "ne": "फलफूलको नाङ्लो",
+      "describe": "One round bamboo tray with bananas, a coconut, a stalk of sugarcane and round fried sweets."
+    },
+    "tika-and-jamara": {"en": "Tika and jamara", "ne": "टीका र जमरा", "describe": "One brass plate with red rice tika and a bunch of long yellow barley shoots."},
+    "paper-star": {"en": "Paper star", "ne": "कागजको तारा", "describe": "One large five-pointed paper star lantern, glowing."},
+    "sewai": {"en": "Bowl of sewai", "ne": "सेवईको कचौरा", "describe": "One bowl of sweet milky vermicelli with raisins and nuts, seen from slightly above."}
+  },
+  "steps": [
+    {
+      "id": "photos",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "photo-album"}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Tipping a big envelope out on the mat, pleased.",
+          "en": "Neighbours sent photos of their festivals.",
+          "ne": "छिमेकीहरूले चाडपर्वका फोटो पठाएका छन्।"
+        },
+        {
+          "face": "glad",
+          "act": "Diving into the pile, eager to help.",
+          "en": "Let’s put them in an album, {elder}!",
+          "ne": "यिनलाई एल्बममा राखौँ न, {elder}!"
+        }
+      ]
+    },
+    {
+      "id": "two",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "dashain-photo",
+          "say": {
+            "by": "elder",
+            "face": "warm",
+            "act": "Fond, touching the forehead. Clear on Dashain.",
+            "en": "This is Dashain. Many families wear tika and jamara.",
+            "ne": "यो दसैँ हो। धेरै परिवार टीका र जमरा लगाउँछन्।"
+          }
+        },
+        {
+          "thing": "eid-photo",
+          "say": {
+            "by": "elder",
+            "face": "warm",
+            "act": "Remembering the taste. Clear on Eid.",
+            "en": "This is Eid. A Muslim family shares sweet sewai.",
+            "ne": "यो इद हो। मुस्लिम परिवार मिठो सेवई खाँदै छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "find-eid",
+      "type": "choose",
+      "help": "together",
+      "ask": {
+        "by": "elder",
+        "face": "curious",
+        "act": "Holding the album open at the first page.",
+        "en": "First, the Eid photo. Which one is it?",
+        "ne": "पहिले इदको फोटो राखौँ। कुन हो?"
+      },
+      "options": [
+        {
+          "id": "dashain-photo",
+          "thing": "dashain-photo",
+          "reply": {
+            "by": "elder",
+            "face": "warm",
+            "act": "Tapping the red forehead in the picture.",
+            "en": "See the red tika? That is Dashain.",
+            "ne": "रातो टीका देख्यौ? त्यो त दसैँ हो।"
+          }
+        },
+        {
+          "id": "eid-photo",
+          "thing": "eid-photo",
+          "right": true,
+          "reply": {
+            "by": "elder",
+            "face": "glad",
+            "act": "Pressing it down onto the page.",
+            "en": "Yes, there is the bowl of sewai!",
+            "ne": "हो, सेवईको कचौरा पनि छ!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "two-more",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "chhath-photo",
+          "say": {
+            "by": "elder",
+            "face": "hush",
+            "act": "Soft, as at a quiet river at dusk. Clear on Chhath.",
+            "en": "This is Chhath. Many Tarai families worship the sun.",
+            "ne": "यो छठ हो। तराईका धेरै परिवार सूर्यलाई पुज्छन्।"
+          }
+        },
+        {
+          "thing": "christmas-photo",
+          "say": {
+            "by": "elder",
+            "face": "glad",
+            "act": "Nodding along to the song. Clear on Christmas.",
+            "en": "This is Christmas. Christian families sing together.",
+            "ne": "यो क्रिसमस हो। इसाई परिवार सँगै गाउँछन्।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "things",
+      "type": "match",
+      "help": "together",
+      "say": [
+        {
+          "face": "curious",
+          "act": "Laying out four objects in a row beside the photos.",
+          "en": "Look closely. Each photo has one of these.",
+          "ne": "राम्ररी हेर। यी कुरा फोटोमा पनि छन्।"
+        }
+      ],
+      "ask": {"face": "warm", "act": "Offering the first one to a friend.", "en": "Which photo does each one belong to?", "ne": "कुन कुरा कुन फोटोको हो?"},
+      "pairs": [
+        {
+          "id": "fruit",
+          "a": {
+            "thing": "fruit-tray",
+            "text": {"face": "warm", "act": "Naming one card: heaped and heavy.", "en": "Tray of fruit", "ne": "फलफूलको नाङ्लो"}
+          },
+          "b": {"thing": "chhath-photo"}
+        },
+        {
+          "id": "tika",
+          "a": {
+            "thing": "tika-and-jamara",
+            "text": {"face": "warm", "act": "Naming one card: bright and festive.", "en": "Tika and jamara", "ne": "टीका र जमरा"}
+          },
+          "b": {"thing": "dashain-photo"}
+        },
+        {
+          "id": "star",
+          "a": {"thing": "paper-star", "text": {"face": "warm", "act": "Naming one card: sparkling.", "en": "Paper star", "ne": "कागजको तारा"}},
+          "b": {"thing": "christmas-photo"}
+        },
+        {
+          "id": "sewai",
+          "a": {
+            "thing": "sewai",
+            "text": {"face": "warm", "act": "Naming one card: yummy, a little lick of the lips.", "en": "Bowl of sewai", "ne": "सेवईको कचौरा"}
+          },
+          "b": {"thing": "eid-photo"}
+        }
+      ],
+      "reply": {
+        "face": "curious",
+        "act": "Nose almost on the photo, searching the corners.",
+        "en": "Look in the photo again. Can you spot it?",
+        "ne": "फोटोमा फेरि खोज। त्यो कुरा देखियो?"
+      }
+    },
+    {
+      "id": "greet",
+      "type": "do",
+      "help": "together",
+      "say": [
+        {
+          "face": "glad",
+          "act": "At a friend’s door, dressed up and excited.",
+          "en": "On Eid, we tell our friend: Eid Mubarak!",
+          "ne": "इदमा साथीलाई भन्छौँ: इद मुबारक!"
+        },
+        {
+          "face": "glad",
+          "act": "Same doorstep joy, a different season.",
+          "en": "At Dashain, we say: Happy Dashain!",
+          "ne": "दसैँमा भन्छौँ: दसैँको शुभकामना!"
+        },
+        {"face": "warm", "act": "Turning to the listener, ready to answer back.", "en": "Now you say both.", "ne": "अब तिमी दुवै भन।"}
+      ]
+    },
+    {
+      "id": "alone-water",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        "alone",
+        {
+          "by": "elder",
+          "face": "hush",
+          "act": "Remembering a cool evening by the pond.",
+          "en": "The sun was setting. Everyone’s feet were wet!",
+          "ne": "घाम डुब्न लागेको थियो। सबैका खुट्टा भिजेका!"
+        }
+      ],
+      "ask": "which-photo",
+      "options": [
+        {
+          "id": "christmas-photo",
+          "thing": "christmas-photo",
+          "reply": {
+            "by": "elder",
+            "face": "warm",
+            "act": "Humming a note or two, looking at the open mouths.",
+            "en": "In this photo, people sing under a star.",
+            "ne": "यो फोटोमा त तारामुनि गीत गाउँदै छन्।"
+          }
+        },
+        {
+          "id": "dashain-photo",
+          "thing": "dashain-photo",
+          "reply": {
+            "by": "elder",
+            "face": "warm",
+            "act": "Holding that photo closer to the light, taking time.",
+            "en": "In this photo, people wear red tika.",
+            "ne": "यो फोटोमा त निधारमा रातो टीका छ।"
+          }
+        },
+        {
+          "id": "chhath-photo",
+          "thing": "chhath-photo",
+          "right": true,
+          "reply": {"by": "elder", "face": "glad", "act": "Pleased to have it found.", "en": "Yes, that is Chhath!", "ne": "हो, यो छठ हो!"}
+        }
+      ]
+    },
+    {
+      "id": "alone-song",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "by": "elder",
+          "face": "glad",
+          "act": "Tapping out a drumbeat on one knee.",
+          "en": "They hung a big star and sang songs.",
+          "ne": "ठूलो तारा झुन्ड्याए। अनि गीत गाए।"
+        }
+      ],
+      "ask": "which-photo",
+      "options": [
+        {
+          "id": "eid-photo",
+          "thing": "eid-photo",
+          "reply": {
+            "by": "elder",
+            "face": "warm",
+            "act": "Smiling at the family in the picture.",
+            "en": "In this photo, a family eats sewai.",
+            "ne": "यो फोटोमा त परिवार सेवई खाँदै छ।"
+          }
+        },
+        {
+          "id": "christmas-photo",
+          "thing": "christmas-photo",
+          "right": true,
+          "reply": {"by": "elder", "face": "glad", "act": "Still tapping the beat.", "en": "Yes, that is Christmas!", "ne": "हो, यो क्रिसमस हो!"}
+        },
+        {
+          "id": "chhath-photo",
+          "thing": "chhath-photo",
+          "reply": {
+            "by": "elder",
+            "face": "warm",
+            "act": "Pointing with one finger at the low sun.",
+            "en": "In this photo, people stand in water.",
+            "ne": "यो फोटोमा त मानिस पानीमा उभिएका छन्।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone-red",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Holding out red-stained fingers, laughing.",
+          "en": "That day my fingers were all red!",
+          "ne": "त्यो दिन मेरा औँला राताम्मे भए!"
+        },
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Miming a dab on a child’s forehead.",
+          "en": "I pressed it on everyone’s forehead.",
+          "ne": "सबैको निधारमा लगाइदिएँ नि।"
+        }
+      ],
+      "ask": "which-photo",
+      "options": [
+        {
+          "id": "dashain-photo",
+          "thing": "dashain-photo",
+          "right": true,
+          "reply": {"by": "elder", "face": "glad", "act": "Wiping the fingers on a shawl, content.", "en": "Yes, that is Dashain!", "ne": "हो, यो दसैँ हो!"}
+        },
+        {
+          "id": "chhath-photo",
+          "thing": "chhath-photo",
+          "reply": {
+            "by": "elder",
+            "face": "warm",
+            "act": "Pointing with one finger at the low sun.",
+            "en": "In this photo, people stand in water.",
+            "ne": "यो फोटोमा त मानिस पानीमा उभिएका छन्।"
+          }
+        },
+        {
+          "id": "eid-photo",
+          "thing": "eid-photo",
+          "reply": {
+            "by": "elder",
+            "face": "warm",
+            "act": "Smiling at the family in the picture.",
+            "en": "In this photo, a family eats sewai.",
+            "ne": "यो फोटोमा त परिवार सेवई खाँदै छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [{"thing": "photo-album"}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "curious",
+          "act": "Turning to the last leaf, eyebrows up.",
+          "en": "Look! One page is still empty.",
+          "ne": "हेर! एउटा पाना त खाली छ।"
+        },
+        {
+          "face": "glad",
+          "act": "Counting them off on fingers, running out of fingers.",
+          "en": "There are more: Tihar, Lhosar, Maghi!",
+          "ne": "चाड त अझै छन्: तिहार, ल्होसार, माघी!"
+        },
+        {
+          "face": "warm",
+          "act": "Friendly and open, happy with any answer at all.",
+          "en": "What special day does your family have? Draw it.",
+          "ne": "तिम्रो घरमा कुन दिन रमाइलो हुन्छ? चित्र बनाऊ।"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: families in Nepal keep different festivals, and we can be glad with each other on all of them. What is the same is being together and sharing food.",
+      "ne": "एउटै कुरा: नेपालमा परिवारपिच्छे फरक-फरक चाड मनाइन्छ। एक-अर्काको चाडमा सँगै खुसी हुन सकिन्छ। भेटघाट र मिलीजुली खाने कुरा भने उस्तै हुन्छ।"
+    },
+    "tryIt": {
+      "en": "Talk about the days your own family keeps: what do you eat, whom do you visit, what do you say? Then ask a neighbour or friend about a festival you do not keep. If your family keeps none, talk about a birthday or another special day.",
+      "ne": "तपाईंको परिवारले मनाउने दिनबारे कुरा गर्नुहोस्: के खाइन्छ, कसलाई भेटिन्छ, के भनिन्छ? अनि आफूले नमनाउने चाडबारे छिमेकी वा साथीलाई सोध्नुहोस्। कुनै चाड नमनाउने भए जन्मदिन वा अरू रमाइलो दिनबारे कुरा गर्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Scope: Grade 1 outcomes for “Our culture”: name festivals and the food eaten at them. The curriculum’s own list includes Dashain, Tihar, Chhath, Christmas and Eid.",
+    "Nine new pictures: the photos and the objects from them are both needed for the matching step.",
+    "Photos have no spoken name when the question is by name, because saying it would give the answer away.",
+    "Check with people who keep each festival: Chhath is also kept outside the Tarai, and by the evening as well as the morning sun; tika is not red in every family; the greetings; the paper star at Christmas.",
+    "Check spelling: दसैँ here, the curriculum prints it with श. Also इसाई / इसाई, सेवई / सेवैँ.",
+    "Next lessons: more festivals (Tihar, Lhosar, Maghi, local jatras); family occasions such as birthdays, weddings and naming days; the national symbols."
+  ]
+}

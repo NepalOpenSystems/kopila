@@ -1,0 +1,238 @@
+{
+ "grade": 3,
+ "subject": "maths",
+ "title": {
+  "en": "Mathematics",
+  "ne": "गणित"
+ },
+ "status": "official",
+ "source": "Mero Ganit, Grade 3, 2078 BS, https://moecdc.gov.np/content/696/my-math-class-3--2078--/",
+ "chapters": [
+  {
+   "id": "g3-maths-01",
+   "title": {
+    "en": "My daily life 1",
+    "ne": "मेरो दैनिक जीवन १"
+   },
+   "topics": [
+    {
+     "id": "g3-maths-01-01",
+     "title": {
+      "en": "Time 1",
+      "ne": "समय १"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-maths-02",
+   "title": {
+    "en": "Number sense",
+    "ne": "सङ्ख्याको ज्ञान"
+   },
+   "topics": [
+    {
+     "id": "g3-maths-02-01",
+     "title": {
+      "en": "Numbers up to five digits",
+      "ne": "पाँच अङ्कसम्मका सङ्ख्याहरू"
+     }
+    },
+    {
+     "id": "g3-maths-02-02",
+     "title": {
+      "en": "Comparing numbers",
+      "ne": "सङ्ख्याहरूको तुलना"
+     }
+    },
+    {
+     "id": "g3-maths-02-03",
+     "title": {
+      "en": "Number patterns",
+      "ne": "सङ्ख्याको ढाँचा"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-maths-03",
+   "title": {
+    "en": "Our community",
+    "ne": "हाम्रो समुदाय"
+   },
+   "topics": [
+    {
+     "id": "g3-maths-03-01",
+     "title": {
+      "en": "Ascending and descending order of numbers",
+      "ne": "सङ्ख्याहरूको बढ्दो र घट्दो क्रम"
+     }
+    },
+    {
+     "id": "g3-maths-03-02",
+     "title": {
+      "en": "Numbers up to 20 in the local numeral system",
+      "ne": "स्थानीय सङ्ख्याङ्कन पद्धतिमा २० सम्मका सङ्ख्याहरू"
+     }
+    },
+    {
+     "id": "g3-maths-03-03",
+     "title": {
+      "en": "Fractions",
+      "ne": "भिन्न"
+     }
+    },
+    {
+     "id": "g3-maths-03-04",
+     "title": {
+      "en": "Length 1",
+      "ne": "लम्बाइ १"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-maths-04",
+   "title": {
+    "en": "My creations",
+    "ne": "मेरो सिर्जना"
+   },
+   "topics": [
+    {
+     "id": "g3-maths-04-01",
+     "title": {
+      "en": "Lines",
+      "ne": "रेखाहरू"
+     }
+    },
+    {
+     "id": "g3-maths-04-02",
+     "title": {
+      "en": "Angles",
+      "ne": "कोणहरू"
+     }
+    },
+    {
+     "id": "g3-maths-04-03",
+     "title": {
+      "en": "Geometric shapes",
+      "ne": "ज्यामितीय आकारहरू"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-maths-05",
+   "title": {
+    "en": "Basic operations of mathematics",
+    "ne": "गणितका आधारभूत क्रिया"
+   },
+   "topics": [
+    {
+     "id": "g3-maths-05-01",
+     "title": {
+      "en": "Addition",
+      "ne": "जोड"
+     }
+    },
+    {
+     "id": "g3-maths-05-02",
+     "title": {
+      "en": "Subtraction",
+      "ne": "घटाउ"
+     }
+    },
+    {
+     "id": "g3-maths-05-03",
+     "title": {
+      "en": "Multiplication",
+      "ne": "गुणन"
+     }
+    },
+    {
+     "id": "g3-maths-05-04",
+     "title": {
+      "en": "Division",
+      "ne": "भाग"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-maths-06",
+   "title": {
+    "en": "My daily life 2",
+    "ne": "मेरो दैनिक जीवन २"
+   },
+   "topics": [
+    {
+     "id": "g3-maths-06-01",
+     "title": {
+      "en": "Time 2",
+      "ne": "समय २"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-maths-07",
+   "title": {
+    "en": "Communication technology and market",
+    "ne": "सञ्चार प्रविधि र बजार"
+   },
+   "topics": [
+    {
+     "id": "g3-maths-07-01",
+     "title": {
+      "en": "Money",
+      "ne": "मुद्रा"
+     }
+    },
+    {
+     "id": "g3-maths-07-02",
+     "title": {
+      "en": "Capacity",
+      "ne": "क्षमता"
+     }
+    },
+    {
+     "id": "g3-maths-07-03",
+     "title": {
+      "en": "Length 2",
+      "ne": "लम्बाइ २"
+     }
+    },
+    {
+     "id": "g3-maths-07-04",
+     "title": {
+      "en": "Weight",
+      "ne": "तौल"
+     }
+    },
+    {
+     "id": "g3-maths-07-05",
+     "title": {
+      "en": "Picture graphs",
+      "ne": "चित्रग्राफ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-maths-08",
+   "title": {
+    "en": "Measurement",
+    "ne": "नाप"
+   },
+   "topics": [
+    {
+     "id": "g3-maths-08-01",
+     "title": {
+      "en": "Area",
+      "ne": "क्षेत्रफल"
+     }
+    }
+   ]
+  }
+ ]
+}

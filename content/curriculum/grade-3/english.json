@@ -1,0 +1,302 @@
+{
+ "grade": 3,
+ "subject": "english",
+ "title": {
+  "en": "English",
+  "ne": "अङ्ग्रेजी"
+ },
+ "status": "official",
+ "source": "My English, Grade 3, 2078 BS, https://moecdc.gov.np/content/697/my-english-class-3--2078-/",
+ "chapters": [
+  {
+   "id": "g3-english-01",
+   "title": {
+    "en": "Me and My Family"
+   },
+   "topics": [
+    {
+     "id": "g3-english-01-01",
+     "title": {
+      "en": "My Lovely Family"
+     }
+    },
+    {
+     "id": "g3-english-01-02",
+     "title": {
+      "en": "I'm from Nepal"
+     }
+    },
+    {
+     "id": "g3-english-01-03",
+     "title": {
+      "en": "Family Chores"
+     }
+    },
+    {
+     "id": "g3-english-01-04",
+     "title": {
+      "en": "Mother's Day"
+     }
+    },
+    {
+     "id": "g3-english-01-05",
+     "title": {
+      "en": "What Do They Do?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-english-02",
+   "title": {
+    "en": "My Daily Life"
+   },
+   "topics": [
+    {
+     "id": "g3-english-02-01",
+     "title": {
+      "en": "Pari's Daily Routine"
+     }
+    },
+    {
+     "id": "g3-english-02-02",
+     "title": {
+      "en": "My Best Friend"
+     }
+    },
+    {
+     "id": "g3-english-02-03",
+     "title": {
+      "en": "My Breakfast"
+     }
+    },
+    {
+     "id": "g3-english-02-04",
+     "title": {
+      "en": "Summer Holiday"
+     }
+    },
+    {
+     "id": "g3-english-02-05",
+     "title": {
+      "en": "Saturday"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-english-03",
+   "title": {
+    "en": "My School"
+   },
+   "topics": [
+    {
+     "id": "g3-english-03-01",
+     "title": {
+      "en": "Going to School"
+     }
+    },
+    {
+     "id": "g3-english-03-02",
+     "title": {
+      "en": "About My School"
+     }
+    },
+    {
+     "id": "g3-english-03-03",
+     "title": {
+      "en": "Around My School"
+     }
+    },
+    {
+     "id": "g3-english-03-04",
+     "title": {
+      "en": "In the Playground"
+     }
+    },
+    {
+     "id": "g3-english-03-05",
+     "title": {
+      "en": "School Rules"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-english-04",
+   "title": {
+    "en": "Our Environment"
+   },
+   "topics": [
+    {
+     "id": "g3-english-04-01",
+     "title": {
+      "en": "The Magic Tree"
+     }
+    },
+    {
+     "id": "g3-english-04-02",
+     "title": {
+      "en": "How Do They Look?"
+     }
+    },
+    {
+     "id": "g3-english-04-03",
+     "title": {
+      "en": "Seasons"
+     }
+    },
+    {
+     "id": "g3-english-04-04",
+     "title": {
+      "en": "Let's Talk About Directions"
+     }
+    },
+    {
+     "id": "g3-english-04-05",
+     "title": {
+      "en": "Where Are My Friends?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-english-05",
+   "title": {
+    "en": "My Belongings"
+   },
+   "topics": [
+    {
+     "id": "g3-english-05-01",
+     "title": {
+      "en": "Nita's Room"
+     }
+    },
+    {
+     "id": "g3-english-05-02",
+     "title": {
+      "en": "My Classroom"
+     }
+    },
+    {
+     "id": "g3-english-05-03",
+     "title": {
+      "en": "My Clothes"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-english-06",
+   "title": {
+    "en": "Our Culture"
+   },
+   "topics": [
+    {
+     "id": "g3-english-06-01",
+     "title": {
+      "en": "Musical Instruments"
+     }
+    },
+    {
+     "id": "g3-english-06-02",
+     "title": {
+      "en": "Our Festivals"
+     }
+    },
+    {
+     "id": "g3-english-06-03",
+     "title": {
+      "en": "Special Days"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-english-07",
+   "title": {
+    "en": "Communication Technology and Market"
+   },
+   "topics": [
+    {
+     "id": "g3-english-07-01",
+     "title": {
+      "en": "Making a Call"
+     }
+    },
+    {
+     "id": "g3-english-07-02",
+     "title": {
+      "en": "At a Market Place"
+     }
+    },
+    {
+     "id": "g3-english-07-03",
+     "title": {
+      "en": "I Love Shopping"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-english-08",
+   "title": {
+    "en": "Fruits and Vegetables"
+   },
+   "topics": [
+    {
+     "id": "g3-english-08-01",
+     "title": {
+      "en": "The Pumpkin in the Jar"
+     }
+    },
+    {
+     "id": "g3-english-08-02",
+     "title": {
+      "en": "Fruits and Vegetables"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-english-09",
+   "title": {
+    "en": "Hobbies and Interests"
+   },
+   "topics": [
+    {
+     "id": "g3-english-09-01",
+     "title": {
+      "en": "My Hobbies"
+     }
+    },
+    {
+     "id": "g3-english-09-02",
+     "title": {
+      "en": "My Favourite Sport"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-english-10",
+   "title": {
+    "en": "Birds and Animals"
+   },
+   "topics": [
+    {
+     "id": "g3-english-10-01",
+     "title": {
+      "en": "The Penguin"
+     }
+    },
+    {
+     "id": "g3-english-10-02",
+     "title": {
+      "en": "The Polar Bear"
+     }
+    }
+   ]
+  }
+ ]
+}

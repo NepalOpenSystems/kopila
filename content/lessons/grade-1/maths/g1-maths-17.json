@@ -1,0 +1,439 @@
+{
+  "format": 1,
+  "id": "g1-maths-17",
+  "chapterId": "g1-maths-17",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "Pencils for every class", "ne": "सबै कक्षालाई पेन्सिल"},
+  "goal": {
+    "en": "Take a two-digit number from another by taking loose ones from loose ones and bundles of ten from bundles, with no borrowing.",
+    "ne": "एक-एकबाट एक-एक र दशको मुठाबाट मुठा झिकेर दुई अङ्कको सङ्ख्या घटाउने, सापटी नलिई।"
+  },
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "pencil-bundle": {
+      "en": "Bundle of ten pencils",
+      "ne": "दश पेन्सिलको मुठा",
+      "describe": "Exactly ten plain yellow pencils side by side in one flat row, all ten easy to count, tied with a red thread. No letters."
+    },
+    "pencil": {"en": "Pencil", "ne": "पेन्सिल", "describe": "One plain yellow pencil, sharpened, the same size and colour as those in the bundle. No letters."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "pencil-bundle", "count": 1}, {"thing": "pencil", "count": 1}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Running in with a big box, puffing, important with the news.",
+          "en": "All the classes need pencils today!",
+          "ne": "आज सबै कक्षालाई पेन्सिल चाहिएको छ!"
+        },
+        {
+          "face": "warm",
+          "act": "Rolling up sleeves for the job, then a small brave shrug at being last.",
+          "en": "Let's hand them out. Our class goes last.",
+          "ne": "हामी बाँडिदिऔँ। हाम्रो कक्षाको पालो अन्तिममा।"
+        },
+        {
+          "face": "curious",
+          "act": "Holding up a tied bundle and giving it a little rattle.",
+          "en": "Look, ten pencils make one bundle.",
+          "ne": "हेर, दश वटा पेन्सिलको एउटा मुठा।"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "show": [{"thing": "pencil-bundle", "count": 3}, {"thing": "pencil", "count": 5}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Peering into the first box, touching the bundles, then the loose ones.",
+          "en": "Three bundles and five. Thirty-five pencils.",
+          "ne": "तीन मुठा र पाँच वटा। पैँतिस वटा पेन्सिल।"
+        }
+      ],
+      "lines": [
+        {
+          "text": {"en": "35 − 12", "ne": "३५ − १२"},
+          "say": {
+            "face": "curious",
+            "act": "Working out the order aloud, clear on one bundle and on two.",
+            "en": "Class two needs twelve. One bundle and two.",
+            "ne": "कक्षा दुईलाई बाह्र वटा चाहियो। एक मुठा र दुई वटा।"
+          }
+        },
+        {
+          "text": {"en": "5 − 2 = 3", "ne": "५ − २ = ३"},
+          "say": {
+            "face": "warm",
+            "act": "Sliding two loose pencils away, eyes on the ones that stay.",
+            "en": "First, take two loose ones. Three are left.",
+            "ne": "पहिले दुई वटा झिकौँ। तीन वटा बाँकी।"
+          }
+        },
+        {
+          "text": {"en": "30 − 10 = 20", "ne": "३० − १० = २०"},
+          "say": {
+            "face": "warm",
+            "act": "Lifting out one whole bundle with both hands.",
+            "en": "Now take one bundle. Two bundles are left.",
+            "ne": "अब एक मुठा झिकौँ। दुई मुठा बाँकी।"
+          }
+        },
+        {
+          "text": {"en": "35 − 12 = 23", "ne": "३५ − १२ = २३"},
+          "say": {
+            "face": "glad",
+            "act": "Putting the two parts together, the total lands bright and sure.",
+            "en": "Two bundles and three. Twenty-three are left!",
+            "ne": "दुई मुठा र तीन वटा। तेइस वटा बाँकी!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "loose",
+      "type": "takeaway",
+      "help": "together",
+      "show": [{"thing": "pencil-bundle", "count": 4}, {"text": {"en": "46 − 14", "ne": "४६ − १४"}}],
+      "thing": "pencil",
+      "groups": [6],
+      "take": 4,
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Thumping the next box down, acting the shopkeeper.",
+          "en": "New box! Four bundles and six. Forty-six.",
+          "ne": "अर्को बाकस! चार मुठा र छ वटा। छयालिस वटा।"
+        },
+        {
+          "face": "warm",
+          "act": "Splitting the order into two easy jobs.",
+          "en": "Class three needs fourteen. One bundle and four.",
+          "ne": "कक्षा तीनलाई चौध वटा चाहियो। एक मुठा र चार वटा।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Simple and clear on four, then curious about what stays.",
+        "en": "Take away four loose pencils. How many are left?",
+        "ne": "चार वटा पेन्सिल झिक। कति वटा बाँकी?"
+      },
+      "hint": {
+        "face": "hush",
+        "act": "A quiet nudge, counting along on the fingers.",
+        "en": "Take one, two, three, four. Then stop.",
+        "ne": "एक, दुई, तीन, चार झिक। अनि रोक।"
+      }
+    },
+    {
+      "id": "bundles",
+      "type": "takeaway",
+      "help": "together",
+      "show": [{"thing": "pencil", "count": 2}],
+      "thing": "pencil-bundle",
+      "groups": [4],
+      "take": 1,
+      "say": [
+        {
+          "face": "glad",
+          "act": "Patting the two loose pencils, then turning to the bundles.",
+          "en": "Two loose ones are left. Now the bundles.",
+          "ne": "दुई वटा बाँकी। अब मुठाको पालो।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Pointing at the bundles, rising at the end.",
+        "en": "Take away one bundle. How many bundles are left?",
+        "ne": "एक मुठा झिक। कति मुठा बाँकी?"
+      },
+      "hint": {"face": "hush", "act": "Leaning close, slow and calm.", "en": "Only one bundle goes. Count the others.", "ne": "एक मुठा मात्र जान्छ। अरू गन।"}
+    },
+    {
+      "id": "put-together",
+      "type": "choose",
+      "about": "bundles",
+      "help": "together",
+      "show": [{"thing": "pencil-bundle", "count": 3}, {"thing": "pencil", "count": 2}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Touching each part of what is left, one after the other.",
+          "en": "Three bundles. And two loose pencils.",
+          "ne": "तीन मुठा। अनि दुई वटा पेन्सिल।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Truly wanting the total, rising at the end.",
+        "en": "How many pencils are left altogether?",
+        "ne": "जम्मा कति वटा पेन्सिल बाँकी?"
+      },
+      "hint": {
+        "face": "hush",
+        "act": "Starting the count of tens and leaving it hanging.",
+        "en": "Count the bundles: ten, twenty, thirty. Then two.",
+        "ne": "मुठा गन: दश, बिस, तिस। अनि दुई।"
+      },
+      "options": [
+        {
+          "id": "n5",
+          "text": {"en": "5", "ne": "५"},
+          "reply": {
+            "face": "warm",
+            "act": "Holding up a bundle and rattling it: so many inside.",
+            "en": "This is five. But each bundle has ten!",
+            "ne": "यो पाँच हो। तर हरेक मुठामा दश वटा छन्!"
+          }
+        },
+        {
+          "id": "n32",
+          "text": {"en": "32", "ne": "३२"},
+          "right": true,
+          "reply": {
+            "face": "glad",
+            "act": "Ticking off the box, very pleased.",
+            "en": "Yes, thirty-two! Class three has its pencils.",
+            "ne": "हो, बत्तिस! कक्षा तीनले पनि पायो।"
+          }
+        },
+        {
+          "id": "n23",
+          "text": {"en": "23", "ne": "२३"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the number kindly, then laying three bundles down one by one.",
+            "en": "This is twenty-three. We have three bundles.",
+            "ne": "यो तेइस हो। हामीसँग त तीन मुठा छन्।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "pencil-bundle", "count": 3}, {"thing": "pencil", "count": 7}, {"text": {"en": "37 − 15", "ne": "३७ − १५"}}],
+      "say": [
+        "alone",
+        {
+          "face": "warm",
+          "act": "Opening another box, plain and clear on the number.",
+          "en": "Three bundles and seven. Thirty-seven pencils.",
+          "ne": "तीन मुठा र सात वटा। सैँतिस वटा पेन्सिल।"
+        },
+        {
+          "face": "warm",
+          "act": "Reading the class's order, no hint in the voice.",
+          "en": "Class four needs fifteen.",
+          "ne": "कक्षा चारलाई पन्ध्र वटा चाहियो।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Open and patient, leaving the thinking to the friend.",
+        "en": "How many pencils will be left?",
+        "ne": "कति वटा पेन्सिल बाँकी हुन्छ?"
+      },
+      "options": [
+        {
+          "id": "n32",
+          "text": {"en": "32", "ne": "३२"},
+          "reply": {
+            "face": "warm",
+            "act": "Agreeing about the loose ones, then nodding at the bundles.",
+            "en": "Five loose ones are gone. Take one bundle too.",
+            "ne": "पाँच वटा त झिकियो। एक मुठा पनि झिक।"
+          }
+        },
+        {
+          "id": "n52",
+          "text": {"en": "52", "ne": "५२"},
+          "reply": {
+            "face": "curious",
+            "act": "Puzzled and friendly: a box that grew when we took from it?",
+            "en": "That is more than before! We are taking away.",
+            "ne": "यो त पहिलेभन्दा धेरै भयो! हामी झिक्दै छौँ।"
+          }
+        },
+        {"id": "n22", "text": {"en": "22", "ne": "२२"}, "right": true}
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "pencil-bundle", "count": 4}, {"thing": "pencil", "count": 8}, {"text": {"en": "48 − 3", "ne": "४८ − ३"}}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Waving a class off and dragging the next box over.",
+          "en": "Done! Next box. Four bundles and eight.",
+          "ne": "भयो! अर्को बाकस। चार मुठा र आठ वटा।"
+        },
+        {
+          "face": "warm",
+          "act": "Listening to a small request at the door, clear on three.",
+          "en": "That is forty-eight. Class five needs only three.",
+          "ne": "अठचालिस वटा। कक्षा पाँचलाई तीन वटा मात्र चाहियो।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Tilting the head at the box, rising at the end.",
+        "en": "How many pencils will be left?",
+        "ne": "कति वटा पेन्सिल बाँकी हुन्छ?"
+      },
+      "options": [
+        {
+          "id": "n18",
+          "text": {"en": "18", "ne": "१८"},
+          "reply": {
+            "face": "warm",
+            "act": "Catching the bundles before they go, half laughing.",
+            "en": "Oh, three bundles went! They need three pencils.",
+            "ne": "ए, तीन मुठा पो गयो! तीन वटा पेन्सिल मात्र हो।"
+          }
+        },
+        {"id": "n45", "text": {"en": "45", "ne": "४५"}, "right": true},
+        {
+          "id": "n51",
+          "text": {"en": "51", "ne": "५१"},
+          "reply": {
+            "face": "curious",
+            "act": "Friendly surprise: the box got fuller somehow.",
+            "en": "That is more than forty-eight. We are taking away.",
+            "ne": "यो त अठचालिसभन्दा धेरै भयो। हामी झिक्दै छौँ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "pencil-bundle", "count": 5}, {"thing": "pencil", "count": 6}, {"text": {"en": "56 − 20", "ne": "५६ − २०"}}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "hush",
+          "act": "Worried little whisper: this is the last one, and our turn is next.",
+          "en": "This is the last box. Five bundles and six.",
+          "ne": "यो अन्तिम बाकस हो। पाँच मुठा र छ वटा।"
+        },
+        {
+          "face": "warm",
+          "act": "Steady, reading the last order aloud.",
+          "en": "That is fifty-six. Class six needs twenty.",
+          "ne": "छपन्न वटा। कक्षा छलाई बिस वटा चाहियो।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Hopeful, because what is left is ours. No hint.",
+        "en": "How many will be left for us?",
+        "ne": "हाम्रा लागि कति वटा बाँकी हुन्छ?"
+      },
+      "options": [
+        {
+          "id": "n76",
+          "text": {"en": "76", "ne": "७६"},
+          "reply": {
+            "face": "curious",
+            "act": "A laugh of surprise: that would be lovely, but no.",
+            "en": "That is more than before! Twenty are going away.",
+            "ne": "यो त पहिलेभन्दा धेरै भयो! बिस वटा त जान्छ।"
+          }
+        },
+        {
+          "id": "n54",
+          "text": {"en": "54", "ne": "५४"},
+          "reply": {
+            "face": "warm",
+            "act": "Holding up two loose pencils, then two bundles, to compare.",
+            "en": "Only two pencils went. Twenty is two bundles.",
+            "ne": "दुई वटा मात्र गयो। बिस भनेको दुई मुठा हो।"
+          }
+        },
+        {"id": "n36", "text": {"en": "36", "ne": "३६"}, "right": true}
+      ]
+    },
+    {
+      "id": "sticks",
+      "type": "do",
+      "help": "alone",
+      "materials": [{"en": "Twenty-five small sticks", "ne": "पच्चिस वटा सिन्का"}, {"en": "Two bits of thread", "ne": "दुई टुक्रा धागो"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Proposing a game with things from the yard. Pause after it.",
+          "en": "Tie ten small sticks. Then tie ten more.",
+          "ne": "दश वटा सिन्का बाँध। फेरि अर्को दश वटा बाँध।"
+        },
+        {
+          "face": "warm",
+          "act": "Simple and clear. Pause after it.",
+          "en": "Keep five sticks loose. That is twenty-five.",
+          "ne": "पाँच वटा नबाँधी राख। जम्मा पच्चिस भयो।"
+        },
+        {
+          "face": "curious",
+          "act": "Playful, eager to hear the answer.",
+          "en": "Take away one bundle and three. What is left?",
+          "ne": "एक मुठा र तीन वटा झिक। कति बाँकी?"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Counting heads in a rush, then it dawns: a joyful shout.",
+          "en": "Thirty-six left. We are thirty-six children!",
+          "ne": "छत्तिस वटा बाँकी। हामी पनि छत्तिस जना!"
+        },
+        {
+          "face": "glad",
+          "act": "Soft happy laugh, holding up a brand new pencil.",
+          "en": "One for each of us. Let's draw!",
+          "ne": "सबैलाई एक-एक वटा पुग्यो। अब चित्र कोरौँ!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: when we take away, loose ones come from the loose ones and tens come from the tens. The two parts left make the answer. No sum here needs a bundle to be opened.",
+      "ne": "एउटै कुरा: घटाउँदा एकको ठाउँबाट एक र दशको ठाउँबाट दश झिक्ने। बाँकी रहेका दुई भाग मिलाउँदा उत्तर आउँछ। यहाँ कुनै पनि मुठा फुकाउनु पर्दैन।"
+    },
+    "tryIt": {
+      "en": "Tie small sticks in tens and keep a few loose. Ask the child to take away 12 from 35, then 20, then 3. Each time, count what is left in tens first.",
+      "ne": "सिन्का दश-दश वटाको मुठा बनाउनुहोस् र केही नबाँधी राख्नुहोस्। ३५ बाट १२, अनि २०, अनि ३ झिक्न लगाउनुहोस्। हरेक पटक बाँकी सिन्का दशबाट गन्न सुरु गर्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Sums in order: 35-12=23, 46-14=32 (6-4=2, 4-1=3 bundles), then unhelped 37-15=22, 48-3=45, 56-20=36. Off screen 25-13=12. No borrowing anywhere.",
+    "Wrong options are real slips: 5 (bundles counted as ones), 23 (digits swapped), 32 (tens forgotten), 52, 51 and 76 (added), 18 (3 taken from the tens), 54 (2 taken from the ones).",
+    "Each class opens a new box, so the sums do not run on from each other. The answer 36 is the size of the children's own class.",
+    "Next lessons: subtraction set out in columns; writing the answer; stories where we compare two amounts; checking by adding back.",
+    "Check with a fluent reader: मुठा for a tied bundle of pencils; झिक्नु for taking away beside the school word घटाउनु; सिन्का for small sticks; छयालिस, अठचालिस, सैँतिस as spoken."
+  ]
+}

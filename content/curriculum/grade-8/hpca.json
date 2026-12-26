@@ -1,0 +1,116 @@
+{
+ "grade": 8,
+ "subject": "hpca",
+ "title": {
+  "en": "Health, Physical and Creative Arts",
+  "ne": "स्वास्थ्य, शारीरिक तथा सिर्जनात्मक कला"
+ },
+ "status": "mirror",
+ "source": "Health, Physical and Creative Arts, Grade 8 (CDC English edition), 2080 BS, https://media.edusanjal.com/u/grade-8-health-and-physical-english-version.pdf",
+ "chapters": [
+  {
+   "id": "g8-hpca-01",
+   "title": {
+    "en": "Human Body",
+    "ne": "मानव शरीर"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-hpca-02",
+   "title": {
+    "en": "Community Health and Mental Health",
+    "ne": "सामुदायिक स्वास्थ्य तथा मानसिक स्वास्थ्य"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-hpca-03",
+   "title": {
+    "en": "Nutrition and Food Security",
+    "ne": "पोषण र खाद्य सुरक्षा"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-hpca-04",
+   "title": {
+    "en": "Disease, Safety and First Aid",
+    "ne": "रोग, सुरक्षा र प्राथमिक उपचार"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-hpca-05",
+   "title": {
+    "en": "Sexual and Reproductive Health",
+    "ne": "यौनिक तथा प्रजनन स्वास्थ्य"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-hpca-06",
+   "title": {
+    "en": "Physical Exercise and Drill",
+    "ne": "शारीरिक कसरत र कवाज"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-hpca-07",
+   "title": {
+    "en": "Athletics and Adventurous Activities",
+    "ne": "एथलेटिक्स र साहसिक क्रियाकलाप"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-hpca-08",
+   "title": {
+    "en": "Games",
+    "ne": "खेलहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-hpca-09",
+   "title": {
+    "en": "Yoga",
+    "ne": "योग"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-hpca-10",
+   "title": {
+    "en": "Introduction to Arts, Line Art and Colour",
+    "ne": "कलाको परिचय, रेखाचित्र र रङ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-hpca-11",
+   "title": {
+    "en": "Print Making, Clay Work, Collage and Construction",
+    "ne": "छपाइ, माटाको काम, कोलाज र निर्माण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-hpca-12",
+   "title": {
+    "en": "Singing and Playing Instrument",
+    "ne": "गायन र वादन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-hpca-13",
+   "title": {
+    "en": "Dance and Acting",
+    "ne": "नृत्य र अभिनय"
+   },
+   "topics": []
+  }
+ ]
+}

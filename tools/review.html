@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Grade %GRADE% lessons to play</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:search" content="Playable Grade %GRADE% lessons for Nepal's school curriculum in English and Nepali: maths, English, Nepali and Serofero">
+<meta name="color-scheme" content="light">
+<style>%CSS%
+/* the list */
+html, body { overflow: hidden; }
+#menu { position: fixed; inset: 0; overflow: auto; overscroll-behavior: contain; background: var(--ground); color: #fff; font-family: Anek, system-ui, sans-serif; }
+#menu .top { position: relative; padding: 56px 20px 26px; background: linear-gradient(#DDECEA, #C9DEDC); color: var(--ink); border-bottom: 14px solid #54868A; }
+#menu .top::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 30px; background: repeating-linear-gradient(90deg, #769CA0 0 7px, #5C8288 7px 13px, #4B7077 13px 16px); }
+.wrap { max-width: 1080px; margin: 0 auto; } #menu h1 { margin: 0; font-weight: 800; font-size: clamp(28px, 6vw, 42px); line-height: 1.15; } #menu .top p { margin: 8px 0 0; max-width: 62ch; font-size: 17px; line-height: 1.5; }
+.pickl { display: flex; gap: 8px; margin-top: 16px; } .pickl button { min-height: 48px; padding: 4px 22px 0; border-radius: 99px; background: #fff; font-weight: 800; font-size: 17px; } .pickl button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+#menu nav { padding: 8px 20px 60px; } #menu h2 { margin: 28px 0 12px; font-weight: 800; font-size: 23px; line-height: 1.3; } #menu h2 small { font-weight: 500; font-size: 16px; color: #CFE4E2; margin-left: .4em; }
+.list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr)); gap: 10px; }
+.les { display: grid; grid-template-columns: 64px 1fr; gap: 14px; align-items: center; min-height: 84px; padding: 10px 14px 10px 10px; border-radius: 20px; background: #fff; color: var(--ink); text-align: left; text-decoration: none; transition: transform .12s; } .les:active { transform: scale(.98); }
+.les .im { width: 64px; height: 64px; padding: 5px; border-radius: 14px; background: var(--mist); } .les .im svg { width: 100%; height: 100%; display: block; } .les b { display: block; font-weight: 800; font-size: 18px; line-height: 1.3; } .les span span { display: block; font-size: 15px; line-height: 1.35; color: #3C5A62; } .les.seen .im { box-shadow: 0 0 0 3px var(--glow); }
+/* the player, with arrows under it for whoever is looking through */
+#stagebox { position: fixed; inset: 0 0 calc(48px + env(safe-area-inset-bottom)) 0; } #stagebox #app { position: absolute; }
+#rail { position: fixed; left: 0; right: 0; bottom: 0; height: calc(48px + env(safe-area-inset-bottom)); padding: 0 6px env(safe-area-inset-bottom); display: flex; align-items: center; gap: 4px; background: var(--ink); color: #fff; font-family: Anek, system-ui, sans-serif; font-size: 14px; }
+#rail p { flex: 1; min-width: 0; margin: 0; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-top: 3px; } #rail button { flex: none; width: 48px; height: 44px; border-radius: 12px; display: grid; place-items: center; } #rail button:hover { background: rgba(255, 255, 255, .12); } #rail button:disabled { opacity: .3; } #rail svg { width: 24px; transform: rotate(90deg); } #rail #prev svg { transform: rotate(-90deg); }
+</style>
+</head>
+<body>
+<div id="menu"><header class="top"><div class="wrap"><h1>Grade %GRADE% lessons</h1><p id="about"></p><div class="pickl" role="group" aria-label="Language"><button type="button" data-l="en">English</button><button type="button" data-l="ne" lang="ne">नेपाली</button></div></div></header><nav class="wrap" id="nav"></nav></div>
+<div id="stagebox" hidden></div>
+<div id="rail" hidden><button type="button" id="prev" aria-label="Step before"></button><p id="where"></p><button type="button" id="next" aria-label="Next step"></button></div>
+<script src="lessons.js"></script>
+<script>%JS%</script>
+<script>
+(function () {
+  'use strict';
+  var D = window.LESSONS, $ = function (id) { return document.getElementById(id); }, lang = 'en', now = null, at = 0, seen = {}, arrow = window.ART.icon.up;
+  var DOKO = '%DOKO%';
+  try { lang = localStorage.getItem('review-lang') === 'ne' ? 'ne' : 'en'; seen = JSON.parse(localStorage.getItem('review-seen')) || {}; } catch (e) {}
+  var keep = function () { try { localStorage.setItem('review-lang', lang); localStorage.setItem('review-seen', JSON.stringify(seen)); } catch (e) {} };
+  var TEXT = { en: 'Tap a lesson to play it. The arrows at the bottom jump between steps, so you can look through quickly. Most pictures are simple stand-ins, and the voice is your device’s own until the lessons are recorded. If your device has no Nepali voice, you hear soft tones and read the words.', ne: 'पाठ छानेर खेल्नुहोस्। तलका तीरले एक चरणबाट अर्कोमा लैजान्छ। धेरैजसो चित्र अस्थायी हुन्। रेकर्ड नहुँदासम्म आवाज यही यन्त्रको हो। नेपाली आवाज नभए मधुर धुन बज्छ र शब्द देखिन्छ।' };
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); };
+  function pic(id) { var p = D.pics[id]; return p.drawn ? window.ART.thing(id, 0) : '<svg viewBox="0 0 100 100" aria-hidden="true">' + p.svg + '</svg>'; }
+  function menu() {
+    document.documentElement.lang = lang; $('about').textContent = TEXT[lang]; [].forEach.call(document.querySelectorAll('.pickl button'), function (b) { b.setAttribute('aria-pressed', b.dataset.l === lang); });
+    var by = {}, order = ['nepali', 'english', 'maths', 'serofero'], other = lang === 'en' ? 'ne' : 'en';
+    D.lessons.forEach(function (l) { (by[l.subject] = by[l.subject] || []).push(l); });
+    $('nav').innerHTML = Object.keys(by).sort(function (a, b) { return order.indexOf(a) - order.indexOf(b); }).map(function (s) {
+      var c = by[s][0].chapter, name = c && c.subject || {}, head = name[lang] || name[other] || s;
+      var cards = by[s].map(function (l) { return { n: l.lesson.id, h: '<a class="les' + (seen[l.lesson.id] ? ' seen' : '') + '" href="#' + l.lesson.id + '"><span class="im">' + pic(l.face) + '</span><span><b lang="' + lang + '">' + esc(l.lesson.title[lang]) + '</b><span lang="' + other + '">' + esc(l.lesson.title[other]) + '</span></span></a>' }; });
+      if (s === 'maths' && DOKO) cards.push({ n: 'g1-maths-07-doko', h: '<a class="les" href="' + DOKO + '" target="_blank" rel="noopener"><span class="im">' + window.ART.thing('chick', 0) + '</span><span><b>' + (lang === 'en' ? 'Everyone under the doko' : 'सबै डोकोभित्र') + '</b><span>' + (lang === 'en' ? 'The first lesson, with recorded voices. Opens by itself' : 'पहिलो पाठ, रेकर्ड गरिएको आवाजसहित। छुट्टै खुल्छ') + '</span></span></a>' });
+      return '<section><h2>' + esc(head) + '<small>' + cards.length + '</small></h2><div class="list">' + cards.sort(function (a, b) { return a.n < b.n ? -1 : 1; }).map(function (x) { return x.h; }).join('') + '</div></section>';
+    }).join('');
+  }
+  function close() { if (now) now.destroy(); now = null; $('stagebox').hidden = $('rail').hidden = true; $('menu').hidden = false; menu(); }
+  function open(id) {
+    var l = D.lessons.filter(function (x) { return x.lesson.id === id; })[0]; if (!l) return close(); if (now) now.destroy(); $('menu').hidden = true; $('stagebox').hidden = $('rail').hidden = false; seen[id] = 1; keep();
+    var pics = {}; l.pics.forEach(function (p) { pics[p] = D.pics[p]; }); var i = D.lessons.indexOf(l);
+    now = window.playSteps({ lesson: Object.assign({ ui: D.ui, digits: D.digits }, l.lesson), pics: pics, people: l.people, settings: D.settings, clips: {}, lang: lang }, $('stagebox'), {
+      go: true, tell: function (m) { if (m.type === 'leave') location.hash = ''; if (m.type === 'lang') { lang = m.lang; keep(); rail(); } }, onStep: function (k) { at = k; rail(); }
+    });
+    function rail() { var of = l.lesson.steps.length, last = at === of - 1, nx = D.lessons[i + 1]; $('where').textContent = (lang === 'en' ? 'Step ' + (at + 1) + ' of ' + of : 'चरण ' + (at + 1) + '/' + of) + ' · ' + l.lesson.title[lang]; $('prev').disabled = at === 0; $('next').disabled = last && !nx; $('next').setAttribute('aria-label', last ? 'Next lesson' : 'Next step'); $('prev').onclick = function () { now.go(at - 1); }; $('next').onclick = function () { if (last) location.hash = nx.lesson.id; else now.go(at + 1); }; }
+    rail();
+  }
+  function route() { var id = location.hash.slice(1); if (id) open(id); else close(); }
+  $('prev').innerHTML = $('next').innerHTML = arrow; document.querySelector('.pickl').onclick = function (e) { var b = e.target.closest('[data-l]'); if (b) { lang = b.dataset.l; keep(); menu(); } };
+  addEventListener('hashchange', route); route();
+})();
+</script>
+</body>
+</html>

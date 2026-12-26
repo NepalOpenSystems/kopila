@@ -1,0 +1,353 @@
+{
+  "format": 1,
+  "id": "g1-nepali-10",
+  "chapterId": "g1-nepali-10",
+  "grade": 1,
+  "subject": "nepali",
+  "title": {"en": "Hide and seek: र and ल", "ne": "लुकामारी: र र ल"},
+  "goal": {"en": "Hear whether a word starts with र or ल, and find its letter.", "ne": "शब्द र बाट सुरु हुन्छ कि ल बाट, सुनेर चिन्ने र अक्षर छान्ने।"},
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "ne",
+  "lines": {
+    "which-letter": {
+      "face": "curious",
+      "act": "On tiptoe, in the middle of a search. Rise at the end.",
+      "en": "Which letter starts this word?",
+      "ne": "यो शब्द कुन अक्षरबाट सुरु हुन्छ?"
+    },
+    "which-picture": {
+      "face": "curious",
+      "act": "Finger on the letter, eyes darting to each hiding place.",
+      "en": "Which picture starts with this letter?",
+      "ne": "कुन चित्र यही अक्षरबाट सुरु हुन्छ?"
+    }
+  },
+  "things": {
+    "tree": {"en": "Tree", "ne": "रुख", "describe": "One big leafy tree with a thick trunk, rooted in the ground."},
+    "clothes": {"en": "Clothes", "ne": "लुगा", "describe": "A shirt and a pair of trousers hanging on a washing line."},
+    "walking-stick": {
+      "en": "Walking stick",
+      "ne": "टेक्ने लट्ठी",
+      "describe": "One old brown wooden walking stick with a curved handle and a crack in the middle, lying at a slant. One end goes out of the picture, so its length cannot be seen."
+    },
+    "garlic": {"en": "Garlic", "ne": "लसुन", "describe": "One white bulb of garlic with two loose cloves beside it."},
+    "roti": {"en": "Roti", "ne": "रोटी", "describe": "One round flat roti with brown spots on a plate, seen from above."},
+    "radio": {"en": "Radio", "ne": "रेडियो", "describe": "One small portable radio with a round speaker, a dial and a raised aerial. No letters or numbers."},
+    "squirrel": {"en": "Squirrel", "ne": "लोखर्के", "describe": "One small striped squirrel with a bushy tail, on a branch."},
+    "coconut": {"en": "Coconut", "ne": "नरिवल", "describe": "One brown hairy coconut, and one half beside it showing the white inside."},
+    "handkerchief": {"en": "Handkerchief", "ne": "रुमाल", "describe": "One red cotton handkerchief held out flat by two corners."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "tree", "count": 1}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Already backing away, giggling.",
+          "en": "Let’s play hide and seek! I’ll hide.",
+          "ne": "लुकामारी खेलौँ! म लुक्छु।"
+        },
+        {
+          "face": "glad",
+          "act": "Hands over the eyes, counting loudly and fairly.",
+          "en": "One, two, three! Here we come!",
+          "ne": "एक, दुई, तीन! अब खोज्न आयौँ!"
+        }
+      ]
+    },
+    {
+      "id": "sounds",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "tree",
+          "text": {"all": "र", "silent": true},
+          "say": {
+            "face": "curious",
+            "act": "Peeping behind the trunk. Say the word, let its first sound tremble, then the word again.",
+            "all": "रुख। र... रुख।"
+          }
+        },
+        {
+          "text": {"all": "र", "silent": true},
+          "say": {
+            "face": "glad",
+            "act": "Like a tiny motor starting up. Leave time for the child to try.",
+            "en": "Make your tongue tremble. Copy me.",
+            "ne": "जिब्रो थर्काऊ। म जस्तै भन।"
+          }
+        },
+        {
+          "thing": "clothes",
+          "text": {"all": "ल", "silent": true},
+          "say": {
+            "face": "curious",
+            "act": "Lifting a sleeve on the washing line. Say the word, hold its first sound smoothly, then the word again.",
+            "all": "लुगा। ल... लुगा।"
+          }
+        },
+        {
+          "text": {"all": "ल", "silent": true},
+          "say": {
+            "face": "warm",
+            "act": "Smooth as a song, tongue resting up behind the teeth. Leave time for the child to try.",
+            "en": "Keep your tongue up, still. Copy me.",
+            "ne": "जिब्रो माथि टाँसेर राख। म जस्तै भन।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trace-ra",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"act": "A quick tremble of the tongue.", "all": "र"},
+      "say": [
+        {
+          "face": "warm",
+          "act": "Drawing with a toe in the dust, slow and light.",
+          "en": "Trace this letter with your finger.",
+          "ne": "यो अक्षर औँलाले पछ्याऊ।"
+        }
+      ]
+    },
+    {
+      "id": "trace-la",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"act": "The tongue rests up high a moment, then lets go.", "all": "ल"},
+      "say": [
+        {
+          "face": "warm",
+          "act": "Quietly, still listening for giggles behind the wall.",
+          "en": "Now this one. Go slowly.",
+          "ne": "अब यो अक्षर। बिस्तारै पछ्याऊ।"
+        }
+      ]
+    },
+    {
+      "id": "walking-stick",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "walking-stick", "count": 1}],
+      "say": [
+        {
+          "face": "curious",
+          "act": "Spotting something long and thin by the wall. Not a friend after all.",
+          "en": "What is this long thing by the wall?",
+          "ne": "भित्तानजिकै यो लामो चिज के हो?"
+        },
+        {"face": "warm", "act": "Tapping it on the ground. Smooth on the first sound.", "all": "लौरो। लौरो।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "la",
+          "text": {"act": "The tongue rests up high a moment, then lets go.", "all": "ल"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Swinging it like a very old walker.", "all": "ल, लौरो!"}
+        },
+        {
+          "id": "ra",
+          "text": {"act": "A quick tremble of the tongue.", "all": "र"},
+          "reply": {"face": "curious", "act": "A trembling tongue first, then a still one.", "all": "र, रुख। ल, लौरो।"}
+        },
+        {
+          "id": "na",
+          "text": {"act": "Lips open all the time, the hum is in the nose.", "all": "न"},
+          "reply": {"face": "curious", "act": "A hum in the nose, then a smooth sound that comes out by the sides of the tongue.", "all": "न, नुन। ल, लौरो।"}
+        }
+      ]
+    },
+    {
+      "id": "places",
+      "type": "sort",
+      "help": "together",
+      "say": [
+        {
+          "face": "warm",
+          "act": "Looking in the yard, then the kitchen, a pause after each thing found.",
+          "all": "लसुन। रुख। रोटी। लुगा।",
+          "hidden": true
+        }
+      ],
+      "ask": {
+        "face": "glad",
+        "act": "Making a game of it while the search goes on.",
+        "en": "Not here! Put each with its letter.",
+        "ne": "यहाँ छैन! हरेकलाई आफ्नो अक्षरसँग राख।"
+      },
+      "bins": [
+        {"id": "ra", "text": {"act": "A quick tremble of the tongue.", "all": "र"}},
+        {"id": "la", "text": {"act": "The tongue rests up high a moment, then lets go.", "all": "ल"}}
+      ],
+      "items": [
+        {"id": "garlic", "thing": "garlic", "bin": "la"},
+        {"id": "tree", "thing": "tree", "bin": "ra"},
+        {"id": "roti", "thing": "roti", "bin": "ra"},
+        {"id": "clothes", "thing": "clothes", "bin": "la"}
+      ],
+      "reply": {
+        "face": "curious",
+        "act": "Saying it into a cupped hand, listening for the tremble.",
+        "en": "Say it slowly. Does your tongue tremble?",
+        "ne": "बिस्तारै भन। जिब्रो थर्कियो कि टाँसियो?"
+      }
+    },
+    {
+      "id": "radio",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "radio", "count": 1}],
+      "say": [
+        "alone",
+        {
+          "face": "hush",
+          "act": "Freezing on the spot, hand up. A tinny song from the window.",
+          "en": "Listen! Who is singing?",
+          "ne": "सुन त! को गाउँदै छ?"
+        },
+        {"face": "warm", "act": "Oh, only this. Plain and clear, a small smile.", "all": "रेडियो।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "la",
+          "text": {"act": "The tongue rests up high a moment, then lets go.", "all": "ल"},
+          "reply": {"face": "curious", "act": "A still tongue, then a trembling one, in time with the music.", "all": "ल, लुगा। र, रेडियो।"}
+        },
+        {
+          "id": "ta",
+          "text": {"act": "Tongue on the back of the teeth, soft and flat.", "all": "त"},
+          "reply": {"face": "curious", "act": "One soft touch on the teeth, then a tremble.", "all": "त, तारा। र, रेडियो।"}
+        },
+        {
+          "id": "ra",
+          "text": {"act": "A quick tremble of the tongue.", "all": "र"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Humming along with the song.", "all": "र, रेडियो!"}
+        }
+      ]
+    },
+    {
+      "id": "squirrel",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"text": {"all": "ल"}}],
+      "say": [{"face": "warm", "act": "Pointing round the yard, unhurried, giving nothing away.", "all": "रोटी। मकै। लोखर्के। नरिवल।", "hidden": true}],
+      "ask": "which-picture",
+      "options": [
+        {
+          "id": "roti",
+          "thing": "roti",
+          "reply": {"face": "curious", "act": "A tremble first, then a smooth still tongue.", "all": "र, रोटी। ल, लुगा।"}
+        },
+        {
+          "id": "corn",
+          "thing": "corn",
+          "reply": {"face": "curious", "act": "Lips shut, then lips open with the tongue up.", "all": "म, मकै। ल, लुगा।"}
+        },
+        {"id": "squirrel", "thing": "squirrel", "right": true, "reply": {"face": "glad", "act": "It darts off up the branch.", "all": "ल, लोखर्के!"}},
+        {
+          "id": "coconut",
+          "thing": "coconut",
+          "reply": {"face": "curious", "act": "A hum in the nose, then a smooth sound past the tongue.", "all": "न, नरिवल। ल, लुगा।"}
+        }
+      ]
+    },
+    {
+      "id": "handkerchief",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "handkerchief", "count": 1}],
+      "say": [
+        {
+          "face": "hush",
+          "act": "Crouching low, a red corner showing behind the wall. Trying not to laugh.",
+          "en": "I see something red behind the wall!",
+          "ne": "पर्खालपछाडि रातो के देखियो?"
+        },
+        {"face": "hush", "act": "A whisper, but plain on the first sound.", "all": "रुमाल।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "na",
+          "text": {"act": "Lips open all the time, the hum is in the nose.", "all": "न"},
+          "reply": {"face": "curious", "act": "Whispered: a hum in the nose, then a trembling tongue.", "all": "न, नुन। र, रुमाल।"}
+        },
+        {
+          "id": "ra",
+          "text": {"act": "A quick tremble of the tongue.", "all": "र"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Pouncing on it.", "all": "र, रुमाल!"}
+        },
+        {
+          "id": "la",
+          "text": {"act": "The tongue rests up high a moment, then lets go.", "all": "ल"},
+          "reply": {"face": "curious", "act": "Whispered: a still tongue, then a trembling one.", "all": "ल, लुगा। र, रुमाल।"}
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [{"thing": "handkerchief", "count": 1}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Tumbling out from behind the wall, helpless with laughter.",
+          "en": "You found me! My handkerchief told you.",
+          "ne": "भेट्यौ! मेरो रुमालले देखाइदिएछ।"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Out of breath, wanting another round.",
+          "en": "Now you hide and I’ll look.",
+          "ne": "अब तिमी लुक, म खोज्छु।"
+        },
+        {
+          "face": "warm",
+          "act": "Setting one friendly rule before the running starts.",
+          "en": "Hide where a grown-up can hear you.",
+          "ne": "ठूलो मान्छेले सुन्ने ठाउँमै लुक।"
+        },
+        {
+          "face": "curious",
+          "act": "One foot ready to run. Leave time to answer.",
+          "en": "First, say a word with today’s sounds.",
+          "ne": "पहिले आजको आवाजबाट सुरु हुने शब्द भन।"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: र and ल are two sounds with two letters. The tongue trembles for र and stays still, held up, for ल.",
+      "ne": "एउटै कुरा: र र ल दुई आवाज हुन्, अक्षर पनि दुई वटा छन्। र भन्दा जिब्रो थर्किन्छ, ल भन्दा माथि टाँसिएर रहन्छ।"
+    },
+    "tryIt": {
+      "en": "Hide a small thing such as a lemon or a cloth. Give clues by first sound: “It is near something that starts with र.” Many children say र late, so listen first and never push.",
+      "ne": "कागती वा रुमाल जस्तो सानो चिज लुकाउनुहोस्। पहिलो आवाजको सङ्केत दिनुहोस्: “र बाट सुरु हुने चिज नजिकै छ।” धेरै बच्चालाई र भन्न समय लाग्छ, त्यसैले कर नगर्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Table 21, theme 16 (Our activities): recognise and say र, ल, व, स, ह with and without vowel signs; first, middle and last sounds; split and change letters in words; copy क्ष, त्र, ज्ञ; make a word list. Taken here: र and ल.",
+    "Next lessons: स and ह (साबुन, हात); व beside ब; the letters क्ष, त्र, ज्ञ; middle sounds; telling the steps of a game in order.",
+    "The question is what the child hears. A child who cannot say र yet can still answer every step.",
+    "Hiding places are ordinary and open. No boxes, wells, sheds or water.",
+    "New in the checks: रेडियो, लोखर्के, रुमाल."
+  ]
+}

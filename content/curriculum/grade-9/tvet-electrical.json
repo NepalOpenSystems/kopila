@@ -1,0 +1,212 @@
+{
+ "grade": 9,
+ "subject": "tvet-electrical",
+ "title": {
+  "en": "Electrical Engineering (technical stream)",
+  "ne": "विद्युत् इन्जिनियरिङ (प्राविधिक धार)"
+ },
+ "status": "official",
+ "source": "CDC Technical Stream Curriculum: Electrical Engineering, Grades 9-10, 2078 BS, https://moecdc.gov.np/storage/gallery/1694337405.pdf",
+ "chapters": [
+  {
+   "id": "g9-tvet-electrical-01",
+   "title": {
+    "en": "Computer Applications"
+   },
+   "topics": [
+    {
+     "id": "g9-tvet-electrical-01-01",
+     "title": {
+      "en": "Introduction to Computer"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-01-02",
+     "title": {
+      "en": "Computer System"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-01-03",
+     "title": {
+      "en": "Operating System"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-01-04",
+     "title": {
+      "en": "Programming Languages"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-01-05",
+     "title": {
+      "en": "Application of Software"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-01-06",
+     "title": {
+      "en": "Computer Networks and Topologies"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-01-07",
+     "title": {
+      "en": "Internet and Email"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-tvet-electrical-02",
+   "title": {
+    "en": "Engineering Drawing"
+   },
+   "topics": [
+    {
+     "id": "g9-tvet-electrical-02-01",
+     "title": {
+      "en": "Introduction of Drawing"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-02-02",
+     "title": {
+      "en": "Introduction to Geometrical Shapes"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-02-03",
+     "title": {
+      "en": "Scale"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-02-04",
+     "title": {
+      "en": "Tangent"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-02-05",
+     "title": {
+      "en": "Engineering Curves and Conic Section"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-02-06",
+     "title": {
+      "en": "Orthographic Projection"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-02-07",
+     "title": {
+      "en": "Pictorial Projection"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-02-08",
+     "title": {
+      "en": "Surface Development"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-tvet-electrical-03",
+   "title": {
+    "en": "Basic Electrical Engineering"
+   },
+   "topics": [
+    {
+     "id": "g9-tvet-electrical-03-01",
+     "title": {
+      "en": "Electrostatics"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-03-02",
+     "title": {
+      "en": "DC Electric Circuit"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-03-03",
+     "title": {
+      "en": "Capacitors"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-03-04",
+     "title": {
+      "en": "Magnetism and Electromagnetism"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-03-05",
+     "title": {
+      "en": "Fundamentals of AC and Single Phase Circuits"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-03-06",
+     "title": {
+      "en": "Three Phase Circuit"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g9-tvet-electrical-04",
+   "title": {
+    "en": "Basic Electrical Installation and Workshop Technology"
+   },
+   "topics": [
+    {
+     "id": "g9-tvet-electrical-04-01",
+     "title": {
+      "en": "Electrical Safety Practices"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-04-02",
+     "title": {
+      "en": "Wiring Regulation"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-04-03",
+     "title": {
+      "en": "Proper Use of Tools and Accessories"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-04-04",
+     "title": {
+      "en": "Protective Devices, Earthing and Lightning Protection"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-04-05",
+     "title": {
+      "en": "Electrical Wiring System"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-04-06",
+     "title": {
+      "en": "Installation of Wiring System"
+     }
+    },
+    {
+     "id": "g9-tvet-electrical-04-07",
+     "title": {
+      "en": "Inspection, Testing and Maintenance"
+     }
+    }
+   ]
+  }
+ ]
+}

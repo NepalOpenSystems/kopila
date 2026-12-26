@@ -1,0 +1,622 @@
+{
+ "grade": 12,
+ "subject": "social",
+ "title": {
+  "en": "Social Studies and Life Skills",
+  "ne": "सामाजिक अध्ययन तथा जीवनोपयोगी शिक्षा"
+ },
+ "status": "check",
+ "source": "Class 12 Social syllabus (education website), https://www.nebeducation.com/2025/11/class-12-social-syllabus.html",
+ "chapters": [
+  {
+   "id": "g12-social-01",
+   "title": {
+    "en": "The idea of social and life skills education",
+    "ne": "सामाजिक तथा जीवनोपयोगी शिक्षाको अवधारणा"
+   },
+   "topics": [
+    {
+     "id": "g12-social-01-01",
+     "title": {
+      "en": "How social studies and life skills education are linked",
+      "ne": "सामाजिक अध्ययन तथा जीवनोपयोगी शिक्षाको अन्तरसम्बन्ध"
+     }
+    },
+    {
+     "id": "g12-social-01-02",
+     "title": {
+      "en": "How life skills and a healthy lifestyle are linked",
+      "ne": "जीवनोपयोगी शिक्षा, सिप र स्वस्थ जीवनशैलीबिचको अन्तरसम्बन्ध"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-social-02",
+   "title": {
+    "en": "Digital and basic research skills as life skills",
+    "ne": "जीवनोपयोगी सिपका रूपमा डिजिटल सिपहरू तथा सामान्य अनुसन्धान सिपहरू"
+   },
+   "topics": [
+    {
+     "id": "g12-social-02-01",
+     "title": {
+      "en": "Introduction to research",
+      "ne": "अनुसन्धान परिचय"
+     }
+    },
+    {
+     "id": "g12-social-02-02",
+     "title": {
+      "en": "Correlation and causation",
+      "ne": "सहसम्बन्ध तथा कार्यकारण सम्बन्धको अवधारणा"
+     }
+    },
+    {
+     "id": "g12-social-02-03",
+     "title": {
+      "en": "Structure of a study proposal",
+      "ne": "अध्ययन प्रस्तावनाको संरचना"
+     }
+    },
+    {
+     "id": "g12-social-02-04",
+     "title": {
+      "en": "Ethics of using other people's writing",
+      "ne": "लेखनकार्यमा अरूको लेखरचनाको प्रयोग गर्दा नैतिक पक्ष"
+     }
+    },
+    {
+     "id": "g12-social-02-05",
+     "title": {
+      "en": "Framing a problem and choosing a method",
+      "ne": "समस्या निर्माण र अध्ययन विधि चयन"
+     }
+    },
+    {
+     "id": "g12-social-02-06",
+     "title": {
+      "en": "Methods and tools for collecting data",
+      "ne": "तथ्याङ्क/सूचना सङ्कलनका विधि र साधन"
+     }
+    },
+    {
+     "id": "g12-social-02-07",
+     "title": {
+      "en": "Analysis and presentation",
+      "ne": "विश्लेषण र प्रस्तुतीकरण"
+     }
+    },
+    {
+     "id": "g12-social-02-08",
+     "title": {
+      "en": "Using Microsoft Excel",
+      "ne": "माइक्रोसफ्ट एक्सेल प्रयोग"
+     }
+    },
+    {
+     "id": "g12-social-02-09",
+     "title": {
+      "en": "Presenting information in words",
+      "ne": "शाब्दिक जानकारी प्रस्तुत गर्ने तरिका"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-social-03",
+   "title": {
+    "en": "Life skills",
+    "ne": "जीवनोपयोगी सिप"
+   },
+   "topics": [
+    {
+     "id": "g12-social-03-01",
+     "title": {
+      "en": "Background, classification and practice",
+      "ne": "ऐतिहासिक पृष्ठभूमि, वर्गीकरण र अभ्यास"
+     }
+    },
+    {
+     "id": "g12-social-03-02",
+     "title": {
+      "en": "Critical thinking",
+      "ne": "समालोचनात्मक चिन्तन"
+     }
+    },
+    {
+     "id": "g12-social-03-03",
+     "title": {
+      "en": "Creative thinking",
+      "ne": "सिर्जनात्मक चिन्तन"
+     }
+    },
+    {
+     "id": "g12-social-03-04",
+     "title": {
+      "en": "Empathy",
+      "ne": "समानुभूति"
+     }
+    },
+    {
+     "id": "g12-social-03-05",
+     "title": {
+      "en": "Self-awareness",
+      "ne": "आत्मबोध"
+     }
+    },
+    {
+     "id": "g12-social-03-06",
+     "title": {
+      "en": "Managing emotions",
+      "ne": "संवेग व्यवस्थापन"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-social-04",
+   "title": {
+    "en": "Development and philosophy of society",
+    "ne": "समाजको विकास र दर्शन"
+   },
+   "topics": [
+    {
+     "id": "g12-social-04-01",
+     "title": {
+      "en": "Social diversity and features",
+      "ne": "सामाजिक विविधता र विशेषता"
+     }
+    },
+    {
+     "id": "g12-social-04-02",
+     "title": {
+      "en": "Social relations and interdependence",
+      "ne": "सामाजिक सम्बन्ध र अन्तरनिर्भरता"
+     }
+    },
+    {
+     "id": "g12-social-04-03",
+     "title": {
+      "en": "Philosophy of life and values",
+      "ne": "जीवन दर्शन, मूल्य मान्यता"
+     }
+    },
+    {
+     "id": "g12-social-04-04",
+     "title": {
+      "en": "Philosophy in daily life",
+      "ne": "दैनिक जीवनमा दर्शन"
+     }
+    },
+    {
+     "id": "g12-social-04-05",
+     "title": {
+      "en": "Community change and transformation",
+      "ne": "समुदाय परिवर्तन र रूपान्तरण"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-social-05",
+   "title": {
+    "en": "Geography and social life",
+    "ne": "भूगोल र सामाजिक जीवन"
+   },
+   "topics": [
+    {
+     "id": "g12-social-05-01",
+     "title": {
+      "en": "Administrative provinces",
+      "ne": "प्रशासनिक प्रदेश"
+     }
+    },
+    {
+     "id": "g12-social-05-02",
+     "title": {
+      "en": "Demographic conditions",
+      "ne": "जनसाङ्ख्यिक अवस्था"
+     }
+    },
+    {
+     "id": "g12-social-05-03",
+     "title": {
+      "en": "Social and cultural conditions",
+      "ne": "सामाजिक सांस्कृतिक अवस्था"
+     }
+    },
+    {
+     "id": "g12-social-05-04",
+     "title": {
+      "en": "Economic conditions",
+      "ne": "आर्थिक अवस्था"
+     }
+    },
+    {
+     "id": "g12-social-05-05",
+     "title": {
+      "en": "Relations between provinces",
+      "ne": "अन्तरप्रादेशिक सम्बन्ध"
+     }
+    },
+    {
+     "id": "g12-social-05-06",
+     "title": {
+      "en": "Disasters",
+      "ne": "विपत्"
+     }
+    },
+    {
+     "id": "g12-social-05-07",
+     "title": {
+      "en": "Causes and effects",
+      "ne": "कारण र प्रभाव"
+     }
+    },
+    {
+     "id": "g12-social-05-08",
+     "title": {
+      "en": "Management systems",
+      "ne": "व्यवस्थापन संयन्त्र"
+     }
+    },
+    {
+     "id": "g12-social-05-09",
+     "title": {
+      "en": "Information technology",
+      "ne": "सूचना प्रविधि"
+     }
+    },
+    {
+     "id": "g12-social-05-10",
+     "title": {
+      "en": "Geographic information systems",
+      "ne": "भूसूचना प्रणाली"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-social-06",
+   "title": {
+    "en": "History of Nepal",
+    "ne": "नेपालको इतिहास"
+   },
+   "topics": [
+    {
+     "id": "g12-social-06-01",
+     "title": {
+      "en": "Ancient history",
+      "ne": "प्राचीन इतिहास"
+     }
+    },
+    {
+     "id": "g12-social-06-02",
+     "title": {
+      "en": "The Lichchhavi period",
+      "ne": "लिच्छवि काल"
+     }
+    },
+    {
+     "id": "g12-social-06-03",
+     "title": {
+      "en": "Medieval political conditions",
+      "ne": "मध्यकालीन राजनीतिक अवस्था"
+     }
+    },
+    {
+     "id": "g12-social-06-04",
+     "title": {
+      "en": "Economic, social and cultural conditions",
+      "ne": "आर्थिक/सामाजिक/सांस्कृतिक अवस्था"
+     }
+    },
+    {
+     "id": "g12-social-06-05",
+     "title": {
+      "en": "Rise of small states",
+      "ne": "ससाना राज्यको उदय"
+     }
+    },
+    {
+     "id": "g12-social-06-06",
+     "title": {
+      "en": "The modern period",
+      "ne": "आधुनिक काल"
+     }
+    },
+    {
+     "id": "g12-social-06-07",
+     "title": {
+      "en": "Power after unification",
+      "ne": "एकीकरणपछिको सत्ता"
+     }
+    },
+    {
+     "id": "g12-social-06-08",
+     "title": {
+      "en": "Economy, law and culture",
+      "ne": "अर्थतन्त्र/कानुन/संस्कृति"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-social-07",
+   "title": {
+    "en": "Social identity and diversity",
+    "ne": "सामाजिक पहिचान र विविधता"
+   },
+   "topics": [
+    {
+     "id": "g12-social-07-01",
+     "title": {
+      "en": "Class and transformation",
+      "ne": "वर्ग र रूपान्तरण"
+     }
+    },
+    {
+     "id": "g12-social-07-02",
+     "title": {
+      "en": "Gender issues",
+      "ne": "लैङ्गिक सवाल"
+     }
+    },
+    {
+     "id": "g12-social-07-03",
+     "title": {
+      "en": "Gender inclusion",
+      "ne": "लैङ्गिक समावेशिता"
+     }
+    },
+    {
+     "id": "g12-social-07-04",
+     "title": {
+      "en": "Disability",
+      "ne": "अपाङ्गता"
+     }
+    },
+    {
+     "id": "g12-social-07-05",
+     "title": {
+      "en": "Religious and regional identity",
+      "ne": "धार्मिक/क्षेत्रीय पहिचान"
+     }
+    },
+    {
+     "id": "g12-social-07-06",
+     "title": {
+      "en": "An equitable society",
+      "ne": "समतामूलक समाज"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-social-08",
+   "title": {
+    "en": "Constitution and civic awareness",
+    "ne": "संविधान र नागरिक सचेतना"
+   },
+   "topics": [
+    {
+     "id": "g12-social-08-01",
+     "title": {
+      "en": "Forming a government",
+      "ne": "सरकार गठन"
+     }
+    },
+    {
+     "id": "g12-social-08-02",
+     "title": {
+      "en": "Work, duties and powers of government",
+      "ne": "सरकारका काम/कर्तव्य/अधिकार"
+     }
+    },
+    {
+     "id": "g12-social-08-03",
+     "title": {
+      "en": "Rights and duties of citizens",
+      "ne": "नागरिक अधिकार र कर्तव्य"
+     }
+    },
+    {
+     "id": "g12-social-08-04",
+     "title": {
+      "en": "Rights of adolescents",
+      "ne": "किशोरकिशोरी अधिकार"
+     }
+    },
+    {
+     "id": "g12-social-08-05",
+     "title": {
+      "en": "The national civil and criminal codes",
+      "ne": "मुलुकी संहिता"
+     }
+    },
+    {
+     "id": "g12-social-08-06",
+     "title": {
+      "en": "Right to information",
+      "ne": "सूचनाको हक"
+     }
+    },
+    {
+     "id": "g12-social-08-07",
+     "title": {
+      "en": "Integrity and accountability",
+      "ne": "सदाचार र जवाफदेही"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-social-09",
+   "title": {
+    "en": "Urbanisation and migration",
+    "ne": "सहरीकरण र बसाइँसराइ"
+   },
+   "topics": [
+    {
+     "id": "g12-social-09-01",
+     "title": {
+      "en": "The idea of urbanisation",
+      "ne": "सहरीकरण अवधारणा"
+     }
+    },
+    {
+     "id": "g12-social-09-02",
+     "title": {
+      "en": "Urbanisation in Nepal",
+      "ne": "नेपालमा सहरीकरण"
+     }
+    },
+    {
+     "id": "g12-social-09-03",
+     "title": {
+      "en": "Links between village and city",
+      "ne": "गाउँ–सहर सम्बन्ध"
+     }
+    },
+    {
+     "id": "g12-social-09-04",
+     "title": {
+      "en": "Opportunities and challenges",
+      "ne": "अवसर र चुनौती"
+     }
+    },
+    {
+     "id": "g12-social-09-05",
+     "title": {
+      "en": "Migration",
+      "ne": "बसाइँसराइ"
+     }
+    },
+    {
+     "id": "g12-social-09-06",
+     "title": {
+      "en": "Migration trends",
+      "ne": "बसाइँसराइ प्रवृत्ति"
+     }
+    },
+    {
+     "id": "g12-social-09-07",
+     "title": {
+      "en": "Safe migration",
+      "ne": "सुरक्षित आप्रवासन"
+     }
+    },
+    {
+     "id": "g12-social-09-08",
+     "title": {
+      "en": "Effects",
+      "ne": "प्रभाव"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-social-10",
+   "title": {
+    "en": "Economy and development",
+    "ne": "अर्थतन्त्र र विकास"
+   },
+   "topics": [
+    {
+     "id": "g12-social-10-01",
+     "title": {
+      "en": "Nepal's economy",
+      "ne": "नेपालको अर्थतन्त्र"
+     }
+    },
+    {
+     "id": "g12-social-10-02",
+     "title": {
+      "en": "Foreign policy and relations",
+      "ne": "विदेश नीति र सम्बन्ध"
+     }
+    },
+    {
+     "id": "g12-social-10-03",
+     "title": {
+      "en": "International relations",
+      "ne": "अन्तर्राष्ट्रिय सम्बन्ध"
+     }
+    },
+    {
+     "id": "g12-social-10-04",
+     "title": {
+      "en": "Foreign trade",
+      "ne": "वैदेशिक व्यापार"
+     }
+    },
+    {
+     "id": "g12-social-10-05",
+     "title": {
+      "en": "Foreign employment policy",
+      "ne": "वैदेशिक रोजगार नीति"
+     }
+    },
+    {
+     "id": "g12-social-10-06",
+     "title": {
+      "en": "Economic growth and sustainable development",
+      "ne": "आर्थिक वृद्धि र दिगो विकास"
+     }
+    },
+    {
+     "id": "g12-social-10-07",
+     "title": {
+      "en": "The cycle of poverty",
+      "ne": "गरिबी चक्र"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-social-11",
+   "title": {
+    "en": "Education and social development",
+    "ne": "शिक्षा र सामाजिक विकास"
+   },
+   "topics": [
+    {
+     "id": "g12-social-11-01",
+     "title": {
+      "en": "Education and human resources",
+      "ne": "शिक्षा र मानव संसाधन"
+     }
+    },
+    {
+     "id": "g12-social-11-02",
+     "title": {
+      "en": "Access and inclusion",
+      "ne": "पहुँच र समावेशिता"
+     }
+    },
+    {
+     "id": "g12-social-11-03",
+     "title": {
+      "en": "Social and cultural change",
+      "ne": "सामाजिक/सांस्कृतिक परिवर्तन"
+     }
+    },
+    {
+     "id": "g12-social-11-04",
+     "title": {
+      "en": "Community participation",
+      "ne": "समुदाय सहभागिता"
+     }
+    },
+    {
+     "id": "g12-social-11-05",
+     "title": {
+      "en": "Education and employment",
+      "ne": "शिक्षा र रोजगार"
+     }
+    }
+   ]
+  }
+ ]
+}

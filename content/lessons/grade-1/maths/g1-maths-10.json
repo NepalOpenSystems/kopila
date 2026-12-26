@@ -1,0 +1,431 @@
+{
+  "format": 1,
+  "id": "g1-maths-10",
+  "chapterId": "g1-maths-10",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "Fill the box of ten", "ne": "दश अट्ने बट्टा भरौँ"},
+  "goal": {
+    "en": "Add past ten by filling the ten first, with totals from 11 to 14; meet the sign +.",
+    "ne": "पहिले दश पुर्‍याएर जोड्ने, योगफल ११ देखि १४ सम्म; + चिह्न चिन्ने।"
+  },
+  "minutes": 7,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "laddu": {"en": "Laddu", "ne": "लड्डु", "describe": "One round yellow laddu."},
+    "sweet-box-8": {
+      "en": "Sweet box with eight",
+      "ne": "आठ लड्डु भएको बट्टा",
+      "describe": "The same box of ten places with exactly eight laddus: five in the top row, three in the bottom row. Two places are clearly empty."
+    },
+    "sweet-box-10": {"en": "Full sweet box", "ne": "भरिएको बट्टा", "describe": "The same box of ten places, completely full: ten laddus, five in each row."},
+    "sweet-box-9": {
+      "en": "Sweet box with nine",
+      "ne": "नौ लड्डु भएको बट्टा",
+      "describe": "The same box of ten places with exactly nine laddus: five in the top row, four in the bottom row. One place is clearly empty."
+    },
+    "sweet-box-7": {
+      "en": "Sweet box with seven",
+      "ne": "सात लड्डु भएको बट्टा",
+      "describe": "An open flat sweet box seen from above, with ten round places in two rows of five. Exactly seven hold one round yellow laddu each: five in the top row, two in the bottom row. Three places are clearly empty. No writing."
+    },
+    "basket": {
+      "en": "Basket",
+      "ne": "डालो",
+      "describe": "A low, round bamboo basket covered with a cloth, so what is inside cannot be seen. A clear plain space on the front for a numeral label."
+    },
+    "orange": {"en": "Orange", "ne": "सुन्तला", "describe": "One round, ripe orange with a short stem and one green leaf."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "laddu", "count": 3}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Skidding in at the door, bursting with news.",
+          "en": "Next door, there is a new baby!",
+          "ne": "छिमेकीको घरमा बच्चा जन्मियो!"
+        },
+        {
+          "by": "elder",
+          "face": "glad",
+          "act": "Wiping sticky hands, a tray of sweets just done.",
+          "en": "Then take laddus! Each box holds ten.",
+          "ne": "लड्डु लैजाऊ! एउटा बट्टामा दश वटा अट्छ।"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "show": [{"thing": "sweet-box-8"}, {"thing": "laddu", "count": 3}],
+      "lines": [
+        {
+          "thing": "sweet-box-8",
+          "say": {
+            "face": "warm",
+            "act": "Looking into the box, then beside it.",
+            "en": "Eight in the box. Three outside.",
+            "ne": "बट्टामा आठ वटा। बाहिर तीन वटा।"
+          }
+        },
+        {
+          "thing": "sweet-box-10",
+          "say": {
+            "face": "glad",
+            "act": "Popping two sweets into the last gaps, satisfied.",
+            "en": "Two go in. The box is full. Ten!",
+            "ne": "दुई वटा भित्र राखौँ। बट्टा भरियो। दश!"
+          }
+        },
+        {
+          "thing": "laddu",
+          "say": {"face": "warm", "act": "Looking at the one with no place, fond of it.", "en": "One is still outside.", "ne": "एउटा बाहिरै छ।"}
+        },
+        {
+          "text": {"en": "11", "ne": "११"},
+          "say": {
+            "face": "glad",
+            "act": "Fitting it together, the last number lands bright.",
+            "en": "Ten and one. Altogether, eleven!",
+            "ne": "दश र एक। जम्मा एघार!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sign",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "text": {"en": "8", "ne": "८"},
+          "say": {"face": "warm", "act": "Pointing back at the box.", "en": "Eight were in the box.", "ne": "बट्टामा आठ वटा थिए।"}
+        },
+        {
+          "text": {"en": "+", "ne": "+"},
+          "say": {
+            "face": "hush",
+            "act": "Crossing two fingers to make the shape, sharing something new.",
+            "en": "This sign is plus. It means put together.",
+            "ne": "यो जोड चिह्न हो। यसको अर्थ हो, सँगै मिलाउने।"
+          }
+        },
+        {
+          "text": {"en": "8 + 3", "ne": "८ + ३"},
+          "say": {
+            "face": "warm",
+            "act": "Reading along, a finger under each part.",
+            "en": "Eight plus three. We put three more.",
+            "ne": "आठ जोड तीन। अरू तीन वटा मिलायौँ।"
+          }
+        },
+        {
+          "text": {"en": "8 + 3 = 11", "ne": "८ + ३ = ११"},
+          "say": {
+            "face": "glad",
+            "act": "Reading the whole line in one go, pleased.",
+            "en": "Eight plus three equals eleven.",
+            "ne": "आठ जोड तीन बराबर एघार।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fill",
+      "type": "make",
+      "help": "together",
+      "show": [{"thing": "sweet-box-9"}, {"text": {"en": "9 + 4", "ne": "९ + ४"}}],
+      "thing": "laddu",
+      "groups": [4],
+      "target": 1,
+      "say": [
+        {
+          "face": "warm",
+          "act": "Sliding over the next box, clear on both numbers.",
+          "en": "Nine in this box. Four outside.",
+          "ne": "यो बट्टामा नौ वटा। बाहिर चार वटा।"
+        },
+        {"face": "glad", "act": "Handing over the sweets, an eye on the gap.", "en": "Fill the box first.", "ne": "पहिले बट्टा भर।"}
+      ],
+      "hint": {
+        "face": "hush",
+        "act": "Peeking at the bottom row of the box.",
+        "en": "Find the empty place. How many fit?",
+        "ne": "खाली ठाउँ हेर। कति वटा अट्छ?"
+      }
+    },
+    {
+      "id": "fill-total",
+      "type": "choose",
+      "help": "together",
+      "about": "fill",
+      "show": [{"thing": "sweet-box-10"}, {"thing": "laddu", "count": 3}, {"text": {"en": "9 + 4", "ne": "९ + ४"}}],
+      "ask": {
+        "face": "curious",
+        "act": "Looking at the full box and the ones beside it.",
+        "en": "Now how many laddus altogether?",
+        "ne": "अब जम्मा कति वटा लड्डु?"
+      },
+      "hint": {"face": "hush", "act": "Tapping the full box, then waiting.", "en": "The full box is ten. Count on.", "ne": "भरिएको बट्टामा दश वटा। अगाडि गन।"},
+      "options": [
+        {
+          "id": "n10",
+          "text": {"en": "10", "ne": "१०"},
+          "reply": {
+            "face": "warm",
+            "act": "Patting the lid, then looking beside the box.",
+            "en": "Ten are in the box. Some are outside too.",
+            "ne": "बट्टामा दश वटा छन्। बाहिर पनि छन्।"
+          }
+        },
+        {"id": "n13", "text": {"en": "13", "ne": "१३"}, "right": true},
+        {
+          "id": "n14",
+          "text": {"en": "14", "ne": "१४"},
+          "reply": {
+            "face": "warm",
+            "act": "Following the one sweet that moved into the box.",
+            "en": "One went in. Only three are outside now.",
+            "ne": "एउटा भित्र गयो। बाहिर अब तीन मात्र।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eight-four",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "sweet-box-8"}, {"thing": "laddu", "count": 4}, {"text": {"en": "8 + 4", "ne": "८ + ४"}}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Licking one finger, looking innocent.",
+          "en": "Another box! Eight inside, four outside.",
+          "ne": "अर्को बट्टा! भित्र आठ, बाहिर चार।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Hovering over the empty places, thinking.", "en": "How many laddus altogether?", "ne": "जम्मा कति वटा लड्डु?"},
+      "hint": {
+        "face": "hush",
+        "act": "Two soft taps on the two empty places.",
+        "en": "Two will fill the box. Then count on.",
+        "ne": "दुई वटाले बट्टा भरिन्छ। अनि अगाडि गन।"
+      },
+      "options": [
+        {"id": "n12", "text": {"en": "12", "ne": "१२"}, "right": true},
+        {
+          "id": "n11",
+          "text": {"en": "11", "ne": "११"},
+          "reply": {
+            "face": "warm",
+            "act": "Pointing past the box to what stays behind.",
+            "en": "Fill the box. Two stay outside, not one.",
+            "ne": "बट्टा भर। बाहिर एउटा होइन, दुई वटा रहन्छन्।"
+          }
+        },
+        {
+          "id": "n10",
+          "text": {"en": "10", "ne": "१०"},
+          "reply": {
+            "face": "warm",
+            "act": "Closing the full box, then noticing the others.",
+            "en": "Ten fill the box. Look outside it too.",
+            "ne": "दश वटाले बट्टा भरियो। बाहिर पनि हेर।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "sweet-box-9"}, {"thing": "laddu", "count": 3}, {"text": {"en": "9 + 3", "ne": "९ + ३"}}],
+      "say": [
+        "alone",
+        {
+          "face": "warm",
+          "act": "Setting down a fresh box, plain and clear.",
+          "en": "Nine inside. Three outside.",
+          "ne": "भित्र नौ वटा। बाहिर तीन वटा।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Hands behind the back so as not to help.", "en": "How many laddus altogether?", "ne": "जम्मा कति वटा लड्डु?"},
+      "options": [
+        {
+          "id": "n11",
+          "text": {"en": "11", "ne": "११"},
+          "reply": {
+            "face": "warm",
+            "act": "Moving one sweet in the mind's eye, looking at the rest.",
+            "en": "One fills the box. Two stay outside.",
+            "ne": "एउटाले बट्टा भरिन्छ। दुई वटा बाहिर रहन्छन्।"
+          }
+        },
+        {"id": "n12", "text": {"en": "12", "ne": "१२"}, "right": true},
+        {
+          "id": "n10",
+          "text": {"en": "10", "ne": "१०"},
+          "reply": {
+            "face": "warm",
+            "act": "A nod to the full box, a glance beside it.",
+            "en": "That fills the box. Are more left outside?",
+            "ne": "बट्टा त भरियो। बाहिर अझै छन् कि?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "sweet-box-7"}, {"thing": "laddu", "count": 4}, {"text": {"en": "7 + 4", "ne": "७ + ४"}}],
+      "say": [{"face": "warm", "act": "The last box, with bigger gaps.", "en": "Seven inside. Four outside.", "ne": "भित्र सात वटा। बाहिर चार वटा।"}],
+      "ask": {"face": "curious", "act": "Quietly interested, waiting.", "en": "How many laddus altogether?", "ne": "जम्मा कति वटा लड्डु?"},
+      "options": [
+        {
+          "id": "n10",
+          "text": {"en": "10", "ne": "१०"},
+          "reply": {
+            "face": "warm",
+            "act": "Filling the three gaps, then spotting one left over.",
+            "en": "Three fill the box. One is still outside.",
+            "ne": "तीन वटाले बट्टा भरिन्छ। एउटा अझै बाहिर छ।"
+          }
+        },
+        {
+          "id": "n12",
+          "text": {"en": "12", "ne": "१२"},
+          "reply": {
+            "face": "warm",
+            "act": "Counting the empty places with little taps.",
+            "en": "Three go in. How many stay outside?",
+            "ne": "तीन वटा भित्र जान्छन्। बाहिर कति रहन्छ?"
+          }
+        },
+        {"id": "n11", "text": {"en": "11", "ne": "११"}, "right": true}
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "basket", "count": 1, "label": {"en": "9", "ne": "९"}}, {"thing": "orange", "count": 5}, {"text": {"en": "9 + 5", "ne": "९ + ५"}}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Remembering the tired mother, adding something fresh.",
+          "en": "Take oranges for the mother too.",
+          "ne": "बच्चाकी आमालाई सुन्तला पनि लैजाऊ।"
+        },
+        {
+          "face": "warm",
+          "act": "Lifting the covered basket, clear on both numbers.",
+          "en": "Nine in the basket. Five outside.",
+          "ne": "डालोभित्र नौ वटा। बाहिर पाँच वटा।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "One foot out of the door, wanting to know.", "en": "How many oranges altogether?", "ne": "जम्मा कति वटा सुन्तला?"},
+      "options": [
+        {"id": "n14", "text": {"en": "14", "ne": "१४"}, "right": true},
+        {
+          "id": "n13",
+          "text": {"en": "13", "ne": "१३"},
+          "reply": {
+            "face": "warm",
+            "act": "Starting from the basket and handing the count on.",
+            "en": "Nine are in the basket. Next is ten. Then?",
+            "ne": "डालोभित्र नौ वटा। त्यसपछि दश। अनि?"
+          }
+        },
+        {
+          "id": "n15",
+          "text": {"en": "15", "ne": "१५"},
+          "reply": {
+            "face": "warm",
+            "act": "Rolling each orange aside once.",
+            "en": "Five are outside. Count each only once.",
+            "ne": "बाहिर पाँच वटा छन्। एक पटक मात्र गन।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "circles",
+      "type": "do",
+      "help": "alone",
+      "materials": [{"en": "Thirteen stones", "ne": "तेह्र वटा ढुङ्गा"}, {"en": "Paper and pencil, or dusty ground", "ne": "कागज र पेन्सिल, वा धुलो भुइँ"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Making our own box to play with. A long pause after it.",
+          "en": "Draw ten small circles.",
+          "ne": "दश वटा साना गोला बनाऊ।"
+        },
+        {
+          "face": "warm",
+          "act": "Placing them neatly. A long pause after it.",
+          "en": "Put stones on eight circles.",
+          "ne": "आठ वटा गोलामा ढुङ्गा राख।"
+        },
+        {
+          "face": "warm",
+          "act": "Just like the sweets. A long pause after it.",
+          "en": "Take five more. Fill the circles first.",
+          "ne": "अरू पाँच वटा लेऊ। पहिले गोला भर।"
+        },
+        {"face": "curious", "act": "Arms open over all of it, rising at the end.", "en": "How many stones altogether?", "ne": "जम्मा कति वटा ढुङ्गा?"}
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        {
+          "by": "friend",
+          "face": "hush",
+          "act": "Whispering at the cradle, completely serious.",
+          "en": "Can the baby eat a laddu?",
+          "ne": "बच्चाले लड्डु खान्छ?"
+        },
+        {
+          "by": "elder",
+          "face": "hush",
+          "act": "Trying not to laugh out loud and wake the baby.",
+          "en": "Not yet! You eat that one.",
+          "ne": "अहिले खाँदैन! त्यो तिमी नै खाऊ।"
+        },
+        {"face": "hush", "act": "Softest whisper, leaning over the tiny face.", "en": "Welcome, little one!", "ne": "स्वागत छ, सानो साथी!"}
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: when a sum goes past ten, fill the ten first. 8 + 3 is ten and one, so eleven. The sign + says “put together”.",
+      "ne": "एउटै कुरा: जोड्दा दश नाघ्छ भने पहिले दश पुर्‍याउने। ८ + ३ भनेको दश र एक, त्यसैले एघार। + चिह्नले सँगै मिलाउने कुरा जनाउँछ।"
+    },
+    "tryIt": {
+      "en": "Draw ten circles as a “box”. Put seven to nine stones on it and up to five beside it, so that the total is from 11 to 14. Ask the child to fill the box, then say how many altogether.",
+      "ne": "दश वटा गोला बनाएर “बट्टा” मान्नुहोस्। त्यसमा सातदेखि नौ वटा र बाहिर पाँचसम्म ढुङ्गा राख्नुहोस्, जम्मा ११ देखि १४ होस्। बच्चालाई पहिले बट्टा भर्न र जम्मा कति भन्न लगाउनुहोस्।"
+    }
+  },
+  "notes": [
+    "Sums in order: 8+3=11, 9+4=13 (1 in, 3 outside), 8+4=12, then unhelped 9+3=12, 7+4=11, 9+5=14. Off screen 8+5=13.",
+    "Follows chapter 9: the full box is the ten, the ones outside are the “some more”. The = sign was met in chapter 8; + is new here.",
+    "Likely mistakes: stopping at the full box (10), forgetting that some moved into the box (14 for 9+4), and one too few or too many when counting on.",
+    "Totals stop at 14 because the names 16 to 20 are not taught yet. Next lessons: totals from 15 to 20; adding three numbers up to 20 (named in the curriculum); adding without pictures; vertical form.",
+    "Laddus are only a common sweet here, not tied to a rite. Families mark a birth in different ways and at different times.",
+    "Check with a fluent reader: अट्छ, दश पुर्‍याउने, बट्टा for a sweet box; आठ जोड तीन बराबर एघार as the way to read the sum aloud."
+  ]
+}

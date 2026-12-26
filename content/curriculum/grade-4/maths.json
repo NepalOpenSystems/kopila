@@ -1,0 +1,132 @@
+{
+ "grade": 4,
+ "subject": "maths",
+ "title": {
+  "en": "Mathematics",
+  "ne": "गणित"
+ },
+ "status": "official",
+ "source": "Ganit, Grade 4, 2079 BS, https://giwmscdnone.gov.np/media/pdf_upload/my%20math%204_oxm1wxn.pdf",
+ "chapters": [
+  {
+   "id": "g4-maths-01",
+   "title": {
+    "en": "Lines and angles",
+    "ne": "रेखाहरू र कोणहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-maths-02",
+   "title": {
+    "en": "Plane figures",
+    "ne": "समतलीय आकृतिहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-maths-03",
+   "title": {
+    "en": "Solid objects",
+    "ne": "ठोस वस्तुहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-maths-04",
+   "title": {
+    "en": "Number sense",
+    "ne": "सङ्ख्याको ज्ञान"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-maths-05",
+   "title": {
+    "en": "Basic operations of mathematics",
+    "ne": "गणितका आधारभूत क्रियाहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-maths-06",
+   "title": {
+    "en": "Fraction, decimal and percentage",
+    "ne": "भिन्न, दशमलव र प्रतिशत"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-maths-07",
+   "title": {
+    "en": "Time",
+    "ne": "समय"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-maths-08",
+   "title": {
+    "en": "Currency",
+    "ne": "मुद्रा"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-maths-09",
+   "title": {
+    "en": "Distance",
+    "ne": "दुरी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-maths-10",
+   "title": {
+    "en": "Capacity",
+    "ne": "क्षमता"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-maths-11",
+   "title": {
+    "en": "Weight",
+    "ne": "तौल"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-maths-12",
+   "title": {
+    "en": "Perimeter and area",
+    "ne": "परिमिति र क्षेत्रफल"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-maths-13",
+   "title": {
+    "en": "Bill and budget",
+    "ne": "बिल र बजेट"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-maths-14",
+   "title": {
+    "en": "Bar diagram",
+    "ne": "स्तम्भ चित्र"
+   },
+   "topics": []
+  },
+  {
+   "id": "g4-maths-15",
+   "title": {
+    "en": "Algebra",
+    "ne": "बीजगणित"
+   },
+   "topics": []
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "grade": 8,
+ "subject": "maths",
+ "title": {
+  "en": "Mathematics",
+  "ne": "गणित"
+ },
+ "status": "mirror",
+ "source": "Ganit, Grade 8, 2080 BS, https://media.edusanjal.com/u/grade-8-ganit.pdf",
+ "chapters": [
+  {
+   "id": "g8-maths-01",
+   "title": {
+    "en": "Set",
+    "ne": "समूह"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-02",
+   "title": {
+    "en": "Whole Numbers",
+    "ne": "पूर्णसङ्ख्या"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-03",
+   "title": {
+    "en": "Rational and Irrational Numbers",
+    "ne": "आनुपातिक र अनानुपातिक सङ्ख्या"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-04",
+   "title": {
+    "en": "Ratio and Proportion",
+    "ne": "अनुपात र समानुपात"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-05",
+   "title": {
+    "en": "Profit and Loss",
+    "ne": "नाफा र नोक्सान"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-06",
+   "title": {
+    "en": "Unitary Method",
+    "ne": "ऐकिक नियम"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-07",
+   "title": {
+    "en": "Simple Interest",
+    "ne": "साधारण ब्याज"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-08",
+   "title": {
+    "en": "Area and Volume",
+    "ne": "क्षेत्रफल र आयतन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-09",
+   "title": {
+    "en": "Indices",
+    "ne": "घाताङ्क"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-10",
+   "title": {
+    "en": "Algebraic Expression",
+    "ne": "बीजीय अभिब्यञ्जक"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-11",
+   "title": {
+    "en": "Algebraic Fraction",
+    "ne": "बीजीय भिन्न"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-12",
+   "title": {
+    "en": "Equation and Graph",
+    "ne": "समीकरण, असमानता र ग्राफ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-13",
+   "title": {
+    "en": "Lines and Angles",
+    "ne": "रेखा र कोणहरु"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-14",
+   "title": {
+    "en": "Plane Figures",
+    "ne": "समतलीय आकृति"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-15",
+   "title": {
+    "en": "Congruency and Similarity",
+    "ne": "अनुरुप तथा समरुप आकृति"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-16",
+   "title": {
+    "en": "Solid Objects",
+    "ne": "ठोस वस्तुहरु"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-17",
+   "title": {
+    "en": "Coordinates",
+    "ne": "निर्देशाङ्क"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-18",
+   "title": {
+    "en": "Tessellation",
+    "ne": "सममिति र टेसेलेसन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-19",
+   "title": {
+    "en": "Transformation",
+    "ne": "स्थानान्तरण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-20",
+   "title": {
+    "en": "Bearing and Scale Drawing",
+    "ne": "दिशा स्थिती र स्केल ड्रोङ्ग"
+   },
+   "topics": []
+  },
+  {
+   "id": "g8-maths-21",
+   "title": {
+    "en": "Statistics",
+    "ne": "तथ्याङ्क शास्त्र"
+   },
+   "topics": []
+  }
+ ]
+}

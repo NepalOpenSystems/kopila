@@ -1,0 +1,353 @@
+{
+  "format": 1,
+  "id": "g1-nepali-04",
+  "chapterId": "g1-nepali-04",
+  "grade": 1,
+  "subject": "nepali",
+  "title": {"en": "Rain at school: इ and ओ", "ne": "विद्यालयमा पानी: इ र ओ"},
+  "goal": {"en": "Hear whether a word starts with इ or ओ, and find its letter.", "ne": "शब्द इ बाट सुरु हुन्छ कि ओ बाट, सुनेर चिन्ने र अक्षर छान्ने।"},
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "ne",
+  "lines": {
+    "which-letter": {
+      "face": "curious",
+      "act": "Leaning in close, because the rain on the roof is loud. Rise at the end.",
+      "en": "Which letter starts this word?",
+      "ne": "यो शब्द कुन अक्षरबाट सुरु हुन्छ?"
+    },
+    "which-picture": {
+      "face": "curious",
+      "act": "Finger under the letter, eyes sliding along the row of cards.",
+      "en": "Which picture starts with this letter?",
+      "ne": "कुन चित्र यही अक्षरबाट सुरु हुन्छ?"
+    }
+  },
+  "things": {
+    "rainy-school": {
+      "en": "School in the rain",
+      "ne": "पानी परेको विद्यालय",
+      "describe": "A small school with a tin roof, seen from inside a classroom window. Heavy rain falls on an empty grassy yard. No writing anywhere."
+    },
+    "well": {"en": "Well", "ne": "इनार", "describe": "One round stone well with a rope and a bucket on its rim."},
+    "walnut": {"en": "Walnut", "ne": "ओखर", "describe": "One whole brown walnut with a wrinkled shell, and half of one beside it showing the nut."},
+    "prize": {"en": "Prize", "ne": "इनाम", "describe": "One small golden prize cup with two handles and a ribbon tied on it. No writing."},
+    "lips": {"en": "Lips", "ne": "ओठ", "describe": "One pair of smiling human lips, closed, nothing else."},
+    "bedding": {"en": "Bedding", "ne": "ओछ्यान", "describe": "A mattress on the floor with a pillow and a folded quilt, neatly made."},
+    "iron": {"en": "Clothes iron", "ne": "इस्त्री", "describe": "One electric clothes iron standing upright, its cord neatly coiled and not plugged in."},
+    "sugarcane": {"en": "Sugarcane", "ne": "उखु", "describe": "Three cut stalks of sugarcane lying together, with clear joints and a few leaves."},
+    "ambulance": {
+      "en": "Ambulance",
+      "ne": "एम्बुलेन्स",
+      "describe": "A white ambulance van seen from the side, with a blue light on the roof and a red stripe. No letters on it."
+    },
+    "rainbow": {
+      "en": "Rainbow",
+      "ne": "इन्द्रेणी",
+      "describe": "A clear rainbow over green hills and a few tin roofs just after rain. The red band is on the outside (top). No writing."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "rainy-school", "count": 1}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Nose on the window, bouncing with wasted energy. Disappointed but funny.",
+          "en": "It is raining! We can’t play outside.",
+          "ne": "पानी पर्‍यो! बाहिर खेल्न मिल्दैन।"
+        },
+        {
+          "face": "glad",
+          "act": "A bright idea, pulling a stack of picture cards out of a pocket.",
+          "en": "Then let’s play with picture cards.",
+          "ne": "त्यसो भए चित्रको खेल खेलौँ।"
+        }
+      ]
+    },
+    {
+      "id": "sounds",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "well",
+          "text": {"all": "इ", "silent": true},
+          "say": {
+            "face": "curious",
+            "act": "Turning over the first card. Say the word, hold only its first sound, light and short, then the word again.",
+            "all": "इनार। इ... इनार।"
+          }
+        },
+        {
+          "text": {"all": "इ", "silent": true},
+          "say": {
+            "face": "warm",
+            "act": "Showing a tiny smile with the corners of the mouth. Leave time for the child to try.",
+            "en": "Stretch your lips a little. Copy me.",
+            "ne": "ओठ अलिकति तन्काऊ। म जस्तै भन।"
+          }
+        },
+        {
+          "thing": "walnut",
+          "text": {"all": "ओ", "silent": true},
+          "say": {
+            "face": "curious",
+            "act": "Knocking on the walnut card like a shell. Say the word, open round on its first sound, then the word again.",
+            "all": "ओखर। ओ... ओखर।"
+          }
+        },
+        {
+          "text": {"all": "ओ", "silent": true},
+          "say": {
+            "face": "glad",
+            "act": "Making a big round mouth like a surprised fish. Leave time for the child to try.",
+            "en": "Now make a round, open mouth. Copy me.",
+            "ne": "अब मुख गोलो पारेर खोल। म जस्तै भन।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trace-i",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"act": "Short and light, through a tiny smile.", "all": "इ"},
+      "say": [
+        {
+          "face": "warm",
+          "act": "Quiet and unhurried, while rain patters behind. This letter has many bends.",
+          "en": "Go slowly. This letter has many bends.",
+          "ne": "बिस्तारै पछ्याऊ। यो अक्षर धेरै बाङ्गो छ।"
+        }
+      ]
+    },
+    {
+      "id": "trace-o",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"act": "Round and open, like the start of a happy surprise.", "all": "ओ"},
+      "say": [
+        {
+          "face": "curious",
+          "act": "Pleased to spot an old friend hiding inside a new letter.",
+          "en": "You know this shape. Add a line on top.",
+          "ne": "यो आ जस्तै छ। माथि एउटा धर्सो थप।"
+        }
+      ]
+    },
+    {
+      "id": "prize",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "prize", "count": 1}],
+      "say": [{"face": "glad", "act": "Lifting an imaginary prize cup over the head, then slow on the first sound.", "all": "इनाम। इनाम।", "hidden": true}],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "e",
+          "text": {"act": "Bright, through a smile, like calling a friend.", "all": "ए"},
+          "reply": {"face": "curious", "act": "Big smile on the first pair, tiny smile on the second.", "all": "ए, एक। इ, इनाम।"}
+        },
+        {
+          "id": "i",
+          "text": {"act": "Short and light, through a tiny smile.", "all": "इ"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Quick and proud, as if handed the prize.", "all": "इ, इनाम!"}
+        },
+        {
+          "id": "u",
+          "text": {"act": "Soft, through round lips, like cooling hot tea.", "all": "उ"},
+          "reply": {"face": "curious", "act": "Round lips on the first pair, stretched lips on the second.", "all": "उ, उखु। इ, इनाम।"}
+        }
+      ]
+    },
+    {
+      "id": "cards",
+      "type": "sort",
+      "help": "together",
+      "say": [
+        {
+          "face": "warm",
+          "act": "Dealing four cards on the bench one at a time, a clear pause after each name.",
+          "all": "ओठ। इनार। ओखर। इनाम।",
+          "hidden": true
+        }
+      ],
+      "ask": {
+        "face": "glad",
+        "act": "Sliding the cards across the bench, eager to see.",
+        "en": "Put each card with its letter.",
+        "ne": "हरेक चित्र आफ्नो अक्षरसँग राख।"
+      },
+      "bins": [
+        {"id": "i", "text": {"act": "Short and light, through a tiny smile.", "all": "इ"}},
+        {"id": "o", "text": {"act": "Round and open, like the start of a happy surprise.", "all": "ओ"}}
+      ],
+      "items": [
+        {"id": "lips", "thing": "lips", "bin": "o"},
+        {"id": "well", "thing": "well", "bin": "i"},
+        {"id": "walnut", "thing": "walnut", "bin": "o"},
+        {"id": "prize", "thing": "prize", "bin": "i"}
+      ],
+      "reply": {
+        "face": "curious",
+        "act": "Feeling your own lips with a fingertip, interested.",
+        "en": "Say it slowly. Lips round, or stretched?",
+        "ne": "बिस्तारै भन। ओठ गोलो भयो कि तन्कियो?"
+      }
+    },
+    {
+      "id": "bedding",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "bedding", "count": 1}],
+      "say": [
+        "alone",
+        {
+          "face": "warm",
+          "act": "A small yawn because the picture looks so cosy. No extra weight on the first sound.",
+          "all": "ओछ्यान।",
+          "hidden": true
+        }
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "u",
+          "text": {"act": "Soft, through round lips, like cooling hot tea.", "all": "उ"},
+          "reply": {"face": "curious", "act": "Tight round lips, then a round open mouth, side by side.", "all": "उ, उखु। ओ, ओछ्यान।"}
+        },
+        {
+          "id": "aa",
+          "text": {"act": "Wide open and a little longer, like a happy yawn.", "all": "आ"},
+          "reply": {"face": "curious", "act": "Wide open mouth, then closing it into a circle.", "all": "आ, आलु। ओ, ओछ्यान।"}
+        },
+        {
+          "id": "o",
+          "text": {"act": "Round and open, like the start of a happy surprise.", "all": "ओ"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Flopping down on the soft bed with delight.", "all": "ओ, ओछ्यान!"}
+        },
+        {
+          "id": "i",
+          "text": {"act": "Short and light, through a tiny smile.", "all": "इ"},
+          "reply": {"face": "curious", "act": "Tiny smile, then a round open mouth.", "all": "इ, इनार। ओ, ओछ्यान।"}
+        }
+      ]
+    },
+    {
+      "id": "iron",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"text": {"all": "इ"}}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Touching four cards in turn, the same weight on every name, giving nothing away.",
+          "all": "ओखर। इस्त्री। उखु। एम्बुलेन्स।",
+          "hidden": true
+        }
+      ],
+      "ask": "which-picture",
+      "options": [
+        {
+          "id": "walnut",
+          "thing": "walnut",
+          "reply": {"face": "curious", "act": "Round mouth, then a tiny smile, as if tasting both.", "all": "ओ, ओखर। इ, इनार।"}
+        },
+        {"id": "iron", "thing": "iron", "right": true, "reply": {"face": "glad", "act": "Smoothing out a sleeve, satisfied.", "all": "इ, इस्त्री!"}},
+        {
+          "id": "sugarcane",
+          "thing": "sugarcane",
+          "reply": {"face": "curious", "act": "Round lips, then stretched lips, slow and friendly.", "all": "उ, उखु। इ, इनार।"}
+        },
+        {
+          "id": "ambulance",
+          "thing": "ambulance",
+          "reply": {"face": "curious", "act": "The two smiles are close cousins: the big one first, then the tiny one.", "all": "ए, एम्बुलेन्स। इ, इनार।"}
+        }
+      ]
+    },
+    {
+      "id": "rainbow",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "rainbow", "count": 1}],
+      "say": [
+        {
+          "face": "hush",
+          "act": "The drumming on the roof has stopped. Creeping to the window.",
+          "en": "The rain has stopped. Look up there!",
+          "ne": "पानी रोकियो। माथि हेर त!"
+        },
+        {"face": "glad", "act": "Breath caught in wonder, but the word itself plain and clear.", "all": "इन्द्रेणी।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "o",
+          "text": {"act": "Round and open, like the start of a happy surprise.", "all": "ओ"},
+          "reply": {"face": "curious", "act": "Still gazing up. Round mouth on the first pair, tiny smile on the second.", "all": "ओ, ओखर। इ, इन्द्रेणी।"}
+        },
+        {
+          "id": "e",
+          "text": {"act": "Bright, through a smile, like calling a friend.", "all": "ए"},
+          "reply": {"face": "curious", "act": "Big smile, then tiny smile, tracing the arch in the air.", "all": "ए, एक। इ, इन्द्रेणी।"}
+        },
+        {
+          "id": "i",
+          "text": {"act": "Short and light, through a tiny smile.", "all": "इ"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Pointing straight at the sky, thrilled.", "all": "इ, इन्द्रेणी!"}
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [{"thing": "rainbow", "count": 1}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "The real gasp of someone who sees the whole arch at once. Long and round on the first sound.",
+          "all": "ओहो! इन्द्रेणी!"
+        },
+        {"face": "glad", "act": "Already halfway out of the door, shoes splashing.", "en": "Now we can play outside!", "ne": "अब बाहिर खेल्न जाऔँ!"},
+        {
+          "face": "curious",
+          "act": "Drawing big shapes in the wet air with one finger.",
+          "en": "Write today’s two letters in the air.",
+          "ne": "आजका दुई अक्षर हावामा लेख।"
+        },
+        {"face": "warm", "act": "Slowing down for one last try together.", "en": "Say each one aloud.", "ne": "दुवै ठूलो स्वरले भन।"}
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: इ and ओ are two sounds with two letters. Lips stretch a little for इ and make an open circle for ओ. The child also meets अ, आ, उ and ए again.",
+      "ne": "एउटै कुरा: इ र ओ दुई आवाज हुन्, अक्षर पनि दुई वटा छन्। इ भन्ने बेला ओठ अलिकति तन्किन्छ, ओ भन्ने बेला गोलो खुल्छ। अ, आ, उ र ए पनि फेरि आउँछन्।"
+    },
+    "tryIt": {
+      "en": "On a wet day, draw a well and a walnut on two bits of paper. Say a word such as इनाम or ओठ. The child points to the picture that starts the same way.",
+      "ne": "पानी परेको दिन दुई टुक्रा कागजमा इनार र ओखर बनाउनुहोस्। इनाम वा ओठ जस्तो शब्द भन्नुहोस्। उस्तै आवाजबाट सुरु हुने चित्र छुन लगाउनुहोस्।"
+    }
+  },
+  "notes": [
+    "Table 21, theme 5 (My school): recognise and say ओ, then tell अ, आ, इ, उ, ए, ओ apart; shape ओ, औ, अं, अः and use ँ ं ः. Taken here: इ, left over from themes 3 and 4, and ओ.",
+    "Next lessons: अं and अः; ओ and औ; the signs ि ो ौ; the signs ँ ं ः; classroom words; polite requests at school; question and exclamation in the voice.",
+    "इँटा is left out because its first sound is nasal. In इन्द्रेणी the न follows the vowel; check that it does not mislead.",
+    "Children often mix up इ/ए and उ/ओ, so those pairs sit side by side in the options.",
+    "New in the checks: ओछ्यान, इस्त्री, इन्द्रेणी."
+  ]
+}

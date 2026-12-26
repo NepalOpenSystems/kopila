@@ -1,0 +1,457 @@
+{
+  "format": 1,
+  "id": "g1-english-04",
+  "chapterId": "g1-english-04",
+  "topics": [
+    "g1-english-04-01"
+  ],
+  "grade": 1,
+  "subject": "english",
+  "title": {
+    "en": "The class photo",
+    "ne": "कक्षाको फोटो"
+  },
+  "goal": {
+    "en": "Follow and say four classroom instructions in English: come here, sit down, stand up, be quiet.",
+    "ne": "कक्षामा सुनिने चार अङ्ग्रेजी आदेश बुझ्ने र भन्ने: यता आऊ, बस, उठ, चुप लाग।"
+  },
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "en",
+  "things": {
+    "phone": {
+      "en": "Phone",
+      "ne": "फोन",
+      "describe": "One plain smartphone, held upright, the camera side facing us. No logo or letters."
+    },
+    "walking-child": {
+      "en": "Child walking towards us",
+      "ne": "यता आउँदै गरेको बच्चा",
+      "describe": "A child of about six in a school shirt, walking straight towards us, one foot forward, smiling. The same child, clothes and plain ground as in the other three pictures of this set, so only the action differs."
+    },
+    "sitting-child": {
+      "en": "Child sitting",
+      "ne": "बसेको बच्चा",
+      "describe": "A child of about six in a school shirt, sitting cross-legged on the ground, hands on knees. The same child, clothes and plain ground as in the other three pictures of this set, so only the action differs."
+    },
+    "standing-child": {
+      "en": "Child standing",
+      "ne": "उभिएको बच्चा",
+      "describe": "A child of about six in a school shirt, standing still and straight, arms at the sides, feet together. The same child, clothes and plain ground as in the other three pictures of this set, so only the action differs."
+    },
+    "quiet-child": {
+      "en": "Quiet child",
+      "ne": "चुप लागेको बच्चा",
+      "describe": "A child of about six in a school shirt, from the waist up, one finger on closed lips. The same child, clothes and plain ground as in the other three pictures of this set, so only the action differs."
+    },
+    "class-photo": {
+      "en": "Class photo",
+      "ne": "कक्षाको फोटो",
+      "describe": "A framed-looking class photo: seven smiling children in a school yard, some sitting in front, some standing behind, one in a wheelchair in the front row. A brown dog sits right in the middle, looking very pleased. No writing."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [
+        {
+          "thing": "phone"
+        }
+      ],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Smoothing down hair and shirt, buzzing with excitement.",
+          "en": "Today is class photo day!",
+          "ne": "आज हाम्रो कक्षाको फोटो खिच्ने दिन!"
+        },
+        {
+          "face": "curious",
+          "act": "Peeping at who is holding the phone, amused at how important that person looks.",
+          "en": "{friend} takes the photo, and speaks only English.",
+          "ne": "फोटो {friend}ले खिच्ने रे, अङ्ग्रेजी बोलेर!"
+        },
+        {
+          "face": "hush",
+          "act": "Getting into line, whispering to the friend alongside.",
+          "en": "Listen. What must we do?",
+          "ne": "सुनौँ त, के गर्न भन्छ?"
+        }
+      ]
+    },
+    {
+      "id": "first-two",
+      "type": "example",
+      "help": "show",
+      "say": [
+        {
+          "face": "curious",
+          "act": "Eyes on the photographer, ready for the first order.",
+          "en": "Look, and listen.",
+          "ne": "चित्र हेर, अनि सुन।"
+        }
+      ],
+      "lines": [
+        {
+          "thing": "walking-child",
+          "say": {
+            "by": "friend",
+            "face": "glad",
+            "act": "Waving everyone closer with a big arm. Lean on \"here\".",
+            "all": "Come here!"
+          }
+        },
+        {
+          "thing": "sitting-child",
+          "say": {
+            "by": "friend",
+            "face": "warm",
+            "act": "Patting the air downwards, like a very serious photographer. Lean on \"down\".",
+            "all": "Sit down!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "do-first",
+      "type": "do",
+      "help": "together",
+      "show": [
+        {
+          "thing": "walking-child"
+        },
+        {
+          "thing": "sitting-child"
+        }
+      ],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Pulling the listener into the game.",
+          "en": "Let’s do it too!",
+          "ne": "हामी पनि सँगै गरौँ!"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Calling across the yard, then a wait while everyone moves.",
+          "all": "Come here!"
+        },
+        {
+          "face": "warm",
+          "act": "Taking one big, funny step.",
+          "en": "Take one step forward.",
+          "ne": "यता आऊ भनेको। एक पाइला अगाडि सर।"
+        },
+        {
+          "by": "friend",
+          "face": "warm",
+          "act": "Pressing both hands down through the air, with a wait after it.",
+          "all": "Sit down!"
+        },
+        {
+          "face": "glad",
+          "act": "A little \"oof\" on landing.",
+          "en": "Down we go. Sit!",
+          "ne": "बस भनेको। थचक्क बस!"
+        }
+      ]
+    },
+    {
+      "id": "next-two",
+      "type": "example",
+      "help": "show",
+      "say": [
+        {
+          "face": "curious",
+          "act": "Still sitting, looking up for the next order.",
+          "en": "There is more. Listen!",
+          "ne": "अझै छ है, सुन!"
+        }
+      ],
+      "lines": [
+        {
+          "thing": "standing-child",
+          "say": {
+            "by": "friend",
+            "face": "glad",
+            "act": "Lifting both palms, voice rising with them. Lean on \"up\".",
+            "all": "Stand up!"
+          }
+        },
+        {
+          "thing": "quiet-child",
+          "say": {
+            "by": "friend",
+            "face": "hush",
+            "act": "Soft but firm, because everyone is giggling. Lean on \"quiet\".",
+            "all": "Be quiet!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "do-next",
+      "type": "do",
+      "help": "together",
+      "show": [
+        {
+          "thing": "standing-child"
+        },
+        {
+          "thing": "quiet-child"
+        }
+      ],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Springy, lifting the whole class with the voice. Wait after it.",
+          "all": "Stand up!"
+        },
+        {
+          "face": "glad",
+          "act": "Popping up like a spring; the second half is just as good a way to do it.",
+          "en": "Get up, or lift both arms high!",
+          "ne": "उठ भनेको। उठ, कि दुवै हात उठाऊ!"
+        },
+        {
+          "by": "friend",
+          "face": "hush",
+          "act": "Almost a whisper, a finger on the lips. Wait after it.",
+          "all": "Be quiet!"
+        },
+        {
+          "face": "hush",
+          "act": "Whispering through a finger, trying not to laugh.",
+          "en": "Shh! Finger on your lips.",
+          "ne": "चुप लाग भनेको। ओठमा औँला राख।"
+        }
+      ]
+    },
+    {
+      "id": "sit",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "curious",
+          "act": "Glancing along the row to see who has got it.",
+          "en": "Which picture is right? Touch it.",
+          "ne": "कुन चित्र मिल्छ? छोएर देखाऊ।"
+        }
+      ],
+      "ask": {
+        "by": "friend",
+        "face": "warm",
+        "act": "Peering at the phone: a tall head is in the way. Clear, unhurried.",
+        "all": "Sit down, please!"
+      },
+      "options": [
+        {
+          "id": "standing-child",
+          "thing": "standing-child",
+          "reply": {
+            "face": "warm",
+            "act": "Stretching up tall, then folding down to the ground.",
+            "en": "This child is standing. Who is sitting?",
+            "ne": "यो बच्चा त उभिएको छ। बसेको कुन हो?"
+          }
+        },
+        {
+          "id": "sitting-child",
+          "thing": "sitting-child",
+          "right": true,
+          "reply": {
+            "face": "glad",
+            "act": "Relieved to see over everyone at last.",
+            "en": "Yes! Now we see everyone.",
+            "ne": "हो! अब सबै देखिए।"
+          }
+        },
+        {
+          "id": "walking-child",
+          "thing": "walking-child",
+          "reply": {
+            "face": "shy",
+            "act": "Giggling, as if the child might walk right into the phone.",
+            "en": "This child is walking. Who is sitting?",
+            "ne": "यो बच्चा त हिँड्दै छ। बसेको कुन हो?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        "alone"
+      ],
+      "ask": {
+        "by": "friend",
+        "face": "glad",
+        "act": "One child is too far away. Beckoning, friendly.",
+        "all": "Come here, please!"
+      },
+      "options": [
+        {
+          "id": "quiet-child",
+          "thing": "quiet-child",
+          "reply": {
+            "face": "hush",
+            "act": "Finger on the lips for a moment, then beckoning with the same hand.",
+            "en": "This child is quiet. Who is coming closer?",
+            "ne": "यो बच्चा त चुप लागेको छ। यता आउँदै गरेको कुन हो?"
+          }
+        },
+        {
+          "id": "sitting-child",
+          "thing": "sitting-child",
+          "reply": {
+            "face": "warm",
+            "act": "Tapping the ground beside, then waving someone nearer.",
+            "en": "This child is sitting. Who is coming closer?",
+            "ne": "यो बच्चा त बसेको छ। यता आउँदै गरेको कुन हो?"
+          }
+        },
+        {
+          "id": "walking-child",
+          "thing": "walking-child",
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "ask": {
+        "by": "friend",
+        "face": "warm",
+        "act": "Everybody is chattering. Patient, a small smile, no \"shh\" and no whisper.",
+        "all": "Now be quiet, everyone!"
+      },
+      "options": [
+        {
+          "id": "quiet-child",
+          "thing": "quiet-child",
+          "right": true
+        },
+        {
+          "id": "walking-child",
+          "thing": "walking-child",
+          "reply": {
+            "face": "shy",
+            "act": "Tiptoeing with loud pretend footsteps.",
+            "en": "This child is walking. Who makes no sound?",
+            "ne": "यो बच्चा त हिँड्दै छ। चुप लागेको कुन हो?"
+          }
+        },
+        {
+          "id": "standing-child",
+          "thing": "standing-child",
+          "reply": {
+            "face": "warm",
+            "act": "Standing stiff as a post, then lifting a finger to the lips.",
+            "en": "This child is standing. Who has a finger on the lips?",
+            "ne": "यो बच्चा त उभिएको छ। ओठमा औँला राख्ने कुन हो?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "ask": {
+        "face": "glad",
+        "act": "Taking a turn at giving orders, bossy for fun, to the front row.",
+        "all": "Stand up, my friends!"
+      },
+      "options": [
+        {
+          "id": "sitting-child",
+          "thing": "sitting-child",
+          "reply": {
+            "face": "warm",
+            "act": "Still down on the ground, looking up at the others.",
+            "en": "This child is sitting. Who got up?",
+            "ne": "यो बच्चा त बसेको छ। उभिएको कुन हो?"
+          }
+        },
+        {
+          "id": "standing-child",
+          "thing": "standing-child",
+          "right": true
+        },
+        {
+          "id": "quiet-child",
+          "thing": "quiet-child",
+          "reply": {
+            "face": "hush",
+            "act": "A whisper that turns into a laugh.",
+            "en": "This child is quiet. Who got up?",
+            "ne": "यो बच्चा त चुप लागेको छ। उभिएको कुन हो?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "thing": "class-photo",
+      "groups": [
+        1
+      ],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Click! Everyone crowds round the phone, then a burst of laughter.",
+          "en": "Click! Look who is in our photo!",
+          "ne": "खिचिक! हेर, हाम्रो फोटोमा को आएछ!"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Trying to be stern with a dog that is already sitting perfectly.",
+          "all": "Sit down, dog!"
+        },
+        {
+          "face": "warm",
+          "act": "Passing the game on to the listener.",
+          "en": "Play at home. One says it, one does it.",
+          "ne": "घरमा पनि खेल। एक जनाले भन्ने, अर्कोले गर्ने।"
+        },
+        {
+          "face": "glad",
+          "act": "Quick and bouncy, a gap between the two for moving.",
+          "all": "Stand up! Sit down!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "Four short instructions heard in every English class. The child listens and moves first, and speaks later.",
+      "ne": "अङ्ग्रेजी कक्षामा धेरै सुनिने चार छोटा वाक्य: Come here, Sit down, Stand up, Be quiet। बच्चाले पहिले सुनेर गर्छ, अनि बोल्छ।"
+    },
+    "tryIt": {
+      "en": "Take turns giving the instructions, slowly and then fast. If standing or sitting down is hard for the child, agree on another sign, such as raising both arms.",
+      "ne": "पालैपालो आदेश दिनुहोस्, पहिले बिस्तारै, अनि छिटो-छिटो। उठबस गर्न गाह्रो हुने बच्चासँग हात उठाउनेजस्तो अर्कै इसारा मिलाउनुहोस्।"
+    }
+  },
+  "notes": [
+    "Nepali wording is a draft and needs a fluent check.",
+    "Next lessons: May I ...? Yes, you can (asking permission); I'm Pawan (saying who you are); things in the classroom; Let's play; saying what someone is doing (She is writing).",
+    "The four pictures must show the same child, so that only the action can be the answer.",
+    "Not every child can stand. The movement step offers raised arms as an equal way, and the class photo has a child in a wheelchair.",
+    "The act notes describe the friend as a playful, over-serious photographer. The teacher lent the phone; nobody says so aloud."
+  ]
+}

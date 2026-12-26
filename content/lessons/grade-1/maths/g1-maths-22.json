@@ -1,0 +1,454 @@
+{
+  "format": 1,
+  "id": "g1-maths-22",
+  "chapterId": "g1-maths-22",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "Which tree shall we plant?", "ne": "कुन बोट रोप्ने?"},
+  "goal": {
+    "en": "Read a picture graph: count a row to see how many, and find which row has the most or fewest.",
+    "ne": "चित्रग्राफको लहर गनेर कति छ भन्ने, र सबैभन्दा धेरै वा थोरै कुनमा छ पत्ता लगाउने।"
+  },
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "school-yard": {
+      "en": "School yard",
+      "ne": "विद्यालयको चौर",
+      "describe": "A small school with a tin roof and a grassy yard. One child stands alone under a tree. A ball lies on the grass. No writing anywhere."
+    },
+    "orange": {"en": "Orange", "ne": "सुन्तला", "describe": "One round, ripe orange with a short stem and one green leaf."},
+    "guava": {"en": "Guava", "ne": "अम्बा", "describe": "One whole green guava with a leaf."},
+    "bucket": {"en": "Bucket", "ne": "बाल्टिन", "describe": "One blue plastic bucket with a handle, clearly larger than a bottle."},
+    "water-bottle": {"en": "Bottle", "ne": "बोतल", "describe": "One small steel drinking bottle with a lid."},
+    "basket": {
+      "en": "Basket",
+      "ne": "डालो",
+      "describe": "A low, round bamboo basket covered with a cloth, so what is inside cannot be seen. A clear plain space on the front for a numeral label."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "school-yard"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Bouncing with news from school.",
+          "en": "Our class will plant one fruit tree!",
+          "ne": "हाम्रो कक्षाले एउटा फलफूलको बोट रोप्ने भयो!"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Not a doubt in the world, already tasting it.",
+          "en": "Guava! Everyone wants guava, I'm sure.",
+          "ne": "अम्बा! सबैलाई अम्बा नै मन पर्छ।"
+        },
+        {
+          "face": "curious",
+          "act": "Raising a finger, a fair idea coming.",
+          "en": "Let's ask everyone. Each child picks one fruit.",
+          "ne": "सबैलाई सोधौँ। एक जनाले एउटा फल छान्ने।"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "show": [
+        {"thing": "orange", "count": 3, "label": {"en": "Orange", "ne": "सुन्तला"}},
+        {"thing": "guava", "count": 4, "label": {"en": "Guava", "ne": "अम्बा"}}
+      ],
+      "lines": [
+        {
+          "thing": "orange",
+          "say": {
+            "face": "warm",
+            "act": "Sticking one picture on the wall, pressing it flat.",
+            "en": "One picture means one child.",
+            "ne": "एउटा चित्र भनेको एक जना हो।"
+          }
+        },
+        {
+          "text": {"en": "3", "ne": "३"},
+          "say": {
+            "face": "warm",
+            "act": "A finger moving along the orange row, one stop for each.",
+            "en": "Count the orange row. One, two, three.",
+            "ne": "सुन्तलाको लहर गनौँ। एक, दुई, तीन।"
+          }
+        },
+        {
+          "text": {"en": "3", "ne": "३"},
+          "say": {"face": "glad", "act": "Reading the wall like a story.", "en": "So three children picked orange.", "ne": "तीन जनाले सुन्तला छानेछन्।"}
+        },
+        {
+          "thing": "orange",
+          "say": {
+            "face": "glad",
+            "act": "Stepping back to look at the whole thing, proud.",
+            "en": "This is called a picture graph.",
+            "ne": "यसलाई चित्रग्राफ भनिन्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mango-row",
+      "type": "make",
+      "help": "together",
+      "show": [{"text": {"en": "5", "ne": "५"}}],
+      "thing": "mango",
+      "groups": [8],
+      "target": 5,
+      "say": [
+        {
+          "face": "glad",
+          "act": "Hands full of mango pictures, sharing the job.",
+          "en": "Five children picked mango. Make their row.",
+          "ne": "पाँच जनाले आँप छाने। उनीहरूको लहर बनाऊ।"
+        },
+        {"face": "warm", "act": "Clear and helpful, one picture held up.", "en": "Put one mango for each child.", "ne": "एक जनाको एउटा आँप राख।"}
+      ],
+      "hint": {"face": "hush", "act": "Counting along quietly, then a gentle stop.", "en": "Count to five. Then stop.", "ne": "पाँचसम्म गन। अनि रोक।"}
+    },
+    {
+      "id": "guava-row",
+      "type": "choose",
+      "help": "together",
+      "show": [
+        {"thing": "mango", "count": 5, "label": {"en": "Mango", "ne": "आँप"}},
+        {"thing": "orange", "count": 3, "label": {"en": "Orange", "ne": "सुन्तला"}},
+        {"thing": "guava", "count": 4, "label": {"en": "Guava", "ne": "अम्बा"}}
+      ],
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Standing on tiptoe to see the favourite row.",
+          "en": "And my guava? Look at that row!",
+          "ne": "मेरो अम्बा नि? त्यो लहर हेर!"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Pointing to the graph, rising at the end.", "en": "How many children picked guava?", "ne": "कति जनाले अम्बा छाने?"},
+      "hint": {
+        "face": "hush",
+        "act": "A soft pointer to the right row.",
+        "en": "Find the guava row. Count only that.",
+        "ne": "अम्बाको लहर खोज। त्यही मात्र गन।"
+      },
+      "options": [
+        {
+          "id": "n3",
+          "text": {"en": "3", "ne": "३"},
+          "reply": {
+            "face": "warm",
+            "act": "Following the finger to the wrong row, kindly.",
+            "en": "Three is the orange row. Find guava.",
+            "ne": "तीन त सुन्तलाको लहर हो। अम्बा खोज।"
+          }
+        },
+        {
+          "id": "n4",
+          "text": {"en": "4", "ne": "४"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Pleased for the friend.", "en": "Yes, four children picked guava.", "ne": "हो, चार जनाले अम्बा छाने।"}
+        },
+        {
+          "id": "n5",
+          "text": {"en": "5", "ne": "५"},
+          "reply": {
+            "face": "warm",
+            "act": "Following the finger to the wrong row, kindly amused.",
+            "en": "Five is the mango row. Find guava.",
+            "ne": "पाँच त आँपको लहर हो। अम्बा खोज।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "most",
+      "type": "choose",
+      "help": "together",
+      "show": [
+        {"thing": "mango", "count": 5, "label": {"en": "Mango", "ne": "आँप"}},
+        {"thing": "orange", "count": 3, "label": {"en": "Orange", "ne": "सुन्तला"}},
+        {"thing": "guava", "count": 4, "label": {"en": "Guava", "ne": "अम्बा"}}
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "The big moment, a drum roll in the voice.",
+        "en": "Which fruit did the most children pick?",
+        "ne": "सबैभन्दा धेरै जनाले कुन फल छाने?"
+      },
+      "hint": {"face": "hush", "act": "Sweeping a hand along each row.", "en": "Which row has the most pictures?", "ne": "कुन लहरमा सबैभन्दा धेरै चित्र छन्?"},
+      "options": [
+        {
+          "id": "guava",
+          "thing": "guava",
+          "text": {"face": "warm", "act": "Naming one card, plain and friendly.", "en": "Guava", "ne": "अम्बा"},
+          "reply": {
+            "face": "warm",
+            "act": "Gentle, because someone hoped for this.",
+            "en": "Guava has four. Another row has more.",
+            "ne": "अम्बामा चार वटा छन्। अर्को लहरमा अझै धेरै छन्।"
+          }
+        },
+        {
+          "id": "orange",
+          "thing": "orange",
+          "text": {"face": "warm", "act": "Naming one card, plain and friendly.", "en": "Orange", "ne": "सुन्तला"},
+          "reply": {
+            "face": "warm",
+            "act": "Showing how soon this row ends.",
+            "en": "Orange has three. That is the fewest.",
+            "ne": "सुन्तलामा तीन वटा छन्। यो त सबैभन्दा थोरै हो।"
+          }
+        },
+        {
+          "id": "mango",
+          "thing": "mango",
+          "text": {"face": "warm", "act": "Naming one card, plain and friendly.", "en": "Mango", "ne": "आँप"},
+          "right": true,
+          "reply": {
+            "face": "glad",
+            "act": "Announcing the winner to the whole class.",
+            "en": "Yes, mango has five. Orange has the fewest.",
+            "ne": "हो, आँपमा पाँच वटा छन्। सबैभन्दा थोरै सुन्तलामा।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [
+        {"thing": "bucket", "count": 4, "label": {"en": "Bucket", "ne": "बाल्टिन"}},
+        {"thing": "water-bottle", "count": 6, "label": {"en": "Bottle", "ne": "बोतल"}},
+        {"thing": "basket", "count": 2, "label": {"en": "Basket", "ne": "डालो"}}
+      ],
+      "say": [
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Laughing at the wrong guess, already over it.",
+          "en": "So we plant mango! I like it too.",
+          "ne": "आँप रोप्ने भयौँ! मलाई आँप पनि मन पर्छ।"
+        },
+        {
+          "face": "glad",
+          "act": "Unrolling a new chart, businesslike.",
+          "en": "For planting day, each child brings one thing.",
+          "ne": "रोप्ने दिन एक जनाले एउटा सामान ल्याउने।"
+        },
+        "alone"
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Naming the thing clearly, no hint about the row.",
+        "en": "How many children will bring a bucket?",
+        "ne": "कति जनाले बाल्टिन ल्याउँछन्?"
+      },
+      "options": [
+        {
+          "id": "n6",
+          "text": {"en": "6", "ne": "६"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the row that was counted.",
+            "en": "Six is the bottle row. Find the buckets.",
+            "ne": "छ त बोतलको लहर हो। बाल्टिन खोज।"
+          }
+        },
+        {
+          "id": "n2",
+          "text": {"en": "2", "ne": "२"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the row that was counted, light.",
+            "en": "Two is the basket row. Find the buckets.",
+            "ne": "दुई त डालोको लहर हो। बाल्टिन खोज।"
+          }
+        },
+        {"id": "n4", "text": {"en": "4", "ne": "४"}, "right": true}
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [
+        {"thing": "bucket", "count": 4, "label": {"en": "Bucket", "ne": "बाल्टिन"}},
+        {"thing": "water-bottle", "count": 6, "label": {"en": "Bottle", "ne": "बोतल"}},
+        {"thing": "basket", "count": 2, "label": {"en": "Basket", "ne": "डालो"}}
+      ],
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Studying the chart, chin in hand.",
+          "en": "One thing will be very few.",
+          "ne": "एउटा सामान त निकै थोरै हुने भयो।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Clear on the word for fewest, naming all three evenly.",
+        "en": "What will the fewest bring? Bottle, basket or bucket?",
+        "ne": "सबैभन्दा थोरै जनाले के ल्याउँछन्? बोतल, डालो कि बाल्टिन?"
+      },
+      "options": [
+        {
+          "id": "bottle",
+          "thing": "water-bottle",
+          "text": {"face": "warm", "act": "Naming one card, plain and friendly.", "en": "Bottle", "ne": "बोतल"},
+          "reply": {
+            "face": "warm",
+            "act": "Arms stretched along the longest row.",
+            "en": "Bottles are six. That is the most.",
+            "ne": "बोतल छ वटा छन्। यो त सबैभन्दा धेरै हो।"
+          }
+        },
+        {
+          "id": "basket",
+          "thing": "basket",
+          "text": {"face": "warm", "act": "Naming one card, plain and friendly.", "en": "Basket", "ne": "डालो"},
+          "right": true
+        },
+        {
+          "id": "bucket",
+          "thing": "bucket",
+          "text": {"face": "warm", "act": "Naming one card, plain and friendly.", "en": "Bucket", "ne": "बाल्टिन"},
+          "reply": {
+            "face": "warm",
+            "act": "Close: hinting there is a smaller row.",
+            "en": "Buckets are four. Another row has fewer.",
+            "ne": "बाल्टिन चार वटा छन्। अर्को लहरमा अझै थोरै छन्।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [
+        {"thing": "bucket", "count": 4, "label": {"en": "Bucket", "ne": "बाल्टिन"}},
+        {"thing": "water-bottle", "count": 6, "label": {"en": "Bottle", "ne": "बोतल"}},
+        {"thing": "basket", "count": 2, "label": {"en": "Basket", "ne": "डालो"}}
+      ],
+      "say": [
+        {
+          "face": "curious",
+          "act": "Turning the question round, playful.",
+          "en": "Six children will all bring the same thing.",
+          "ne": "छ जनाले एउटै खालको सामान ल्याउँछन्।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "A riddle, naming all three evenly.",
+        "en": "What is it? Bottle, bucket or basket?",
+        "ne": "के होला? बोतल, बाल्टिन कि डालो?"
+      },
+      "options": [
+        {
+          "id": "bottle",
+          "thing": "water-bottle",
+          "text": {"face": "warm", "act": "Naming one card, plain and friendly.", "en": "Bottle", "ne": "बोतल"},
+          "right": true
+        },
+        {
+          "id": "bucket",
+          "thing": "bucket",
+          "text": {"face": "warm", "act": "Naming one card, plain and friendly.", "en": "Bucket", "ne": "बाल्टिन"},
+          "reply": {
+            "face": "warm",
+            "act": "Reading the row back kindly.",
+            "en": "The bucket row has four. Find six.",
+            "ne": "बाल्टिनको लहरमा चार वटा छन्। छ वटा खोज।"
+          }
+        },
+        {
+          "id": "basket",
+          "thing": "basket",
+          "text": {"face": "warm", "act": "Naming one card, plain and friendly.", "en": "Basket", "ne": "डालो"},
+          "reply": {
+            "face": "warm",
+            "act": "Reading the short row back, light.",
+            "en": "The basket row has two. Find six.",
+            "ne": "डालोको लहरमा दुई वटा छन्। छ वटा खोज।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ask-people",
+      "type": "do",
+      "help": "alone",
+      "materials": [{"en": "A few small stones", "ne": "केही साना ढुङ्गा"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Sending a friend off as a reporter.",
+          "en": "Ask five people: mango or orange?",
+          "ne": "पाँच जनालाई सोध: आँप कि सुन्तला?"
+        },
+        {
+          "face": "warm",
+          "act": "Simple and clear. Pause after it.",
+          "en": "Make two rows. Put one stone for each person.",
+          "ne": "दुई वटा लहर बनाऊ। एक जनाको एउटा ढुङ्गा राख।"
+        },
+        {"face": "curious", "act": "Eager for the result.", "en": "Which row has more stones?", "ne": "कुन लहरमा धेरै ढुङ्गा छन्?"}
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Patting the soil around the little tree, looking far ahead.",
+          "en": "A fine mango tree! It needs a few years.",
+          "ne": "कस्तो राम्रो आँपको बोट! फल्न केही वर्ष लाग्छ।"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Plonking down beside the tree, completely serious.",
+          "en": "That's fine. I will wait right here!",
+          "ne": "हुन्छ। म यहीँ बसेर पर्खिन्छु!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: in a picture graph, one picture stands for one child. Count along a row to see how many. Compare the rows to see which has most and which has fewest.",
+      "ne": "एउटै कुरा: चित्रग्राफमा एउटा चित्रले एक जनालाई जनाउँछ। लहर गनेर कति जना थाहा हुन्छ। लहर दाँजेर कुन धेरै, कुन थोरै थाहा हुन्छ।"
+    },
+    "tryIt": {
+      "en": "Ask the family which of two foods they like better. Put one stone in a row for each person, with the stones lined up. Let the child tell you what the rows say.",
+      "ne": "दुई वटा खानेकुरामध्ये कुन मन पर्छ भनी परिवारलाई सोध्नुहोस्। एक जनाको एउटा ढुङ्गा लहरमा मिलाएर राख्नुहोस्। लहरले के भन्छ, बच्चालाई भन्न दिनुहोस्।"
+    }
+  },
+  "notes": [
+    "First graph: mango 5, orange 3, guava 4. Second graph: bucket 4, bottle 6, basket 2. Both add up to the same 12 children. Answers in order: make 5, 4, mango, then unhelped 4, basket, bottle.",
+    "Wrong numbers are always the count of another row, the usual slip in reading a graph.",
+    "The graph is written as a `show` list with one entry per row. For it to look like a graph, the app should draw each entry as one straight row with its label at the start, all rows starting on one line, and all pictures the same width.",
+    "The shared `basket` picture is covered with a cloth; that is fine here.",
+    "Next lessons: making a graph from real things; how many more; graphs that stand up in columns.",
+    "Check with a fluent reader: लहर for a row; आँपको बोट or रुख for the young tree; एक जनाको एउटा for one each; रोप्ने भयौँ."
+  ]
+}

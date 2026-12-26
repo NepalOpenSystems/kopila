@@ -1,0 +1,748 @@
+{
+ "grade": 11,
+ "subject": "physics",
+ "title": {
+  "en": "Physics",
+  "ne": "भौतिक विज्ञान"
+ },
+ "status": "mirror",
+ "source": "CDC Secondary Curriculum: Physics, 2076 BS, https://cdn.iswori.com.np/pdf/resources/class-11-and-class-12-physics-curriculum-syllabus.pdf",
+ "chapters": [
+  {
+   "id": "g11-physics-01",
+   "title": {
+    "en": "Physical Quantities"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-01-01",
+     "title": {
+      "en": "Precision and significant figures"
+     }
+    },
+    {
+     "id": "g11-physics-01-02",
+     "title": {
+      "en": "Dimensions and dimensional analysis"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-02",
+   "title": {
+    "en": "Vectors"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-02-01",
+     "title": {
+      "en": "Triangle, parallelogram and polygon laws"
+     }
+    },
+    {
+     "id": "g11-physics-02-02",
+     "title": {
+      "en": "Resolution and unit vectors"
+     }
+    },
+    {
+     "id": "g11-physics-02-03",
+     "title": {
+      "en": "Scalar and vector products"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-03",
+   "title": {
+    "en": "Kinematics"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-03-01",
+     "title": {
+      "en": "Velocity and acceleration"
+     }
+    },
+    {
+     "id": "g11-physics-03-02",
+     "title": {
+      "en": "Relative velocity"
+     }
+    },
+    {
+     "id": "g11-physics-03-03",
+     "title": {
+      "en": "Equations of motion"
+     }
+    },
+    {
+     "id": "g11-physics-03-04",
+     "title": {
+      "en": "Projectile motion"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-04",
+   "title": {
+    "en": "Dynamics"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-04-01",
+     "title": {
+      "en": "Momentum and impulse"
+     }
+    },
+    {
+     "id": "g11-physics-04-02",
+     "title": {
+      "en": "Newton's laws"
+     }
+    },
+    {
+     "id": "g11-physics-04-03",
+     "title": {
+      "en": "Moments, torque and equilibrium"
+     }
+    },
+    {
+     "id": "g11-physics-04-04",
+     "title": {
+      "en": "Solid friction"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-05",
+   "title": {
+    "en": "Work, Energy and Power"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-05-01",
+     "title": {
+      "en": "Work and power"
+     }
+    },
+    {
+     "id": "g11-physics-05-02",
+     "title": {
+      "en": "Work-energy theorem"
+     }
+    },
+    {
+     "id": "g11-physics-05-03",
+     "title": {
+      "en": "Conservation of energy"
+     }
+    },
+    {
+     "id": "g11-physics-05-04",
+     "title": {
+      "en": "Collisions"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-06",
+   "title": {
+    "en": "Circular Motion"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-06-01",
+     "title": {
+      "en": "Angular quantities"
+     }
+    },
+    {
+     "id": "g11-physics-06-02",
+     "title": {
+      "en": "Centripetal force"
+     }
+    },
+    {
+     "id": "g11-physics-06-03",
+     "title": {
+      "en": "Conical pendulum"
+     }
+    },
+    {
+     "id": "g11-physics-06-04",
+     "title": {
+      "en": "Vertical circle"
+     }
+    },
+    {
+     "id": "g11-physics-06-05",
+     "title": {
+      "en": "Banking"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-07",
+   "title": {
+    "en": "Gravitation"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-07-01",
+     "title": {
+      "en": "Newton's law of gravitation"
+     }
+    },
+    {
+     "id": "g11-physics-07-02",
+     "title": {
+      "en": "Field strength and potential"
+     }
+    },
+    {
+     "id": "g11-physics-07-03",
+     "title": {
+      "en": "Variation of g"
+     }
+    },
+    {
+     "id": "g11-physics-07-04",
+     "title": {
+      "en": "Orbits and escape velocity"
+     }
+    },
+    {
+     "id": "g11-physics-07-05",
+     "title": {
+      "en": "Satellites and GPS"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-08",
+   "title": {
+    "en": "Elasticity"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-08-01",
+     "title": {
+      "en": "Hooke's law"
+     }
+    },
+    {
+     "id": "g11-physics-08-02",
+     "title": {
+      "en": "Stress and strain"
+     }
+    },
+    {
+     "id": "g11-physics-08-03",
+     "title": {
+      "en": "Elastic moduli"
+     }
+    },
+    {
+     "id": "g11-physics-08-04",
+     "title": {
+      "en": "Poisson's ratio"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-09",
+   "title": {
+    "en": "Heat and Temperature"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-09-01",
+     "title": {
+      "en": "Thermal equilibrium"
+     }
+    },
+    {
+     "id": "g11-physics-09-02",
+     "title": {
+      "en": "Zeroth law"
+     }
+    },
+    {
+     "id": "g11-physics-09-03",
+     "title": {
+      "en": "Mercury thermometer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-10",
+   "title": {
+    "en": "Thermal Expansion"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-10-01",
+     "title": {
+      "en": "Linear, superficial and cubical expansion"
+     }
+    },
+    {
+     "id": "g11-physics-10-02",
+     "title": {
+      "en": "Expansion of liquids"
+     }
+    },
+    {
+     "id": "g11-physics-10-03",
+     "title": {
+      "en": "Dulong and Petit method"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-11",
+   "title": {
+    "en": "Quantity of Heat"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-11-01",
+     "title": {
+      "en": "Newton's law of cooling"
+     }
+    },
+    {
+     "id": "g11-physics-11-02",
+     "title": {
+      "en": "Specific heat"
+     }
+    },
+    {
+     "id": "g11-physics-11-03",
+     "title": {
+      "en": "Latent heat"
+     }
+    },
+    {
+     "id": "g11-physics-11-04",
+     "title": {
+      "en": "Triple point"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-12",
+   "title": {
+    "en": "Rate of Heat Flow"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-12-01",
+     "title": {
+      "en": "Conduction"
+     }
+    },
+    {
+     "id": "g11-physics-12-02",
+     "title": {
+      "en": "Convection"
+     }
+    },
+    {
+     "id": "g11-physics-12-03",
+     "title": {
+      "en": "Radiation and black body"
+     }
+    },
+    {
+     "id": "g11-physics-12-04",
+     "title": {
+      "en": "Stefan's law"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-13",
+   "title": {
+    "en": "Ideal Gas"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-13-01",
+     "title": {
+      "en": "Gas equation"
+     }
+    },
+    {
+     "id": "g11-physics-13-02",
+     "title": {
+      "en": "Kinetic model"
+     }
+    },
+    {
+     "id": "g11-physics-13-03",
+     "title": {
+      "en": "RMS speed"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-14",
+   "title": {
+    "en": "Reflection at Curved Mirrors"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-14-01",
+     "title": {
+      "en": "Real and virtual images"
+     }
+    },
+    {
+     "id": "g11-physics-14-02",
+     "title": {
+      "en": "Mirror formula"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-15",
+   "title": {
+    "en": "Refraction at Plane Surfaces"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-15-01",
+     "title": {
+      "en": "Laws of refraction"
+     }
+    },
+    {
+     "id": "g11-physics-15-02",
+     "title": {
+      "en": "Lateral shift"
+     }
+    },
+    {
+     "id": "g11-physics-15-03",
+     "title": {
+      "en": "Total internal reflection"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-16",
+   "title": {
+    "en": "Refraction through Prisms"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-16-01",
+     "title": {
+      "en": "Minimum deviation"
+     }
+    },
+    {
+     "id": "g11-physics-16-02",
+     "title": {
+      "en": "Small-angle prisms"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-17",
+   "title": {
+    "en": "Lenses"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-17-01",
+     "title": {
+      "en": "Spherical lenses"
+     }
+    },
+    {
+     "id": "g11-physics-17-02",
+     "title": {
+      "en": "Lens maker's formula"
+     }
+    },
+    {
+     "id": "g11-physics-17-03",
+     "title": {
+      "en": "Power of a lens"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-18",
+   "title": {
+    "en": "Dispersion"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-18-01",
+     "title": {
+      "en": "Dispersive power"
+     }
+    },
+    {
+     "id": "g11-physics-18-02",
+     "title": {
+      "en": "Chromatic and spherical aberration"
+     }
+    },
+    {
+     "id": "g11-physics-18-03",
+     "title": {
+      "en": "Achromatism"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-19",
+   "title": {
+    "en": "Electric Charges"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-19-01",
+     "title": {
+      "en": "Charging"
+     }
+    },
+    {
+     "id": "g11-physics-19-02",
+     "title": {
+      "en": "Coulomb's law"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-20",
+   "title": {
+    "en": "Electric Field"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-20-01",
+     "title": {
+      "en": "Field strength and field lines"
+     }
+    },
+    {
+     "id": "g11-physics-20-02",
+     "title": {
+      "en": "Gauss's law"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-21",
+   "title": {
+    "en": "Potential and Potential Energy"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-21-01",
+     "title": {
+      "en": "Potential"
+     }
+    },
+    {
+     "id": "g11-physics-21-02",
+     "title": {
+      "en": "Electron volt"
+     }
+    },
+    {
+     "id": "g11-physics-21-03",
+     "title": {
+      "en": "Equipotentials"
+     }
+    },
+    {
+     "id": "g11-physics-21-04",
+     "title": {
+      "en": "Potential gradient"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-22",
+   "title": {
+    "en": "Capacitor"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-22-01",
+     "title": {
+      "en": "Capacitance"
+     }
+    },
+    {
+     "id": "g11-physics-22-02",
+     "title": {
+      "en": "Parallel-plate capacitors"
+     }
+    },
+    {
+     "id": "g11-physics-22-03",
+     "title": {
+      "en": "Combinations"
+     }
+    },
+    {
+     "id": "g11-physics-22-04",
+     "title": {
+      "en": "Stored energy"
+     }
+    },
+    {
+     "id": "g11-physics-22-05",
+     "title": {
+      "en": "Dielectrics"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-23",
+   "title": {
+    "en": "DC Circuits"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-23-01",
+     "title": {
+      "en": "Drift velocity"
+     }
+    },
+    {
+     "id": "g11-physics-23-02",
+     "title": {
+      "en": "Ohm's law"
+     }
+    },
+    {
+     "id": "g11-physics-23-03",
+     "title": {
+      "en": "Resistivity"
+     }
+    },
+    {
+     "id": "g11-physics-23-04",
+     "title": {
+      "en": "Series and parallel resistors"
+     }
+    },
+    {
+     "id": "g11-physics-23-05",
+     "title": {
+      "en": "EMF and internal resistance"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-24",
+   "title": {
+    "en": "Nuclear Physics"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-24-01",
+     "title": {
+      "en": "The nucleus and isotopes"
+     }
+    },
+    {
+     "id": "g11-physics-24-02",
+     "title": {
+      "en": "Mass defect and binding energy"
+     }
+    },
+    {
+     "id": "g11-physics-24-03",
+     "title": {
+      "en": "Fission and fusion"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-25",
+   "title": {
+    "en": "Solids"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-25-01",
+     "title": {
+      "en": "Energy bands"
+     }
+    },
+    {
+     "id": "g11-physics-25-02",
+     "title": {
+      "en": "Intrinsic and extrinsic semiconductors"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-26",
+   "title": {
+    "en": "Recent Trends in Physics"
+   },
+   "topics": [
+    {
+     "id": "g11-physics-26-01",
+     "title": {
+      "en": "Particles and antiparticles"
+     }
+    },
+    {
+     "id": "g11-physics-26-02",
+     "title": {
+      "en": "Quarks and leptons"
+     }
+    },
+    {
+     "id": "g11-physics-26-03",
+     "title": {
+      "en": "Big Bang and Hubble's law"
+     }
+    },
+    {
+     "id": "g11-physics-26-04",
+     "title": {
+      "en": "Dark matter and black holes"
+     }
+    }
+   ]
+  }
+ ]
+}

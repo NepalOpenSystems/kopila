@@ -1,0 +1,256 @@
+{
+ "grade": 11,
+ "subject": "computer",
+ "title": {
+  "en": "Computer Science",
+  "ne": "कम्प्युटर विज्ञान"
+ },
+ "status": "official",
+ "source": "CDC Computer Science Curriculum, Grades 11-12, revised, year not shown, https://giwmscdnone.gov.np/media/pdf_upload/Curriculum_11-12_computer%20sciecne_tajazvk.pdf",
+ "chapters": [
+  {
+   "id": "g11-computer-01",
+   "title": {
+    "en": "Computer System and Organization"
+   },
+   "topics": [
+    {
+     "id": "g11-computer-01-01",
+     "title": {
+      "en": "Types and components"
+     }
+    },
+    {
+     "id": "g11-computer-01-02",
+     "title": {
+      "en": "CPU and memory"
+     }
+    },
+    {
+     "id": "g11-computer-01-03",
+     "title": {
+      "en": "Storage and I/O devices"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-computer-02",
+   "title": {
+    "en": "Computer Software and Application"
+   },
+   "topics": [
+    {
+     "id": "g11-computer-02-01",
+     "title": {
+      "en": "Types of software"
+     }
+    },
+    {
+     "id": "g11-computer-02-02",
+     "title": {
+      "en": "Operating systems"
+     }
+    },
+    {
+     "id": "g11-computer-02-03",
+     "title": {
+      "en": "Word processing"
+     }
+    },
+    {
+     "id": "g11-computer-02-04",
+     "title": {
+      "en": "Spreadsheets"
+     }
+    },
+    {
+     "id": "g11-computer-02-05",
+     "title": {
+      "en": "Presentations"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-computer-03",
+   "title": {
+    "en": "Interactive Technology and Social Media"
+   },
+   "topics": [
+    {
+     "id": "g11-computer-03-01",
+     "title": {
+      "en": "VR and AR"
+     }
+    },
+    {
+     "id": "g11-computer-03-02",
+     "title": {
+      "en": "Image, audio and video editing"
+     }
+    },
+    {
+     "id": "g11-computer-03-03",
+     "title": {
+      "en": "Social media"
+     }
+    },
+    {
+     "id": "g11-computer-03-04",
+     "title": {
+      "en": "Digital ethics"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-computer-04",
+   "title": {
+    "en": "Web Technology"
+   },
+   "topics": [
+    {
+     "id": "g11-computer-04-01",
+     "title": {
+      "en": "Internet and WWW"
+     }
+    },
+    {
+     "id": "g11-computer-04-02",
+     "title": {
+      "en": "HTML"
+     }
+    },
+    {
+     "id": "g11-computer-04-03",
+     "title": {
+      "en": "CSS"
+     }
+    },
+    {
+     "id": "g11-computer-04-04",
+     "title": {
+      "en": "JavaScript"
+     }
+    },
+    {
+     "id": "g11-computer-04-05",
+     "title": {
+      "en": "Web security"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-computer-05",
+   "title": {
+    "en": "Database Management System"
+   },
+   "topics": [
+    {
+     "id": "g11-computer-05-01",
+     "title": {
+      "en": "Types of DBMS"
+     }
+    },
+    {
+     "id": "g11-computer-05-02",
+     "title": {
+      "en": "ER diagrams"
+     }
+    },
+    {
+     "id": "g11-computer-05-03",
+     "title": {
+      "en": "SQL"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-computer-06",
+   "title": {
+    "en": "Cyber Security and Ethical Issues"
+   },
+   "topics": [
+    {
+     "id": "g11-computer-06-01",
+     "title": {
+      "en": "Cyber threats"
+     }
+    },
+    {
+     "id": "g11-computer-06-02",
+     "title": {
+      "en": "Safe browsing"
+     }
+    },
+    {
+     "id": "g11-computer-06-03",
+     "title": {
+      "en": "Digital citizenship"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-computer-07",
+   "title": {
+    "en": "Computational Thinking and Programming"
+   },
+   "topics": [
+    {
+     "id": "g11-computer-07-01",
+     "title": {
+      "en": "Algorithms and flowcharts"
+     }
+    },
+    {
+     "id": "g11-computer-07-02",
+     "title": {
+      "en": "Python basics"
+     }
+    },
+    {
+     "id": "g11-computer-07-03",
+     "title": {
+      "en": "Control structures"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-computer-08",
+   "title": {
+    "en": "Emerging Technology"
+   },
+   "topics": [
+    {
+     "id": "g11-computer-08-01",
+     "title": {
+      "en": "AI"
+     }
+    },
+    {
+     "id": "g11-computer-08-02",
+     "title": {
+      "en": "IoT"
+     }
+    },
+    {
+     "id": "g11-computer-08-03",
+     "title": {
+      "en": "Cloud and big data"
+     }
+    },
+    {
+     "id": "g11-computer-08-04",
+     "title": {
+      "en": "E-governance and e-commerce"
+     }
+    }
+   ]
+  }
+ ]
+}

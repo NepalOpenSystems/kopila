@@ -1,0 +1,142 @@
+{
+ "grade": 11,
+ "subject": "applied-maths",
+ "title": {
+  "en": "Applied Mathematics",
+  "ne": "प्रयोगात्मक गणित"
+ },
+ "status": "official",
+ "source": "CDC Secondary Curriculum, Part 5 (optional subjects), 2076 BS, https://giwmscdnone.gov.np/media/pdf_upload/Secondary%20Education%20Curriculum,%202076%20Grade%2011-12%20Part%205%20(Optional%20Subject)_txyddsj.pdf",
+ "chapters": [
+  {
+   "id": "g11-applied-maths-01",
+   "title": {
+    "en": "Data Handling"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-applied-maths-02",
+   "title": {
+    "en": "Measurement"
+   },
+   "topics": [
+    {
+     "id": "g11-applied-maths-02-01",
+     "title": {
+      "en": "Length"
+     }
+    },
+    {
+     "id": "g11-applied-maths-02-02",
+     "title": {
+      "en": "Volume"
+     }
+    },
+    {
+     "id": "g11-applied-maths-02-03",
+     "title": {
+      "en": "Perimeter and area"
+     }
+    },
+    {
+     "id": "g11-applied-maths-02-04",
+     "title": {
+      "en": "Weight"
+     }
+    },
+    {
+     "id": "g11-applied-maths-02-05",
+     "title": {
+      "en": "Temperature"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-applied-maths-03",
+   "title": {
+    "en": "Consumer Mathematics"
+   },
+   "topics": [
+    {
+     "id": "g11-applied-maths-03-01",
+     "title": {
+      "en": "Money exchange"
+     }
+    },
+    {
+     "id": "g11-applied-maths-03-02",
+     "title": {
+      "en": "Loans and investment"
+     }
+    },
+    {
+     "id": "g11-applied-maths-03-03",
+     "title": {
+      "en": "Insurance"
+     }
+    },
+    {
+     "id": "g11-applied-maths-03-04",
+     "title": {
+      "en": "Taxation and VAT"
+     }
+    },
+    {
+     "id": "g11-applied-maths-03-05",
+     "title": {
+      "en": "Ratio and proportion"
+     }
+    },
+    {
+     "id": "g11-applied-maths-03-06",
+     "title": {
+      "en": "Budgeting"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-applied-maths-04",
+   "title": {
+    "en": "Selecting the Best Value/Alternative"
+   },
+   "topics": [
+    {
+     "id": "g11-applied-maths-04-01",
+     "title": {
+      "en": "Linear programming"
+     }
+    },
+    {
+     "id": "g11-applied-maths-04-02",
+     "title": {
+      "en": "Decision making"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-applied-maths-05",
+   "title": {
+    "en": "Selection and Arrangements"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-applied-maths-06",
+   "title": {
+    "en": "Probability and Prediction"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-applied-maths-07",
+   "title": {
+    "en": "Linear Modeling"
+   },
+   "topics": []
+  }
+ ]
+}

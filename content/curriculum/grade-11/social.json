@@ -1,0 +1,482 @@
+{
+ "grade": 11,
+ "subject": "social",
+ "title": {
+  "en": "Social Studies and Life Skills",
+  "ne": "सामाजिक अध्ययन तथा जीवनोपयोगी शिक्षा"
+ },
+ "status": "check",
+ "source": "Class 11 Social Studies notes (education website), https://importantedunotes.com/class-11-social-studies-neb-samajik",
+ "chapters": [
+  {
+   "id": "g11-social-01",
+   "title": {
+    "en": "The idea of social and life skills education",
+    "ne": "सामाजिक तथा जीवनोपयोगी शिक्षाको अवधारणा"
+   },
+   "topics": [
+    {
+     "id": "g11-social-01-01",
+     "title": {
+      "en": "Social studies and life skills education",
+      "ne": "सामाजिक अध्ययन तथा जीवनोपयोगी शिक्षा"
+     }
+    },
+    {
+     "id": "g11-social-01-02",
+     "title": {
+      "en": "How social studies, social education and social science are linked",
+      "ne": "सामाजिक अध्ययन, सामाजिक शिक्षा र सामाजिक विज्ञानको अन्तरसम्बन्ध"
+     }
+    },
+    {
+     "id": "g11-social-01-03",
+     "title": {
+      "en": "Social studies skills and life skills",
+      "ne": "सामाजिक अध्ययनका सिप र जीवनोपयोगी सिपको अवधारणा"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-social-02",
+   "title": {
+    "en": "Digital and basic research skills as life skills",
+    "ne": "जीवनोपयोगी सिपको रूपमा डिजिटल सिपहरू तथा सामान्य अनुसन्धान सिपहरू"
+   },
+   "topics": [
+    {
+     "id": "g11-social-02-01",
+     "title": {
+      "en": "Digital literacy",
+      "ne": "डिजिटल साक्षरता"
+     }
+    },
+    {
+     "id": "g11-social-02-02",
+     "title": {
+      "en": "Using communication apps",
+      "ne": "सञ्चार एप्लिकेसनहरूको प्रयोग"
+     }
+    },
+    {
+     "id": "g11-social-02-03",
+     "title": {
+      "en": "Online payment",
+      "ne": "अनलाइन भुक्तानी"
+     }
+    },
+    {
+     "id": "g11-social-02-04",
+     "title": {
+      "en": "Finding and using information and study material online",
+      "ne": "इन्टरनेटबाट सूचना तथा अध्ययन सामग्रीको खोजी र प्रयोग"
+     }
+    },
+    {
+     "id": "g11-social-02-05",
+     "title": {
+      "en": "Responsible use of the internet and social media",
+      "ne": "इन्टरनेट र सामाजिक सञ्जालको उत्तरदायी प्रयोग"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-social-03",
+   "title": {
+    "en": "Life skills",
+    "ne": "जीवनोपयोगी सिप"
+   },
+   "topics": [
+    {
+     "id": "g11-social-03-01",
+     "title": {
+      "en": "Decision making",
+      "ne": "निर्णय प्रक्रिया"
+     }
+    },
+    {
+     "id": "g11-social-03-02",
+     "title": {
+      "en": "Problem solving",
+      "ne": "समस्या समाधान"
+     }
+    },
+    {
+     "id": "g11-social-03-03",
+     "title": {
+      "en": "Communication",
+      "ne": "सञ्चार"
+     }
+    },
+    {
+     "id": "g11-social-03-04",
+     "title": {
+      "en": "Stress management",
+      "ne": "तनाव व्यवस्थापन"
+     }
+    },
+    {
+     "id": "g11-social-03-05",
+     "title": {
+      "en": "Interpersonal skills",
+      "ne": "अन्तरवैयक्तिक सिपहरू"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-social-04",
+   "title": {
+    "en": "Origin and development of humans and society",
+    "ne": "मानव तथा समाजको उद्भव र विकास"
+   },
+   "topics": [
+    {
+     "id": "g11-social-04-01",
+     "title": {
+      "en": "Biological origin and evolution of humans",
+      "ne": "मानवको जैविकीय उत्पत्ति र विकासक्रम"
+     }
+    },
+    {
+     "id": "g11-social-04-02",
+     "title": {
+      "en": "Development of human society",
+      "ne": "मानव समाजको विकासक्रम"
+     }
+    },
+    {
+     "id": "g11-social-04-03",
+     "title": {
+      "en": "Beginning and growth of the agricultural age",
+      "ne": "कृषि युगको सुरुआत र विकास"
+     }
+    },
+    {
+     "id": "g11-social-04-04",
+     "title": {
+      "en": "The capitalist age and the industrial world",
+      "ne": "पुँजीवादी युग र औद्योगिक विश्व"
+     }
+    },
+    {
+     "id": "g11-social-04-05",
+     "title": {
+      "en": "The present world and social behaviour",
+      "ne": "वर्तमान विश्व परिवेश र सामाजिक व्यवहार"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-social-05",
+   "title": {
+    "en": "Geography and social relations",
+    "ne": "भूगोल र सामाजिक सम्बन्ध"
+   },
+   "topics": [
+    {
+     "id": "g11-social-05-01",
+     "title": {
+      "en": "Nepal in the world",
+      "ne": "विश्वमा नेपाल"
+     }
+    },
+    {
+     "id": "g11-social-05-02",
+     "title": {
+      "en": "People and the environment",
+      "ne": "मानव र वातावरण"
+     }
+    },
+    {
+     "id": "g11-social-05-03",
+     "title": {
+      "en": "The world's geographical diversity and ways of life",
+      "ne": "विश्वका भौगोलिक विविधता र जनजीवन"
+     }
+    },
+    {
+     "id": "g11-social-05-04",
+     "title": {
+      "en": "Ecological regions of Nepal",
+      "ne": "नेपालका पर्यावरणीय क्षेत्रहरू"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-social-06",
+   "title": {
+    "en": "World history",
+    "ne": "विश्वको इतिहास"
+   },
+   "topics": [
+    {
+     "id": "g11-social-06-01",
+     "title": {
+      "en": "Writing of world history and its main trends",
+      "ne": "विश्व इतिहासको लेखन र मूल प्रवृत्ति"
+     }
+    },
+    {
+     "id": "g11-social-06-02",
+     "title": {
+      "en": "Economic rise and transition of medieval Asia",
+      "ne": "मध्यकालीन एसियाको आर्थिक उदय र सङ्क्रमण"
+     }
+    },
+    {
+     "id": "g11-social-06-03",
+     "title": {
+      "en": "The Industrial Revolution",
+      "ne": "औद्योगिक क्रान्ति"
+     }
+    },
+    {
+     "id": "g11-social-06-04",
+     "title": {
+      "en": "Democracy",
+      "ne": "लोकतन्त्र"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-social-07",
+   "title": {
+    "en": "Social identity, diversity and class division",
+    "ne": "सामाजिक पहिचान, विविधता र वर्ग विभाजन"
+   },
+   "topics": [
+    {
+     "id": "g11-social-07-01",
+     "title": {
+      "en": "The caste system in Nepal",
+      "ne": "नेपालमा जातप्रथा"
+     }
+    },
+    {
+     "id": "g11-social-07-02",
+     "title": {
+      "en": "Dalit issues",
+      "ne": "दलित सवाल"
+     }
+    },
+    {
+     "id": "g11-social-07-03",
+     "title": {
+      "en": "Castes and ethnic groups",
+      "ne": "जाति, जनजाति"
+     }
+    },
+    {
+     "id": "g11-social-07-04",
+     "title": {
+      "en": "Multiculturalism and social unity",
+      "ne": "बहुसांस्कृतिकता र सामाजिक एकता"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-social-08",
+   "title": {
+    "en": "Constitution and civic awareness",
+    "ne": "संविधान र नागरिक सचेतना"
+   },
+   "topics": [
+    {
+     "id": "g11-social-08-01",
+     "title": {
+      "en": "Nepal's constitution, past and present",
+      "ne": "नेपालको संविधान विगत र वर्तमान"
+     }
+    },
+    {
+     "id": "g11-social-08-02",
+     "title": {
+      "en": "Political, legal, economic and cultural features of the present constitution",
+      "ne": "वर्तमान संविधानको राजनीतिक, कानुनी, आर्थिक र सांस्कृतिक विशेषता"
+     }
+    },
+    {
+     "id": "g11-social-08-03",
+     "title": {
+      "en": "Nepal's election system",
+      "ne": "नेपालमा निर्वाचन प्रणाली"
+     }
+    },
+    {
+     "id": "g11-social-08-04",
+     "title": {
+      "en": "Nation, nationality and national security",
+      "ne": "राष्ट्र, राष्ट्रियता र राष्ट्रिय सुरक्षा"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-social-09",
+   "title": {
+    "en": "Settlement, population and development",
+    "ne": "बस्ती, जनसङ्ख्या र विकास"
+   },
+   "topics": [
+    {
+     "id": "g11-social-09-01",
+     "title": {
+      "en": "Human settlements",
+      "ne": "मानव बस्ती"
+     }
+    },
+    {
+     "id": "g11-social-09-02",
+     "title": {
+      "en": "Settlement development",
+      "ne": "बस्ती विकास"
+     }
+    },
+    {
+     "id": "g11-social-09-03",
+     "title": {
+      "en": "Population and development",
+      "ne": "जनसङ्ख्या र विकास"
+     }
+    },
+    {
+     "id": "g11-social-09-04",
+     "title": {
+      "en": "Age structure change and the demographic dividend",
+      "ne": "उमेर संरचनाको सङ्क्रमण र जनसाङ्ख्यिक लाभांशको उपयोग"
+     }
+    },
+    {
+     "id": "g11-social-09-05",
+     "title": {
+      "en": "Population management",
+      "ne": "जनसङ्ख्या व्यवस्थापन"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-social-10",
+   "title": {
+    "en": "Economy and development",
+    "ne": "अर्थतन्त्र र विकास"
+   },
+   "topics": [
+    {
+     "id": "g11-social-10-01",
+     "title": {
+      "en": "Bases and features of Nepal's economy",
+      "ne": "नेपालको अर्थतन्त्रका आधार र विशेषताहरू"
+     }
+    },
+    {
+     "id": "g11-social-10-02",
+     "title": {
+      "en": "Public, private and cooperative sectors",
+      "ne": "सार्वजनिक, निजी तथा सहकारी क्षेत्र"
+     }
+    },
+    {
+     "id": "g11-social-10-03",
+     "title": {
+      "en": "Remittance and the Nepali economy",
+      "ne": "विप्रेषण र नेपाली अर्थतन्त्र"
+     }
+    },
+    {
+     "id": "g11-social-10-04",
+     "title": {
+      "en": "Local, formal and informal business",
+      "ne": "स्थानीय, औपचारिक र अनौपचारिक कारोबार"
+     }
+    },
+    {
+     "id": "g11-social-10-05",
+     "title": {
+      "en": "Agriculture, industry and construction",
+      "ne": "कृषि, उद्योग र निर्माण"
+     }
+    },
+    {
+     "id": "g11-social-10-06",
+     "title": {
+      "en": "Labour, employment and enterprise in Nepal",
+      "ne": "नेपालमा श्रमशक्ति, रोजगारी र उद्यमशीलता"
+     }
+    },
+    {
+     "id": "g11-social-10-07",
+     "title": {
+      "en": "Government finance",
+      "ne": "सरकारी वित्त"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-social-11",
+   "title": {
+    "en": "Health services and social development",
+    "ne": "स्वास्थ्य सेवा र सामाजिक विकास"
+   },
+   "topics": [
+    {
+     "id": "g11-social-11-01",
+     "title": {
+      "en": "Health services in Nepal",
+      "ne": "नेपालमा स्वास्थ्य सेवा"
+     }
+    },
+    {
+     "id": "g11-social-11-02",
+     "title": {
+      "en": "Modern and traditional health care",
+      "ne": "आधुनिक र परम्परागत स्वास्थ्य सेवा पद्धति"
+     }
+    },
+    {
+     "id": "g11-social-11-03",
+     "title": {
+      "en": "Healthy lifestyle and social life",
+      "ne": "स्वस्थ जीवनशैली र सामाजिक जीवन"
+     }
+    },
+    {
+     "id": "g11-social-11-04",
+     "title": {
+      "en": "Adolescence and healthy living",
+      "ne": "किशोरावस्था र स्वास्थ्य जीवनशैली"
+     }
+    },
+    {
+     "id": "g11-social-11-05",
+     "title": {
+      "en": "Yoga and meditation",
+      "ne": "योग तथा ध्यान"
+     }
+    },
+    {
+     "id": "g11-social-11-06",
+     "title": {
+      "en": "Healthy lifestyle and our daily routine",
+      "ne": "स्वस्थ जीवनशैली र हाम्रो दैनिकी"
+     }
+    },
+    {
+     "id": "g11-social-11-07",
+     "title": {
+      "en": "Thrifty living and money management",
+      "ne": "मितव्ययी जीवनशैली र आर्थिक व्यवस्थापन"
+     }
+    }
+   ]
+  }
+ ]
+}

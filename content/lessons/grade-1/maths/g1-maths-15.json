@@ -1,0 +1,412 @@
+{
+  "format": 1,
+  "id": "g1-maths-15",
+  "chapterId": "g1-maths-15",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "Ten in a bunch", "ne": "दश वटाको एक झुत्ता"},
+  "goal": {
+    "en": "Count tens first and then ones, and pick the numeral, for numbers from 21 to 50.",
+    "ne": "पहिले दश-दश, अनि एक-एक गनेर २१ देखि ५० सम्मको सही सङ्ख्या छान्ने।"
+  },
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "corn-bunch": {
+      "en": "Bunch of ten corn cobs",
+      "ne": "मकैको झुत्ता",
+      "describe": "Exactly ten ripe corn cobs tied together by their husks into one hanging bunch, all ten cobs easy to see and count. Clearly different from a single cob."
+    },
+    "corn-heap": {
+      "en": "Heap of corn",
+      "ne": "मकैको थुप्रो",
+      "describe": "A big untidy heap of ripe corn cobs in the yard of a village house, far too many to count at a glance. No people."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "corn-heap"}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "curious",
+          "act": "Hands on hips before the big heap, thinking aloud.",
+          "en": "So much corn! How many cobs are there?",
+          "ne": "कति धेरै मकै! जम्मा कति वटा होलान्?"
+        },
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Counting fast, stumbling, then slapping the forehead with a laugh.",
+          "en": "Fifteen, sixteen... Oh no, I forgot!",
+          "ne": "पन्ध्र, सोह्र... अहो, बिर्सिएँ!"
+        },
+        {
+          "face": "glad",
+          "act": "A bright idea arrives. Finger in the air.",
+          "en": "I know! Let's tie them in tens.",
+          "ne": "एउटा उपाय छ! दश-दश वटा बाँधौँ।"
+        }
+      ]
+    },
+    {
+      "id": "ten",
+      "type": "count",
+      "help": "together",
+      "thing": "corn",
+      "groups": [10],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Pulling ten cobs out of the heap, calm and clear.",
+          "en": "Touch each cob once. Count aloud.",
+          "ne": "हरेक मकैलाई एक पटक छोऊ। ठूलो स्वरले गन।"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "show": [{"thing": "corn-bunch", "count": 2}, {"thing": "corn", "count": 3}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Pulling the knot tight with a satisfied tug.",
+          "en": "Ten cobs together make one bunch.",
+          "ne": "दश वटा मकैको एक झुत्ता भयो।"
+        },
+        {
+          "face": "warm",
+          "act": "Hand on the first bunch, inviting the friend to join in.",
+          "en": "Tens first. Count with me.",
+          "ne": "पहिले दश-दश गनौँ। मसँगै भन।"
+        }
+      ],
+      "lines": [
+        {
+          "text": {"en": "10", "ne": "१०"},
+          "thing": "corn-bunch",
+          "say": {"face": "warm", "act": "Patting the first bunch.", "en": "Ten.", "ne": "दश।"}
+        },
+        {
+          "text": {"en": "20", "ne": "२०"},
+          "thing": "corn-bunch",
+          "say": {"face": "warm", "act": "Patting the second bunch, then turning to the loose cobs.", "en": "Twenty. Now the ones.", "ne": "बिस। अब एक-एक।"}
+        },
+        {
+          "text": {"en": "21", "ne": "२१"},
+          "thing": "corn",
+          "say": {"face": "warm", "act": "Touching the first loose cob. Lighter, smaller step.", "en": "Twenty-one.", "ne": "एक्काइस।"}
+        },
+        {
+          "text": {"en": "22", "ne": "२२"},
+          "thing": "corn",
+          "say": {"face": "warm", "act": "Second loose cob, keeping the rhythm.", "en": "Twenty-two.", "ne": "बाइस।"}
+        },
+        {
+          "text": {"en": "23", "ne": "२३"},
+          "thing": "corn",
+          "say": {"face": "glad", "act": "Last cob. Land on it and stop.", "en": "Twenty-three!", "ne": "तेइस!"}
+        },
+        {
+          "text": {"en": "23", "ne": "२३"},
+          "say": {
+            "face": "glad",
+            "act": "Showing how the numeral is built, slow on each part.",
+            "en": "Two bunches, three cobs. That is twenty-three.",
+            "ne": "दुई झुत्ता, तीन वटा मकै। यही तेइस हो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "thirty",
+      "type": "make",
+      "help": "together",
+      "show": [{"text": {"en": "30", "ne": "३०"}}],
+      "thing": "corn-bunch",
+      "groups": [5],
+      "target": 3,
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Pointing up at the drying pole, measuring with the eyes.",
+          "en": "Thirty cobs fit on this pole.",
+          "ne": "यो भाटामा तिस वटा मकै अट्छ।"
+        },
+        {
+          "face": "glad",
+          "act": "Holding up a bunch by its husks, bouncy and clear.",
+          "en": "One bunch is ten. Hang up thirty.",
+          "ne": "एक झुत्तामा दश वटा। तिस वटा झुन्ड्याऊ।"
+        }
+      ],
+      "hint": {
+        "face": "hush",
+        "act": "Counting along quietly, stopping firmly but kindly.",
+        "en": "Ten, twenty, thirty. Then stop.",
+        "ne": "दश, बिस, तिस। अनि रोक।"
+      }
+    },
+    {
+      "id": "thirty-two",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "corn-bunch", "count": 3}, {"thing": "corn", "count": 2}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Two cobs have been found behind the door.",
+          "en": "Three bunches. And two more cobs.",
+          "ne": "तीन झुत्ता। अनि अरू दुई वटा मकै।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Looking from the bunches to the loose ones, rising at the end.",
+        "en": "How many cobs altogether?",
+        "ne": "जम्मा कति वटा मकै?"
+      },
+      "hint": {
+        "face": "hush",
+        "act": "Starting the count and handing it over, voice left hanging.",
+        "en": "Ten, twenty, thirty. Then thirty-one...",
+        "ne": "दश, बिस, तिस। अनि एकतिस..."
+      },
+      "options": [
+        {
+          "id": "n5",
+          "text": {"en": "5", "ne": "५"},
+          "reply": {
+            "face": "warm",
+            "act": "Stroking one fat bunch to show how much is in it.",
+            "en": "This is five. But one bunch has ten!",
+            "ne": "यो पाँच हो। एक झुत्तामा त दश वटा छन्!"
+          }
+        },
+        {"id": "n32", "text": {"en": "32", "ne": "३२"}, "right": true},
+        {
+          "id": "n23",
+          "text": {"en": "23", "ne": "२३"},
+          "reply": {
+            "face": "warm",
+            "act": "Reading out the numeral, then back to the three bunches.",
+            "en": "This is twenty-three. We have three tens.",
+            "ne": "यो तेइस हो। हामीसँग तीन वटा दश छन्।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "corn-bunch", "count": 2}, {"thing": "corn", "count": 5}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Dragging over a new pile, puffing happily.",
+          "en": "More corn, from the back field!",
+          "ne": "पछाडिको बारीको मकै पनि आयो!"
+        },
+        "alone"
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Quiet and expectant, a hand near the pile but not pointing.",
+        "en": "How many cobs altogether?",
+        "ne": "जम्मा कति वटा मकै?"
+      },
+      "options": [
+        {"id": "n25", "text": {"en": "25", "ne": "२५"}, "right": true},
+        {
+          "id": "n52",
+          "text": {"en": "52", "ne": "५२"},
+          "reply": {
+            "face": "warm",
+            "act": "Reading the numeral, then holding up two bunches.",
+            "en": "This is fifty-two. Count the bunches first.",
+            "ne": "यो बाउन्न हो। पहिले झुत्ता गन।"
+          }
+        },
+        {
+          "id": "n7",
+          "text": {"en": "7", "ne": "७"},
+          "reply": {
+            "face": "warm",
+            "act": "Weighing a bunch in the hand to show it is not just one.",
+            "en": "This is seven. Each bunch has ten cobs.",
+            "ne": "यो सात हो। हरेक झुत्तामा दश वटा मकै छन्।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "corn-bunch", "count": 4}, {"thing": "corn", "count": 1}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Admiring the wall that is filling with gold.",
+          "en": "What a lovely sight! And these?",
+          "ne": "आहा, कति राम्रो! अनि यी नि?"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Glancing at the lone cob with a small smile, giving nothing away.",
+        "en": "How many cobs are here?",
+        "ne": "यहाँ कति वटा मकै छन्?"
+      },
+      "options": [
+        {
+          "id": "n14",
+          "text": {"en": "14", "ne": "१४"},
+          "reply": {
+            "face": "warm",
+            "act": "Reading the numeral, then along the four bunches one by one.",
+            "en": "This is fourteen. Four bunches are four tens.",
+            "ne": "यो चौध हो। चार झुत्ता भनेको चार वटा दश।"
+          }
+        },
+        {
+          "id": "n5",
+          "text": {"en": "5", "ne": "५"},
+          "reply": {
+            "face": "warm",
+            "act": "A finger tapping one bunch, patient.",
+            "en": "This is five. Count each bunch as ten.",
+            "ne": "यो पाँच हो। हरेक झुत्तालाई दश गन।"
+          }
+        },
+        {"id": "n41", "text": {"en": "41", "ne": "४१"}, "right": true}
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "corn-bunch", "count": 4}, {"thing": "corn", "count": 3}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Hugging the very last armful to the chest.",
+          "en": "These are the last ones! Then we rest.",
+          "ne": "यी अन्तिम हुन्! अनि आराम।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Nearly done, slowing down on purpose so there is no rush.",
+        "en": "How many cobs are here?",
+        "ne": "यहाँ कति वटा मकै छन्?"
+      },
+      "options": [
+        {
+          "id": "n34",
+          "text": {"en": "34", "ne": "३४"},
+          "reply": {
+            "face": "warm",
+            "act": "Reading the numeral, then counting the bunches with the eyes.",
+            "en": "This is thirty-four. Count the bunches again.",
+            "ne": "यो चौँतिस हो। झुत्ता फेरि गन त।"
+          }
+        },
+        {"id": "n43", "text": {"en": "43", "ne": "४३"}, "right": true},
+        {
+          "id": "n44",
+          "text": {"en": "44", "ne": "४४"},
+          "reply": {
+            "face": "warm",
+            "act": "Reading the numeral, then touching the loose cobs lightly.",
+            "en": "This is forty-four. Count the loose cobs again.",
+            "ne": "यो चवालिस हो। छुट्टा मकै फेरि गन।"
+          }
+        },
+        {
+          "id": "n7",
+          "text": {"en": "7", "ne": "७"},
+          "reply": {
+            "face": "warm",
+            "act": "Lifting one bunch to show ten cobs hanging.",
+            "en": "This is seven. One bunch is ten cobs.",
+            "ne": "यो सात हो। एक झुत्तामा दश वटा मकै छन्।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piles",
+      "type": "do",
+      "help": "together",
+      "materials": [{"en": "A handful of beans, corn or small stones", "ne": "एक-दुई मुठी सिमी, मकैका दाना वा साना ढुङ्गा"}],
+      "say": [
+        {"face": "glad", "act": "Scooping up beans with both hands.", "en": "Take a big pile of beans.", "ne": "सिमीको एउटा ठूलो थुप्रो लेऊ।"},
+        {
+          "face": "warm",
+          "act": "Sliding ten beans to one side, neat and slow.",
+          "en": "Make little heaps of ten.",
+          "ne": "दश-दश वटाका साना थुप्रा बनाऊ।"
+        },
+        {
+          "face": "curious",
+          "act": "Bending over the heaps, rising at the end.",
+          "en": "How many tens? How many ones left?",
+          "ne": "दशका थुप्रा कति वटा? छुट्टा कति वटा?"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Stepping back to see the whole golden wall, deeply pleased.",
+          "en": "No cob was missed. Thank you!",
+          "ne": "एउटै मकै पनि छुटेन। स्याबास!"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Rubbing a hungry tummy, hopeful and cheeky.",
+          "en": "Can I count one roasted cob now?",
+          "ne": "अब पोलेको मकै एउटा गन्न पाइन्छ?"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: ten ones make one ten. To count many things, count the tens first and then the ones left over. In 32, the 3 means three tens and the 2 means two ones.",
+      "ne": "एउटै कुरा: दश वटा एक मिलेर एउटा दश बन्छ। धेरै चिज गन्दा पहिले दश-दश, अनि बाँकी एक-एक गन्ने। ३२ मा ३ भनेको तीन वटा दश, २ भनेको दुई वटा एक हो।"
+    },
+    "tryIt": {
+      "en": "Give the child 21 to 50 beans. Make heaps of ten together. Say the tens, then the ones, then the whole number: “Two tens and five. Twenty-five.”",
+      "ne": "बच्चालाई २१ देखि ५० वटा सिमी दिनुहोस्। सँगै दश-दश वटाका थुप्रा बनाउनुहोस्। दश, अनि एक, अनि पूरै सङ्ख्या भन्नुहोस्: “दुई दश र पाँच। पच्चिस।”"
+    }
+  },
+  "notes": [
+    "Scope: curriculum, count, read, write and compare to 100. This lesson takes tens and ones with numbers up to 50. Next lessons: 51 to 100; the Nepali number names in tens, which are irregular and need their own practice; writing the numerals; comparing two numbers.",
+    "Checked: 2 tens 3 ones 23; 3 tens 2 ones 32; 2 tens 5 ones 25; 4 tens 1 one 41; 4 tens 3 ones 43.",
+    "Misconceptions: digits swapped (23, 52, 14, 34) and a bunch counted as one (5, 7).",
+    "Number names use the current short spelling: बिस, तिस, एकतिस, चौँतिस, चवालिस. The curriculum file has both बिस and बिस. Check with the textbook.",
+    "झुत्ता is the everyday word for tied corn. भाटा is the drying pole; check that both are understood outside the hills."
+  ]
+}

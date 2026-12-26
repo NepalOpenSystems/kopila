@@ -1,0 +1,686 @@
+{
+ "grade": 12,
+ "subject": "physics",
+ "title": {
+  "en": "Physics",
+  "ne": "भौतिक विज्ञान"
+ },
+ "status": "mirror",
+ "source": "CDC Secondary Curriculum: Physics, 2076 BS, https://cdn.iswori.com.np/pdf/resources/class-11-and-class-12-physics-curriculum-syllabus.pdf",
+ "chapters": [
+  {
+   "id": "g12-physics-01",
+   "title": {
+    "en": "Rotational Dynamics"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-01-01",
+     "title": {
+      "en": "Moment of inertia"
+     }
+    },
+    {
+     "id": "g12-physics-01-02",
+     "title": {
+      "en": "Torque"
+     }
+    },
+    {
+     "id": "g12-physics-01-03",
+     "title": {
+      "en": "Rotational kinetic energy"
+     }
+    },
+    {
+     "id": "g12-physics-01-04",
+     "title": {
+      "en": "Angular momentum"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-02",
+   "title": {
+    "en": "Periodic Motion"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-02-01",
+     "title": {
+      "en": "Simple harmonic motion"
+     }
+    },
+    {
+     "id": "g12-physics-02-02",
+     "title": {
+      "en": "Spring and pendulum"
+     }
+    },
+    {
+     "id": "g12-physics-02-03",
+     "title": {
+      "en": "Damping and resonance"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-03",
+   "title": {
+    "en": "Fluid Statics"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-03-01",
+     "title": {
+      "en": "Fluid pressure and buoyancy"
+     }
+    },
+    {
+     "id": "g12-physics-03-02",
+     "title": {
+      "en": "Surface tension and capillarity"
+     }
+    },
+    {
+     "id": "g12-physics-03-03",
+     "title": {
+      "en": "Viscosity"
+     }
+    },
+    {
+     "id": "g12-physics-03-04",
+     "title": {
+      "en": "Bernoulli's equation"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-04",
+   "title": {
+    "en": "First Law of Thermodynamics"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-04-01",
+     "title": {
+      "en": "Thermodynamic systems"
+     }
+    },
+    {
+     "id": "g12-physics-04-02",
+     "title": {
+      "en": "Internal energy"
+     }
+    },
+    {
+     "id": "g12-physics-04-03",
+     "title": {
+      "en": "Heat capacities of gases"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-05",
+   "title": {
+    "en": "Second Law of Thermodynamics"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-05-01",
+     "title": {
+      "en": "Heat engines"
+     }
+    },
+    {
+     "id": "g12-physics-05-02",
+     "title": {
+      "en": "Otto, Diesel and Carnot cycles"
+     }
+    },
+    {
+     "id": "g12-physics-05-03",
+     "title": {
+      "en": "Refrigerators"
+     }
+    },
+    {
+     "id": "g12-physics-05-04",
+     "title": {
+      "en": "Entropy"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-06",
+   "title": {
+    "en": "Wave Motion"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-06-01",
+     "title": {
+      "en": "Progressive waves"
+     }
+    },
+    {
+     "id": "g12-physics-06-02",
+     "title": {
+      "en": "Stationary waves"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-07",
+   "title": {
+    "en": "Mechanical Waves"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-07-01",
+     "title": {
+      "en": "Speed of sound"
+     }
+    },
+    {
+     "id": "g12-physics-07-02",
+     "title": {
+      "en": "Laplace's correction"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-08",
+   "title": {
+    "en": "Waves in Pipes and Strings"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-08-01",
+     "title": {
+      "en": "Harmonics"
+     }
+    },
+    {
+     "id": "g12-physics-08-02",
+     "title": {
+      "en": "End correction"
+     }
+    },
+    {
+     "id": "g12-physics-08-03",
+     "title": {
+      "en": "Vibrating strings"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-09",
+   "title": {
+    "en": "Acoustic Phenomena"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-09-01",
+     "title": {
+      "en": "Characteristics of sound"
+     }
+    },
+    {
+     "id": "g12-physics-09-02",
+     "title": {
+      "en": "Doppler effect"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-10",
+   "title": {
+    "en": "Nature and Propagation of Light"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-10-01",
+     "title": {
+      "en": "Huygens' principle"
+     }
+    },
+    {
+     "id": "g12-physics-10-02",
+     "title": {
+      "en": "Wave theory of reflection and refraction"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-11",
+   "title": {
+    "en": "Interference"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-11-01",
+     "title": {
+      "en": "Coherent sources"
+     }
+    },
+    {
+     "id": "g12-physics-11-02",
+     "title": {
+      "en": "Young's double-slit experiment"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-12",
+   "title": {
+    "en": "Diffraction"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-12-01",
+     "title": {
+      "en": "Single slit"
+     }
+    },
+    {
+     "id": "g12-physics-12-02",
+     "title": {
+      "en": "Gratings"
+     }
+    },
+    {
+     "id": "g12-physics-12-03",
+     "title": {
+      "en": "Resolving power"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-13",
+   "title": {
+    "en": "Polarization"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-13-01",
+     "title": {
+      "en": "Brewster's law"
+     }
+    },
+    {
+     "id": "g12-physics-13-02",
+     "title": {
+      "en": "Polaroid"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-14",
+   "title": {
+    "en": "Electrical Circuits"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-14-01",
+     "title": {
+      "en": "Kirchhoff's laws"
+     }
+    },
+    {
+     "id": "g12-physics-14-02",
+     "title": {
+      "en": "Wheatstone and metre bridges"
+     }
+    },
+    {
+     "id": "g12-physics-14-03",
+     "title": {
+      "en": "Potentiometer"
+     }
+    },
+    {
+     "id": "g12-physics-14-04",
+     "title": {
+      "en": "Joule's law"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-15",
+   "title": {
+    "en": "Thermoelectric Effects"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-15-01",
+     "title": {
+      "en": "Seebeck and Peltier effects"
+     }
+    },
+    {
+     "id": "g12-physics-15-02",
+     "title": {
+      "en": "Thermocouples"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-16",
+   "title": {
+    "en": "Magnetic Field"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-16-01",
+     "title": {
+      "en": "Force on charges and conductors"
+     }
+    },
+    {
+     "id": "g12-physics-16-02",
+     "title": {
+      "en": "Hall effect"
+     }
+    },
+    {
+     "id": "g12-physics-16-03",
+     "title": {
+      "en": "Biot-Savart law"
+     }
+    },
+    {
+     "id": "g12-physics-16-04",
+     "title": {
+      "en": "Ampere's law"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-17",
+   "title": {
+    "en": "Magnetic Properties of Materials"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-17-01",
+     "title": {
+      "en": "Permeability and susceptibility"
+     }
+    },
+    {
+     "id": "g12-physics-17-02",
+     "title": {
+      "en": "Hysteresis"
+     }
+    },
+    {
+     "id": "g12-physics-17-03",
+     "title": {
+      "en": "Dia-, para- and ferromagnetism"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-18",
+   "title": {
+    "en": "Electromagnetic Induction"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-18-01",
+     "title": {
+      "en": "Faraday's and Lenz's laws"
+     }
+    },
+    {
+     "id": "g12-physics-18-02",
+     "title": {
+      "en": "Generators"
+     }
+    },
+    {
+     "id": "g12-physics-18-03",
+     "title": {
+      "en": "Inductance"
+     }
+    },
+    {
+     "id": "g12-physics-18-04",
+     "title": {
+      "en": "Transformers"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-19",
+   "title": {
+    "en": "Alternating Currents"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-19-01",
+     "title": {
+      "en": "RMS values"
+     }
+    },
+    {
+     "id": "g12-physics-19-02",
+     "title": {
+      "en": "RC, RL and RLC circuits"
+     }
+    },
+    {
+     "id": "g12-physics-19-03",
+     "title": {
+      "en": "Resonance"
+     }
+    },
+    {
+     "id": "g12-physics-19-04",
+     "title": {
+      "en": "Power factor"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-20",
+   "title": {
+    "en": "Electrons"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-20-01",
+     "title": {
+      "en": "Millikan's oil drop"
+     }
+    },
+    {
+     "id": "g12-physics-20-02",
+     "title": {
+      "en": "Electron motion in fields"
+     }
+    },
+    {
+     "id": "g12-physics-20-03",
+     "title": {
+      "en": "Thomson's experiment"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-21",
+   "title": {
+    "en": "Photons"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-21-01",
+     "title": {
+      "en": "Photoelectric equation"
+     }
+    },
+    {
+     "id": "g12-physics-21-02",
+     "title": {
+      "en": "Stopping potential"
+     }
+    },
+    {
+     "id": "g12-physics-21-03",
+     "title": {
+      "en": "Planck's constant"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-22",
+   "title": {
+    "en": "Semiconductor Devices"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-22-01",
+     "title": {
+      "en": "PN junction"
+     }
+    },
+    {
+     "id": "g12-physics-22-02",
+     "title": {
+      "en": "Rectification"
+     }
+    },
+    {
+     "id": "g12-physics-22-03",
+     "title": {
+      "en": "Logic gates"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-23",
+   "title": {
+    "en": "Quantization of Energy"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-23-01",
+     "title": {
+      "en": "Bohr model"
+     }
+    },
+    {
+     "id": "g12-physics-23-02",
+     "title": {
+      "en": "Spectral series"
+     }
+    },
+    {
+     "id": "g12-physics-23-03",
+     "title": {
+      "en": "de Broglie waves"
+     }
+    },
+    {
+     "id": "g12-physics-23-04",
+     "title": {
+      "en": "Uncertainty principle"
+     }
+    },
+    {
+     "id": "g12-physics-23-05",
+     "title": {
+      "en": "X-rays"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-24",
+   "title": {
+    "en": "Radioactivity and Nuclear Reactions"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-24-01",
+     "title": {
+      "en": "Decay laws and half-life"
+     }
+    },
+    {
+     "id": "g12-physics-24-02",
+     "title": {
+      "en": "Geiger-Muller tube"
+     }
+    },
+    {
+     "id": "g12-physics-24-03",
+     "title": {
+      "en": "Carbon dating"
+     }
+    },
+    {
+     "id": "g12-physics-24-04",
+     "title": {
+      "en": "Medical uses and hazards"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-25",
+   "title": {
+    "en": "Recent Trends in Physics"
+   },
+   "topics": [
+    {
+     "id": "g12-physics-25-01",
+     "title": {
+      "en": "Seismology and the Gorkha earthquake"
+     }
+    },
+    {
+     "id": "g12-physics-25-02",
+     "title": {
+      "en": "Gravitational waves"
+     }
+    },
+    {
+     "id": "g12-physics-25-03",
+     "title": {
+      "en": "Nanotechnology"
+     }
+    },
+    {
+     "id": "g12-physics-25-04",
+     "title": {
+      "en": "Higgs boson"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,463 @@
+{
+  "format": 1,
+  "id": "g1-maths-21",
+  "chapterId": "g1-maths-21",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "A new stick", "ne": "नयाँ लट्ठी"},
+  "goal": {
+    "en": "Measure how long something is in hand spans, and use the count to say which is longer or shorter.",
+    "ne": "बित्ताले नापेर कति लामो छ भन्ने, र कुन लामो कुन छोटो हो छुट्याउने।"
+  },
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "hand-span": {
+      "en": "Hand span",
+      "ne": "बित्ता",
+      "describe": "One child's hand seen from above, fingers stretched wide, thumb pointing left and little finger pointing right. Copies in a row must touch, thumb to little finger, with no gap."
+    },
+    "walking-stick": {
+      "en": "Walking stick",
+      "ne": "टेक्ने लट्ठी",
+      "describe": "One old brown wooden walking stick with a curved handle and a crack in the middle, lying at a slant. One end goes out of the picture, so its length cannot be seen."
+    },
+    "red-stick": {
+      "en": "Red stick",
+      "ne": "रातो लट्ठी",
+      "describe": "One plain straight red wooden stick lying at a slant. One end goes out of the picture, so its length cannot be seen."
+    },
+    "blue-stick": {
+      "en": "Blue stick",
+      "ne": "निलो लट्ठी",
+      "describe": "One plain straight blue wooden stick lying at a slant. One end goes out of the picture, so its length cannot be seen."
+    },
+    "yellow-stick": {
+      "en": "Yellow stick",
+      "ne": "पहेँलो लट्ठी",
+      "describe": "One plain straight yellow wooden stick lying at a slant. One end goes out of the picture, so its length cannot be seen."
+    },
+    "spans-touching": {
+      "en": "Hand spans touching",
+      "ne": "जोडिएका बित्ता",
+      "describe": "A brown stick lying flat with three child's hand spans along it from its left end, each touching the next, thumb to little finger."
+    },
+    "spans-with-gaps": {
+      "en": "Hand spans with gaps",
+      "ne": "खाली ठाउँ छोडिएका बित्ता",
+      "describe": "The same brown stick with three child's hand spans along it and a wide empty gap between each hand and the next."
+    },
+    "spans-overlapping": {
+      "en": "Hand spans overlapping",
+      "ne": "खप्टिएका बित्ता",
+      "describe": "The same brown stick with three child's hand spans along it, each hand lying half on top of the one before."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "walking-stick"}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "curious",
+          "act": "Leaning, hearing a creak, looking down at the stick with dry surprise.",
+          "en": "Oh! My walking stick is cracked.",
+          "ne": "ए! मेरो टेक्ने लट्ठी त चर्किएछ।"
+        },
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Up at once, a rescue mission.",
+          "en": "We will find you a new one!",
+          "ne": "हामी नयाँ खोजिदिन्छौँ!"
+        },
+        {
+          "face": "warm",
+          "act": "Thinking it through, a hand on the old stick.",
+          "en": "It must be just as long as this.",
+          "ne": "त्यो पनि यत्तिकै लामो हुनुपर्छ।"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "show": [{"thing": "walking-stick"}, {"thing": "hand-span", "count": 6}],
+      "lines": [
+        {
+          "thing": "hand-span",
+          "say": {
+            "face": "glad",
+            "act": "Stretching the fingers wide, proud of the trick.",
+            "en": "Open your hand wide. This is one span.",
+            "ne": "हातका औँला फट्याऊ। यो एक बित्ता हो।"
+          }
+        },
+        {
+          "thing": "spans-touching",
+          "say": {
+            "face": "warm",
+            "act": "Careful work: each hand laid snugly against the last.",
+            "en": "The next span touches it. No gap.",
+            "ne": "अर्को बित्ता त्यसैसँग जोड। बिचमा ठाउँ नछोड।"
+          }
+        },
+        {
+          "text": {"en": "6", "ne": "६"},
+          "say": {
+            "face": "warm",
+            "act": "Moving along the stick, one steady count for each hand.",
+            "en": "One, two, three, four, five, six.",
+            "ne": "एक, दुई, तीन, चार, पाँच, छ।"
+          }
+        },
+        {
+          "text": {"en": "6", "ne": "६"},
+          "say": {
+            "face": "glad",
+            "act": "Reaching the end of the stick, sure of the result.",
+            "en": "The old stick is six spans long.",
+            "ne": "पुरानो लट्ठी छ बित्ता लामो छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "right-way",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Slapping hands down anywhere, in a great hurry.",
+          "en": "I can measure too! Look, so quick!",
+          "ne": "म पनि नाप्छु! हेर, कति छिटो!"
+        },
+        {
+          "face": "curious",
+          "act": "Watching the flying hands, gently doubtful.",
+          "en": "Hmm. There should be no gaps.",
+          "ne": "हँ... बिचमा त ठाउँ छोड्नु हुँदैन।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Looking from one picture to the next, rising at the end.",
+        "en": "In which one do the hands just touch?",
+        "ne": "कुनमा हातहरू ठ्याक्क जोडिएका छन्?"
+      },
+      "hint": {
+        "face": "hush",
+        "act": "A quiet clue, bringing two hands together.",
+        "en": "Thumb touches little finger.",
+        "ne": "बुढी औँला र कान्छी औँला जोडिनुपर्छ।"
+      },
+      "options": [
+        {
+          "id": "gaps",
+          "thing": "spans-with-gaps",
+          "reply": {
+            "face": "warm",
+            "act": "Peering at the bare bits of wood between the hands.",
+            "en": "Look, empty wood between the hands.",
+            "ne": "हेर, हातको बिचमा खाली ठाउँ छ।"
+          }
+        },
+        {
+          "id": "overlap",
+          "thing": "spans-overlapping",
+          "reply": {"face": "warm", "act": "Amused at the pile of hands.", "en": "Here one hand is on top of another.", "ne": "यहाँ त हातमाथि हात परेको छ।"}
+        },
+        {
+          "id": "touch",
+          "thing": "spans-touching",
+          "right": true,
+          "reply": {"face": "glad", "act": "Satisfied: neat work.", "en": "Yes! No gap, and nothing on top.", "ne": "हो! ठाउँ पनि छैन, खप्टिएको पनि छैन।"}
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "type": "count",
+      "help": "together",
+      "show": [{"thing": "red-stick"}],
+      "thing": "hand-span",
+      "groups": [4],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Pulling a stick from the woodpile, triumphant.",
+          "en": "I found a red stick!",
+          "ne": "मैले रातो लट्ठी भेट्टाएँ!"
+        },
+        {
+          "face": "warm",
+          "act": "Laying hands along it, inviting the friend to count.",
+          "en": "Let's measure it. Touch and count each span.",
+          "ne": "नापौँ है। हरेक बित्ता छोएर गन।"
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "warm",
+          "act": "Setting the two sticks' numbers side by side.",
+          "en": "The red stick is four. The old one is six.",
+          "ne": "रातो लट्ठी चार बित्ता। पुरानो छ बित्ता।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Weighing one against the other, rising at the end.", "en": "Which stick is longer?", "ne": "कुन लट्ठी लामो छ?"},
+      "hint": {"face": "hush", "act": "A small clue, spreading the arms.", "en": "More spans means longer.", "ne": "धेरै बित्ता भए लामो हुन्छ।"},
+      "options": [
+        {
+          "id": "old",
+          "thing": "walking-stick",
+          "text": {"en": "6", "ne": "६", "silent": true},
+          "right": true,
+          "reply": {
+            "face": "glad",
+            "act": "Nodding, then a comic wince at the little red stick.",
+            "en": "Yes, the old one. The red one is shorter.",
+            "ne": "हो, पुरानो लामो छ। रातो त छोटो भयो।"
+          }
+        },
+        {
+          "id": "red",
+          "thing": "red-stick",
+          "text": {"en": "4", "ne": "४", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Counting it over on the fingers, kindly.",
+            "en": "This is only four spans. Six is more than four.",
+            "ne": "यो चार बित्ता मात्र हो। छ त चारभन्दा धेरै हो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "blue-stick"}, {"thing": "hand-span", "count": 5}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Dragging another stick out, hopeful.",
+          "en": "Too short! Here is a blue one.",
+          "ne": "छोटो भयो! ल, यो निलो हेर।"
+        },
+        "alone"
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Looking along the hands on the stick, not counting aloud.",
+        "en": "How many spans long is the blue stick?",
+        "ne": "निलो लट्ठी कति बित्ता लामो छ?"
+      },
+      "options": [
+        {
+          "id": "n4",
+          "text": {"en": "4", "ne": "४"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the number, then spotting the hand left out.",
+            "en": "This is four. One span was missed.",
+            "ne": "यो चार हो। एउटा बित्ता छुट्यो।"
+          }
+        },
+        {"id": "n5", "text": {"en": "5", "ne": "५"}, "right": true},
+        {
+          "id": "n6",
+          "text": {"en": "6", "ne": "६"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the number, slowing down on once.",
+            "en": "This is six. Count each span only once.",
+            "ne": "यो छ हो। हरेक बित्ता एक पटक मात्र गन।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Three sticks in a row now, thinking hard, one eyebrow up.",
+          "en": "Here is a yellow one too. Seven spans!",
+          "ne": "पहेँलो पनि भेटियो। सात बित्ता!"
+        },
+        {
+          "face": "warm",
+          "act": "Reading out all three, even and clear.",
+          "en": "Yellow is seven. Red is four. Blue is five.",
+          "ne": "पहेँलो सात। रातो चार। निलो पाँच।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Clear on the word for shortest, giving nothing away.",
+        "en": "Which stick is the shortest?",
+        "ne": "सबैभन्दा छोटो लट्ठी कुन हो?"
+      },
+      "options": [
+        {
+          "id": "yellow",
+          "thing": "yellow-stick",
+          "text": {"en": "7", "ne": "७", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Arms spread wide for the long one.",
+            "en": "Seven spans is the longest. We want the shortest.",
+            "ne": "सात बित्ता त सबैभन्दा लामो हो। छोटो खोज।"
+          }
+        },
+        {
+          "id": "blue",
+          "thing": "blue-stick",
+          "text": {"en": "5", "ne": "५", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Close: comparing two numbers kindly.",
+            "en": "This is five spans. Is one even shorter?",
+            "ne": "यो पाँच बित्ता हो। योभन्दा छोटो छ कि?"
+          }
+        },
+        {"id": "red", "thing": "red-stick", "text": {"en": "4", "ne": "४", "silent": true}, "right": true}
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "walking-stick"}, {"thing": "hand-span", "count": 6}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Coming over with a kind chuckle, a small saw in the bag.",
+          "en": "I can cut a long stick shorter.",
+          "ne": "लामो लट्ठी त काटेर छोटो बनाउन मिल्छ।"
+        },
+        {
+          "face": "curious",
+          "act": "Following the thought, one finger up.",
+          "en": "The new stick must be six spans.",
+          "ne": "नयाँ लट्ठी छ बित्ता हुनुपर्छ।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "The big decision, slow and open.",
+        "en": "Which stick is long enough to cut?",
+        "ne": "काटेर छ बित्ता बनाउन कुन लट्ठी पुग्छ?"
+      },
+      "options": [
+        {
+          "id": "blue",
+          "thing": "blue-stick",
+          "text": {"en": "5", "ne": "५", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "So nearly! Showing one missing hand.",
+            "en": "This is five spans. It is one span short.",
+            "ne": "यो पाँच बित्ता हो। एक बित्ता पुगेन।"
+          }
+        },
+        {"id": "yellow", "thing": "yellow-stick", "text": {"en": "7", "ne": "७", "silent": true}, "right": true},
+        {
+          "id": "red",
+          "thing": "red-stick",
+          "text": {"en": "4", "ne": "४", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Holding the little stick up beside the old one.",
+            "en": "This is four spans. It is too short.",
+            "ne": "यो चार बित्ता हो। छोटो भयो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "measure",
+      "type": "do",
+      "help": "alone",
+      "say": [
+        {
+          "face": "glad",
+          "act": "Wiggling the fingers, ready to measure the whole house.",
+          "en": "Measure your mat or bed with your hand.",
+          "ne": "आफ्नो गुन्द्री वा खाट बित्ताले नाप।"
+        },
+        {
+          "face": "warm",
+          "act": "Simple and clear. Pause after it.",
+          "en": "Now ask a grown-up to measure it too.",
+          "ne": "अब ठूलो मान्छेलाई पनि नाप्न भन।"
+        },
+        {
+          "face": "curious",
+          "act": "A puzzle to leave hanging, truly intrigued.",
+          "en": "Who needed more spans? Why?",
+          "ne": "कसको बित्ता धेरै भयो? किन होला?"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        {
+          "by": "elder",
+          "face": "glad",
+          "act": "A cheerful tap, tap on the ground, trying a few steps.",
+          "en": "One span cut off. Now it is just right!",
+          "ne": "एक बित्ता काटेँ। अब ठ्याक्कै भयो!"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Skipping ahead up the path, calling back.",
+          "en": "Then come for a walk with us!",
+          "ne": "त्यसो भए हामीसँग घुम्न हिँड्नुहोस्!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: to compare lengths, lay the same hand along each thing with no gaps and count. More spans means longer, fewer means shorter.",
+      "ne": "एउटै कुरा: लम्बाइ तुलना गर्न एउटै हातले बिचमा ठाउँ नछोडी नाप्ने र गन्ने। धेरै बित्ता भए लामो, थोरै भए छोटो।"
+    },
+    "tryIt": {
+      "en": "Measure a mat, a door and a table in hand spans. Then you measure the same mat. Your number is smaller because your hand is bigger. Let the child work that out.",
+      "ne": "गुन्द्री, ढोका र टेबुल बित्ताले नाप्न लगाउनुहोस्। अनि त्यही गुन्द्री तपाईंले पनि नाप्नुहोस्। तपाईंको हात ठूलो भएकाले तपाईंको बित्ता थोरै हुन्छ। कारण बच्चालाई नै सोच्न दिनुहोस्।"
+    }
+  },
+  "notes": [
+    "Lengths: old stick 6 spans, red 4, blue 5, yellow 7. Answers: hands touching; old (6 is more than 4); then unhelped 5, red (4), yellow (7, cut by 1 to make 6).",
+    "All measuring in the story is done with the guide's hand, so the counts can be compared. The elder cuts one of those spans off.",
+    "The stick pictures hide one end on purpose: the child must compare the counts, not the drawings. The `hand-span` copies need to be drawn touching in a row.",
+    "Six child spans is roughly 80 to 90 cm, a believable walking stick.",
+    "Next lessons: comparing two things side by side from the same starting line; tall and short (अग्लो, होचो); measuring with foot lengths and arm lengths. Centimetres are Grade 2.",
+    "Check with a fluent reader: बित्ता for hand span; औँला फट्याऊ for spreading the hand; टेक्ने लट्ठी; चर्किएछ; निलो or नीलो."
+  ]
+}

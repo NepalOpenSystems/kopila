@@ -1,0 +1,115 @@
+{
+ "grade": 12,
+ "subject": "accounting",
+ "title": {
+  "en": "Accounting",
+  "ne": "लेखाविधि"
+ },
+ "status": "check",
+ "source": "Class 12 Accounting syllabus (education website), https://iswori.com.np/grade-12-accounting-ii-syllabus-2080/",
+ "chapters": [
+  {
+   "id": "g12-accounting-01",
+   "title": {
+    "en": "Accounting for Companies"
+   },
+   "topics": [
+    {
+     "id": "g12-accounting-01-01",
+     "title": {
+      "en": "Corporate accounting"
+     }
+    },
+    {
+     "id": "g12-accounting-01-02",
+     "title": {
+      "en": "Shares"
+     }
+    },
+    {
+     "id": "g12-accounting-01-03",
+     "title": {
+      "en": "Debentures"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-accounting-02",
+   "title": {
+    "en": "Corporate Financial Statements"
+   },
+   "topics": [
+    {
+     "id": "g12-accounting-02-01",
+     "title": {
+      "en": "Financial statements"
+     }
+    },
+    {
+     "id": "g12-accounting-02-02",
+     "title": {
+      "en": "Worksheet"
+     }
+    },
+    {
+     "id": "g12-accounting-02-03",
+     "title": {
+      "en": "Cash flow statement"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-accounting-03",
+   "title": {
+    "en": "Cost Accounting"
+   },
+   "topics": [
+    {
+     "id": "g12-accounting-03-01",
+     "title": {
+      "en": "Concept of cost accounting"
+     }
+    },
+    {
+     "id": "g12-accounting-03-02",
+     "title": {
+      "en": "Materials control"
+     }
+    },
+    {
+     "id": "g12-accounting-03-03",
+     "title": {
+      "en": "Labour"
+     }
+    },
+    {
+     "id": "g12-accounting-03-04",
+     "title": {
+      "en": "Overheads"
+     }
+    },
+    {
+     "id": "g12-accounting-03-05",
+     "title": {
+      "en": "Unit or output costing"
+     }
+    },
+    {
+     "id": "g12-accounting-03-06",
+     "title": {
+      "en": "Cost reconciliation"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-accounting-04",
+   "title": {
+    "en": "Computer Accounting"
+   },
+   "topics": []
+  }
+ ]
+}

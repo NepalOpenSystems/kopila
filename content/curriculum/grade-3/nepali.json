@@ -1,0 +1,100 @@
+{
+ "grade": 3,
+ "subject": "nepali",
+ "title": {
+  "en": "Nepali",
+  "ne": "नेपाली"
+ },
+ "status": "official",
+ "source": "Mero Nepali, Grade 3, 2078 BS, https://moecdc.gov.np/content/698/my-nepali-class-3--2078-/",
+ "chapters": [
+  {
+   "id": "g3-nepali-01",
+   "title": {
+    "en": "Me and my family",
+    "ne": "म र मेरो परिवार"
+   },
+   "topics": []
+  },
+  {
+   "id": "g3-nepali-02",
+   "title": {
+    "en": "My daily life",
+    "ne": "मेरो दैनिक जीवन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g3-nepali-03",
+   "title": {
+    "en": "Our community",
+    "ne": "हाम्रो समुदाय"
+   },
+   "topics": []
+  },
+  {
+   "id": "g3-nepali-04",
+   "title": {
+    "en": "My school",
+    "ne": "मेरो विद्यालय"
+   },
+   "topics": []
+  },
+  {
+   "id": "g3-nepali-05",
+   "title": {
+    "en": "Our environment",
+    "ne": "हाम्रो वातावरण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g3-nepali-06",
+   "title": {
+    "en": "My creations",
+    "ne": "मेरो सिर्जना"
+   },
+   "topics": []
+  },
+  {
+   "id": "g3-nepali-07",
+   "title": {
+    "en": "Interests and habits",
+    "ne": "रुचि र बानी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g3-nepali-08",
+   "title": {
+    "en": "Our culture",
+    "ne": "हाम्रो संस्कृति"
+   },
+   "topics": []
+  },
+  {
+   "id": "g3-nepali-09",
+   "title": {
+    "en": "Communication technology and market",
+    "ne": "सञ्चार प्रविधि र बजार"
+   },
+   "topics": []
+  },
+  {
+   "id": "g3-nepali-10",
+   "title": {
+    "en": "Our activities",
+    "ne": "हाम्रा क्रियाकलाप"
+   },
+   "topics": []
+  },
+  {
+   "id": "g3-nepali-11",
+   "title": {
+    "en": "The world around us",
+    "ne": "हाम्रो वरपरको संसार"
+   },
+   "topics": []
+  }
+ ]
+}

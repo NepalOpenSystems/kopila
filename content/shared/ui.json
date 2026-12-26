@@ -1,0 +1,96 @@
+{
+  "buttons": {
+    "en": {
+      "home": "Back to the start",
+      "say": "Say it again",
+      "toOther": "नेपालीमा सुन",
+      "card": "Number {n}",
+      "doko": "Basket. Press to lift it",
+      "left": "Send the group on the left",
+      "right": "Send the group on the right",
+      "dokoSet": "Basket. Your number is {n}. Press to lift it",
+      "which": "{thing} {i} of {of}",
+      "counted": "counted",
+      "cards": "Choose a number",
+      "inside": "inside",
+      "grown": "For grown-ups",
+      "restart": "Start again",
+      "again": "Play again",
+      "close": "Close",
+      "note": "Prototype. The voice is made by AI, and the Nepali text is a draft awaiting a fluent check.",
+      "next": "Go on",
+      "done": "I am ready",
+      "place": "Place {n}",
+      "put": "Put here",
+      "picked": "picked up. Touch again to choose",
+      "tryNote": "Prototype. The pictures are simple stand-ins and the voice is this device’s own. The Nepali text is a draft awaiting a fluent check."
+    },
+    "ne": {
+      "home": "सुरुमा जाऊ",
+      "say": "फेरि सुन",
+      "toOther": "Hear it in English",
+      "card": "सङ्ख्या {n}",
+      "doko": "डोको। उचाल्न थिच",
+      "left": "देब्रेतिरकालाई पठाऊ",
+      "right": "दाहिनेतिरकालाई पठाऊ",
+      "dokoSet": "डोको। छानेको सङ्ख्या {n}। उचाल्न थिच",
+      "which": "{thing}, {of} मध्ये {i}",
+      "counted": "गनियो",
+      "cards": "सङ्ख्या छान",
+      "inside": "भित्र",
+      "grown": "अभिभावकका लागि",
+      "restart": "सुरुदेखि खेल",
+      "again": "फेरि खेल",
+      "close": "बन्द गर",
+      "note": "नमुना। आवाज एआईले बनाएको हो। नेपाली वाक्यहरू मस्यौदा हुन्। भाषाका जानकारले जाँच्न बाँकी छ।",
+      "next": "अगाडि",
+      "done": "भयो",
+      "place": "ठाउँ {n}",
+      "put": "यहाँ राख",
+      "picked": "लियौ। छान्न फेरि छोऊ",
+      "tryNote": "नमुना। चित्रहरू अस्थायी हुन्, आवाज यही यन्त्रको हो। नेपाली वाक्यहरू मस्यौदा हुन्। भाषाका जानकारले जाँच्न बाँकी छ।"
+    }
+  },
+  "grownups": {
+    "en": {
+      "head": "For the grown-up nearby",
+      "none": "No result yet. Near the end there are three questions with no help.",
+      "ready": "{r} of {q} right on the first try, with no help. May be ready for the next lesson. This is only a small check.",
+      "repeat": "On a repeat play: {r} of {q} right first time.",
+      "almost": "{r} of {q} right on the first try, with no help. One more go on another day would be good.",
+      "again": "{r} of {q} right on the first try, with no help. It is worth playing again, starting from the part where chicks go in together.",
+      "tryHead": "Try it without the screen",
+      "honestHead": "What this is, honestly",
+      "honest": [
+        "An early prototype. It has not been tested with children, and nobody has shown that it improves learning.",
+        "The Nepali text is a draft and is waiting for a fluent speaker to check it."
+      ],
+      "noNe": "This device has no Nepali voice, so Nepali lines play as soft tones with the words on screen.",
+      "device": "The voice is this device’s own computer voice for now. Recorded clips will replace it.",
+      "ai": "{guide}’s voice is made by AI (OpenAI). It is not a real person, and a fluent speaker has not checked the Nepali clips yet.",
+      "noneYet": "No result yet. This lesson has {q} questions with no help.",
+      "goAgain": "{r} of {q} right on the first try, with no help. It is worth playing again on another day.",
+      "pictures": "Most pictures are simple stand-ins. Proper drawings will replace them."
+    },
+    "ne": {
+      "head": "साथमा भएका अभिभावकका लागि",
+      "none": "नतिजा अझै छैन। अन्त्यतिर सहयोगविनाका तीन प्रश्न छन्।",
+      "ready": "सहयोगविना, पहिलो पटकमै {q} मध्ये {r} मिल्यो। अर्को पाठका लागि तयार हुन सक्छ। यो सानो जाँच मात्र हो।",
+      "repeat": "फेरि खेल्दा: पहिलो पटकमै {q} मध्ये {r} मिल्यो।",
+      "almost": "सहयोगविना, पहिलो पटकमै {q} मध्ये {r} मिल्यो। अर्को दिन एक पटक फेरि खेल्दा राम्रो।",
+      "again": "सहयोगविना, पहिलो पटकमै {q} मध्ये {r} मिल्यो। चल्लाहरू सँगै भित्र जाने ठाउँबाट फेरि खेल्दा राम्रो।",
+      "tryHead": "स्क्रिनविना गरौँ",
+      "honestHead": "यो के हो, साँचो कुरा",
+      "honest": [
+        "यो सुरुको नमुना हो। बालबालिकासँग जाँचिएको छैन। यसले सिकाइ सुधार्छ भन्ने प्रमाण छैन।",
+        "नेपाली वाक्यहरू मस्यौदा हुन्। भाषाका जानकारले जाँच्न बाँकी छ।"
+      ],
+      "noNe": "यस यन्त्रमा नेपाली आवाज छैन। त्यसैले नेपाली वाक्यमा मधुर धुन बज्छ र शब्द देखिन्छ।",
+      "device": "अहिलेको आवाज यही यन्त्रको कम्प्युटर आवाज हो। पछि रेकर्ड गरिएको आवाज राखिनेछ।",
+      "ai": "{guide}को आवाज एआई (OpenAI) ले बनाएको हो, साँचो मान्छेको होइन। नेपाली आवाज भाषाका जानकारले जाँच्न बाँकी छ।",
+      "noneYet": "नतिजा अझै छैन। यस पाठमा सहयोगविनाका {q} प्रश्न छन्।",
+      "goAgain": "सहयोगविना, पहिलो पटकमै {q} मध्ये {r} मिल्यो। अर्को दिन फेरि खेल्दा राम्रो।",
+      "pictures": "धेरैजसो चित्र अस्थायी हुन्। पछि राम्रा चित्र राखिनेछन्।"
+    }
+  }
+}

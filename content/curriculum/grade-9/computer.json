@@ -1,0 +1,61 @@
+{
+ "grade": 9,
+ "subject": "computer",
+ "title": {
+  "en": "Computer Science",
+  "ne": "कम्प्युटर विज्ञान"
+ },
+ "status": "official",
+ "source": "Computer Science, Grade 9, 2081 BS, https://moecdc.gov.np/category/textbook--g-/?page=14",
+ "chapters": [
+  {
+   "id": "g9-computer-01",
+   "title": {
+    "en": "Computer System"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-computer-02",
+   "title": {
+    "en": "Number System"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-computer-03",
+   "title": {
+    "en": "Block Programming"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-computer-04",
+   "title": {
+    "en": "Web Technology"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-computer-05",
+   "title": {
+    "en": "Internet and Social Media"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-computer-06",
+   "title": {
+    "en": "Cyber Security and Digital Citizenship"
+   },
+   "topics": []
+  },
+  {
+   "id": "g9-computer-07",
+   "title": {
+    "en": "Concept of Programming"
+   },
+   "topics": []
+  }
+ ]
+}

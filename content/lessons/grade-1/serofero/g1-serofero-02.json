@@ -1,0 +1,544 @@
+{
+  "format": 1,
+  "id": "g1-serofero-02",
+  "chapterId": "g1-serofero-02",
+  "topics": [
+    "g1-serofero-02-01"
+  ],
+  "grade": 1,
+  "subject": "serofero",
+  "title": {
+    "en": "A scarecrow for the corn",
+    "ne": "मकैबारीको बुख्याचा"
+  },
+  "goal": {
+    "en": "Say which body part helps us see, hear, smell, hold and walk.",
+    "ne": "देख्न, सुन्न, सुँघ्न, समात्न र हिँड्न कुन अङ्ग चाहिन्छ भन्ने।"
+  },
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "lines": {
+    "which-part": {
+      "face": "curious",
+      "act": "Playing detective with a friend, rising at the end; no hint in the voice.",
+      "en": "Which body part told us that?",
+      "ne": "कुन अङ्गबाट थाहा भयो?"
+    }
+  },
+  "things": {
+    "cornfield": {
+      "en": "Cornfield",
+      "ne": "मकैबारी",
+      "describe": "A small terraced field of ripe corn. Three small brown birds peck at the cobs."
+    },
+    "scarecrow": {
+      "en": "Scarecrow",
+      "ne": "बुख्याचा",
+      "describe": "A friendly straw scarecrow in an old shirt, on a pole. The round cloth face is blank: no eyes, ears, nose or mouth."
+    },
+    "eye": {
+      "en": "Eyes",
+      "ne": "आँखा",
+      "describe": "A pair of open, friendly brown eyes with eyebrows, nothing else."
+    },
+    "ear": {
+      "en": "Ear",
+      "ne": "कान",
+      "describe": "One human ear, seen from the side, nothing else."
+    },
+    "nose": {
+      "en": "Nose",
+      "ne": "नाक",
+      "describe": "One human nose, seen from the front, nothing else."
+    },
+    "hand": {
+      "en": "Hand",
+      "ne": "हात",
+      "describe": "One open human hand, palm forward, five fingers."
+    },
+    "foot": {
+      "en": "Leg and foot",
+      "ne": "खुट्टा",
+      "describe": "One bare human leg from the knee down, with the foot."
+    },
+    "moon": {
+      "en": "Moon",
+      "ne": "जून",
+      "describe": "A full moon in a dark blue sky."
+    }
+  },
+  "steps": [
+    {
+      "id": "birds",
+      "type": "tell",
+      "help": "show",
+      "show": [
+        {
+          "thing": "cornfield"
+        }
+      ],
+      "say": [
+        {
+          "face": "urgent",
+          "act": "Skidding to a stop at the edge of the field; alarmed and half amused at the cheeky birds.",
+          "en": "Oh! Birds are eating {elder}’s corn!",
+          "ne": "ए! चरा {elder}को मकै खाँदै छन्!"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "A brilliant plan has just landed. Fast and very sure of it.",
+          "en": "Let’s make a scarecrow! It will scare them.",
+          "ne": "बुख्याचा बनाऔँ! चरा तर्सिन्छन्।"
+        }
+      ]
+    },
+    {
+      "id": "eyes",
+      "type": "tell",
+      "help": "show",
+      "show": [
+        {
+          "thing": "scarecrow"
+        },
+        {
+          "thing": "eye"
+        }
+      ],
+      "say": [
+        {
+          "face": "curious",
+          "act": "Peering closely at the blank cloth face; a surprised little laugh.",
+          "en": "Look, its face is empty!",
+          "ne": "हेर, यसको अनुहार त खाली छ!"
+        },
+        {
+          "face": "warm",
+          "act": "Sharing something neat with a friend, touching near own eyes. Clear on eyes and see.",
+          "en": "Eyes are a body part. We see with our eyes.",
+          "ne": "आँखा हाम्रो एउटा अङ्ग हो। हामी आँखाले देख्छौँ।"
+        },
+        {
+          "face": "glad",
+          "act": "Hands busy, sticking the eyes on, pleased with the look.",
+          "en": "Let’s give it eyes to watch the birds.",
+          "ne": "चरा हेर्न यसलाई आँखा राखिदिऔँ।"
+        }
+      ]
+    },
+    {
+      "id": "hear-birds",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Copying the birds in a squeaky voice, then hands over ears, laughing.",
+          "en": "Cheep, cheep! The birds are so noisy!",
+          "ne": "चिरबिर, चिरबिर! चरा कति कराएका!"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Looking the scarecrow up and down, wondering what is missing. Clear on hearing.",
+        "en": "Which body part does it need for hearing?",
+        "ne": "त्यो आवाज सुन्न कुन अङ्ग चाहिन्छ?"
+      },
+      "options": [
+        {
+          "id": "nose",
+          "thing": "nose",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: a tiny playful sniff in it.",
+            "en": "Nose",
+            "ne": "नाक"
+          },
+          "reply": {
+            "face": "glad",
+            "act": "A quick experiment together; put on a slightly pinched-nose voice for fun.",
+            "en": "Hold your nose. Can you still hear me?",
+            "ne": "नाक समात त। म बोलेको अझै सुन्यौ?"
+          }
+        },
+        {
+          "id": "ear",
+          "thing": "ear",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: light, as if cupping an ear.",
+            "en": "Ears",
+            "ne": "कान"
+          },
+          "right": true
+        },
+        {
+          "id": "eye",
+          "thing": "eye",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: bright, with a blink in it.",
+            "en": "Eyes",
+            "ne": "आँखा"
+          },
+          "reply": {
+            "face": "hush",
+            "act": "A soft secret voice, as if hiding while the other’s eyes are shut.",
+            "en": "Close your eyes. Can you still hear me?",
+            "ne": "आँखा चिम्ल त। म बोलेको अझै सुन्यौ?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "type": "match",
+      "help": "together",
+      "say": [
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Arms full of straw, rushing on to the next bits.",
+          "en": "It needs a nose, hands and legs too!",
+          "ne": "नाक, हात र खुट्टा पनि चाहिन्छ!"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Laying the parts out on the ground, inviting a friend to sort it out.",
+        "en": "What does each part do? Match them.",
+        "ne": "कुन अङ्ग के गर्न चाहिन्छ? मिलाऊ।"
+      },
+      "pairs": [
+        {
+          "id": "hand",
+          "a": {
+            "thing": "hand"
+          },
+          "b": {
+            "text": {
+              "face": "warm",
+              "act": "A small grip in the voice, as if tugging a rope.",
+              "en": "To hold a rope",
+              "ne": "डोरी समात्न"
+            }
+          }
+        },
+        {
+          "id": "foot",
+          "a": {
+            "thing": "foot"
+          },
+          "b": {
+            "text": {
+              "face": "warm",
+              "act": "Bouncy, in step, like walking along.",
+              "en": "To walk on the path",
+              "ne": "बाटोमा हिँड्न"
+            }
+          }
+        },
+        {
+          "id": "nose",
+          "a": {
+            "thing": "nose"
+          },
+          "b": {
+            "text": {
+              "face": "warm",
+              "act": "Begin with a soft sniff, then a pleased sigh.",
+              "en": "To smell a flower",
+              "ne": "फूल सुँघ्न"
+            }
+          }
+        }
+      ],
+      "reply": {
+        "face": "warm",
+        "act": "Miming along beside the friend, game and patient.",
+        "en": "Pretend to do it. Which part did you use?",
+        "ne": "गरेजस्तो गरेर हेर। कुन अङ्ग चाहियो?"
+      }
+    },
+    {
+      "id": "move",
+      "type": "do",
+      "help": "together",
+      "say": [
+        {
+          "face": "glad",
+          "act": "Starting a quick game, eyes sparkling; clear on nose.",
+          "en": "Now us! Touch your nose.",
+          "ne": "अब हाम्रो पालो! नाक छोऊ।"
+        },
+        {
+          "face": "glad",
+          "act": "Quicker, keeping the game rolling; clear on ears.",
+          "en": "Touch your ears.",
+          "ne": "कान छोऊ।"
+        },
+        {
+          "face": "glad",
+          "act": "Big and swingy, waving while speaking.",
+          "en": "Wave your hands.",
+          "ne": "हात हल्लाऊ।"
+        },
+        {
+          "face": "glad",
+          "act": "Jiggling about, almost out of breath.",
+          "en": "Move your feet.",
+          "ne": "खुट्टा चलाऊ।"
+        },
+        {
+          "face": "hush",
+          "act": "Suddenly tiny and quiet, a funny soft finish.",
+          "en": "Blink your eyes!",
+          "ne": "आँखा झिम्म-झिम्म गर!"
+        }
+      ]
+    },
+    {
+      "id": "alone-smell",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        "alone",
+        {
+          "face": "glad",
+          "act": "A long happy sniff first, head turning to find where it comes from.",
+          "en": "Mmm! The smell of a ripe mango!",
+          "ne": "आहा! पाकेको आँपको बासना!"
+        }
+      ],
+      "ask": "which-part",
+      "options": [
+        {
+          "id": "eye",
+          "thing": "eye",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: bright, with a blink in it.",
+            "en": "Eyes",
+            "ne": "आँखा"
+          },
+          "reply": {
+            "face": "warm",
+            "act": "Trying it with the friend, sniffing once in the middle.",
+            "en": "Even with closed eyes, the smell comes.",
+            "ne": "आँखा चिम्ले पनि बासना त आउँछ।"
+          }
+        },
+        {
+          "id": "ear",
+          "thing": "ear",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: light, as if cupping an ear.",
+            "en": "Ears",
+            "ne": "कान"
+          },
+          "reply": {
+            "face": "warm",
+            "act": "Trying it out together, a bit louder as if ears are covered, then a sniff.",
+            "en": "Even with covered ears, the smell comes.",
+            "ne": "कान थुने पनि बासना त आउँछ।"
+          }
+        },
+        {
+          "id": "nose",
+          "thing": "nose",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: a tiny playful sniff in it.",
+            "en": "Nose",
+            "ne": "नाक"
+          },
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": "alone-sound",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Barking playfully, then stopping still to work out where the dog is.",
+          "en": "Woof, woof! A dog, behind the house.",
+          "ne": "भुक भुक! घरपछाडि कुकुर छ।"
+        }
+      ],
+      "ask": "which-part",
+      "options": [
+        {
+          "id": "ear",
+          "thing": "ear",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: light, as if cupping an ear.",
+            "en": "Ears",
+            "ne": "कान"
+          },
+          "right": true
+        },
+        {
+          "id": "nose",
+          "thing": "nose",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: a tiny playful sniff in it.",
+            "en": "Nose",
+            "ne": "नाक"
+          },
+          "reply": {
+            "face": "glad",
+            "act": "Pinched-nose voice for a moment, enjoying the test.",
+            "en": "Even with a held nose, the barking comes.",
+            "ne": "नाक थुने पनि भुकेको आवाज त आउँछ।"
+          }
+        },
+        {
+          "id": "eye",
+          "thing": "eye",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: bright, with a blink in it.",
+            "en": "Eyes",
+            "ne": "आँखा"
+          },
+          "reply": {
+            "face": "curious",
+            "act": "Craning to look round the corner, seeing nothing.",
+            "en": "The dog is behind the house. We can’t see it.",
+            "ne": "कुकुर घरपछाडि छ। यहाँबाट देखिँदैन।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone-sight",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [
+        {
+          "thing": "moon"
+        }
+      ],
+      "say": [
+        {
+          "face": "hush",
+          "act": "Hushed wonder, face turned up to the sky.",
+          "en": "It’s evening. The moon is round today.",
+          "ne": "साँझ पर्‍यो। आज जून गोलो छ।"
+        }
+      ],
+      "ask": "which-part",
+      "options": [
+        {
+          "id": "hand",
+          "thing": "hand",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: open and friendly, like a wave.",
+            "en": "Hands",
+            "ne": "हात"
+          },
+          "reply": {
+            "face": "glad",
+            "act": "Stretching on tiptoe, voice straining upwards, then a chuckle.",
+            "en": "Reach up high. Can you touch the moon?",
+            "ne": "हात माथि उचाल। जून छोइयो?"
+          }
+        },
+        {
+          "id": "eye",
+          "thing": "eye",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: bright, with a blink in it.",
+            "en": "Eyes",
+            "ne": "आँखा"
+          },
+          "right": true
+        },
+        {
+          "id": "ear",
+          "thing": "ear",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: light, as if cupping an ear.",
+            "en": "Ears",
+            "ne": "कान"
+          },
+          "reply": {
+            "face": "hush",
+            "act": "Whisper, then a beat of listening, amused by the silence.",
+            "en": "Listen. Does the moon make a sound?",
+            "ne": "सुन त। जून बोल्छ र?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [
+        {
+          "thing": "scarecrow"
+        }
+      ],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Proud first, then a whoosh of delight as the birds lift off.",
+          "en": "The scarecrow is ready. The birds flew off!",
+          "ne": "बुख्याचा तयार भयो। चरा भुर्र उडे!"
+        },
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Caught out after being so sure; laughing at the thought.",
+          "en": "It nearly scared me too!",
+          "ne": "झन्डै म पनि तर्सिएँ!"
+        },
+        {
+          "face": "hush",
+          "act": "A wicked little secret, whispered so the birds cannot hear.",
+          "en": "It can’t really see. But birds don’t know!",
+          "ne": "यसले साँच्चै देख्दैन। तर चरालाई थाहा छैन!"
+        },
+        {
+          "face": "hush",
+          "act": "Slowing right down, soft and still, leaving silence at the end for listening.",
+          "en": "Now close your eyes. What can you hear?",
+          "ne": "अब आँखा चिम्ल। के-के सुनिन्छ?"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: different body parts help us do different things. We find out by trying: cover the ears or close the eyes and see what changes.",
+      "ne": "एउटै कुरा: फरक-फरक अङ्गले फरक-फरक काम गर्न सघाउँछन्। कान थुनेर वा आँखा चिम्लेर के फरक पर्छ, आफैँ गरेर थाहा पाइन्छ।"
+    },
+    "tryIt": {
+      "en": "Sit together with eyes closed for a short while. Take turns naming what you hear and smell. Bodies differ: some people read with their fingers or move about in a wheelchair. Talk about that kindly.",
+      "ne": "एकछिन सँगै आँखा चिम्लेर बस्नुहोस्। के सुनियो, के को बासना आयो, पालैपालो भन्नुहोस्। सबैको शरीर उस्तै हुँदैन। कोही औँलाले छामेर पढ्छन्, कोही ह्वीलचेयरमा हिँडडुल गर्छन्। यसबारे माया गरेर कुरा गर्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Scope: Grade 1 outcomes for “My daily life”: know the outer parts of the body. Cleaning them is the next lesson.",
+    "The smell check shows no mango and the dog check shows no dog, on purpose: a picture would make “eyes” a fair answer.",
+    "The scarecrow only pretends to see and hear. The ending says so.",
+    "If the learner is blind or deaf, a grown-up should choose which checks fit.",
+    "Check: “कुन अङ्गले थाहा पाइयो” needs a fluent ear. खुट्टा covers both leg and foot, so the picture shows both.",
+    "Next lessons: keeping the body clean and washing hands; safe drinking water and using the toilet; simple yoga; sounds and what makes them; light and where it comes from; electricity and cooking fuels at home; moving and rolling a ball."
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "format": 1,
+  "id": "g1-maths-18",
+  "chapterId": "g1-maths-18",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "Which door is it?", "ne": "कुन ढोका हो?"},
+  "goal": {
+    "en": "Match numbers written with 1 to 5 in Hindu-Arabic numerals to the same numbers in Devanagari numerals.",
+    "ne": "1 देखि 5 सम्मका हिन्दु अरेबिक अङ्कले लेखिएको सङ्ख्यालाई देवनागरीमा लेखिएको उही सङ्ख्यासँग मिलाउने।"
+  },
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "ne",
+  "things": {
+    "door": {
+      "en": "Door",
+      "ne": "ढोका",
+      "describe": "One plain wooden house door, closed, seen from the front, with a clear blank plate in the middle for a numeral. No writing."
+    },
+    "pickle-jar": {
+      "en": "Pickle jar",
+      "ne": "अचारको बोतल",
+      "describe": "One glass jar full of orange-red pickle, with a lid and a clear blank label on the front for a numeral. No writing."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [
+        {"thing": "pickle-jar", "count": 1, "label": {"all": "24", "silent": true}},
+        {"thing": "door", "count": 1, "label": {"all": "२४", "silent": true}}
+      ],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Wiping both hands after a long morning of cooking, content.",
+          "en": "My pickle is ready. Take it to the neighbours.",
+          "ne": "अचार तयार भयो। छिमेकीलाई पुर्‍याइदेऊ है।"
+        },
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Looking from the jar to the door and back, scratching the head.",
+          "en": "The jar and door look different!",
+          "ne": "बोतल र ढोकाको अङ्क त फरक देखिन्छ!"
+        },
+        {
+          "face": "glad",
+          "act": "Delighted to share a secret about numbers.",
+          "en": "It is the same number, written two ways.",
+          "ne": "सङ्ख्या एउटै हो। लेख्ने तरिका दुई वटा छन्।"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "say": [
+        {
+          "face": "warm",
+          "act": "Lining the two kinds up side by side, inviting a close look.",
+          "en": "Look at both. The name is the same.",
+          "ne": "दुवै हेर। नाम त एउटै हो।"
+        }
+      ],
+      "lines": [
+        {
+          "text": {"all": "1  १", "silent": true},
+          "say": {
+            "face": "curious",
+            "act": "Pointing at one, then the other, amused that they share a name.",
+            "en": "This is one. This is one too.",
+            "ne": "यो एक हो। यो पनि एक हो।"
+          }
+        },
+        {
+          "text": {"all": "2  २", "silent": true},
+          "say": {
+            "face": "glad",
+            "act": "Spotting that these two look nearly alike.",
+            "en": "Two, and two. They look alike!",
+            "ne": "दुई, यो पनि दुई। उस्तै देखिन्छन्!"
+          }
+        },
+        {
+          "text": {"all": "3  ३", "silent": true},
+          "say": {
+            "face": "glad",
+            "act": "Another pair of near twins, enjoying it.",
+            "en": "Three, and three. Alike again!",
+            "ne": "तीन, यो पनि तीन। यी पनि उस्तै!"
+          }
+        },
+        {
+          "text": {"all": "4  ४", "silent": true},
+          "say": {
+            "face": "curious",
+            "act": "Slower: this pair needs a careful look.",
+            "en": "Four, and four. These look different.",
+            "ne": "चार, यो पनि चार। यी त फरक छन्।"
+          }
+        },
+        {
+          "text": {"all": "5  ५", "silent": true},
+          "say": {
+            "face": "curious",
+            "act": "Slower again, tracing the shape in the air.",
+            "en": "Five, and five. These look different too.",
+            "ne": "पाँच, यो पनि पाँच। यी पनि फरक छन्।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pairs",
+      "type": "match",
+      "help": "together",
+      "ask": {
+        "face": "glad",
+        "act": "Setting out a matching game between friends.",
+        "en": "Which two are the same number? Match them.",
+        "ne": "कुन दुई वटा एउटै सङ्ख्या हुन्? मिलाऊ।"
+      },
+      "hint": {
+        "face": "hush",
+        "act": "A friendly tip, almost a whisper.",
+        "en": "Start with two and three. They look alike.",
+        "ne": "दुई र तीनबाट सुरु गर। ती उस्तै देखिन्छन्।"
+      },
+      "pairs": [
+        {"id": "three", "a": {"text": {"all": "3", "silent": true}}, "b": {"text": {"all": "३", "silent": true}}},
+        {"id": "one", "a": {"text": {"all": "1", "silent": true}}, "b": {"text": {"all": "१", "silent": true}}},
+        {"id": "five", "a": {"text": {"all": "5", "silent": true}}, "b": {"text": {"all": "५", "silent": true}}},
+        {"id": "two", "a": {"text": {"all": "2", "silent": true}}, "b": {"text": {"all": "२", "silent": true}}},
+        {"id": "four", "a": {"text": {"all": "4", "silent": true}}, "b": {"text": {"all": "४", "silent": true}}}
+      ],
+      "reply": {
+        "face": "warm",
+        "act": "Kindly slowing down, saying the names with a finger on each.",
+        "en": "Say each one's name. Do the names match?",
+        "ne": "हरेकको नाम भन त। नाम मिल्यो?"
+      }
+    },
+    {
+      "id": "side-by-side",
+      "type": "example",
+      "help": "show",
+      "show": [{"thing": "pickle-jar", "count": 1, "label": {"all": "24", "silent": true}}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Holding the first jar up close to the nose.",
+          "en": "This jar has two numerals!",
+          "ne": "यो बोतलमा त दुई वटा अङ्क छन्!"
+        }
+      ],
+      "lines": [
+        {
+          "text": {"all": "2  २", "silent": true},
+          "say": {"face": "warm", "act": "Covering the second numeral with a finger, reading the first.", "en": "First comes two.", "ne": "पहिले दुई।"}
+        },
+        {
+          "text": {"all": "4  ४", "silent": true},
+          "say": {"face": "warm", "act": "Uncovering the second one.", "en": "Then comes four.", "ne": "त्यसपछि चार।"}
+        },
+        {
+          "text": {"all": "24  २४", "silent": true},
+          "say": {
+            "face": "glad",
+            "act": "Putting them together, the number lands clearly. Then the door is found.",
+            "en": "Twenty-four! This is the door.",
+            "ne": "चौबिस! ढोका यही हो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "together1",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "pickle-jar", "count": 1, "label": {"all": "35", "silent": true}}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "glad",
+          "act": "From the doorway behind them, amused, waving them on.",
+          "en": "One jar is gone. Take the next one!",
+          "ne": "एउटा बोतल पुग्यो। अब अर्को लैजाऊ!"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Holding the jar up beside the doors, looking along them.",
+        "en": "Which door does this jar go to?",
+        "ne": "यो बोतल कुन ढोकामा लैजाने?"
+      },
+      "hint": {
+        "face": "hush",
+        "act": "Covering half the label with a hand, a small clue.",
+        "en": "Look at the first numeral. Then the second.",
+        "ne": "पहिलो अङ्क हेर। अनि दोस्रो हेर।"
+      },
+      "options": [
+        {
+          "id": "d53",
+          "thing": "door",
+          "text": {"all": "५३", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Reading the door kindly, a finger on its first numeral.",
+            "en": "This is fifty-three. Here five comes first.",
+            "ne": "यो त्रिपन्न हो। यहाँ पाँच पहिले छ।"
+          }
+        },
+        {
+          "id": "d34",
+          "thing": "door",
+          "text": {"all": "३४", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Close! Reading the door, then turning back to the jar.",
+            "en": "This is thirty-four. The jar ends in five.",
+            "ne": "यो चौँतिस हो। बोतलमा अन्तिममा पाँच छ।"
+          }
+        },
+        {
+          "id": "d35",
+          "thing": "door",
+          "text": {"all": "३५", "silent": true},
+          "right": true,
+          "reply": {"face": "glad", "act": "A soft knock on the door, very pleased.", "en": "Yes, thirty-five! Knock, knock!", "ne": "हो, पैँतिस! ढक, ढक!"}
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "pickle-jar", "count": 1, "label": {"all": "42", "silent": true}}],
+      "say": [
+        "alone",
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Skipping ahead, the next jar held tight in both arms.",
+          "en": "Here is another jar.",
+          "ne": "ल, अर्को बोतल।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Looking along the doors, giving nothing away.",
+        "en": "Which door does this jar go to?",
+        "ne": "यो बोतल कुन ढोकामा लैजाने?"
+      },
+      "options": [
+        {
+          "id": "d24",
+          "thing": "door",
+          "text": {"all": "२४", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Remembering this door with a smile, then back to the jar.",
+            "en": "This is twenty-four. The jar starts with four.",
+            "ne": "यो चौबिस हो। बोतलमा चार पहिले छ।"
+          }
+        },
+        {"id": "d42", "thing": "door", "text": {"all": "४२", "silent": true}, "right": true},
+        {
+          "id": "d52",
+          "thing": "door",
+          "text": {"all": "५२", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Tracing the door's first numeral in the air, slowly.",
+            "en": "This is fifty-two. The door starts with five.",
+            "ne": "यो बाउन्न हो। यहाँ पहिलो अङ्क पाँच हो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "pickle-jar", "count": 1, "label": {"all": "15", "silent": true}}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Calling after them, unhurried, a chuckle in it.",
+          "en": "Walk slowly! Do not drop the jar.",
+          "ne": "बिस्तारै हिँड! बोतल नखसाल है।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Tiptoeing with the jar, a careful question.",
+        "en": "Which door does this jar go to?",
+        "ne": "यो बोतल कुन ढोकामा लैजाने?"
+      },
+      "options": [
+        {"id": "d15", "thing": "door", "text": {"all": "१५", "silent": true}, "right": true},
+        {
+          "id": "d14",
+          "thing": "door",
+          "text": {"all": "१४", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Reading the door, then tapping the end of the jar's label.",
+            "en": "This is fourteen. The jar ends in five.",
+            "ne": "यो चौध हो। बोतलमा अन्तिममा पाँच छ।"
+          }
+        },
+        {
+          "id": "d51",
+          "thing": "door",
+          "text": {"all": "५१", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Kindly noticing the order on the door.",
+            "en": "This is fifty-one. The jar starts with one.",
+            "ne": "यो एकाउन्न हो। बोतलमा एक पहिले छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "door", "count": 1, "label": {"all": "५३", "silent": true}}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Stopping at a door, arms full, turning the puzzle round.",
+          "en": "Here is a door. We have three jars.",
+          "ne": "ढोका त यो रह्यो। हामीसँग तीन वटा बोतल छन्।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "A new kind of question, slow and clear.", "en": "Which jar goes to this door?", "ne": "यो ढोकामा कुन बोतल दिने?"},
+      "options": [
+        {
+          "id": "j35",
+          "thing": "pickle-jar",
+          "text": {"all": "35", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Reading the jar, then a finger on the door's first numeral.",
+            "en": "This is thirty-five. The door starts with five.",
+            "ne": "यो पैँतिस हो। ढोकामा पाँच पहिले छ।"
+          }
+        },
+        {"id": "j53", "thing": "pickle-jar", "text": {"all": "53", "silent": true}, "right": true},
+        {
+          "id": "j43",
+          "thing": "pickle-jar",
+          "text": {"all": "43", "silent": true},
+          "reply": {
+            "face": "warm",
+            "act": "Reading the jar, then checking the door again.",
+            "en": "This is forty-three. The door starts with five.",
+            "ne": "यो त्रिचालिस हो। ढोकामा पाँच पहिले छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "write",
+      "type": "do",
+      "help": "alone",
+      "materials": [{"en": "A stick and some soil, or a pencil and paper", "ne": "लट्ठी र माटो, वा पेन्सिल र कागज"}],
+      "show": [{"text": {"all": "24  २४", "silent": true}}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Crouching down to draw in the dust. Pause after it.",
+          "en": "Write this twenty-four with your finger or pencil.",
+          "ne": "यो चौबिस औँला वा पेन्सिलले लेख।"
+        },
+        {
+          "face": "warm",
+          "act": "Moving to the space under the first one. Pause after it.",
+          "en": "Under it, write the other twenty-four.",
+          "ne": "त्यसको मुनि अर्को चौबिस लेख।"
+        },
+        {
+          "face": "curious",
+          "act": "Sending a friend off on a hunt.",
+          "en": "Now find numbers at home. Which kind are they?",
+          "ne": "अब घरमा सङ्ख्या खोज। कुन खालका छन्?"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Empty arms, a small hopeful sniff at the kitchen.",
+          "en": "All the jars are gone. None for us?",
+          "ne": "सबै बोतल सकिए। हामीलाई चाहिँ?"
+        },
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Bringing out a hidden jar from behind the back, dry and loving.",
+          "en": "This jar has no number. It is yours!",
+          "ne": "यो बोतलमा अङ्क छैन। यो तिमीहरूको हो!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: 24 and २४ are the same number, written in two ways. Each numeral has a partner, and the order stays the same. This lesson uses only 1 to 5.",
+      "ne": "एउटै कुरा: 24 र २४ एउटै सङ्ख्या हो, लेख्ने तरिका मात्र फरक। हरेक अङ्कको जोडी हुन्छ र क्रम उही रहन्छ। यो पाठमा 1 देखि 5 सम्मका अङ्क मात्र छन्।"
+    },
+    "tryIt": {
+      "en": "Look at a phone, a calendar, a bus or a banknote together. Find a number, say it, then write it the other way too.",
+      "ne": "मोबाइल, पात्रो, बस वा नोटमा सँगै हेर्नुहोस्। एउटा सङ्ख्या खोजेर भन्नुहोस्, अनि अर्को तरिकाले पनि लेख्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Pairs: 1 १, 2 २, 3 ३, 4 ४, 5 ५. Jar to door: 24 २४, 35 ३५, then unhelped 42 ४२, 15 १५, and door ५३ to jar 53.",
+    "The numerals are marked \"silent\": reading them aloud would give the answers away.",
+    "\"teaches\" is set only because \"all\" needs it. This is a maths lesson, not a Nepali one.",
+    "Scope: the chapter goes to 100. This lesson takes the numerals 1 to 5 and two-digit numbers made of them. Next lessons: 6 to 9 and 0, with १ and 9 as the pair to watch; tens and 100; counting on in both kinds; tracing and writing.",
+    "Font: ५ and १ have older shapes in some fonts. Use one with the shapes taught in Nepal's schools.",
+    "Check with a fluent reader: अङ्क for one digit and सङ्ख्या for the whole number; अचारको बोतल for a jar; number words त्रिपन्न, त्रिचालिस, चौँतिस, एकाउन्न."
+  ]
+}

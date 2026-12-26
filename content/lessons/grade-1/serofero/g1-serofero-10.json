@@ -1,0 +1,534 @@
+{
+  "format": 1,
+  "id": "g1-serofero-10",
+  "chapterId": "g1-serofero-10",
+  "topics": [
+    "g1-serofero-10-01"
+  ],
+  "grade": 1,
+  "subject": "serofero",
+  "title": {
+    "en": "Waiting for the kite’s day",
+    "ne": "चङ्गा उड्ने दिन"
+  },
+  "goal": {
+    "en": "Notice the signs and say if it is sunny, cloudy, rainy or windy.",
+    "ne": "वरपर हेरेर मौसम कस्तो छ भन्ने: घाम, बादल, पानी वा हावा।"
+  },
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "lines": {
+    "weather-now": {
+      "face": "curious",
+      "act": "Hand held out to feel the air, eyes on the sky; no hint.",
+      "en": "How is the weather today?",
+      "ne": "आज मौसम कस्तो छ?"
+    }
+  },
+  "things": {
+    "kite": {
+      "en": "Kite",
+      "ne": "चङ्गा",
+      "describe": "One simple diamond-shaped paper kite lying flat, with a spool of thread beside it. No letters."
+    },
+    "sunny-day": {
+      "en": "Sunny day",
+      "ne": "घाम लागेको दिन",
+      "describe": "An open field with a tin-roofed house under a clear blue sky and bright sun; sharp shadows, tree upright and still."
+    },
+    "cloudy-day": {
+      "en": "Cloudy day",
+      "ne": "बादल लागेको दिन",
+      "describe": "The same field and house under a sky full of grey clouds. No sun, no shadows, ground dry, no rain, tree upright and still."
+    },
+    "rainy-day": {
+      "en": "Rainy day",
+      "ne": "पानी परेको दिन",
+      "describe": "The same field and house in steady rain: clear drops falling, puddles on the ground, tree upright."
+    },
+    "windy-day": {
+      "en": "Windy day",
+      "ne": "हावा चलेको दिन",
+      "describe": "The same field and house: the tree bends hard to one side, leaves fly past, washing streams out on a line. Pale sky, dry ground, no sun showing."
+    },
+    "flying-kite": {
+      "en": "Flying kite",
+      "ne": "उडिरहेको चङ्गा",
+      "describe": "The same kite high in the sky, thread curving down, over an open field with no wires or trees near."
+    }
+  },
+  "steps": [
+    {
+      "id": "kite",
+      "type": "tell",
+      "help": "show",
+      "show": [
+        {
+          "thing": "kite"
+        }
+      ],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Dashing in with a brand-new kite, sure it will fly at once.",
+          "en": "My kite is ready! Let’s fly it now!",
+          "ne": "मेरो चङ्गा तयार! अहिल्यै उडाऔँ!"
+        },
+        {
+          "face": "curious",
+          "act": "Licking a finger and holding it up, wise and playful.",
+          "en": "Wait. Let’s see how the weather is first.",
+          "ne": "पर्ख। पहिले मौसम कस्तो छ, हेरौँ।"
+        }
+      ]
+    },
+    {
+      "id": "four",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "sunny-day",
+          "say": {
+            "face": "glad",
+            "act": "Basking, eyes half shut.",
+            "en": "Sunny. The light is bright and warm.",
+            "ne": "घाम लागेको। उज्यालो छ, न्यानो छ।"
+          }
+        },
+        {
+          "thing": "cloudy-day",
+          "say": {
+            "face": "hush",
+            "act": "The light dims, and the voice with it.",
+            "en": "Cloudy. Grey clouds hide the sun.",
+            "ne": "बादल लागेको। घाम त छोपियो।"
+          }
+        },
+        {
+          "thing": "rainy-day",
+          "say": {
+            "face": "glad",
+            "act": "Pattering the words out like drops.",
+            "en": "Rainy. Water falls from the clouds.",
+            "ne": "पानी परेको। टप-टप थोपा झर्छन्।"
+          }
+        },
+        {
+          "thing": "windy-day",
+          "say": {
+            "face": "urgent",
+            "act": "Raising the voice over a gust, holding on to a cap.",
+            "en": "Windy. We feel it, and the trees sway.",
+            "ne": "हावा चलेको। रुख यताउता हल्लिन्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "day-one",
+      "type": "choose",
+      "help": "together",
+      "show": [
+        {
+          "thing": "kite"
+        }
+      ],
+      "say": [
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Panting after running with a kite that just drags along.",
+          "en": "Phew, hot! My shadow runs. My kite won’t fly.",
+          "ne": "ओहो, गर्मी! छाया दौडियो, चङ्गा त उडेन।"
+        }
+      ],
+      "ask": "weather-now",
+      "options": [
+        {
+          "id": "cloudy-day",
+          "thing": "cloudy-day",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: soft and grey.",
+            "en": "Cloudy",
+            "ne": "बादल लागेको"
+          },
+          "reply": {
+            "face": "curious",
+            "act": "Looking for a shadow on the ground.",
+            "en": "Clouds hide the sun. Any shadow then?",
+            "ne": "बादलले घाम छोप्दा छाया देखिन्छ र?"
+          }
+        },
+        {
+          "id": "sunny-day",
+          "thing": "sunny-day",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: bright, face turned up.",
+            "en": "Sunny",
+            "ne": "घाम लागेको"
+          },
+          "right": true
+        },
+        {
+          "id": "rainy-day",
+          "thing": "rainy-day",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: quick little drops.",
+            "en": "Rainy",
+            "ne": "पानी परेको"
+          },
+          "reply": {
+            "face": "curious",
+            "act": "Patting the dusty ground, then the dry hair.",
+            "en": "Touch the ground. Dry! Are there any drops?",
+            "ne": "भुइँ छोऊ त, सुक्खा छ! थोपा कहाँ छ?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "signs",
+      "type": "match",
+      "help": "together",
+      "say": [
+        {
+          "face": "hush",
+          "act": "Eyes closed, turning the game into listening.",
+          "en": "Close your eyes and listen.",
+          "ne": "आँखा चिम्ल अनि सुन।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Opening one eye, then pointing at the pictures.",
+        "en": "Which weather is it? Match them.",
+        "ne": "कुन बेलाको कुरा हो? मिलाऊ।"
+      },
+      "pairs": [
+        {
+          "id": "wind",
+          "a": {
+            "text": {
+              "face": "glad",
+              "act": "A long breathy whoosh, then a rattle.",
+              "en": "Whoosh! The door banged!",
+              "ne": "ह्वास्स! ढोका ढ्याम्म लाग्यो!"
+            }
+          },
+          "b": {
+            "thing": "windy-day"
+          }
+        },
+        {
+          "id": "rain",
+          "a": {
+            "text": {
+              "face": "glad",
+              "act": "Light quick taps with the tongue, like drops on tin.",
+              "en": "Tap tap tap on the tin roof!",
+              "ne": "जस्ताको छानामा टपटप टपटप!"
+            }
+          },
+          "b": {
+            "thing": "rainy-day"
+          }
+        },
+        {
+          "id": "sun",
+          "a": {
+            "text": {
+              "face": "warm",
+              "act": "Drowsy and cosy, stretching like a cat.",
+              "en": "Ah! Drying hair in the warm light.",
+              "ne": "आहा! न्यानोमा कपाल सुकाउँदै!"
+            }
+          },
+          "b": {
+            "thing": "sunny-day"
+          }
+        }
+      ],
+      "reply": {
+        "face": "warm",
+        "act": "Doing the sound again quietly beside the pictures.",
+        "en": "Hear it again. What moved, dripped or warmed us?",
+        "ne": "फेरि सुन। के आयो: हावा, थोपा, कि न्यानो?"
+      }
+    },
+    {
+      "id": "act-weather",
+      "type": "do",
+      "help": "together",
+      "say": [
+        {
+          "face": "glad",
+          "act": "Fingertips drumming fast on the knees.",
+          "en": "Be the rain! Tap your fingers.",
+          "ne": "पानी बन! औँलाले टप-टप गर।"
+        },
+        {
+          "face": "glad",
+          "act": "Swaying wide with a long whoosh.",
+          "en": "Be a tree in the wind! Sway.",
+          "ne": "हावामा हल्लिने रुख बन! हल्लिऊ।"
+        },
+        {
+          "face": "warm",
+          "act": "Opening out slowly, glowing.",
+          "en": "Be the sun! Open your arms wide.",
+          "ne": "घाम बन! हात फैलाऊ।"
+        }
+      ]
+    },
+    {
+      "id": "alone-day-two",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        "alone",
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Holding up a limp kite by one corner, dripping.",
+          "en": "Day two. My kite got wet! Mud everywhere!",
+          "ne": "दोस्रो दिन। चङ्गा भिज्यो! जताततै हिलो!"
+        }
+      ],
+      "ask": "weather-now",
+      "options": [
+        {
+          "id": "rainy-day",
+          "thing": "rainy-day",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: quick little drops.",
+            "en": "Rainy",
+            "ne": "पानी परेको"
+          },
+          "right": true
+        },
+        {
+          "id": "windy-day",
+          "thing": "windy-day",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: a long whoosh of breath.",
+            "en": "Windy",
+            "ne": "हावा चलेको"
+          },
+          "reply": {
+            "face": "curious",
+            "act": "Watching a leaf that hangs quite still.",
+            "en": "The trees are still. What made the kite wet?",
+            "ne": "रुख त हल्लिएको छैन। चङ्गा केले भिज्यो?"
+          }
+        },
+        {
+          "id": "sunny-day",
+          "thing": "sunny-day",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: bright, face turned up.",
+            "en": "Sunny",
+            "ne": "घाम लागेको"
+          },
+          "reply": {
+            "face": "warm",
+            "act": "Wringing out a corner of the kite.",
+            "en": "The sun would dry it. What made mud?",
+            "ne": "घामले त सुकाउँछ। हिलो केले बनायो?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone-day-three",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Squinting up, disappointed; the kite, dry again, droops.",
+          "en": "Day three. Where is the sun? My shadow is gone!",
+          "ne": "तेस्रो दिन। घाम खोइ? मेरो छाया पनि हरायो!"
+        },
+        {
+          "face": "hush",
+          "act": "Palm out, waiting; nothing lands on it.",
+          "en": "No drops on my hand. No leaf moves.",
+          "ne": "हातमा थोपा परेन। पात पनि हल्लिएन।"
+        }
+      ],
+      "ask": "weather-now",
+      "options": [
+        {
+          "id": "rainy-day",
+          "thing": "rainy-day",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: quick little drops.",
+            "en": "Rainy",
+            "ne": "पानी परेको"
+          },
+          "reply": {
+            "face": "warm",
+            "act": "Showing a perfectly dry palm.",
+            "en": "Hold out your hand. Is it wet?",
+            "ne": "हात बाहिर निकाल। भिज्यो र?"
+          }
+        },
+        {
+          "id": "sunny-day",
+          "thing": "sunny-day",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: bright, face turned up.",
+            "en": "Sunny",
+            "ne": "घाम लागेको"
+          },
+          "reply": {
+            "face": "curious",
+            "act": "Searching the sky and finding only grey.",
+            "en": "Then we would see shadows. What hid the sun?",
+            "ne": "त्यसो भए छाया देखिन्थ्यो। घाम केले छोप्यो?"
+          }
+        },
+        {
+          "id": "cloudy-day",
+          "thing": "cloudy-day",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: soft and grey.",
+            "en": "Cloudy",
+            "ne": "बादल लागेको"
+          },
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": "alone-day-four",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Chasing after it, shouting over the noise, thrilled.",
+          "en": "Day four. Hey! My cap flew away!",
+          "ne": "चौथो दिन। ए! मेरो क्याप उड्यो!"
+        }
+      ],
+      "ask": "weather-now",
+      "options": [
+        {
+          "id": "cloudy-day",
+          "thing": "cloudy-day",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: soft and grey.",
+            "en": "Cloudy",
+            "ne": "बादल लागेको"
+          },
+          "reply": {
+            "face": "curious",
+            "act": "Hair blowing about, hands on head.",
+            "en": "Clouds sit up high. What pushed the cap?",
+            "ne": "बादल त माथि छ। क्याप केले उडायो?"
+          }
+        },
+        {
+          "id": "windy-day",
+          "thing": "windy-day",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: a long whoosh of breath.",
+            "en": "Windy",
+            "ne": "हावा चलेको"
+          },
+          "right": true,
+          "reply": {
+            "by": "friend",
+            "face": "glad",
+            "act": "It dawns: this is the day. Already running.",
+            "en": "Wind! Quick, get the kite!",
+            "ne": "हावा चल्यो! चङ्गा ल्याऊ, छिटो!"
+          }
+        },
+        {
+          "id": "rainy-day",
+          "thing": "rainy-day",
+          "text": {
+            "face": "warm",
+            "act": "Naming one card: quick little drops.",
+            "en": "Rainy",
+            "ne": "पानी परेको"
+          },
+          "reply": {
+            "face": "warm",
+            "act": "Feeling the dry cap once it is caught.",
+            "en": "The cap is dry. Rain did not take it.",
+            "ne": "क्याप त सुक्खै छ। पानीले उडाएको होइन।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [
+        {
+          "thing": "flying-kite"
+        }
+      ],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "A shout of pure joy, head thrown back.",
+          "en": "It’s flying! Look how high!",
+          "ne": "उड्यो! हेर, कति माथि!"
+        },
+        {
+          "face": "hush",
+          "act": "Quiet wonder, following it up and up.",
+          "en": "We waited for the right weather.",
+          "ne": "मौसम पर्खेको काम लाग्यो।"
+        },
+        {
+          "face": "curious",
+          "act": "Running to the window, beckoning.",
+          "en": "Now look outside. How is your weather?",
+          "ne": "अब बाहिर हेर। त्यहाँ मौसम कस्तो छ?"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: we can tell the weather from signs: light and shadow, clouds, drops, and things that move in the wind. Two can come together, such as sun and wind.",
+      "ne": "एउटै कुरा: वरपरका सङ्केत हेरेर मौसम थाहा पाइन्छ: घाम र छाया, बादल, पानीका थोपा, अनि हावामा हल्लिने कुरा। कहिलेकाहीँ घाम र हावा सँगै पनि हुन्छन्।"
+    },
+    "tryIt": {
+      "en": "Each morning for a week, look out together and draw one small picture of the weather. Fly kites only in open places, away from electric wires, road traffic and roof edges, and never in a storm.",
+      "ne": "एक हप्तासम्म हरेक बिहान सँगै बाहिर हेरेर मौसमको एउटा सानो चित्र बनाउनुहोस्। चङ्गा खुला ठाउँमा मात्र उडाउनुहोस्। बिजुलीको तार, गाडी चल्ने बाटो र छतको छेउबाट टाढै रहनुहोस्। हुरी वा चट्याङ आएको बेला नउडाउनुहोस्।"
+    }
+  },
+  "notes": [
+    "Scope: Grade 1 outcomes for “The world around us”: describe different kinds of weather. Choosing clothes is the next lesson.",
+    "Weather can overlap, so each question gives signs that rule the others out, and the four pictures each show only one kind.",
+    "The checks have no picture of the day itself, because it would match an option exactly.",
+    "“Rain” and “water” are the same word in Nepali (पानी), so the lines say पानी परेको every time.",
+    "Next lessons: clothes for hot, cold and wet weather; land around us: hills, plains, slopes; where water comes from and what we use it for; what air does; folding and cutting paper, and colours."
+  ]
+}

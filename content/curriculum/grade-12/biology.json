@@ -1,0 +1,314 @@
+{
+ "grade": 12,
+ "subject": "biology",
+ "title": {
+  "en": "Biology",
+  "ne": "जीव विज्ञान"
+ },
+ "status": "official",
+ "source": "CDC Secondary Curriculum, Part 3 (optional subjects), 2076 BS, https://giwmscdnone.gov.np/media/pdf_upload/Secondary%20Education%20Curriculum,2076%20Grade%2011-12%20Part%203%20(Optional%20Subject)_va9njcf.pdf",
+ "chapters": [
+  {
+   "id": "g12-biology-01",
+   "title": {
+    "en": "Plant Anatomy"
+   },
+   "topics": [
+    {
+     "id": "g12-biology-01-01",
+     "title": {
+      "en": "Tissues"
+     }
+    },
+    {
+     "id": "g12-biology-01-02",
+     "title": {
+      "en": "Dicot and monocot root, stem and leaf"
+     }
+    },
+    {
+     "id": "g12-biology-01-03",
+     "title": {
+      "en": "Secondary growth"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-biology-02",
+   "title": {
+    "en": "Plant Physiology"
+   },
+   "topics": [
+    {
+     "id": "g12-biology-02-01",
+     "title": {
+      "en": "Water relations"
+     }
+    },
+    {
+     "id": "g12-biology-02-02",
+     "title": {
+      "en": "Photosynthesis"
+     }
+    },
+    {
+     "id": "g12-biology-02-03",
+     "title": {
+      "en": "Respiration"
+     }
+    },
+    {
+     "id": "g12-biology-02-04",
+     "title": {
+      "en": "Plant hormones"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-biology-03",
+   "title": {
+    "en": "Genetics"
+   },
+   "topics": [
+    {
+     "id": "g12-biology-03-01",
+     "title": {
+      "en": "DNA and RNA"
+     }
+    },
+    {
+     "id": "g12-biology-03-02",
+     "title": {
+      "en": "Mendelian genetics"
+     }
+    },
+    {
+     "id": "g12-biology-03-03",
+     "title": {
+      "en": "Linkage"
+     }
+    },
+    {
+     "id": "g12-biology-03-04",
+     "title": {
+      "en": "Mutation and polyploidy"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-biology-04",
+   "title": {
+    "en": "Embryology"
+   },
+   "topics": [
+    {
+     "id": "g12-biology-04-01",
+     "title": {
+      "en": "Reproduction in angiosperms"
+     }
+    },
+    {
+     "id": "g12-biology-04-02",
+     "title": {
+      "en": "Embryo and endosperm"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-biology-05",
+   "title": {
+    "en": "Biotechnology"
+   },
+   "topics": [
+    {
+     "id": "g12-biology-05-01",
+     "title": {
+      "en": "Tissue culture"
+     }
+    },
+    {
+     "id": "g12-biology-05-02",
+     "title": {
+      "en": "Plant breeding"
+     }
+    },
+    {
+     "id": "g12-biology-05-03",
+     "title": {
+      "en": "GMOs"
+     }
+    },
+    {
+     "id": "g12-biology-05-04",
+     "title": {
+      "en": "Bio-fertilizer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-biology-06",
+   "title": {
+    "en": "Animal Tissues"
+   },
+   "topics": [
+    {
+     "id": "g12-biology-06-01",
+     "title": {
+      "en": "Epithelial"
+     }
+    },
+    {
+     "id": "g12-biology-06-02",
+     "title": {
+      "en": "Connective"
+     }
+    },
+    {
+     "id": "g12-biology-06-03",
+     "title": {
+      "en": "Muscular"
+     }
+    },
+    {
+     "id": "g12-biology-06-04",
+     "title": {
+      "en": "Nervous"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-biology-07",
+   "title": {
+    "en": "Developmental Biology"
+   },
+   "topics": [
+    {
+     "id": "g12-biology-07-01",
+     "title": {
+      "en": "Gametogenesis"
+     }
+    },
+    {
+     "id": "g12-biology-07-02",
+     "title": {
+      "en": "Development of frog"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-biology-08",
+   "title": {
+    "en": "Human Biology"
+   },
+   "topics": [
+    {
+     "id": "g12-biology-08-01",
+     "title": {
+      "en": "Digestion"
+     }
+    },
+    {
+     "id": "g12-biology-08-02",
+     "title": {
+      "en": "Respiration"
+     }
+    },
+    {
+     "id": "g12-biology-08-03",
+     "title": {
+      "en": "Circulation"
+     }
+    },
+    {
+     "id": "g12-biology-08-04",
+     "title": {
+      "en": "Excretion"
+     }
+    },
+    {
+     "id": "g12-biology-08-05",
+     "title": {
+      "en": "Nervous system"
+     }
+    },
+    {
+     "id": "g12-biology-08-06",
+     "title": {
+      "en": "Endocrine system"
+     }
+    },
+    {
+     "id": "g12-biology-08-07",
+     "title": {
+      "en": "Reproduction"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-biology-09",
+   "title": {
+    "en": "Human Population and Health Disorders"
+   },
+   "topics": [
+    {
+     "id": "g12-biology-09-01",
+     "title": {
+      "en": "Population growth"
+     }
+    },
+    {
+     "id": "g12-biology-09-02",
+     "title": {
+      "en": "Health disorders"
+     }
+    },
+    {
+     "id": "g12-biology-09-03",
+     "title": {
+      "en": "Substance abuse"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g12-biology-10",
+   "title": {
+    "en": "Applied Biology"
+   },
+   "topics": [
+    {
+     "id": "g12-biology-10-01",
+     "title": {
+      "en": "Transplantation and IVF"
+     }
+    },
+    {
+     "id": "g12-biology-10-02",
+     "title": {
+      "en": "Animal farming"
+     }
+    },
+    {
+     "id": "g12-biology-10-03",
+     "title": {
+      "en": "Microbial diseases"
+     }
+    },
+    {
+     "id": "g12-biology-10-04",
+     "title": {
+      "en": "Vaccines"
+     }
+    }
+   ]
+  }
+ ]
+}

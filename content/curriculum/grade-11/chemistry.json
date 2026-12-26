@@ -1,0 +1,476 @@
+{
+ "grade": 11,
+ "subject": "chemistry",
+ "title": {
+  "en": "Chemistry",
+  "ne": "रसायन विज्ञान"
+ },
+ "status": "mirror",
+ "source": "CDC Secondary Curriculum: Chemistry, 2076 BS, https://chemistnotes.com/wp-content/uploads/2021/12/Chemistry-Complete-Curriculum-11-12.pdf",
+ "chapters": [
+  {
+   "id": "g11-chemistry-01",
+   "title": {
+    "en": "Foundation and Fundamentals"
+   },
+   "topics": [
+    {
+     "id": "g11-chemistry-01-01",
+     "title": {
+      "en": "Atoms, molecules and radicals"
+     }
+    },
+    {
+     "id": "g11-chemistry-01-02",
+     "title": {
+      "en": "Formulae and valency"
+     }
+    },
+    {
+     "id": "g11-chemistry-01-03",
+     "title": {
+      "en": "Relative masses"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-chemistry-02",
+   "title": {
+    "en": "Stoichiometry"
+   },
+   "topics": [
+    {
+     "id": "g11-chemistry-02-01",
+     "title": {
+      "en": "Gas and mass laws"
+     }
+    },
+    {
+     "id": "g11-chemistry-02-02",
+     "title": {
+      "en": "Mole concept"
+     }
+    },
+    {
+     "id": "g11-chemistry-02-03",
+     "title": {
+      "en": "Limiting reactant and yield"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-chemistry-03",
+   "title": {
+    "en": "Atomic Structure"
+   },
+   "topics": [
+    {
+     "id": "g11-chemistry-03-01",
+     "title": {
+      "en": "Rutherford and Bohr models"
+     }
+    },
+    {
+     "id": "g11-chemistry-03-02",
+     "title": {
+      "en": "Hydrogen spectrum"
+     }
+    },
+    {
+     "id": "g11-chemistry-03-03",
+     "title": {
+      "en": "Quantum numbers"
+     }
+    },
+    {
+     "id": "g11-chemistry-03-04",
+     "title": {
+      "en": "Electron configuration"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-chemistry-04",
+   "title": {
+    "en": "Classification of Elements and Periodic Table"
+   },
+   "topics": [
+    {
+     "id": "g11-chemistry-04-01",
+     "title": {
+      "en": "Modern periodic table"
+     }
+    },
+    {
+     "id": "g11-chemistry-04-02",
+     "title": {
+      "en": "Periodic trends"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-chemistry-05",
+   "title": {
+    "en": "Chemical Bonding and Shapes of Molecules"
+   },
+   "topics": [
+    {
+     "id": "g11-chemistry-05-01",
+     "title": {
+      "en": "Ionic, covalent and coordinate bonds"
+     }
+    },
+    {
+     "id": "g11-chemistry-05-02",
+     "title": {
+      "en": "Lewis structures"
+     }
+    },
+    {
+     "id": "g11-chemistry-05-03",
+     "title": {
+      "en": "VSEPR"
+     }
+    },
+    {
+     "id": "g11-chemistry-05-04",
+     "title": {
+      "en": "Hybridization"
+     }
+    },
+    {
+     "id": "g11-chemistry-05-05",
+     "title": {
+      "en": "Hydrogen bonding"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-chemistry-06",
+   "title": {
+    "en": "Oxidation and Reduction"
+   },
+   "topics": [
+    {
+     "id": "g11-chemistry-06-01",
+     "title": {
+      "en": "Oxidation numbers"
+     }
+    },
+    {
+     "id": "g11-chemistry-06-02",
+     "title": {
+      "en": "Balancing redox equations"
+     }
+    },
+    {
+     "id": "g11-chemistry-06-03",
+     "title": {
+      "en": "Faraday's laws"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-chemistry-07",
+   "title": {
+    "en": "States of Matter"
+   },
+   "topics": [
+    {
+     "id": "g11-chemistry-07-01",
+     "title": {
+      "en": "Gas laws"
+     }
+    },
+    {
+     "id": "g11-chemistry-07-02",
+     "title": {
+      "en": "Ideal and real gases"
+     }
+    },
+    {
+     "id": "g11-chemistry-07-03",
+     "title": {
+      "en": "Liquids and liquid crystals"
+     }
+    },
+    {
+     "id": "g11-chemistry-07-04",
+     "title": {
+      "en": "Solids and crystal lattices"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-chemistry-08",
+   "title": {
+    "en": "Chemical Equilibrium"
+   },
+   "topics": [
+    {
+     "id": "g11-chemistry-08-01",
+     "title": {
+      "en": "Law of mass action"
+     }
+    },
+    {
+     "id": "g11-chemistry-08-02",
+     "title": {
+      "en": "Kc and Kp"
+     }
+    },
+    {
+     "id": "g11-chemistry-08-03",
+     "title": {
+      "en": "Le Chatelier's principle"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-chemistry-09",
+   "title": {
+    "en": "Chemistry of Non-metals"
+   },
+   "topics": [
+    {
+     "id": "g11-chemistry-09-01",
+     "title": {
+      "en": "Hydrogen"
+     }
+    },
+    {
+     "id": "g11-chemistry-09-02",
+     "title": {
+      "en": "Oxygen and ozone"
+     }
+    },
+    {
+     "id": "g11-chemistry-09-03",
+     "title": {
+      "en": "Nitrogen and ammonia"
+     }
+    },
+    {
+     "id": "g11-chemistry-09-04",
+     "title": {
+      "en": "Halogens"
+     }
+    },
+    {
+     "id": "g11-chemistry-09-05",
+     "title": {
+      "en": "Carbon and phosphorus"
+     }
+    },
+    {
+     "id": "g11-chemistry-09-06",
+     "title": {
+      "en": "Sulphur"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-chemistry-10",
+   "title": {
+    "en": "Chemistry of Metals"
+   },
+   "topics": [
+    {
+     "id": "g11-chemistry-10-01",
+     "title": {
+      "en": "Metallurgy"
+     }
+    },
+    {
+     "id": "g11-chemistry-10-02",
+     "title": {
+      "en": "Alkali metals"
+     }
+    },
+    {
+     "id": "g11-chemistry-10-03",
+     "title": {
+      "en": "Alkaline earth metals"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-chemistry-11",
+   "title": {
+    "en": "Bio-inorganic Chemistry"
+   },
+   "topics": [
+    {
+     "id": "g11-chemistry-11-01",
+     "title": {
+      "en": "Micro and macro nutrients"
+     }
+    },
+    {
+     "id": "g11-chemistry-11-02",
+     "title": {
+      "en": "Metal ions in biology"
+     }
+    },
+    {
+     "id": "g11-chemistry-11-03",
+     "title": {
+      "en": "Metal toxicity"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-chemistry-12",
+   "title": {
+    "en": "Basic Concepts of Organic Chemistry"
+   },
+   "topics": [
+    {
+     "id": "g11-chemistry-12-01",
+     "title": {
+      "en": "Tetravalency and catenation"
+     }
+    },
+    {
+     "id": "g11-chemistry-12-02",
+     "title": {
+      "en": "Functional groups"
+     }
+    },
+    {
+     "id": "g11-chemistry-12-03",
+     "title": {
+      "en": "Homologous series"
+     }
+    },
+    {
+     "id": "g11-chemistry-12-04",
+     "title": {
+      "en": "Cracking and fuel quality"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-chemistry-13",
+   "title": {
+    "en": "Fundamental Principles"
+   },
+   "topics": [
+    {
+     "id": "g11-chemistry-13-01",
+     "title": {
+      "en": "IUPAC naming"
+     }
+    },
+    {
+     "id": "g11-chemistry-13-02",
+     "title": {
+      "en": "Lassaigne's test"
+     }
+    },
+    {
+     "id": "g11-chemistry-13-03",
+     "title": {
+      "en": "Isomerism"
+     }
+    },
+    {
+     "id": "g11-chemistry-13-04",
+     "title": {
+      "en": "Reaction mechanisms"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-chemistry-14",
+   "title": {
+    "en": "Hydrocarbons"
+   },
+   "topics": [
+    {
+     "id": "g11-chemistry-14-01",
+     "title": {
+      "en": "Alkanes"
+     }
+    },
+    {
+     "id": "g11-chemistry-14-02",
+     "title": {
+      "en": "Alkenes"
+     }
+    },
+    {
+     "id": "g11-chemistry-14-03",
+     "title": {
+      "en": "Alkynes"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-chemistry-15",
+   "title": {
+    "en": "Aromatic Hydrocarbons"
+   },
+   "topics": [
+    {
+     "id": "g11-chemistry-15-01",
+     "title": {
+      "en": "Huckel's rule"
+     }
+    },
+    {
+     "id": "g11-chemistry-15-02",
+     "title": {
+      "en": "Structure of benzene"
+     }
+    },
+    {
+     "id": "g11-chemistry-15-03",
+     "title": {
+      "en": "Electrophilic substitution"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g11-chemistry-16",
+   "title": {
+    "en": "Fundamentals of Applied Chemistry"
+   },
+   "topics": [
+    {
+     "id": "g11-chemistry-16-01",
+     "title": {
+      "en": "Chemical industry"
+     }
+    },
+    {
+     "id": "g11-chemistry-16-02",
+     "title": {
+      "en": "Product development"
+     }
+    },
+    {
+     "id": "g11-chemistry-16-03",
+     "title": {
+      "en": "Production economics"
+     }
+    }
+   ]
+  }
+ ]
+}

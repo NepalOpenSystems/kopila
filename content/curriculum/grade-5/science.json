@@ -1,0 +1,76 @@
+{
+ "grade": 5,
+ "subject": "science",
+ "title": {
+  "en": "Science and Technology",
+  "ne": "विज्ञान तथा प्रविधि"
+ },
+ "status": "official",
+ "source": "Science and Technology, Grade 5, 2080 BS, https://moecdc.gov.np/category/textbook--g-/?page=6",
+ "chapters": [
+  {
+   "id": "g5-science-01",
+   "title": {
+    "en": "Scientific learning",
+    "ne": "वैज्ञानिक सिकाइ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-science-02",
+   "title": {
+    "en": "Information and communication technology",
+    "ne": "सूचना तथा सञ्चार प्रविधि"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-science-03",
+   "title": {
+    "en": "Living beings and environment",
+    "ne": "जीव र वातावरण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-science-04",
+   "title": {
+    "en": "Classification of living beings",
+    "ne": "सजीवहरूको वर्गीकरण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-science-05",
+   "title": {
+    "en": "Life processes",
+    "ne": "जीवन प्रक्रिया"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-science-06",
+   "title": {
+    "en": "Matter",
+    "ne": "पदार्थ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-science-07",
+   "title": {
+    "en": "Energy",
+    "ne": "शक्ति"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-science-08",
+   "title": {
+    "en": "The Earth and space",
+    "ne": "पृथ्वी र अन्तरिक्ष"
+   },
+   "topics": []
+  }
+ ]
+}

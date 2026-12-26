@@ -1,0 +1,342 @@
+{
+  "format": 1,
+  "id": "g1-nepali-05",
+  "chapterId": "g1-nepali-05",
+  "grade": 1,
+  "subject": "nepali",
+  "title": {"en": "The thirsty crow: क and का", "ne": "तिर्खाएको काग: क र का"},
+  "goal": {"en": "Hear whether a word starts with क or का, and find its letter.", "ne": "शब्द क बाट सुरु हुन्छ कि का बाट, सुनेर चिन्ने र अक्षर छान्ने।"},
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "ne",
+  "lines": {
+    "which-letter": {
+      "face": "curious",
+      "act": "One ear towards the roof, one towards the word. Rise at the end.",
+      "en": "Which letter starts this word?",
+      "ne": "यो शब्द कुन अक्षरबाट सुरु हुन्छ?"
+    },
+    "which-picture": {
+      "face": "curious",
+      "act": "Shading the eyes and looking along the row for the right one.",
+      "en": "Which picture starts with this letter?",
+      "ne": "कुन चित्र यही अक्षरबाट सुरु हुन्छ?"
+    }
+  },
+  "things": {
+    "crow": {"en": "Crow", "ne": "काग", "describe": "One black and grey crow standing, seen from the side, beak open as if calling."},
+    "lotus": {"en": "Lotus", "ne": "कमल", "describe": "One open pink lotus flower on a round green leaf in water."},
+    "bowl": {"en": "Bowl", "ne": "कचौरा", "describe": "One small steel bowl, seen straight from the side, so what is inside cannot be seen."},
+    "pen": {"en": "Pen", "ne": "कलम", "describe": "One simple blue pen with its cap off, lying at a slant."},
+    "paper": {"en": "Paper", "ne": "कागज", "describe": "One blank white sheet of paper with one corner curled up. No writing."},
+    "ear": {"en": "Ear", "ne": "कान", "describe": "One human ear, seen from the side, nothing else."},
+    "cauliflower": {"en": "Cauliflower", "ne": "काउली", "describe": "One white cauliflower with green leaves around it."},
+    "peach": {
+      "en": "Peach",
+      "ne": "आरु",
+      "describe": "One pinkish-yellow peach with a clear crease down the side and a leaf. It must not look like the guava."
+    },
+    "pomegranate": {"en": "Pomegranate", "ne": "अनार", "describe": "One whole red pomegranate with its little crown on top."},
+    "tortoise": {"en": "Tortoise", "ne": "कछुवा", "describe": "One friendly tortoise with a patterned shell, walking, seen from the side."},
+    "cup": {"en": "Cup", "ne": "कप", "describe": "One plain steel or china teacup with a handle, seen from the side."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "crow", "count": 1}],
+      "say": [
+        {"face": "urgent", "act": "A real crow’s call from a hot tin roof, hoarse and cheeky.", "all": "का! का!"},
+        {
+          "face": "curious",
+          "act": "Squinting up into bright sun at the noisy visitor.",
+          "en": "A crow is calling. It is very hot.",
+          "ne": "काग कराउँदै छ। आज धेरै गर्मी छ।"
+        },
+        {
+          "face": "warm",
+          "act": "Working it out with sympathy, a dry little swallow.",
+          "en": "I think it wants water.",
+          "ne": "यसलाई तिर्खा लागेजस्तो छ।"
+        }
+      ]
+    },
+    {
+      "id": "sounds",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "thing": "lotus",
+          "text": {"all": "क", "silent": true},
+          "say": {"face": "curious", "act": "Say the flower’s name, clip its first sound very short, then the name again.", "all": "कमल। क... कमल।"}
+        },
+        {
+          "text": {"all": "क", "silent": true},
+          "say": {
+            "face": "warm",
+            "act": "A quick little tap of a sound. Leave time for the child to try.",
+            "en": "It is short and quick. Copy me.",
+            "ne": "यो छोटो छ। म जस्तै भन।"
+          }
+        },
+        {
+          "thing": "crow",
+          "text": {"all": "का", "silent": true},
+          "say": {
+            "face": "curious",
+            "act": "Say the bird’s name, open wide on its first sound and stretch it, then the name again.",
+            "all": "काग। का... काग।"
+          }
+        },
+        {
+          "text": {"all": "का", "silent": true},
+          "say": {
+            "face": "glad",
+            "act": "Flapping elbows like wings, inviting some silliness. Leave time for the child to call.",
+            "en": "Open wide. Call like the crow!",
+            "ne": "मुख ठूलो खोल। काग जस्तै कराऊ!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trace-ka",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"act": "Short and quick, with no puff of air.", "all": "क"},
+      "say": [
+        {
+          "face": "warm",
+          "act": "Steady and close, finger going round the loop beside the child’s.",
+          "en": "Trace this letter with your finger.",
+          "ne": "यो अक्षर औँलाले पछ्याऊ।"
+        }
+      ]
+    },
+    {
+      "id": "trace-kaa",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"act": "Long and open, like a crow on a roof.", "all": "का"},
+      "say": [
+        {
+          "face": "curious",
+          "act": "Tickled to find the same trick as before: one more line, one bigger mouth.",
+          "en": "Same letter. Now add one standing line.",
+          "ne": "उही अक्षर हो। एउटा ठाडो धर्सो थप।"
+        }
+      ]
+    },
+    {
+      "id": "bowl",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "bowl", "count": 1}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Looking along the kitchen shelf for something to hold water.",
+          "en": "What can we put the water in?",
+          "ne": "पानी केमा राखौँ?"
+        },
+        {"face": "glad", "act": "Taking a bowl down from the shelf, a little tap on the first sound.", "all": "कचौरा। कचौरा।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "kaa",
+          "text": {"act": "Long and open, like a crow on a roof.", "all": "का"},
+          "reply": {"face": "curious", "act": "Wide mouth on the first pair, small and quick on the second.", "all": "का, काग। क, कचौरा।"}
+        },
+        {
+          "id": "a",
+          "text": {"act": "Short and relaxed, mouth hardly open, as if just waking up.", "all": "अ"},
+          "reply": {"face": "curious", "act": "No tap at the start of the first pair, a clear tap at the start of the second.", "all": "अ, अनार। क, कचौरा।"}
+        },
+        {
+          "id": "ka",
+          "text": {"act": "Short and quick, with no puff of air.", "all": "क"},
+          "right": true,
+          "reply": {"face": "glad", "act": "A happy ring on the rim of the bowl.", "all": "क, कचौरा!"}
+        }
+      ]
+    },
+    {
+      "id": "pictures",
+      "type": "sort",
+      "help": "together",
+      "say": [{"face": "warm", "act": "Laying four pictures on the ground, a pause after each name.", "all": "कलम। काग। कागज। कमल।", "hidden": true}],
+      "ask": {
+        "face": "glad",
+        "act": "Playful, as if the crow is watching and wants to learn too.",
+        "en": "Put each picture with its letter.",
+        "ne": "हरेक चित्र आफ्नो अक्षरसँग राख।"
+      },
+      "bins": [
+        {"id": "ka", "text": {"act": "Short and quick, with no puff of air.", "all": "क"}},
+        {"id": "kaa", "text": {"act": "Long and open, like a crow on a roof.", "all": "का"}}
+      ],
+      "items": [
+        {"id": "pen", "thing": "pen", "bin": "ka"},
+        {"id": "crow", "thing": "crow", "bin": "kaa"},
+        {"id": "paper", "thing": "paper", "bin": "kaa"},
+        {"id": "lotus", "thing": "lotus", "bin": "ka"}
+      ],
+      "reply": {
+        "face": "curious",
+        "act": "Trying the word both ways, enjoying the stretch.",
+        "en": "Say it slowly. Small mouth, or wide?",
+        "ne": "बिस्तारै भन। मुख सानो खुल्यो कि ठूलो?"
+      }
+    },
+    {
+      "id": "ear",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "ear", "count": 1}],
+      "say": [
+        "alone",
+        {
+          "face": "hush",
+          "act": "Cupping an ear as the call comes again from the roof.",
+          "en": "Listen! It is calling again.",
+          "ne": "सुन त! फेरि करायो।"
+        },
+        {"face": "warm", "act": "Tapping your own ear. Plain and clear, no extra stretch.", "all": "कान।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "aa",
+          "text": {"act": "Wide open and a little longer, like a happy yawn.", "all": "आ"},
+          "reply": {"face": "curious", "act": "Nothing at the back of the mouth first, then a tap before the wide mouth.", "all": "आ, आमा। का, कान।"}
+        },
+        {
+          "id": "kaa",
+          "text": {"act": "Long and open, like a crow on a roof.", "all": "का"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Wiggling an ear, delighted.", "all": "का, कान!"}
+        },
+        {
+          "id": "ka",
+          "text": {"act": "Short and quick, with no puff of air.", "all": "क"},
+          "reply": {"face": "curious", "act": "Quick and small, then the same tap with a wide mouth.", "all": "क, कमल। का, कान।"}
+        }
+      ]
+    },
+    {
+      "id": "tortoise",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"text": {"all": "क"}}],
+      "say": [{"face": "warm", "act": "Walking along the row, even and unhurried, giving nothing away.", "all": "काउली। आरु। अनार। कछुवा।", "hidden": true}],
+      "ask": "which-picture",
+      "options": [
+        {
+          "id": "cauliflower",
+          "thing": "cauliflower",
+          "reply": {"face": "curious", "act": "Wide mouth, then small mouth. The same tap starts both.", "all": "का, काउली। क, कमल।"}
+        },
+        {
+          "id": "peach",
+          "thing": "peach",
+          "reply": {"face": "curious", "act": "Wide open with no tap, then a tap with a small mouth.", "all": "आ, आरु। क, कमल।"}
+        },
+        {
+          "id": "pomegranate",
+          "thing": "pomegranate",
+          "reply": {"face": "curious", "act": "Soft start, then a crisp little tap.", "all": "अ, अनार। क, कमल।"}
+        },
+        {
+          "id": "tortoise",
+          "thing": "tortoise",
+          "right": true,
+          "reply": {"face": "glad", "act": "Slow and fond, matching the tortoise’s walk.", "all": "क, कछुवा!"}
+        }
+      ]
+    },
+    {
+      "id": "cup",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "cup", "count": 1}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Bowl set down in the shade, now something to pour with.",
+          "en": "Let’s pour the water with this.",
+          "ne": "यसले पानी खन्याऔँ।"
+        },
+        {"face": "warm", "act": "Holding it up by the handle. Plain and clear.", "all": "कप।", "hidden": true}
+      ],
+      "ask": "which-letter",
+      "options": [
+        {
+          "id": "ka",
+          "text": {"act": "Short and quick, with no puff of air.", "all": "क"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Water splashing neatly into the bowl.", "all": "क, कप!"}
+        },
+        {
+          "id": "kaa",
+          "text": {"act": "Long and open, like a crow on a roof.", "all": "का"},
+          "reply": {"face": "curious", "act": "Wide mouth, then small and quick, while balancing the full cup.", "all": "का, काग। क, कप।"}
+        },
+        {
+          "id": "a",
+          "text": {"act": "Short and relaxed, mouth hardly open, as if just waking up.", "all": "अ"},
+          "reply": {"face": "curious", "act": "Soft start, then a crisp tap, like a cup set on a table.", "all": "अ, अनार। क, कप।"}
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [{"thing": "crow", "count": 1}],
+      "say": [
+        {
+          "face": "hush",
+          "act": "Hardly breathing, so as not to scare it off.",
+          "en": "It came down. It is drinking!",
+          "ne": "काग तल आयो। पानी पिउँदै छ!"
+        },
+        {"face": "glad", "act": "The crow says thank you, throat no longer dry.", "all": "का! का!"},
+        {
+          "face": "warm",
+          "act": "Kind and practical, a small job worth doing.",
+          "en": "Put out water for birds, with a grown-up.",
+          "ne": "ठूलो मान्छेसँग मिलेर चरालाई पानी राख।"
+        },
+        {
+          "face": "curious",
+          "act": "Going quiet to listen for wings and voices.",
+          "en": "Which birds do you hear? Copy one.",
+          "ne": "कुन-कुन चरा सुन्छौ? एउटाको नक्कल गर।"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: क changes to का when a standing line is added, just as अ changes to आ. The mouth opens wider and the sound gets longer.",
+      "ne": "एउटै कुरा: क मा ठाडो धर्सो थप्दा का हुन्छ, जसरी अ बाट आ हुन्छ। मुख ठूलो खुल्छ र आवाज लामो हुन्छ।"
+    },
+    "tryIt": {
+      "en": "Say a word that starts with क or का, such as कपडा or काठ. For क the child holds hands close together; for का, wide apart. Change the birds’ water every day.",
+      "ne": "कपडा वा काठ जस्तो शब्द भन्नुहोस्। क सुने हात नजिक राख्न र का सुने हात फैलाउन लगाउनुहोस्। चराको पानी हरेक दिन फेर्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Table 21, theme 7 (Our environment): recognise and say क with and without vowel signs, tell letters apart inside words, hear the first and last sounds of a word. Taken here: क and का.",
+    "Next lessons: कि की कु कू के कै को कौ; the last sound of a word (नाक, चोक); कमल, काग and नाक read as whole words; colours; keeping our place clean.",
+    "This is the first consonant and the first vowel sign. The sign is shown as a standing line, the same step the child saw from अ to आ.",
+    "Words starting with other signs (किताब, केरा) are left out so the only choice is क or का.",
+    "New in the checks: कान, कछुवा, कप. In the last check the crow’s own word is used as the contrast."
+  ]
+}

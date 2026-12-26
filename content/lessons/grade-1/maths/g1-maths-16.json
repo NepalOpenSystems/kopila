@@ -1,0 +1,437 @@
+{
+  "format": 1,
+  "id": "g1-maths-16",
+  "chapterId": "g1-maths-16",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "Books for the new library", "ne": "नयाँ पुस्तकालयका किताब"},
+  "goal": {
+    "en": "Add two numbers with a sum up to 100 by joining tens with tens and ones with ones, with no carrying.",
+    "ne": "दशलाई दशसँग र एकलाई एकसँग जोडेर दुई सङ्ख्या जोड्ने, योगफल १०० सम्म, हात लागी नआउने।"
+  },
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "book": {"en": "Book", "ne": "किताब", "describe": "One closed book with a plain coloured cover, no words or letters."},
+    "book-stack": {
+      "en": "Stack of ten books",
+      "ne": "दश वटा किताबको थाक",
+      "describe": "Exactly ten closed books in one neat stack, tied with string, the ten spines easy to see and count. No words or letters."
+    },
+    "empty-library": {
+      "en": "Empty library",
+      "ne": "खाली पुस्तकालय",
+      "describe": "A small, clean village room with empty wooden bookshelves, a mat on the floor and an open window. No books, no people, no writing."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "empty-library"}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Voice echoing a little in the bare room.",
+          "en": "A library with no books?",
+          "ne": "किताब नै नभएको पुस्तकालय?"
+        },
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Unlocking the window, quietly excited about the day.",
+          "en": "The books come today, from every village.",
+          "ne": "आज गाउँ-गाउँबाट किताब आउँदै छन्।"
+        },
+        {"face": "glad", "act": "Sleeves up, ready at the door.", "en": "Let's find out how many come!", "ne": "कति किताब आउँछन्, जोडेर हेरौँ!"}
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "show": [{"thing": "book-stack", "count": 2}, {"thing": "book", "count": 3}, {"thing": "book-stack", "count": 1}, {"thing": "book", "count": 4}],
+      "say": [
+        {"face": "warm", "act": "Hand on a tied stack, reminding a friend.", "en": "One stack is ten books.", "ne": "एक थाकमा दश वटा किताब छन्।"},
+        {
+          "face": "curious",
+          "act": "Looking at one side, then the other side.",
+          "en": "Twenty-three here. Fourteen there.",
+          "ne": "यता तेइस वटा। उता चौध वटा।"
+        }
+      ],
+      "lines": [
+        {
+          "text": {"en": "20 + 10 = 30", "ne": "२० + १० = ३०"},
+          "thing": "book-stack",
+          "say": {
+            "face": "warm",
+            "act": "Pushing the stacks together with both arms.",
+            "en": "Tens with tens. Two and one: three tens.",
+            "ne": "दश र दश जोडौँ। जम्मा तीन थाक।"
+          }
+        },
+        {
+          "text": {"en": "3 + 4 = 7", "ne": "३ + ४ = ७"},
+          "thing": "book",
+          "say": {
+            "face": "warm",
+            "act": "Gathering the loose books into one pile, lighter now.",
+            "en": "Ones with ones. Three and four: seven.",
+            "ne": "छुट्टा किताब जोडौँ। तीन र चार, सात।"
+          }
+        },
+        {
+          "text": {"en": "23 + 14 = 37", "ne": "२३ + १४ = ३७"},
+          "say": {
+            "face": "glad",
+            "act": "Putting the two parts together, pleased as the number appears.",
+            "en": "Three tens and seven. Thirty-seven!",
+            "ne": "तीन दश र सात। सैँतिस!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stacks",
+      "type": "join",
+      "help": "together",
+      "play": "send",
+      "thing": "book-stack",
+      "groups": [2, 3],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Waving in two carriers from the road.",
+          "en": "Two stacks here, three stacks there.",
+          "ne": "यता दुई थाक, उता तीन थाक।"
+        },
+        {
+          "face": "warm",
+          "act": "Clearing a space on the shelf, clear on the job.",
+          "en": "Touch the stacks. Put them all together.",
+          "ne": "थाकलाई छोऊ। सबै सँगै राख।"
+        }
+      ]
+    },
+    {
+      "id": "stacks-total",
+      "type": "choose",
+      "help": "together",
+      "about": "stacks",
+      "show": [{"thing": "book-stack", "count": 2}, {"thing": "book-stack", "count": 3}, {"text": {"en": "20 + 30", "ne": "२० + ३०"}}],
+      "ask": {
+        "face": "curious",
+        "act": "Wondering about the books, not the stacks. Lean on that word.",
+        "en": "How many books altogether?",
+        "ne": "जम्मा कति वटा किताब?"
+      },
+      "hint": {
+        "face": "hush",
+        "act": "Patting each stack while counting under the breath.",
+        "en": "Count in tens. Ten, twenty, thirty...",
+        "ne": "दश-दश गरेर गन। दश, बिस, तिस..."
+      },
+      "options": [
+        {"id": "n50", "text": {"en": "50", "ne": "५०"}, "right": true},
+        {
+          "id": "n5",
+          "text": {"en": "5", "ne": "५"},
+          "reply": {
+            "face": "warm",
+            "act": "Tapping the spines of one stack.",
+            "en": "There are five stacks. Each has ten books.",
+            "ne": "थाक पाँच वटा छन्। हरेकमा दश वटा किताब छन्।"
+          }
+        },
+        {
+          "id": "n40",
+          "text": {"en": "40", "ne": "४०"},
+          "reply": {
+            "face": "warm",
+            "act": "Pointing back along the row at one that was passed over.",
+            "en": "This is forty. One stack was missed.",
+            "ne": "यो चालिस हो। एउटा थाक छुट्यो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "together2",
+      "type": "choose",
+      "help": "together",
+      "show": [
+        {"thing": "book-stack", "count": 3},
+        {"thing": "book", "count": 1},
+        {"thing": "book-stack", "count": 2},
+        {"thing": "book", "count": 5},
+        {"text": {"en": "31 + 25", "ne": "३१ + २५"}}
+      ],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Reading the slip that came with the books, one number and then the other.",
+          "en": "Thirty-one books here. Twenty-five there.",
+          "ne": "यता एकतिस वटा। उता पच्चिस वटा।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Looking from one side to the other, rising at the end.",
+        "en": "How many books altogether?",
+        "ne": "जम्मा कति वटा किताब?"
+      },
+      "hint": {
+        "face": "hush",
+        "act": "Sharing the plan in two short steps.",
+        "en": "First add the stacks. Then the loose books.",
+        "ne": "पहिले थाक जोड। अनि छुट्टा किताब जोड।"
+      },
+      "options": [
+        {
+          "id": "n11",
+          "text": {"en": "11", "ne": "११"},
+          "reply": {
+            "face": "warm",
+            "act": "Holding a heavy stack against one thin book, to compare.",
+            "en": "This is eleven. But a stack is ten books.",
+            "ne": "यो एघार हो। तर एक थाकमा दश वटा छन्।"
+          }
+        },
+        {
+          "id": "n46",
+          "text": {"en": "46", "ne": "४६"},
+          "reply": {
+            "face": "warm",
+            "act": "Going back along the stacks with one finger.",
+            "en": "This is forty-six. Count the stacks again.",
+            "ne": "यो छयालिस हो। थाक फेरि गन।"
+          }
+        },
+        {"id": "n56", "text": {"en": "56", "ne": "५६"}, "right": true}
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [
+        {"thing": "book-stack", "count": 4},
+        {"thing": "book", "count": 2},
+        {"thing": "book-stack", "count": 1},
+        {"thing": "book", "count": 6},
+        {"text": {"en": "42 + 16", "ne": "४२ + १६"}}
+      ],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Watching a porter's basket come up the path.",
+          "en": "More books are coming up the hill!",
+          "ne": "उकालो चढेर अझै किताब आउँदै छन्!"
+        },
+        "alone",
+        {
+          "face": "warm",
+          "act": "Plain and even on both numbers, giving no help.",
+          "en": "Forty-two here. Sixteen there.",
+          "ne": "यता बयालिस वटा। उता सोह्र वटा।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Hands behind the back so as not to point.", "en": "How many books altogether?", "ne": "जम्मा कति वटा किताब?"},
+      "options": [
+        {
+          "id": "n13",
+          "text": {"en": "13", "ne": "१३"},
+          "reply": {
+            "face": "warm",
+            "act": "Weighing a tied stack in both arms.",
+            "en": "This is thirteen. Count each stack as ten.",
+            "ne": "यो तेह्र हो। हरेक थाकलाई दश गन।"
+          }
+        },
+        {"id": "n58", "text": {"en": "58", "ne": "५८"}, "right": true},
+        {
+          "id": "n48",
+          "text": {"en": "48", "ne": "४८"},
+          "reply": {
+            "face": "warm",
+            "act": "Nodding at the single stack on the other side.",
+            "en": "This is forty-eight. Add the other stack too.",
+            "ne": "यो अठचालिस हो। उताको एक थाक पनि जोड।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "book-stack", "count": 3}, {"thing": "book", "count": 5}, {"thing": "book", "count": 4}, {"text": {"en": "35 + 4", "ne": "३५ + ४"}}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "A small child's gift: four thin books, held out with both hands.",
+          "en": "I brought four. They are my own.",
+          "ne": "मैले चार वटा ल्याएँ। मेरै हुन्।"
+        },
+        {
+          "face": "warm",
+          "act": "Making room beside a bigger pile, taking the gift seriously.",
+          "en": "Thirty-five here, and your four.",
+          "ne": "यहाँ पैँतिस वटा, अनि तिम्रा चार वटा।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Every book matters here. Soft, rising at the end.",
+        "en": "How many books altogether?",
+        "ne": "जम्मा कति वटा किताब?"
+      },
+      "options": [
+        {"id": "n39", "text": {"en": "39", "ne": "३९"}, "right": true},
+        {
+          "id": "n75",
+          "text": {"en": "75", "ne": "७५"},
+          "reply": {
+            "face": "warm",
+            "act": "Holding up the thin books to show there is no string round them.",
+            "en": "This is seventy-five. These four are not stacks.",
+            "ne": "यो पचहत्तर हो। यी चार वटा त थाक होइनन्।"
+          }
+        },
+        {
+          "id": "n38",
+          "text": {"en": "38", "ne": "३८"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming it, then slowly over the loose books, one at a time.",
+            "en": "This is thirty-eight. Count the loose books again.",
+            "ne": "यो अठतिस हो। छुट्टा किताब फेरि गन।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [
+        {"thing": "book-stack", "count": 5},
+        {"thing": "book", "count": 2},
+        {"thing": "book-stack", "count": 3},
+        {"thing": "book", "count": 4},
+        {"text": {"en": "52 + 34", "ne": "५२ + ३४"}}
+      ],
+      "say": [
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Calling from the door: the biggest load has arrived.",
+          "en": "Look! The biggest load is here!",
+          "ne": "हेर! सबैभन्दा ठूलो भारी आयो!"
+        },
+        {
+          "face": "warm",
+          "act": "Slow and clear, because the numbers are big.",
+          "en": "Fifty-two here. Thirty-four there.",
+          "ne": "यता बाउन्न वटा। उता चौँतिस वटा।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Holding the breath, careful not to hint.", "en": "How many books altogether?", "ne": "जम्मा कति वटा किताब?"},
+      "options": [
+        {
+          "id": "n68",
+          "text": {"en": "68", "ne": "६८"},
+          "reply": {
+            "face": "warm",
+            "act": "Reading the numeral, then tapping the stacks to say these come first.",
+            "en": "This is sixty-eight. How many stacks are there?",
+            "ne": "यो अठसट्ठी हो। थाक जम्मा कति वटा छन्?"
+          }
+        },
+        {
+          "id": "n14",
+          "text": {"en": "14", "ne": "१४"},
+          "reply": {
+            "face": "warm",
+            "act": "Smiling at a stack that is ten books tall.",
+            "en": "This is fourteen. Count each stack as ten.",
+            "ne": "यो चौध हो। हरेक थाकलाई दश गन।"
+          }
+        },
+        {"id": "n86", "text": {"en": "86", "ne": "८६"}, "right": true},
+        {
+          "id": "n85",
+          "text": {"en": "85", "ne": "८५"},
+          "reply": {
+            "face": "warm",
+            "act": "Close, and kind about it, eyes on the loose books.",
+            "en": "This is eighty-five. Count the loose books again.",
+            "ne": "यो पचासी हो। छुट्टा किताब फेरि गन।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "draw",
+      "type": "do",
+      "help": "together",
+      "materials": [{"en": "Paper and pencil, or a stick and some dust", "ne": "कागज र पेन्सिल, वा लट्ठी र धुलो"}],
+      "say": [
+        {"face": "glad", "act": "Drawing long lines in the air.", "en": "A long line is ten. Draw two.", "ne": "लामो धर्को भनेको दश। दुई वटा कोर।"},
+        {"face": "warm", "act": "Making tiny dots with a fingertip.", "en": "A dot is one. Draw three.", "ne": "थोप्लो भनेको एक। तीन वटा बनाऊ।"},
+        {
+          "face": "curious",
+          "act": "Adding one more line with a flourish, rising at the end.",
+          "en": "Draw one more line. What number now?",
+          "ne": "अर्को एउटा धर्को थप। अब कति भयो?"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Turning the sign on the door, voice a little thick with pride.",
+          "en": "The shelves are full. The library is open!",
+          "ne": "दराज भरिए। पुस्तकालय खुल्यो!"
+        },
+        {
+          "by": "friend",
+          "face": "hush",
+          "act": "Library whisper, already deep in a book, then a tiny laugh.",
+          "en": "Shh! I'm reading. Oh, it's upside down!",
+          "ne": "श्श! म पढ्दै छु। ए, किताब त उल्टो पो रहेछ!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: add tens to tens and ones to ones. 42 and 16 is five tens and eight ones, 58. Here the ones never go past nine, so nothing is carried.",
+      "ne": "एउटै कुरा: दशलाई दशसँग, एकलाई एकसँग जोड्ने। ४२ र १६ जोड्दा पाँच दश र आठ एक, अर्थात् ५८ हुन्छ। यहाँ एकको जोड नौभन्दा माथि जाँदैन, त्यसैले हात लागी आउँदैन।"
+    },
+    "tryIt": {
+      "en": "Tie sticks or straws in tens. Make 24 and 13. Put the bundles together, then the loose ones. Count: three tens and seven, 37.",
+      "ne": "सिन्का वा छ्वाली दश-दश वटा बाँध्नुहोस्। २४ र १३ बनाउनुहोस्। मुठा सँगै राख्नुहोस्, अनि छुट्टा सिन्का सँगै राख्नुहोस्। गन्नुहोस्: तीन दश र सात, ३७।"
+    }
+  },
+  "notes": [
+    "Scope: curriculum, two numbers, sum to 100, no carrying. Next lessons: writing the sum in tens and ones columns; adding without pictures; a sum of exactly 100 from whole tens.",
+    "Checked: 23+14=37, 20+30=50, 31+25=56, 42+16=58, 35+4=39, 52+34=86, 24+13=37; off screen 23 then 33. No ones column goes past 9.",
+    "Wrong options: every stack counted as one (5, 11, 13, 14), a stack missed (40, 46, 48), ones added to tens (75), digits swapped (68), a loose book missed (38, 85).",
+    "Number names use the current short spelling: एकतिस, पैँतिस, सैँतिस, अठतिस, चालिस, छयालिस, अठचालिस. Check with the textbook."
+  ]
+}

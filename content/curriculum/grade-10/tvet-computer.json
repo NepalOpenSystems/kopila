@@ -1,0 +1,157 @@
+{
+ "grade": 10,
+ "subject": "tvet-computer",
+ "title": {
+  "en": "Computer Engineering (technical stream)",
+  "ne": "कम्प्युटर इन्जिनियरिङ (प्राविधिक धार)"
+ },
+ "status": "official",
+ "source": "CDC Technical Stream Curriculum: Computer Engineering, Grades 9-10, 2078 BS, https://www.moecdc.gov.np/storage/gallery/1674640066.pdf",
+ "chapters": [
+  {
+   "id": "g10-tvet-computer-01",
+   "title": {
+    "en": "Data Structure & OOP Concept using C++"
+   },
+   "topics": [
+    {
+     "id": "g10-tvet-computer-01-01",
+     "title": {
+      "en": "Basic Introduction to Data Structure"
+     }
+    },
+    {
+     "id": "g10-tvet-computer-01-02",
+     "title": {
+      "en": "Concept of Object Oriented Programming using C++"
+     }
+    },
+    {
+     "id": "g10-tvet-computer-01-03",
+     "title": {
+      "en": "Class and Object"
+     }
+    },
+    {
+     "id": "g10-tvet-computer-01-04",
+     "title": {
+      "en": "Abstraction and Encapsulation"
+     }
+    },
+    {
+     "id": "g10-tvet-computer-01-05",
+     "title": {
+      "en": "Inheritance"
+     }
+    },
+    {
+     "id": "g10-tvet-computer-01-06",
+     "title": {
+      "en": "Polymorphism"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-tvet-computer-02",
+   "title": {
+    "en": "Computer Hardware, Electronics Repair and Maintenance"
+   },
+   "topics": [
+    {
+     "id": "g10-tvet-computer-02-01",
+     "title": {
+      "en": "Introduction to Electronic Devices"
+     }
+    },
+    {
+     "id": "g10-tvet-computer-02-02",
+     "title": {
+      "en": "Introduction to Computer System"
+     }
+    },
+    {
+     "id": "g10-tvet-computer-02-03",
+     "title": {
+      "en": "Overview on System's Core"
+     }
+    },
+    {
+     "id": "g10-tvet-computer-02-04",
+     "title": {
+      "en": "Troubleshooting Techniques"
+     }
+    },
+    {
+     "id": "g10-tvet-computer-02-05",
+     "title": {
+      "en": "Repair and Maintenance"
+     }
+    },
+    {
+     "id": "g10-tvet-computer-02-06",
+     "title": {
+      "en": "Backup and Recovery"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-tvet-computer-03",
+   "title": {
+    "en": "Database Management System"
+   },
+   "topics": [
+    {
+     "id": "g10-tvet-computer-03-01",
+     "title": {
+      "en": "Introduction to Database System"
+     }
+    },
+    {
+     "id": "g10-tvet-computer-03-02",
+     "title": {
+      "en": "Entity Relationship Model"
+     }
+    },
+    {
+     "id": "g10-tvet-computer-03-03",
+     "title": {
+      "en": "Relational Model"
+     }
+    },
+    {
+     "id": "g10-tvet-computer-03-04",
+     "title": {
+      "en": "SQL Overview"
+     }
+    },
+    {
+     "id": "g10-tvet-computer-03-05",
+     "title": {
+      "en": "Relational Database Design"
+     }
+    },
+    {
+     "id": "g10-tvet-computer-03-06",
+     "title": {
+      "en": "Database Transaction"
+     }
+    },
+    {
+     "id": "g10-tvet-computer-03-07",
+     "title": {
+      "en": "Database Backup, Recovery, and Security"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g10-tvet-computer-04",
+   "title": {
+    "en": "Digital Design & Microprocessor"
+   },
+   "topics": []
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "grade": 4,
+ "subject": "social",
+ "title": {
+  "en": "Social Studies and Human Values",
+  "ne": "सामाजिक अध्ययन तथा मानवमूल्य शिक्षा"
+ },
+ "status": "mirror",
+ "source": "Social Studies and Human Values, Grade 4, 2079 BS, https://media.edusanjal.com/u/grade-4-social-studies.pdf",
+ "chapters": [
+  {
+   "id": "g4-social-01",
+   "title": {
+    "en": "We and our community",
+    "ne": "हामी र हाम्रो समुदाय"
+   },
+   "topics": [
+    {
+     "id": "g4-social-01-01",
+     "title": {
+      "en": "Relations with neighbours",
+      "ne": "छिमेकीसँगको सम्बन्ध"
+     }
+    },
+    {
+     "id": "g4-social-01-02",
+     "title": {
+      "en": "Helping in the neighbourhood",
+      "ne": "छिमेकमा सरसहयोग"
+     }
+    },
+    {
+     "id": "g4-social-01-03",
+     "title": {
+      "en": "How we treat neighbours",
+      "ne": "छिमेकीसँगको व्यवहार"
+     }
+    },
+    {
+     "id": "g4-social-01-04",
+     "title": {
+      "en": "Our neighbours' work and occupations",
+      "ne": "हाम्रा छिमेकीको काम र पेसा"
+     }
+    },
+    {
+     "id": "g4-social-01-05",
+     "title": {
+      "en": "Materials used in occupations and trades",
+      "ne": "पेसा र व्यावसायमा प्रयोग हुने सामग्रीहरू"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g4-social-02",
+   "title": {
+    "en": "Our values",
+    "ne": "हाम्रा मूल्य मान्यता"
+   },
+   "topics": [
+    {
+     "id": "g4-social-02-01",
+     "title": {
+      "en": "Respect for elders and inspiration",
+      "ne": "मान्यजनको सम्मान र प्रेरणा"
+     }
+    },
+    {
+     "id": "g4-social-02-02",
+     "title": {
+      "en": "Let us be forgiving",
+      "ne": "क्षमाशील बनौँ"
+     }
+    },
+    {
+     "id": "g4-social-02-03",
+     "title": {
+      "en": "Good habits and behaviour",
+      "ne": "असल बानी व्यवहार"
+     }
+    },
+    {
+     "id": "g4-social-02-04",
+     "title": {
+      "en": "Our languages and ways of living",
+      "ne": "हाम्रा भाषा र रहनसहन"
+     }
+    },
+    {
+     "id": "g4-social-02-05",
+     "title": {
+      "en": "Taking part and helping in festivals",
+      "ne": "चाडपर्वमा सहभागिता र सहयोग"
+     }
+    },
+    {
+     "id": "g4-social-02-06",
+     "title": {
+      "en": "My birthplace",
+      "ne": "मेरो जन्मस्थान"
+     }
+    },
+    {
+     "id": "g4-social-02-07",
+     "title": {
+      "en": "Our national luminaries",
+      "ne": "हाम्रा राष्ट्रिय विभूतिहरू"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g4-social-03",
+   "title": {
+    "en": "Civic awareness",
+    "ne": "नागरिक चेतना"
+   },
+   "topics": [
+    {
+     "id": "g4-social-03-01",
+     "title": {
+      "en": "Our safety",
+      "ne": "हाम्रो सुरक्षा"
+     }
+    },
+    {
+     "id": "g4-social-03-02",
+     "title": {
+      "en": "Our rights and duties",
+      "ne": "हाम्रो अधिकार र कर्तव्य"
+     }
+    },
+    {
+     "id": "g4-social-03-03",
+     "title": {
+      "en": "Children's participation",
+      "ne": "बाल सहभागिता"
+     }
+    },
+    {
+     "id": "g4-social-03-04",
+     "title": {
+      "en": "Our natural heritage",
+      "ne": "हाम्रा प्राकृतिक सम्पदा"
+     }
+    },
+    {
+     "id": "g4-social-03-05",
+     "title": {
+      "en": "Our cultural heritage",
+      "ne": "हाम्रा सांस्कृतिक सम्पदाहरू"
+     }
+    },
+    {
+     "id": "g4-social-03-06",
+     "title": {
+      "en": "Equal treatment",
+      "ne": "समान व्यवहार"
+     }
+    },
+    {
+     "id": "g4-social-03-07",
+     "title": {
+      "en": "Service providers",
+      "ne": "सेवा प्रदायक निकायहरू"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g4-social-04",
+   "title": {
+    "en": "Social problems and solutions",
+    "ne": "सामाजिक समस्या र समाधान"
+   },
+   "topics": [
+    {
+     "id": "g4-social-04-01",
+     "title": {
+      "en": "A good society",
+      "ne": "असल समाज"
+     }
+    },
+    {
+     "id": "g4-social-04-02",
+     "title": {
+      "en": "Staying safe and keeping others safe from social problems",
+      "ne": "सामाजिक समस्याबाट बचौँ र बचाऔँ"
+     }
+    },
+    {
+     "id": "g4-social-04-03",
+     "title": {
+      "en": "Social problems and ways to solve them",
+      "ne": "सामाजिक समस्या र यसका समाधानका उपायहरू"
+     }
+    },
+    {
+     "id": "g4-social-04-04",
+     "title": {
+      "en": "Local organisations that help solve social problems",
+      "ne": "सामाजिक समस्या समाधानमा स्थानीय सङ्घसंस्थाहरू"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g4-social-05",
+   "title": {
+    "en": "Our past",
+    "ne": "हाम्रो विगत"
+   },
+   "topics": [
+    {
+     "id": "g4-social-05-01",
+     "title": {
+      "en": "The past of my family and neighbours",
+      "ne": "मेरो परिवार र छिमेकीको विगत"
+     }
+    },
+    {
+     "id": "g4-social-05-02",
+     "title": {
+      "en": "Good people of our community",
+      "ne": "हाम्रा समुदायका असल व्यक्तिहरू"
+     }
+    },
+    {
+     "id": "g4-social-05-03",
+     "title": {
+      "en": "My pleasant village",
+      "ne": "मेरो रमाइलो गाउँ"
+     }
+    },
+    {
+     "id": "g4-social-05-04",
+     "title": {
+      "en": "Our ancestors",
+      "ne": "हाम्रा पूर्वज"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g4-social-06",
+   "title": {
+    "en": "Our economic activities",
+    "ne": "हाम्रा आर्थिक क्रियाकलाप"
+   },
+   "topics": [
+    {
+     "id": "g4-social-06-01",
+     "title": {
+      "en": "Let us respect work",
+      "ne": "कामको सम्मान गरौँ"
+     }
+    },
+    {
+     "id": "g4-social-06-02",
+     "title": {
+      "en": "Our products, good products",
+      "ne": "हाम्रा उत्पादन, राम्रा उत्पादन"
+     }
+    },
+    {
+     "id": "g4-social-06-03",
+     "title": {
+      "en": "Our ways of earning",
+      "ne": "हाम्रा आयआर्जनका कार्य"
+     }
+    },
+    {
+     "id": "g4-social-06-04",
+     "title": {
+      "en": "Let us be thrifty",
+      "ne": "मितव्ययी बनौँ"
+     }
+    },
+    {
+     "id": "g4-social-06-05",
+     "title": {
+      "en": "Our local market",
+      "ne": "हाम्रो हाटबजार"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g4-social-07",
+   "title": {
+    "en": "Our Earth",
+    "ne": "हाम्रो पृथ्वी"
+   },
+   "topics": [
+    {
+     "id": "g4-social-07-01",
+     "title": {
+      "en": "Earth: our shared home",
+      "ne": "पृथ्वी : हाम्रो साझा घर"
+     }
+    },
+    {
+     "id": "g4-social-07-02",
+     "title": {
+      "en": "Our Earth and its resources",
+      "ne": "हाम्रो पृथ्वी र साधन स्रोत"
+     }
+    },
+    {
+     "id": "g4-social-07-03",
+     "title": {
+      "en": "Disasters and how to be careful",
+      "ne": "विपत्को परिचय र सावधानीका उपाय"
+     }
+    },
+    {
+     "id": "g4-social-07-04",
+     "title": {
+      "en": "Our local level",
+      "ne": "हाम्रो स्थानीय तह"
+     }
+    },
+    {
+     "id": "g4-social-07-05",
+     "title": {
+      "en": "Let us draw maps",
+      "ne": "नक्सा कोरौँ"
+     }
+    },
+    {
+     "id": "g4-social-07-06",
+     "title": {
+      "en": "Where our village or neighbourhood is",
+      "ne": "आफ्नो गाउँ टोलको अवस्थिती"
+     }
+    }
+   ]
+  }
+ ]
+}

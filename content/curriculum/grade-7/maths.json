@@ -1,0 +1,180 @@
+{
+ "grade": 7,
+ "subject": "maths",
+ "title": {
+  "en": "Mathematics",
+  "ne": "गणित"
+ },
+ "status": "official",
+ "source": "Ganit, Grade 7, 2079 BS, https://moecdc.gov.np/category/textbook--g-/?page=9",
+ "chapters": [
+  {
+   "id": "g7-maths-01",
+   "title": {
+    "en": "Set",
+    "ne": "समूह"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-02",
+   "title": {
+    "en": "Whole Number",
+    "ne": "पूर्ण सङ्ख्या"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-03",
+   "title": {
+    "en": "Integer",
+    "ne": "पूर्णाङ्क"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-04",
+   "title": {
+    "en": "Rational Number",
+    "ne": "आनुपातिक सङ्ख्याहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-05",
+   "title": {
+    "en": "Fraction and Decimal",
+    "ne": "भिन्न र दशमलव"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-06",
+   "title": {
+    "en": "Ratio and Proportion",
+    "ne": "अनुपात र समानुपात"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-07",
+   "title": {
+    "en": "Profit and Loss",
+    "ne": "नाफा र नोक्सान"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-08",
+   "title": {
+    "en": "Unitary Method",
+    "ne": "ऐकिक नियम"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-09",
+   "title": {
+    "en": "Perimeter, Area and Volume",
+    "ne": "परिमिति, क्षेत्रफल र आयतन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-10",
+   "title": {
+    "en": "Indices",
+    "ne": "घाताङ्क"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-11",
+   "title": {
+    "en": "Algebraic Expression",
+    "ne": "बीजीय अभिव्यञ्जक"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-12",
+   "title": {
+    "en": "Equation, Inequality and Graph",
+    "ne": "समीकरण, असमानता र ग्राफ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-13",
+   "title": {
+    "en": "Lines and Angles",
+    "ne": "रेखा र कोणहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-14",
+   "title": {
+    "en": "Plane Figures",
+    "ne": "समतलीय आकृतिहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-15",
+   "title": {
+    "en": "Congruent Figures",
+    "ne": "अनुरूप आकृतिहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-16",
+   "title": {
+    "en": "Solid Objects",
+    "ne": "ठोस वस्तुहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-17",
+   "title": {
+    "en": "Coordinates",
+    "ne": "निर्देशाङ्कहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-18",
+   "title": {
+    "en": "Symmetry and Tessellation",
+    "ne": "सममिति र टेसेलेसन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-19",
+   "title": {
+    "en": "Transformation",
+    "ne": "स्थानान्तरण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-20",
+   "title": {
+    "en": "Bearing and Scale Drawing",
+    "ne": "दिशा स्थिति र स्केल ड्रइङ"
+   },
+   "topics": []
+  },
+  {
+   "id": "g7-maths-21",
+   "title": {
+    "en": "Presentation of Data",
+    "ne": "तथ्याङ्कको प्रस्तुतीकरण"
+   },
+   "topics": []
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+  "format": 1,
+  "id": "g1-nepali-11",
+  "chapterId": "g1-nepali-11",
+  "grade": 1,
+  "subject": "nepali",
+  "title": {"en": "Sounds that hold hands: म्या and च्या", "ne": "हात समाउने आवाज: म्या र च्या"},
+  "goal": {
+    "en": "Hear two sounds joined at the start of a word, as in च्याउ, and find how they are written.",
+    "ne": "शब्दको सुरुमा जोडिएका दुई आवाज (जस्तै च्याउ मा च्या) सुनेर चिन्ने र लेखिएको छान्ने।"
+  },
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "ne",
+  "lines": {
+    "which-start": {
+      "face": "curious",
+      "act": "Head tilted, listening for two sounds squeezed together. Rise at the end.",
+      "en": "How does this word start?",
+      "ne": "यो शब्द कसरी सुरु हुन्छ?"
+    }
+  },
+  "things": {
+    "cat": {"en": "Cat", "ne": "बिरालो", "describe": "One small striped cat, sitting, looking innocent."},
+    "mushroom": {"en": "Mushroom", "ne": "च्याउ", "describe": "One brown and white mushroom growing in grass."},
+    "mongoose": {"en": "Mongoose", "ne": "न्याउरी", "describe": "One slim brown mongoose with a pointed nose and long tail, seen from the side."},
+    "cap": {"en": "Cap", "ne": "क्याप", "describe": "One plain cloth cap with a peak at the front, no logo or letters."},
+    "sun": {"en": "Sun", "ne": "घाम", "describe": "One warm yellow sun just above a low hill, with soft rays. No face."},
+    "ear": {"en": "Ear", "ne": "कान", "describe": "One human ear, seen from the side, nothing else."},
+    "camera": {"en": "Camera", "ne": "क्यामेरा", "describe": "One small black camera with a round lens, seen from the front. No writing."},
+    "lotus": {"en": "Lotus", "ne": "कमल", "describe": "One open pink lotus flower on a round green leaf in water."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "cat", "count": 1}],
+      "say": [
+        {"face": "shy", "act": "A small, shivery cat’s call.", "all": "म्याउ! म्याउ!"},
+        {
+          "face": "warm",
+          "act": "Rubbing cold hands, breath making clouds.",
+          "en": "It is a cold morning. The cat is cold too.",
+          "ne": "बिहान जाडो छ। बिरालोलाई पनि जाडो भयो।"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Stamping feet to warm up, ready to go.",
+          "en": "Let’s go and find the sun!",
+          "ne": "सँगै घाम ताप्न जाऔँ!"
+        }
+      ]
+    },
+    {
+      "id": "sounds",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "text": {"all": "म + या", "silent": true},
+          "say": {
+            "face": "curious",
+            "act": "Two separate sounds with a gap, like two friends apart. Then quickly together as they meet.",
+            "all": "म। या। म्या!"
+          }
+        },
+        {
+          "thing": "cat",
+          "text": {"all": "म्या", "silent": true},
+          "say": {
+            "face": "curious",
+            "act": "Hooking two fingers together to show it. Leave time for the child to say it.",
+            "en": "Two sounds hold hands. Say it: myaa.",
+            "ne": "दुई आवाजले हात समाए। भन: म्या।"
+          }
+        },
+        {
+          "text": {"all": "म्या", "silent": true},
+          "say": {
+            "face": "hush",
+            "act": "Finger under the first letter, noticing that a piece is gone.",
+            "en": "Look! The first letter became a half.",
+            "ne": "हेर! पहिलो अक्षर आधा भयो।"
+          }
+        },
+        {
+          "thing": "mushroom",
+          "text": {"all": "च्या", "silent": true},
+          "say": {"face": "curious", "act": "First apart, then joined, then the whole word. Crisp and light.", "all": "च। या। च्या! च्याउ।"}
+        },
+        {
+          "thing": "mongoose",
+          "text": {"all": "न्या", "silent": true},
+          "say": {"face": "curious", "act": "First apart, then joined, then the whole word. Soft in the nose.", "all": "न। या। न्या! न्याउरी।"}
+        }
+      ]
+    },
+    {
+      "id": "trace-mya",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"act": "Two sounds in one quick step, like the start of a cat's call.", "all": "म्या"},
+      "say": [
+        {
+          "face": "warm",
+          "act": "Slow, from the half letter across to its friend.",
+          "en": "Trace the half letter and its friend.",
+          "ne": "आधा अक्षर र उसको साथी पछ्याऊ।"
+        }
+      ]
+    },
+    {
+      "id": "cap",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "cap", "count": 1}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Pulling it gently down over cold ears.",
+          "en": "Your ears look cold. Put this on.",
+          "ne": "कानमा जाडो भयो होला। यो लगाऊ।"
+        },
+        {"face": "glad", "act": "Slow enough to hear both joined sounds at the start.", "all": "क्याप। क्याप।", "hidden": true}
+      ],
+      "ask": "which-start",
+      "options": [
+        {
+          "id": "kaa",
+          "text": {"act": "Long and open, like a crow on a roof.", "all": "का"},
+          "reply": {
+            "face": "curious",
+            "act": "Open and plain first. Then squeeze in the second sound, showing two hooked fingers.",
+            "all": "का, काग। क्या, क्याप।"
+          }
+        },
+        {
+          "id": "kya",
+          "text": {"act": "Two sounds in one quick step, starting at the back of the mouth.", "all": "क्या"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Apart, then joined, then a tug on the peak of the cap.", "all": "क। या। क्या, क्याप!"}
+        },
+        {
+          "id": "mya",
+          "text": {"act": "Two sounds in one quick step, like the start of a cat's call.", "all": "म्या"},
+          "reply": {"face": "curious", "act": "Lips closed first, then a tap at the back of the mouth.", "all": "म्या, म्याउ। क्या, क्याप।"}
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "type": "match",
+      "help": "together",
+      "say": [
+        {
+          "face": "warm",
+          "act": "Strolling on, pointing things out along the path.",
+          "en": "Look what we met on our walk.",
+          "ne": "हिँड्दा के-के भेटियो, हेर।"
+        },
+        {"face": "warm", "act": "Pointing at each one, a clear pause after each word.", "all": "च्याउ। म्याउ। न्याउरी।", "hidden": true},
+        {
+          "face": "hush",
+          "act": "Holding a friend back gently, hands behind the back.",
+          "en": "We only look at mushrooms. We don’t touch.",
+          "ne": "च्याउ हेर्ने मात्र, छुने होइन।"
+        }
+      ],
+      "ask": {
+        "face": "glad",
+        "act": "Drawing a line in the air from one to the other.",
+        "en": "Join each picture to its first sound.",
+        "ne": "हरेक चित्रलाई उसको सुरुको आवाजसँग जोड।"
+      },
+      "pairs": [
+        {"id": "mushroom", "a": {"thing": "mushroom"}, "b": {"text": {"act": "Two sounds in one quick step, light and sticky.", "all": "च्या"}}},
+        {"id": "cat", "a": {"thing": "cat"}, "b": {"text": {"act": "Two sounds in one quick step, like the start of a cat's call.", "all": "म्या"}}},
+        {"id": "mongoose", "a": {"thing": "mongoose"}, "b": {"text": {"act": "Two sounds in one quick step, soft in the nose.", "all": "न्या"}}}
+      ],
+      "reply": {
+        "face": "curious",
+        "act": "Slowly once more, leaning on the start of each word, the cat’s call extra catlike.",
+        "all": "च्या, च्याउ। म्या, म्याउ। न्या, न्याउरी।"
+      }
+    },
+    {
+      "id": "warm-sun",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "sun", "count": 1}],
+      "say": [
+        "alone",
+        {
+          "face": "glad",
+          "act": "Sun on the face, shoulders dropping at last.",
+          "en": "Here is the sun! How does it feel?",
+          "ne": "घाम आयो! कस्तो लाग्छ?"
+        },
+        {"face": "warm", "act": "A long, comfortable sigh, but natural at the start.", "all": "न्यानो।", "hidden": true}
+      ],
+      "ask": "which-start",
+      "options": [
+        {
+          "id": "naa",
+          "text": {"act": "Lips open, plain and long, nothing squeezed in.", "all": "ना"},
+          "reply": {"face": "curious", "act": "Plain and open first, then with the second sound squeezed in.", "all": "ना, नासपाती। न्या, न्यानो।"}
+        },
+        {
+          "id": "mya",
+          "text": {"act": "Two sounds in one quick step, like the start of a cat's call.", "all": "म्या"},
+          "reply": {"face": "curious", "act": "Lips closed first, then lips open.", "all": "म्या, म्याउ। न्या, न्यानो।"}
+        },
+        {
+          "id": "nya",
+          "text": {"act": "Two sounds in one quick step, soft in the nose.", "all": "न्या"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Arms spread wide in the sunshine.", "all": "न्या, न्यानो!"}
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"text": {"all": "क्या"}}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Naming four pictures, the same weight on each, giving nothing away.",
+          "all": "कान। च्याउ। क्यामेरा। कमल।",
+          "hidden": true
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Finger on the joined letters, then along the row.",
+        "en": "Which picture starts like this?",
+        "ne": "कुन चित्र यसरी सुरु हुन्छ?"
+      },
+      "options": [
+        {
+          "id": "ear",
+          "thing": "ear",
+          "reply": {"face": "curious", "act": "Plain and open, then with the second sound squeezed in.", "all": "का, कान। क्या, क्याप।"}
+        },
+        {
+          "id": "mushroom",
+          "thing": "mushroom",
+          "reply": {"face": "curious", "act": "Both are joined. One starts at the front of the mouth, one at the back.", "all": "च्या, च्याउ। क्या, क्याप।"}
+        },
+        {
+          "id": "camera",
+          "thing": "camera",
+          "right": true,
+          "reply": {"face": "glad", "act": "Click! A picture of the sunny cat.", "all": "क्या, क्यामेरा!"}
+        },
+        {
+          "id": "lotus",
+          "thing": "lotus",
+          "reply": {"face": "curious", "act": "Short and quick, then two sounds joined.", "all": "क, कमल। क्या, क्याप।"}
+        }
+      ]
+    },
+    {
+      "id": "grip",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "by": "friend",
+          "face": "warm",
+          "act": "Arm out, feet sliding a little on wet grass.",
+          "en": "The path is slippery. Hold my hand!",
+          "ne": "बाटो चिप्लो छ। मेरो हात समाऊ!"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "The snug sound of a hand gripped tight. Quick, both joined sounds clear.",
+          "all": "च्याप्प!",
+          "hidden": true
+        }
+      ],
+      "ask": "which-start",
+      "options": [
+        {
+          "id": "chaa",
+          "text": {"act": "Plain and open, nothing squeezed in.", "all": "चा"},
+          "reply": {"face": "curious", "act": "Plain and open first, then with the second sound squeezed in.", "all": "चा, चामल। च्या, च्याप्प।"}
+        },
+        {
+          "id": "chya",
+          "text": {"act": "Two sounds in one quick step, light and sticky.", "all": "च्या"},
+          "right": true,
+          "reply": {"face": "glad", "act": "A firm, happy squeeze of the hand.", "all": "च्या, च्याप्प!"}
+        },
+        {
+          "id": "nya",
+          "text": {"act": "Two sounds in one quick step, soft in the nose.", "all": "न्या"},
+          "reply": {"face": "curious", "act": "Soft in the nose, then crisp and sticky.", "all": "न्या, न्यानो। च्या, च्याप्प।"}
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [{"thing": "cat", "count": 1}, {"thing": "sun", "count": 1}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Whispering fondly over a stretched-out, sleepy cat.",
+          "en": "The cat is stretched out in the sun.",
+          "ne": "बिरालो घाममा पल्टियो।"
+        },
+        {"face": "warm", "act": "A slow, contented cat, warm right through.", "all": "म्याउ..."},
+        {"face": "warm", "act": "Holding out a hand to the child.", "en": "Hold someone’s hand. Say this together.", "ne": "कसैको हात समाऊ। सँगै भन।"},
+        {"face": "glad", "act": "Swinging joined hands, one swing for each.", "all": "म्या! च्या! न्या!"},
+        {
+          "face": "curious",
+          "act": "Cheek against a sunny wall. Leave time to answer.",
+          "en": "What feels warm near you?",
+          "ne": "तिम्रो वरपर के-के न्यानो छ?"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: two sounds can join at the start of a word. In writing, the first letter loses a part and leans on the next one: म and या make म्या.",
+      "ne": "एउटै कुरा: शब्दको सुरुमा दुई आवाज जोडिन सक्छन्। लेख्दा पहिलो अक्षर आधा हुन्छ र अर्कोसँग जोडिन्छ: म र या मिलेर म्या।"
+    },
+    "tryIt": {
+      "en": "Say two words, such as चामल and च्याउ. The child holds up one finger for a plain start and hooks two fingers together for a joined start. Teach the child never to touch or eat a wild mushroom.",
+      "ne": "चामल र च्याउ जस्ता दुई शब्द भन्नुहोस्। सुरुमा जोडिएको आवाज सुने दुई औँला अँकुसे पार्न लगाउनुहोस्, नत्र एउटा औँला उठाउन। जङ्गली च्याउ छुन र खान हुँदैन भनी सिकाउनुहोस्।"
+    }
+  },
+  "notes": [
+    "Table 21, theme 15 (Our immediate world): hear and say joined consonants, from half क to half क्ष, at the start of a word; know their sound and written form; say and write nasal vowels; first and last sounds. Taken here: a half letter joined to या, with क, च, न, म, all taught earlier.",
+    "Next lessons: other joined starts (स्याउ, प्याज, त्यो); joined letters in the middle (बत्ती, पात्लो); क्ष, त्र, ज्ञ; आँ and औँ; weather and clothes; asking and answering about what is around us.",
+    "Letters from the curriculum’s themes that lessons 01 to 11 have not yet taught: ई, ऊ, ऋ, ऐ, औ, अं, अः; घ, ङ; ज, झ, ञ; ठ, ड, ढ, ण; थ, द, ध; प, फ, ब, भ, य; व, स, ह; क्ष, त्र, ज्ञ. The Next lessons lists say where each belongs.",
+    "य is met here only inside या. It still needs its own lesson.",
+    "The cat picture is matched by its call, म्याउ, not by the word बिरालो. The voice says so just before.",
+    "च्याप्प is a sound word for gripping. It has no picture, so the child answers by ear. चामल is only heard.",
+    "New in the checks: न्यानो, क्यामेरा, च्याप्प."
+  ]
+}

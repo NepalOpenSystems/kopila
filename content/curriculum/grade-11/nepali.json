@@ -1,0 +1,108 @@
+{
+ "grade": 11,
+ "subject": "nepali",
+ "title": {
+  "en": "Nepali",
+  "ne": "नेपाली"
+ },
+ "status": "check",
+ "source": "Class 11 Nepali notes (education website), https://www.enotesnepal.com/neb-notes/class-11-nepali-notes/",
+ "chapters": [
+  {
+   "id": "g11-nepali-01",
+   "title": {
+    "en": "Brave ancestors",
+    "ne": "वीर पुर्खा"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-nepali-02",
+   "title": {
+    "en": "Love of the village",
+    "ne": "गाउँको माया"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-nepali-03",
+   "title": {
+    "en": "A new journey of culture",
+    "ne": "संस्कृतिको नयाँ यात्रा"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-nepali-04",
+   "title": {
+    "en": "Yogmaya",
+    "ne": "योगमाया"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-nepali-05",
+   "title": {
+    "en": "A letter to a friend",
+    "ne": "साथीलाई चिठी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-nepali-06",
+   "title": {
+    "en": "Will it come back?",
+    "ne": "त्यो फेरि फर्कला ?"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-nepali-07",
+   "title": {
+    "en": "Prospects and dimensions of ecotourism",
+    "ne": "पर्यापर्यटनका सम्भावना र आयाम"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-nepali-08",
+   "title": {
+    "en": "Here comes the latest news",
+    "ne": "लौ आयो ताजा खबर"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-nepali-09",
+   "title": {
+    "en": "A story of success",
+    "ne": "सफलताको कथा"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-nepali-10",
+   "title": {
+    "en": "A day at the farm school",
+    "ne": "कृषिशालामा एक दिन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-nepali-11",
+   "title": {
+    "en": "A visit to Rara",
+    "ne": "रारा भ्रमण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g11-nepali-12",
+   "title": {
+    "en": "Water resources and energy",
+    "ne": "जलस्रोत र ऊर्जा"
+   },
+   "topics": []
+  }
+ ]
+}

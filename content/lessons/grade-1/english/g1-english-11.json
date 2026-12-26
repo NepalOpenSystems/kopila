@@ -1,0 +1,486 @@
+{
+  "format": 1,
+  "id": "g1-english-11",
+  "chapterId": "g1-english-11",
+  "topics": [
+    "g1-english-11-01",
+    "g1-english-11-03"
+  ],
+  "grade": 1,
+  "subject": "english",
+  "title": {
+    "en": "Shadows on the wall",
+    "ne": "भित्तामा कसको छाया?"
+  },
+  "goal": {
+    "en": "Know a tiger, an elephant, a monkey and a bird by their English names.",
+    "ne": "बाघ, हात्ती, बाँदर र चराको अङ्ग्रेजी नाम सुनेर चिन्ने र भन्ने।"
+  },
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "teaches": "en",
+  "things": {
+    "tiger-shadow": {
+      "en": "Tiger shadow",
+      "ne": "बाघको छाया",
+      "describe": "A paper-puppet shadow on a plain, softly lit wall: a tiger walking, seen from the side, with a long thick tail, round ears, heavy paws and white cut-out stripes. Solid black, nothing else, no writing."
+    },
+    "tiger": {
+      "en": "Tiger",
+      "ne": "बाघ",
+      "describe": "One orange tiger with bold black stripes, walking, seen from the side, mouth a little open. Strong, not frightening."
+    },
+    "elephant": {
+      "en": "Elephant",
+      "ne": "हात्ती",
+      "describe": "One grey elephant with a long raised trunk, big ears and short tusks, seen from the side."
+    },
+    "monkey": {
+      "en": "Monkey",
+      "ne": "बाँदर",
+      "describe": "One brown monkey hanging by one arm from a branch, with a long curled tail, looking cheeky."
+    },
+    "bird": {
+      "en": "Bird",
+      "ne": "चरा",
+      "describe": "One small bird flying, wings spread, seen from the side. A plain brown and blue bird, not a parrot or a hen."
+    },
+    "bird-shadow": {
+      "en": "Bird shadow",
+      "ne": "चराको छाया",
+      "describe": "A paper-puppet shadow on a plain, softly lit wall: a small bird flying, seen from the side, with both wings spread. Solid black, nothing else, no writing."
+    },
+    "elephant-shadow": {
+      "en": "Elephant shadow",
+      "ne": "हात्तीको छाया",
+      "describe": "A paper-puppet shadow on a plain, softly lit wall: an elephant seen from the side, with a long raised trunk and a big ear. Solid black, nothing else, no writing."
+    },
+    "monkey-shadow": {
+      "en": "Monkey shadow",
+      "ne": "बाँदरको छाया",
+      "describe": "A paper-puppet shadow on a plain, softly lit wall: a monkey hanging by one arm from a branch, with a long curled tail. Solid black, nothing else, no writing."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [
+        {
+          "thing": "tiger-shadow"
+        }
+      ],
+      "say": [
+        {
+          "face": "urgent",
+          "act": "Grabbing a friend’s sleeve. Frightened for fun.",
+          "en": "Eek! What is that on the wall?",
+          "ne": "आम्मै! भित्तामा त्यो के हो?"
+        },
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "A big silly roar that breaks into giggles.",
+          "all": "Roar! I’m a tiger!"
+        },
+        {
+          "face": "glad",
+          "act": "Relieved, laughing, seeing how it is done.",
+          "en": "Ha! It’s {friend} with a torch and paper!",
+          "ne": "ए, {friend} पो! टर्च र कागजको खेल रहेछ!"
+        }
+      ]
+    },
+    {
+      "id": "animals",
+      "type": "example",
+      "help": "show",
+      "say": [
+        {
+          "face": "curious",
+          "act": "Turning over the coloured paper animals, one by one.",
+          "en": "Look at the paper animals. Listen!",
+          "ne": "कागजका जनावर र चरा हेर। नाम सुन!"
+        }
+      ],
+      "lines": [
+        {
+          "thing": "tiger",
+          "say": {
+            "face": "hush",
+            "act": "Low and slow, a creeping cat in it. Lean on \"tiger\".",
+            "all": "This is a tiger."
+          }
+        },
+        {
+          "thing": "elephant",
+          "say": {
+            "face": "glad",
+            "act": "Big, round and heavy. Lean on \"elephant\".",
+            "all": "This is an elephant."
+          }
+        },
+        {
+          "thing": "monkey",
+          "say": {
+            "face": "glad",
+            "act": "Quick and cheeky. Lean on \"monkey\".",
+            "all": "This is a monkey."
+          }
+        },
+        {
+          "thing": "bird",
+          "say": {
+            "face": "warm",
+            "act": "Light, going up at the end. Lean on \"bird\".",
+            "all": "This is a bird."
+          }
+        }
+      ]
+    },
+    {
+      "id": "be-animals",
+      "type": "do",
+      "help": "together",
+      "show": [
+        {
+          "thing": "tiger"
+        },
+        {
+          "thing": "elephant"
+        },
+        {
+          "thing": "monkey"
+        },
+        {
+          "thing": "bird"
+        }
+      ],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Up on the toes, clearing some space.",
+          "en": "Let’s be animals! Say it, and move.",
+          "ne": "अब हामी पनि बनौँ! भन, अनि नक्कल गर।"
+        },
+        {
+          "face": "hush",
+          "act": "Creeping, a gap for the child to repeat.",
+          "all": "A tiger!"
+        },
+        {
+          "face": "hush",
+          "act": "A growl hiding in it.",
+          "en": "Show your claws. Roar!",
+          "ne": "पन्जा देखाऊ। अनि गर्ज!"
+        },
+        {
+          "face": "glad",
+          "act": "Slow and heavy, a gap for the child to repeat.",
+          "all": "An elephant!"
+        },
+        {
+          "face": "warm",
+          "act": "Swaying from side to side.",
+          "en": "Swing your arm like a trunk.",
+          "ne": "हातलाई सुँडजस्तो हल्लाऊ।"
+        },
+        {
+          "face": "glad",
+          "act": "Chattering, a gap for the child to repeat.",
+          "all": "A monkey!"
+        },
+        {
+          "face": "glad",
+          "act": "Scratching away and laughing.",
+          "en": "Scratch your head!",
+          "ne": "टाउको कन्याएजस्तो गर!"
+        },
+        {
+          "face": "warm",
+          "act": "Floating, a gap for the child to repeat.",
+          "all": "A bird!"
+        },
+        {
+          "face": "warm",
+          "act": "Arms wide, gliding round the room.",
+          "en": "Open your arms and fly.",
+          "ne": "हात फैलाएर उडेजस्तो गर।"
+        }
+      ]
+    },
+    {
+      "id": "elephant",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "hush",
+          "act": "Lights down. Whispering in the dark.",
+          "en": "Now only the shadows! Touch the right one.",
+          "ne": "अब छाया मात्र! मिल्ने छाया छोऊ।"
+        }
+      ],
+      "ask": {
+        "by": "friend",
+        "face": "glad",
+        "act": "From behind the torch, slow and important. Lean on \"elephant\".",
+        "all": "It’s an elephant!"
+      },
+      "options": [
+        {
+          "id": "bird-shadow",
+          "thing": "bird-shadow",
+          "reply": {
+            "face": "warm",
+            "act": "Following it with a finger across the wall.",
+            "en": "This one has wings. An elephant has a trunk.",
+            "ne": "यसका त पखेटा छन्। हात्तीको त सुँड हुन्छ।"
+          }
+        },
+        {
+          "id": "elephant-shadow",
+          "thing": "elephant-shadow",
+          "right": true,
+          "reply": {
+            "face": "glad",
+            "act": "Swinging an arm like a trunk.",
+            "en": "Yes! Look at that long trunk.",
+            "ne": "हो! त्यो लामो सुँड हेर।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "whose",
+      "type": "match",
+      "help": "together",
+      "ask": {
+        "face": "curious",
+        "act": "Colour animals in one hand, pointing at the wall with the other.",
+        "en": "Whose shadow is this? Put them together.",
+        "ne": "कसको छाया कुन हो? जोडा मिलाऊ।"
+      },
+      "pairs": [
+        {
+          "id": "tiger",
+          "a": {
+            "thing": "tiger",
+            "text": {
+              "face": "hush",
+              "act": "Just the name, low and soft.",
+              "all": "a tiger"
+            }
+          },
+          "b": {
+            "thing": "tiger-shadow"
+          }
+        },
+        {
+          "id": "monkey",
+          "a": {
+            "thing": "monkey",
+            "text": {
+              "face": "glad",
+              "act": "Just the name, quick and cheeky.",
+              "all": "a monkey"
+            }
+          },
+          "b": {
+            "thing": "monkey-shadow"
+          }
+        },
+        {
+          "id": "bird",
+          "a": {
+            "thing": "bird",
+            "text": {
+              "face": "warm",
+              "act": "Just the name, light as a feather.",
+              "all": "a bird"
+            }
+          },
+          "b": {
+            "thing": "bird-shadow"
+          }
+        }
+      ],
+      "reply": {
+        "face": "curious",
+        "act": "Nose almost on the wall, looking for clues.",
+        "en": "Look for wings, tails and paws. What fits?",
+        "ne": "पखेटा, पुच्छर, पन्जा हेर। कुन मिल्छ?"
+      }
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        "alone"
+      ],
+      "ask": {
+        "by": "friend",
+        "face": "curious",
+        "act": "Three shadows at once; keeping very still behind the torch. No hint in the voice.",
+        "all": "Where is the monkey?"
+      },
+      "options": [
+        {
+          "id": "tiger-shadow",
+          "thing": "tiger-shadow",
+          "reply": {
+            "face": "hush",
+            "act": "Backing away from it on tiptoe.",
+            "en": "That is a tiger, with stripes. Find the monkey.",
+            "ne": "त्यो त पाटे बाघ हो। बाँदर खोज।"
+          }
+        },
+        {
+          "id": "monkey-shadow",
+          "thing": "monkey-shadow",
+          "right": true
+        },
+        {
+          "id": "bird-shadow",
+          "thing": "bird-shadow",
+          "reply": {
+            "face": "warm",
+            "act": "Watching it glide past.",
+            "en": "That is a bird, with wings. Find the monkey.",
+            "ne": "त्यो त चरा हो। बाँदर खोज।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "ask": {
+        "by": "friend",
+        "face": "glad",
+        "act": "The torch wobbles, something new appears. No hint in the voice.",
+        "all": "Look! It’s a bird!"
+      },
+      "options": [
+        {
+          "id": "bird-shadow",
+          "thing": "bird-shadow",
+          "right": true
+        },
+        {
+          "id": "monkey-shadow",
+          "thing": "monkey-shadow",
+          "reply": {
+            "face": "warm",
+            "act": "Swinging on a pretend branch for a second.",
+            "en": "That is a monkey on a branch. Find the bird.",
+            "ne": "त्यो त हाँगामा झुन्डिएको बाँदर हो। चरा खोज।"
+          }
+        },
+        {
+          "id": "elephant-shadow",
+          "thing": "elephant-shadow",
+          "reply": {
+            "face": "shy",
+            "act": "Imagining an elephant trying to fly.",
+            "en": "That is an elephant. It can’t fly! Find the bird.",
+            "ne": "त्यो त हात्ती हो। ऊ उड्दैन! चरा खोज।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "ask": {
+        "face": "urgent",
+        "act": "Hiding behind the listener, thrilled. No growl, so nothing is given away.",
+        "all": "Oh no! It’s a tiger!"
+      },
+      "options": [
+        {
+          "id": "elephant-shadow",
+          "thing": "elephant-shadow",
+          "reply": {
+            "face": "warm",
+            "act": "Patting the big friendly shape on the wall.",
+            "en": "That is an elephant, with a trunk. Find the tiger.",
+            "ne": "त्यो त सुँड भएको हात्ती हो। बाघ खोज।"
+          }
+        },
+        {
+          "id": "monkey-shadow",
+          "thing": "monkey-shadow",
+          "reply": {
+            "face": "warm",
+            "act": "Waving at it, not scared at all.",
+            "en": "That is a monkey, with a curly tail. Find the tiger.",
+            "ne": "त्यो त पुच्छर बटारेको बाँदर हो। बाघ खोज।"
+          }
+        },
+        {
+          "id": "tiger-shadow",
+          "thing": "tiger-shadow",
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "thing": "bird-shadow",
+      "groups": [
+        1
+      ],
+      "say": [
+        {
+          "face": "hush",
+          "act": "Click. Dark. A tiny laugh of relief.",
+          "en": "Click! The torch is off. Bye, tiger!",
+          "ne": "टर्च निभ्यो! बाघ पनि हरायो!"
+        },
+        {
+          "face": "curious",
+          "act": "Holding both hands up to the light from the window.",
+          "en": "Your turn. Cross your thumbs. Flap your hands.",
+          "ne": "अब तिमी। बुढी औँला जोडेर हात फटफटाऊ।"
+        },
+        {
+          "face": "warm",
+          "act": "Following something small across the wall.",
+          "en": "Do it in the sun. Look at the shadow!",
+          "ne": "घाममा गर। भुइँमा छाया हेर!"
+        },
+        {
+          "face": "glad",
+          "act": "Soft wonder: hands have turned into wings.",
+          "all": "It’s a bird!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "Four animal words: tiger, elephant, monkey, bird. Finding the shadow by ear shows that the child knows the word, not just the picture.",
+      "ne": "चार वटा अङ्ग्रेजी शब्द: tiger (बाघ), elephant (हात्ती), monkey (बाँदर), bird (चरा)। नाम सुनेर छाया चिने बच्चाले शब्द नै बुझेको थाहा हुन्छ।"
+    },
+    "tryIt": {
+      "en": "Make hand or paper shadows in sunlight or with a torch, and ask “What is it?” Answer “It’s a bird.” Don’t use a candle or lamp flame, and don’t shine the torch in anyone’s eyes or look at the sun.",
+      "ne": "घाममा वा टर्चको उज्यालोमा हात वा कागजको छाया बनाएर “What is it?” भनी सोध्नुहोस्। जवाफ: “It’s a bird.” मैनबत्ती वा टुकी नबाल्नुहोस्। टर्च आँखामा नपार्नुहोस्, घामतिर नहेर्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Nepali wording is a draft and needs a fluent check.",
+    "Next lessons: the cock and other farm animals; birds in the tree; on, in and under with animals; big and small (This is a big elephant); my pet.",
+    "The four shadows must be easy to tell apart. The tiger puppet has cut-out stripes so it is not taken for a cat.",
+    "Shadows on the ground outdoors are clearest in the morning or afternoon, when the sun is lower."
+  ]
+}

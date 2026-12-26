@@ -1,0 +1,410 @@
+{
+  "format": 1,
+  "id": "g1-serofero-05",
+  "chapterId": "g1-serofero-05",
+  "topics": ["g1-serofero-05-01"],
+  "grade": 1,
+  "subject": "serofero",
+  "title": {"en": "The stone that walked", "ne": "हिँड्ने ढुङ्गा"},
+  "goal": {"en": "Tell living things from non-living things: living things grow.", "ne": "सजीव र निर्जीव छुट्याउने: सजीव बढ्छन्।"},
+  "minutes": 5,
+  "listStatus": "official",
+  "review": "draft",
+  "lines": {
+    "which-living": {
+      "face": "curious",
+      "act": "Detective voice, eyes going from one to the next; no hint.",
+      "en": "Which one is living?",
+      "ne": "यीमध्ये सजीव कुन हो?"
+    }
+  },
+  "things": {
+    "stone": {"en": "Stone", "ne": "ढुङ्गा", "describe": "One smooth, round, brown stone."},
+    "snail-shell": {
+      "en": "Snail hidden in its shell",
+      "ne": "खोलभित्र लुकेको शङ्खेकिरो",
+      "describe": "The same round brown shell as the snail picture, with the snail fully hidden inside. Seen from above, about the size and colour of the stone, so it is easily taken for one."
+    },
+    "snail": {"en": "Snail", "ne": "शङ्खेकिरो", "describe": "One small brown snail with a round shell, smiling, seen from the side."},
+    "toy-car": {"en": "Toy car", "ne": "खेलौना गाडी", "describe": "One small bright toy car, seen from the side. No letters."},
+    "bean-plant": {"en": "Bean plant", "ne": "सिमीको बोट", "describe": "One young green bean plant growing up a thin stick, rooted in soil."},
+    "ball": {"en": "Ball", "ne": "बल", "describe": "One child's ball, two bright colours, no words or letters on it."},
+    "goat": {"en": "Goat", "ne": "बाख्रा", "describe": "One friendly brown and white goat, standing, seen from the side."},
+    "water-pot": {"en": "Water pot", "ne": "गाग्री", "describe": "One round copper water pot with a narrow neck."},
+    "minibus": {
+      "en": "Small bus",
+      "ne": "सानो बस",
+      "describe": "A small, bright passenger bus seen from the side, door open. The windows are dark, so nobody inside can be seen. A clear plain space on its side for a numeral label. No writing."
+    },
+    "ant": {"en": "Ant", "ne": "कमिला", "describe": "One friendly black ant, drawn large, from the side."},
+    "tree": {"en": "Tree", "ne": "रुख", "describe": "One big leafy tree with a thick trunk, rooted in the ground."},
+    "kettle": {"en": "Kettle", "ne": "किट्ली", "describe": "One dented metal tea kettle with a spout and handle."},
+    "doll": {"en": "Doll", "ne": "पुतली", "describe": "One home-made cloth doll with button eyes and a stitched smile, sitting limp, with visible seams."}
+  },
+  "steps": [
+    {
+      "id": "stones",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "stone", "count": 2}, {"thing": "snail-shell"}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Holding out cupped hands, very proud of the treasure.",
+          "en": "Look! I found three round stones!",
+          "ne": "हेर! मैले तीन वटा गोलो ढुङ्गा भेटेँ!"
+        },
+        {"face": "urgent", "act": "A sharp little gasp, pointing.", "en": "Wait! That one just moved!", "ne": "पर्ख! यो त भर्खरै हल्लियो!"},
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "All the sureness gone; half thrilled, half nervous.",
+          "en": "Can a stone walk?",
+          "ne": "ढुङ्गा पनि हिँड्छ र?"
+        }
+      ]
+    },
+    {
+      "id": "snail",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "snail"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "A burst of laughter as the little head pokes out.",
+          "en": "It’s not a stone. It’s a snail!",
+          "ne": "ढुङ्गा त होइन, शङ्खेकिरो पो रहेछ!"
+        },
+        {
+          "face": "hush",
+          "act": "Whispering so it will not hide again. Clear on grows.",
+          "en": "It eats leaves. It grows bigger.",
+          "ne": "यसले पात खान्छ। अनि बढ्छ।"
+        },
+        {"face": "warm", "act": "Sharing one important new word, slow and clear on living.", "en": "The snail is living.", "ne": "शङ्खेकिरो सजीव हो।"}
+      ]
+    },
+    {
+      "id": "stone",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "stone"}],
+      "say": [
+        {
+          "face": "curious",
+          "act": "Offering the stone a leaf, waiting, then shrugging.",
+          "en": "This stone eats nothing. It never grows.",
+          "ne": "यो ढुङ्गाले केही खाँदैन। बढ्दैन पनि।"
+        },
+        {"face": "warm", "act": "Knocking gently on the stone; clear on not living.", "en": "The stone is not living.", "ne": "ढुङ्गा निर्जीव हो।"}
+      ]
+    },
+    {
+      "id": "car",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "toy-car"}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Making engine noises and sending it across the floor; sure of winning.",
+          "en": "Vroom! My car moves too!",
+          "ne": "भुम्म! मेरो गाडी पनि त गुड्छ!"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Chin on hand, watching it roll to a stop.",
+        "en": "Is the car living, or not living?",
+        "ne": "गाडी सजीव हो कि निर्जीव?"
+      },
+      "options": [
+        {
+          "id": "living",
+          "thing": "snail",
+          "text": {"face": "warm", "act": "Naming one group: lively, with a spring in it.", "en": "Living, like the snail", "ne": "सजीव, शङ्खेकिराजस्तै"},
+          "reply": {
+            "face": "curious",
+            "act": "Pretending to feed the car a leaf, giggling.",
+            "en": "It moves when pushed. But does it grow?",
+            "ne": "धकेल्दा गुड्छ। तर गाडी बढ्छ र?"
+          }
+        },
+        {
+          "id": "not-living",
+          "thing": "stone",
+          "text": {"face": "warm", "act": "Naming one group: flat and still, like a stone.", "en": "Not living, like the stone", "ne": "निर्जीव, ढुङ्गाजस्तै"},
+          "right": true,
+          "reply": {
+            "by": "friend",
+            "face": "shy",
+            "act": "Caught out, grinning.",
+            "en": "True. My car stays small forever.",
+            "ne": "हो त। मेरो गाडी सधैँ सानै रहन्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "help": "together",
+      "show": [{"thing": "bean-plant"}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Crouching by the plant, fond of it, as if letting out its secret.",
+          "en": "This bean can’t walk. But it needs water and grows.",
+          "ne": "यो सिमी हिँड्दैन। तर यसलाई पानी चाहिन्छ। यो बढ्छ।"
+        },
+        {"face": "glad", "act": "A small discovery, bright on living.", "en": "So plants are living too!", "ne": "त्यसैले बोटबिरुवा पनि सजीव हुन्!"}
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Setting out two places on the ground and handing over the job.",
+        "en": "Living or not living? Put each in its place.",
+        "ne": "सजीव कि निर्जीव? मिल्ने ठाउँमा राख।"
+      },
+      "bins": [
+        {
+          "id": "living",
+          "thing": "snail",
+          "text": {"face": "warm", "act": "Naming one group: lively, with a spring in it.", "en": "Living, like the snail", "ne": "सजीव, शङ्खेकिराजस्तै"}
+        },
+        {
+          "id": "not-living",
+          "thing": "stone",
+          "text": {"face": "warm", "act": "Naming one group: flat and still, like a stone.", "en": "Not living, like the stone", "ne": "निर्जीव, ढुङ्गाजस्तै"}
+        }
+      ],
+      "items": [
+        {
+          "id": "ball",
+          "thing": "ball",
+          "text": {"face": "warm", "act": "Naming one card: round and bouncy.", "en": "Ball", "ne": "बल"},
+          "bin": "not-living"
+        },
+        {
+          "id": "goat",
+          "thing": "goat",
+          "text": {"face": "warm", "act": "Naming one card: a hint of a bleat.", "en": "Goat", "ne": "बाख्रो"},
+          "bin": "living"
+        },
+        {
+          "id": "bean-plant",
+          "thing": "bean-plant",
+          "text": {"face": "warm", "act": "Naming one card: gentle, like touching a leaf.", "en": "Bean plant", "ne": "सिमीको बोट"},
+          "bin": "living"
+        },
+        {
+          "id": "water-pot",
+          "thing": "water-pot",
+          "text": {"face": "warm", "act": "Naming one card: hollow and round.", "en": "Water pot", "ne": "गाग्री"},
+          "bin": "not-living"
+        },
+        {
+          "id": "chick",
+          "thing": "chick",
+          "text": {"face": "warm", "act": "Naming one card: tiny and fluffy.", "en": "Chick", "ne": "चल्ला"},
+          "bin": "living"
+        }
+      ],
+      "reply": {
+        "face": "curious",
+        "act": "Measuring small, then tall, with the hands.",
+        "en": "Was it once tiny? Did it grow by itself?",
+        "ne": "यो पहिले सानो थियो? आफैँ बढ्यो?"
+      }
+    },
+    {
+      "id": "be-a-bean",
+      "type": "do",
+      "help": "together",
+      "say": [
+        {"face": "hush", "act": "Curling up small, almost no voice.", "en": "Be a tiny bean. Curl up small.", "ne": "सिमीको दाना बन। गुटमुटिएर बस।"},
+        {
+          "face": "glad",
+          "act": "Voice climbing higher and higher along with the arms.",
+          "en": "Now grow! Taller, taller!",
+          "ne": "अब बढ! अझ अग्लो, अझ अग्लो!"
+        },
+        {"face": "hush", "act": "Freezing at once, lips barely moving.", "en": "Now be a stone. Don’t move!", "ne": "अब ढुङ्गा बन। नहल्ली बस!"}
+      ]
+    },
+    {
+      "id": "alone-small",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": ["alone"],
+      "ask": "which-living",
+      "options": [
+        {
+          "id": "minibus",
+          "thing": "minibus",
+          "text": {"face": "warm", "act": "Naming one card: a big rumbling engine.", "en": "Bus", "ne": "बस"},
+          "reply": {
+            "face": "curious",
+            "act": "Looking up at the big bus, amused.",
+            "en": "It is big and it moves. But was it a baby bus?",
+            "ne": "ठूलो छ, गुड्छ पनि। तर बस बढेको हो र?"
+          }
+        },
+        {
+          "id": "ball",
+          "thing": "ball",
+          "text": {"face": "warm", "act": "Naming one card: round and bouncy.", "en": "Ball", "ne": "बल"},
+          "reply": {
+            "face": "warm",
+            "act": "Rolling it over to look for a mouth.",
+            "en": "We throw it, so it moves. It never eats.",
+            "ne": "हामी फ्याँक्छौँ, अनि गुड्छ। केही खाँदैन।"
+          }
+        },
+        {"id": "ant", "thing": "ant", "text": {"face": "warm", "act": "Naming one card: teeny and quick.", "en": "Ant", "ne": "कमिला"}, "right": true}
+      ]
+    },
+    {
+      "id": "alone-still",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "ask": "which-living",
+      "options": [
+        {
+          "id": "tree",
+          "thing": "tree",
+          "text": {"face": "warm", "act": "Naming one card: tall, with wind in it.", "en": "Tree", "ne": "रुख"},
+          "right": true,
+          "reply": {
+            "face": "glad",
+            "act": "Arms round the trunk, delighted.",
+            "en": "Yes! It grew from a small plant.",
+            "ne": "हो! सानो बिरुवाबाट यति ठूलो भएको।"
+          }
+        },
+        {
+          "id": "kettle",
+          "thing": "kettle",
+          "text": {"face": "warm", "act": "Naming one card: a light tinny sound.", "en": "Kettle", "ne": "किट्ली"},
+          "reply": {
+            "face": "curious",
+            "act": "Peering in under the lid.",
+            "en": "We pour water in. Does the kettle grow?",
+            "ne": "पानी त हाल्छौँ। तर किट्ली बढ्छ र?"
+          }
+        },
+        {
+          "id": "toy-car",
+          "thing": "toy-car",
+          "text": {"face": "warm", "act": "Naming one card: a tiny vroom.", "en": "Toy car", "ne": "खेलौना गाडी"},
+          "reply": {
+            "face": "warm",
+            "act": "Giving it one small push, then waiting for more.",
+            "en": "We push it. By itself, does it grow?",
+            "ne": "हामी धकेल्छौँ। तर आफैँ बढ्छ र?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone-doll",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "say": [
+        {
+          "face": "hush",
+          "act": "Turning the game round, a sly smile. Lean on not.",
+          "en": "Careful! Now find the one that is not living.",
+          "ne": "होस गर है! अब निर्जीव खोज्ने।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Clear and slow on not living, giving nothing away.",
+        "en": "Which one is not living?",
+        "ne": "यीमध्ये निर्जीव कुन हो?"
+      },
+      "options": [
+        {
+          "id": "goat",
+          "thing": "goat",
+          "text": {"face": "warm", "act": "Naming one card: a hint of a bleat.", "en": "Goat", "ne": "बाख्रो"},
+          "reply": {
+            "face": "warm",
+            "act": "Fondly, scratching it behind the ear.",
+            "en": "The goat eats grass. It was once a kid.",
+            "ne": "बाख्रो घाँस खान्छ। पहिले सानो पाठो थियो।"
+          }
+        },
+        {
+          "id": "doll",
+          "thing": "doll",
+          "text": {"face": "warm", "act": "Naming one card: soft and floppy.", "en": "Doll", "ne": "पुतली"},
+          "right": true,
+          "reply": {"face": "glad", "act": "Making the doll wave, playful.", "en": "It has eyes, but it never grows.", "ne": "आँखा त छन्, तर पुतली बढ्दैन।"}
+        },
+        {
+          "id": "bean-plant",
+          "thing": "bean-plant",
+          "text": {"face": "warm", "act": "Naming one card: gentle, like touching a leaf.", "en": "Bean plant", "ne": "सिमीको बोट"},
+          "reply": {
+            "face": "warm",
+            "act": "Showing with a hand how much taller it is today.",
+            "en": "It stays still. But it grows every day.",
+            "ne": "यो हिँड्दैन। तर दिनदिनै बढ्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [{"thing": "snail"}],
+      "say": [
+        {
+          "face": "hush",
+          "act": "Setting it down under a leaf, very gently.",
+          "en": "We put the snail back among the leaves.",
+          "ne": "शङ्खेकिरालाई पातमै राखिदियौँ।"
+        },
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Patting a pocket, laughing at the narrow escape.",
+          "en": "I nearly put it in my pocket!",
+          "ne": "झन्डै खल्तीमा हालेको!"
+        },
+        {
+          "face": "warm",
+          "act": "Nose almost at the ground, starting a quiet search.",
+          "en": "Go outside. Find something living.",
+          "ne": "बाहिर जाऊ। एउटा सजीव खोज।"
+        },
+        {"face": "hush", "act": "Gentle and careful, eyes only.", "en": "Don’t pick it up. Just look.", "ne": "नटिप है। हेर मात्र।"}
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: living things grow and need food and water. Many children think “if it moves, it is living”, so a car seems living and a tree does not. Growing is the better question.",
+      "ne": "एउटै कुरा: सजीव बढ्छन् र तिनलाई खानेकुरा र पानी चाहिन्छ। धेरै बच्चाले “जे चल्छ, त्यही सजीव” ठान्छन्। त्यसैले गाडी सजीव र रुख निर्जीव लाग्छ। “यो आफैँ बढ्छ?” भनेर सोध्नु राम्रो हुन्छ।"
+    },
+    "tryIt": {
+      "en": "Walk outside together and point at things in turn: “Does it grow?” Look at small animals without touching them, and wash hands with soap afterwards.",
+      "ne": "सँगै बाहिर घुम्नुहोस् र पालैपालो कुनै कुरा देखाएर सोध्नुहोस्: “यो बढ्छ?” साना जीव नछोई हेर्नुहोस्। फर्केपछि साबुनले हात धुनुहोस्।"
+    }
+  },
+  "notes": [
+    "Scope: Grade 1 outcomes for “Living things around us”: name features of living and non-living things and tell them apart.",
+    "Fact check: snails eat leaves, can hide fully in the shell, and the shell grows with them. Some snails carry germs, so the lesson never asks the child to pick one up.",
+    "Plants make their own food, so the lesson only says they need water and grow.",
+    "Hard cases such as seeds, eggs, fire, rivers and picked fruit are left out on purpose.",
+    "Check: शङ्खेकिरो or चिप्लेकिरो for a snail with a shell; local names differ.",
+    "Next lessons: trees, bushes and small plants; the parts of a plant: root, stem, leaf, flower and fruit."
+  ]
+}

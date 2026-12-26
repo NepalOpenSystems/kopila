@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lesson</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="%BAR%">
+<style>%CSS%</style>
+</head>
+<body>
+<main id="app" class="greet" data-screen="open">
+  <div id="bg" class="layer"></div>
+  <div id="sun" class="layer"></div>
+  <div id="dim" class="layer"></div>
+  <div id="sunny" class="layer"></div>
+  <div id="stage" class="layer">
+    <div id="glow"></div>
+    <svg id="pool" class="layer" aria-hidden="true"><defs><radialGradient id="pg" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#D88F3F"/><stop offset=".6" stop-color="#B8722F"/><stop offset="1" stop-color="#8F5A2C"/></radialGradient><radialGradient id="pr" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFE7A6"/><stop offset="1" stop-color="#F6C263"/></radialGradient></defs><ellipse id="pA0" fill="url(#pr)"/><ellipse id="pB0" fill="url(#pr)"/><ellipse id="pA" fill="url(#pg)"/><ellipse id="pB" fill="url(#pg)"/></svg>
+    <svg id="rope" class="layer" aria-hidden="true"><path id="ropeA"/><path id="ropeB"/></svg>
+    <div id="guide"></div>
+    <svg id="beam" class="layer" aria-hidden="true"><defs><linearGradient id="bm" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FFB84D" stop-opacity=".62"/><stop offset="1" stop-color="#E89A3A" stop-opacity=".06"/></linearGradient></defs><path id="beamP" fill="url(#bm)"/></svg>
+    <div id="dokoB" class="doko"></div>
+    <div id="items"></div>
+    <div id="dokoF" class="doko"><div id="dokoArt"></div><div id="tag" hidden></div><div id="pull"></div></div>
+    <canvas id="rain" class="layer" aria-hidden="true"></canvas>
+  </div>
+  <div id="wall"></div>
+  <header id="bar">
+    <button id="home" class="ib" type="button"></button>
+    <span class="grow"></span>
+    <button id="lang" class="ib wide" type="button"></button>
+    <button id="say" class="ib" type="button"></button>
+  </header>
+  <div id="hits"></div>
+  <p id="caption" aria-hidden="true"></p>
+  <div id="cards" class="away" role="group"></div>
+  <button id="dokoHit" type="button"></button>
+  <section id="open">
+    <h1><span lang="ne"></span><span lang="en"></span></h1>
+    <div class="langs"><button type="button" data-l="ne" lang="ne"></button><button type="button" data-l="en" lang="en"></button></div>
+    <div class="small"><button type="button" class="link" id="grownA"></button><button type="button" class="link" id="restart" hidden></button></div>
+    <p id="note"></p>
+  </section>
+  <section id="finish" hidden>
+    <div id="stones"></div>
+    <div class="small"><button type="button" id="again"></button><button type="button" class="link" id="grownB"></button></div>
+  </section>
+  <div id="fx" class="layer" aria-hidden="true"></div>
+  <p id="live" class="sr" aria-live="polite"></p>
+  <div id="panel" role="dialog" aria-modal="true" aria-labelledby="ph" hidden></div>
+</main>
+<script>window.BOOT = "%BOOT%";</script>
+<script>%JS%</script>
+</body>
+</html>

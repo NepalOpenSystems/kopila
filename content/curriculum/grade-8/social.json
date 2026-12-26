@@ -1,0 +1,478 @@
+{
+ "grade": 8,
+ "subject": "social",
+ "title": {
+  "en": "Social Studies and Human Values",
+  "ne": "सामाजिक अध्ययन तथा मानवमूल्य शिक्षा"
+ },
+ "status": "mirror",
+ "source": "Social Studies and Human Values, Grade 8, 2080 BS, https://media.edusanjal.com/u/grade-8-social-studies.pdf",
+ "chapters": [
+  {
+   "id": "g8-social-01",
+   "title": {
+    "en": "We and our society",
+    "ne": "हामी र हाम्रो समाज"
+   },
+   "topics": [
+    {
+     "id": "g8-social-01-01",
+     "title": {
+      "en": "Development and Nepal",
+      "ne": "विकास र नेपाल"
+     }
+    },
+    {
+     "id": "g8-social-01-02",
+     "title": {
+      "en": "Infrastructure for development",
+      "ne": "विकासका पूर्वाधार"
+     }
+    },
+    {
+     "id": "g8-social-01-03",
+     "title": {
+      "en": "The idea of a federal state",
+      "ne": "सङ्घीय राज्यको अवधारणा"
+     }
+    },
+    {
+     "id": "g8-social-01-04",
+     "title": {
+      "en": "Local, provincial and federal government",
+      "ne": "स्थानीय, प्रादेशिक र सङ्घीय सरकार"
+     }
+    },
+    {
+     "id": "g8-social-01-05",
+     "title": {
+      "en": "My province",
+      "ne": "मेरो प्रदेश"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g8-social-02",
+   "title": {
+    "en": "Our human values",
+    "ne": "हाम्रो मानव मूल्य मान्यता"
+   },
+   "topics": [
+    {
+     "id": "g8-social-02-01",
+     "title": {
+      "en": "Our ideal behaviour",
+      "ne": "हाम्रा आदर्श व्यवहार"
+     }
+    },
+    {
+     "id": "g8-social-02-02",
+     "title": {
+      "en": "Social traditions and practices in Nepal",
+      "ne": "नेपालमा प्रचलित सामाजिक परम्परा र प्रचलन"
+     }
+    },
+    {
+     "id": "g8-social-02-03",
+     "title": {
+      "en": "Ethnic traditions and customs in Nepal",
+      "ne": "नेपालमा जातिगत परम्परा र संस्कार"
+     }
+    },
+    {
+     "id": "g8-social-02-04",
+     "title": {
+      "en": "Our religious and cultural activities",
+      "ne": "हाम्रा धार्मिक एवम् सांस्कृतिक क्रियाकलाप"
+     }
+    },
+    {
+     "id": "g8-social-02-05",
+     "title": {
+      "en": "Unity in diversity",
+      "ne": "विविधतामा एकता"
+     }
+    },
+    {
+     "id": "g8-social-02-06",
+     "title": {
+      "en": "Social harmony, tolerance and unity in Nepal",
+      "ne": "नेपालमा सामाजिक सद्भाव, सहिष्णुता र एकता"
+     }
+    },
+    {
+     "id": "g8-social-02-07",
+     "title": {
+      "en": "National heritage of Nepal",
+      "ne": "नेपालका राष्ट्रिय सम्पदाहरू"
+     }
+    },
+    {
+     "id": "g8-social-02-08",
+     "title": {
+      "en": "International figures",
+      "ne": "अन्तर्राष्ट्रिय व्यक्तित्त्वहरू"
+     }
+    },
+    {
+     "id": "g8-social-02-09",
+     "title": {
+      "en": "Scouts and discipline",
+      "ne": "स्काउट र अनुशासन"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g8-social-03",
+   "title": {
+    "en": "Civic awareness, duties and rights",
+    "ne": "नागरिक चेतना, कर्तव्य र अधिकार"
+   },
+   "topics": [
+    {
+     "id": "g8-social-03-01",
+     "title": {
+      "en": "Introduction to the constitution",
+      "ne": "संविधानको परिचय"
+     }
+    },
+    {
+     "id": "g8-social-03-02",
+     "title": {
+      "en": "Federal parliament",
+      "ne": "सङ्घीय संसद्"
+     }
+    },
+    {
+     "id": "g8-social-03-03",
+     "title": {
+      "en": "Federal government",
+      "ne": "सङ्घीय सरकार"
+     }
+    },
+    {
+     "id": "g8-social-03-04",
+     "title": {
+      "en": "Judiciary",
+      "ne": "न्यायपालिका"
+     }
+    },
+    {
+     "id": "g8-social-03-05",
+     "title": {
+      "en": "Inclusion",
+      "ne": "समावेशीकरण"
+     }
+    },
+    {
+     "id": "g8-social-03-06",
+     "title": {
+      "en": "Democratic republic",
+      "ne": "लोकतान्त्रिक गणतन्त्र"
+     }
+    },
+    {
+     "id": "g8-social-03-07",
+     "title": {
+      "en": "Good governance",
+      "ne": "सुशासन"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g8-social-04",
+   "title": {
+    "en": "Social problems and ills",
+    "ne": "सामाजिक समस्या र विकृतिहरू"
+   },
+   "topics": [
+    {
+     "id": "g8-social-04-01",
+     "title": {
+      "en": "Let us end social ills",
+      "ne": "सामाजिक विकृति अन्त्य गरौँ"
+     }
+    },
+    {
+     "id": "g8-social-04-02",
+     "title": {
+      "en": "Social problems",
+      "ne": "सामाजिक समस्या"
+     }
+    },
+    {
+     "id": "g8-social-04-03",
+     "title": {
+      "en": "Ways to solve social ills and problems",
+      "ne": "सामाजिक विकृति र समस्या समाधानका उपाय"
+     }
+    },
+    {
+     "id": "g8-social-04-04",
+     "title": {
+      "en": "Social problems and the role of international organisations",
+      "ne": "सामाजिक समस्या र अन्तर्राष्ट्रिय सङ्घसंस्थाको भूमिका"
+     }
+    },
+    {
+     "id": "g8-social-04-05",
+     "title": {
+      "en": "Conflict management",
+      "ne": "द्वन्द्व व्यवस्थापन"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g8-social-05",
+   "title": {
+    "en": "Our past",
+    "ne": "हाम्रो विगत"
+   },
+   "topics": [
+    {
+     "id": "g8-social-05-01",
+     "title": {
+      "en": "Meaning and origin of the word Nepal",
+      "ne": "नेपाल शब्दको अर्थ र उत्पत्ति"
+     }
+    },
+    {
+     "id": "g8-social-05-02",
+     "title": {
+      "en": "Ancient Nepal: economic and social conditions",
+      "ne": "प्राचीन नेपाल : आर्थिक र सामाजिक अवस्था"
+     }
+    },
+    {
+     "id": "g8-social-05-03",
+     "title": {
+      "en": "Civilisation of the Kathmandu valley",
+      "ne": "काठमाडौँ उपत्यकाको सभ्यता"
+     }
+    },
+    {
+     "id": "g8-social-05-04",
+     "title": {
+      "en": "Our brave martyrs",
+      "ne": "हाम्रा वीर सहिद"
+     }
+    },
+    {
+     "id": "g8-social-05-05",
+     "title": {
+      "en": "The democratic republic and its achievements",
+      "ne": "लोकतान्त्रिक गणतन्त्र र यसका उपलब्धिहरू"
+     }
+    },
+    {
+     "id": "g8-social-05-06",
+     "title": {
+      "en": "Civilisations of Greece and Rome",
+      "ne": "ग्रिस र रोमको सभ्यता"
+     }
+    },
+    {
+     "id": "g8-social-05-07",
+     "title": {
+      "en": "Indus valley civilisation",
+      "ne": "सिन्धु उपत्यकाको सभ्यता"
+     }
+    },
+    {
+     "id": "g8-social-05-08",
+     "title": {
+      "en": "The Renaissance and its effects",
+      "ne": "पुनर्जागरण र यसको प्रभाव"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g8-social-06",
+   "title": {
+    "en": "Our economic activities",
+    "ne": "हाम्रो आर्थिक क्रियाकलाप"
+   },
+   "topics": [
+    {
+     "id": "g8-social-06-01",
+     "title": {
+      "en": "Money transactions",
+      "ne": "मौद्रिक कारोबार"
+     }
+    },
+    {
+     "id": "g8-social-06-02",
+     "title": {
+      "en": "Financial institutions of Nepal",
+      "ne": "नेपालका वित्तीय संस्थाहरू"
+     }
+    },
+    {
+     "id": "g8-social-06-03",
+     "title": {
+      "en": "Tourism in Nepal",
+      "ne": "नेपालमा पर्यटन"
+     }
+    },
+    {
+     "id": "g8-social-06-04",
+     "title": {
+      "en": "Foreign trade",
+      "ne": "वैदेशिक व्यापार"
+     }
+    },
+    {
+     "id": "g8-social-06-05",
+     "title": {
+      "en": "Foreign employment",
+      "ne": "वैदेशिक रोजगारी"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g8-social-07",
+   "title": {
+    "en": "Our Earth",
+    "ne": "हाम्रो पृथ्वी"
+   },
+   "topics": [
+    {
+     "id": "g8-social-07-01",
+     "title": {
+      "en": "Daily and yearly motion of the Earth",
+      "ne": "पृथ्वीको दैनिक र वार्षिक गति"
+     }
+    },
+    {
+     "id": "g8-social-07-02",
+     "title": {
+      "en": "Weather and climate",
+      "ne": "मौसम र हावापानी"
+     }
+    },
+    {
+     "id": "g8-social-07-03",
+     "title": {
+      "en": "Climate change",
+      "ne": "जलवायु परिवर्तन"
+     }
+    },
+    {
+     "id": "g8-social-07-04",
+     "title": {
+      "en": "Nepal's neighbouring countries",
+      "ne": "नेपालका छिमेकी देशहरू"
+     }
+    },
+    {
+     "id": "g8-social-07-05",
+     "title": {
+      "en": "SAARC countries and Nepal",
+      "ne": "सार्क राष्ट्रहरू र नेपाल"
+     }
+    },
+    {
+     "id": "g8-social-07-06",
+     "title": {
+      "en": "Disaster management",
+      "ne": "विपत् व्यवस्थापन"
+     }
+    },
+    {
+     "id": "g8-social-07-07",
+     "title": {
+      "en": "Maps and practical work",
+      "ne": "नक्सा तथा प्रयोगात्मक कार्य"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g8-social-08",
+   "title": {
+    "en": "Population and its management",
+    "ne": "जनसङ्ख्या र यसको व्यवस्थापन"
+   },
+   "topics": [
+    {
+     "id": "g8-social-08-01",
+     "title": {
+      "en": "What drives population change",
+      "ne": "जनसङ्ख्या परिवर्तनका निर्धारक तत्त्वहरू"
+     }
+    },
+    {
+     "id": "g8-social-08-02",
+     "title": {
+      "en": "Population of Nepal",
+      "ne": "नेपालको जनसङ्ख्या"
+     }
+    },
+    {
+     "id": "g8-social-08-03",
+     "title": {
+      "en": "Distribution and density of Nepal's population",
+      "ne": "नेपालको जनसङ्ख्याको वितरण र जनघनत्व"
+     }
+    },
+    {
+     "id": "g8-social-08-04",
+     "title": {
+      "en": "Migration in Nepal",
+      "ne": "नेपालमा बसाइँसराइ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g8-social-09",
+   "title": {
+    "en": "International relations, current events and information technology",
+    "ne": "अन्तर्राष्ट्रिय सम्बन्ध, समसामयिक घटना र सूचना प्रविधि"
+   },
+   "topics": [
+    {
+     "id": "g8-social-09-01",
+     "title": {
+      "en": "Diplomatic missions",
+      "ne": "कूटनीतिक नियोग"
+     }
+    },
+    {
+     "id": "g8-social-09-02",
+     "title": {
+      "en": "BIMSTEC and Nepal",
+      "ne": "बिमस्टेक र नेपाल"
+     }
+    },
+    {
+     "id": "g8-social-09-03",
+     "title": {
+      "en": "The United Nations",
+      "ne": "संयुक्त राष्ट्रसङ्घ"
+     }
+    },
+    {
+     "id": "g8-social-09-04",
+     "title": {
+      "en": "Cyber crime",
+      "ne": "साइबर अपराध"
+     }
+    },
+    {
+     "id": "g8-social-09-05",
+     "title": {
+      "en": "Current events",
+      "ne": "समसामयिक घटना"
+     }
+    }
+   ]
+  }
+ ]
+}

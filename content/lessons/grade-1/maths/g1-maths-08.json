@@ -1,0 +1,406 @@
+{
+  "format": 1,
+  "id": "g1-maths-08",
+  "chapterId": "g1-maths-08",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "How many are left to plant?", "ne": "रोप्न कति वटा बाँकी?"},
+  "goal": {
+    "en": "Take some away from up to 10 things and say how many are left; meet the signs − and =.",
+    "ne": "१० सम्मका चिजबाट केही झिकेर कति बाँकी रहन्छ भन्ने; − र = चिह्न चिन्ने।"
+  },
+  "minutes": 7,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "vegetable-bed": {
+      "en": "Vegetable bed",
+      "ne": "तरकारीको ड्याङ",
+      "describe": "A freshly dug vegetable bed beside a small house, brown and empty, with a little spade and a tray of green seedlings at its edge. No people and no writing."
+    },
+    "seedling": {"en": "Seedling", "ne": "बेर्ना", "describe": "One small green vegetable seedling with four leaves in a little ball of soil."},
+    "orange": {"en": "Orange", "ne": "सुन्तला", "describe": "One round, ripe orange with a short stem and one green leaf."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "vegetable-bed"}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "glad",
+          "act": "Proud of the green tray, brushing soil off both hands.",
+          "en": "My seedlings are ready! Neighbours want some.",
+          "ne": "मेरा बेर्ना तयार भए! छिमेकीलाई पनि दिन्छु।"
+        },
+        {
+          "face": "glad",
+          "act": "Spade in hand, keen to start digging.",
+          "en": "We will plant the ones that are left!",
+          "ne": "बाँकी बेर्ना हामी रोप्छौँ!"
+        },
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Spade already in the soil, then stopping short.",
+          "en": "But how many holes do we dig?",
+          "ne": "तर खाल्डो कति वटा खन्ने?"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "show": [{"thing": "seedling", "count": 5}],
+      "lines": [
+        {
+          "text": {"en": "5", "ne": "५"},
+          "say": {"face": "warm", "act": "Touching along the tray, brisk.", "en": "There are five seedlings.", "ne": "पाँच वटा बेर्ना छन्।"}
+        },
+        {
+          "text": {"en": "2", "ne": "२"},
+          "say": {"face": "warm", "act": "Waving to the neighbour at the gate.", "en": "A neighbour takes two home.", "ne": "छिमेकीले दुई वटा लैजानुभयो।"}
+        },
+        {
+          "text": {"en": "3", "ne": "३"},
+          "say": {
+            "face": "warm",
+            "act": "Counting what stays on the tray, one touch each.",
+            "en": "Count what is left. One, two, three.",
+            "ne": "बाँकी गनौँ। एक, दुई, तीन।"
+          }
+        },
+        {
+          "text": {"en": "3", "ne": "३"},
+          "say": {
+            "face": "glad",
+            "act": "Problem solved, reaching for the spade.",
+            "en": "Three are left. We dig three holes!",
+            "ne": "तीन वटा बाँकी। तीन वटा खाल्डो खनौँ!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "give",
+      "type": "takeaway",
+      "help": "together",
+      "thing": "seedling",
+      "groups": [6],
+      "take": 2,
+      "say": [
+        {
+          "face": "glad",
+          "act": "Lifting a new tray onto the wall. Clear on both numbers.",
+          "en": "Here are six. Give two away.",
+          "ne": "यहाँ छ वटा छन्। दुई वटा देऊ।"
+        }
+      ]
+    },
+    {
+      "id": "give-number",
+      "type": "choose",
+      "help": "together",
+      "about": "give",
+      "show": [{"thing": "seedling", "count": 4}],
+      "ask": {"face": "curious", "act": "Looking at the lighter tray, rising at the end.", "en": "How many are left?", "ne": "कति वटा बाँकी छन्?"},
+      "hint": {
+        "face": "hush",
+        "act": "Nodding at the tray only, not at the gate.",
+        "en": "Count only the ones still here.",
+        "ne": "यहाँ बाँकी भएका मात्र गन।"
+      },
+      "options": [
+        {
+          "id": "n2",
+          "text": {"en": "2", "ne": "२"},
+          "reply": {
+            "face": "warm",
+            "act": "Waving to the gate, then back at the tray.",
+            "en": "Two went away. Count the ones still here.",
+            "ne": "दुई वटा त गए। यहाँ भएका गन।"
+          }
+        },
+        {"id": "n4", "text": {"en": "4", "ne": "४"}, "right": true},
+        {
+          "id": "n8",
+          "text": {"en": "8", "ne": "८"},
+          "reply": {
+            "face": "warm",
+            "act": "Remembering the full tray, then showing the gap.",
+            "en": "We had six and gave some. There are fewer.",
+            "ne": "छ वटाबाट केही दियौँ। अब त कम भए।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "signs",
+      "type": "example",
+      "help": "show",
+      "lines": [
+        {
+          "text": {"en": "6", "ne": "६"},
+          "say": {"face": "warm", "act": "Telling the same little story again, calmly.", "en": "We had six.", "ne": "हामीसँग छ वटा थिए।"}
+        },
+        {
+          "text": {"en": "−", "ne": "−"},
+          "say": {
+            "face": "hush",
+            "act": "Introducing a new friend, drawing a short flat line in the air.",
+            "en": "This sign is minus. It means take away.",
+            "ne": "यो घटाउ चिह्न हो। यसको अर्थ हो, झिक्ने।"
+          }
+        },
+        {
+          "text": {"en": "6 − 2", "ne": "६ − २"},
+          "say": {"face": "warm", "act": "Reading along with a finger.", "en": "Six minus two. We gave two away.", "ne": "छ घटाउ दुई। दुई वटा दियौँ।"}
+        },
+        {
+          "text": {"en": "=", "ne": "="},
+          "say": {
+            "face": "hush",
+            "act": "Two short lines in the air, level as a balance.",
+            "en": "This sign is equals. Both sides are the same.",
+            "ne": "यो बराबर चिह्न हो। दुवैतिर उति नै।"
+          }
+        },
+        {
+          "text": {"en": "6 − 2 = 4", "ne": "६ − २ = ४"},
+          "say": {
+            "face": "glad",
+            "act": "Reading the whole line smoothly, happy it tells the story.",
+            "en": "Six minus two equals four.",
+            "ne": "छ घटाउ दुई बराबर चार।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "seven",
+      "type": "choose",
+      "help": "together",
+      "show": [{"thing": "seedling", "count": 7}, {"text": {"en": "7 − 3", "ne": "७ − ३"}}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Dusty to the elbows, waving from the bed.",
+          "en": "Four holes are ready! Next tray!",
+          "ne": "चार वटा खाल्डो तयार! अर्को ल्याऊ!"
+        },
+        {
+          "face": "warm",
+          "act": "Pointing at the tray, then the gate.",
+          "en": "Seven are here. Three will go.",
+          "ne": "यहाँ सात वटा छन्। तीन वटा दिने।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Thinking ahead, chin in hand.", "en": "How many will be left?", "ne": "कति वटा बाँकी रहन्छन्?"},
+      "hint": {
+        "face": "hush",
+        "act": "Laying a hand flat over part of the tray.",
+        "en": "Cover three with your hand. Count the rest.",
+        "ne": "तीन वटा हातले छोप। अनि बाँकी गन।"
+      },
+      "options": [
+        {
+          "id": "n10",
+          "text": {"en": "10", "ne": "१०"},
+          "reply": {
+            "face": "warm",
+            "act": "Spreading arms wide for more, then bringing them in.",
+            "en": "Ten is more. Giving away makes it fewer.",
+            "ne": "दश त बढी हो। दिएपछि कम हुन्छ।"
+          }
+        },
+        {"id": "n4", "text": {"en": "4", "ne": "४"}, "right": true},
+        {
+          "id": "n5",
+          "text": {"en": "5", "ne": "५"},
+          "reply": {
+            "face": "warm",
+            "act": "Checking under the hand, light and helpful.",
+            "en": "Did you cover three? Count the others again.",
+            "ne": "तीन वटै छोप्यौ? अरू फेरि गन।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "seedling", "count": 8}, {"text": {"en": "8 − 2", "ne": "८ − २"}}],
+      "say": [
+        "alone",
+        {
+          "face": "warm",
+          "act": "Setting down the next tray, giving nothing away.",
+          "en": "Eight are here. Two will go.",
+          "ne": "यहाँ आठ वटा छन्। दुई वटा दिने।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Spade waiting in the air.", "en": "How many will be left?", "ne": "कति वटा बाँकी रहन्छन्?"},
+      "options": [
+        {"id": "n6", "text": {"en": "6", "ne": "६"}, "right": true},
+        {
+          "id": "n7",
+          "text": {"en": "7", "ne": "७"},
+          "reply": {
+            "face": "warm",
+            "act": "Holding up two fingers in the voice.",
+            "en": "Only one was taken. Two must go.",
+            "ne": "एउटा मात्र गयो। दुई वटा दिनुपर्छ।"
+          }
+        },
+        {
+          "id": "n10",
+          "text": {"en": "10", "ne": "१०"},
+          "reply": {
+            "face": "warm",
+            "act": "Looking at the tray getting emptier.",
+            "en": "We are giving some. Can there be more?",
+            "ne": "हामी त दिँदै छौँ। अनि बढ्छ र?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "seedling", "count": 9}, {"text": {"en": "9 − 4", "ne": "९ − ४"}}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Stamping the soil flat, cheeks red.",
+          "en": "Six are planted! What is next?",
+          "ne": "छ वटा रोपियो! अब?"
+        },
+        {"face": "warm", "act": "The last tray, clear on both numbers.", "en": "Nine are here. Four will go.", "ne": "यहाँ नौ वटा छन्। चार वटा दिने।"}
+      ],
+      "ask": {"face": "curious", "act": "Patient, letting the thinking happen.", "en": "How many will be left?", "ne": "कति वटा बाँकी रहन्छन्?"},
+      "options": [
+        {
+          "id": "n4",
+          "text": {"en": "4", "ne": "४"},
+          "reply": {
+            "face": "warm",
+            "act": "Waving four of them goodbye, then turning back.",
+            "en": "Four will go. Count the others.",
+            "ne": "चार वटा त जान्छन्। अरू गन।"
+          }
+        },
+        {
+          "id": "n6",
+          "text": {"en": "6", "ne": "६"},
+          "reply": {"face": "warm", "act": "Peeking under a pretend hand.", "en": "Cover four, not three. Then count.", "ne": "तीन होइन, चार वटा छोप। अनि गन।"}
+        },
+        {"id": "n5", "text": {"en": "5", "ne": "५"}, "right": true}
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "orange", "count": 10}, {"text": {"en": "10 − 3", "ne": "१० − ३"}}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "glad",
+          "act": "Unwrapping a bundle from the neighbour, touched.",
+          "en": "Look, our neighbour sent ten oranges!",
+          "ne": "हेर, छिमेकीले दश वटा सुन्तला पठाउनुभयो!"
+        },
+        {"face": "glad", "act": "Mouth watering, sharing them round.", "en": "Let's eat three, one each.", "ne": "तीन वटा खाऔँ, एक-एक वटा।"}
+      ],
+      "ask": {"face": "curious", "act": "Peeling already, wondering aloud.", "en": "How many oranges will be left?", "ne": "कति वटा सुन्तला बाँकी रहन्छन्?"},
+      "options": [
+        {
+          "id": "n3",
+          "text": {"en": "3", "ne": "३"},
+          "reply": {"face": "warm", "act": "Patting a full tummy.", "en": "We eat three. How many do we not eat?", "ne": "तीन वटा त खान्छौँ। नखाएका कति?"}
+        },
+        {"id": "n7", "text": {"en": "7", "ne": "७"}, "right": true},
+        {
+          "id": "n8",
+          "text": {"en": "8", "ne": "८"},
+          "reply": {
+            "face": "warm",
+            "act": "Lifting oranges aside one at a time.",
+            "en": "Cover one, two, three. Count the others.",
+            "ne": "एक, दुई, तीन वटा छोप। अरू गन।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stones",
+      "type": "do",
+      "help": "alone",
+      "materials": [{"en": "Seven stones", "ne": "सात वटा ढुङ्गा"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Rubbing hands, a new game on the ground. Pause after it.",
+          "en": "Put seven stones on the ground.",
+          "ne": "सात वटा ढुङ्गा भुइँमा राख।"
+        },
+        {"face": "warm", "act": "Dropping stones into a pretend pocket. Pause after it.", "en": "Take two away.", "ne": "दुई वटा झिक।"},
+        {
+          "face": "curious",
+          "act": "A little dare: think first, then look.",
+          "en": "How many are left? Say it, then count.",
+          "ne": "कति वटा बाँकी? पहिले भन, अनि गन।"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "show": [{"thing": "vegetable-bed"}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Standing back to look, hands on hips, quietly happy.",
+          "en": "Every seedling has a home now.",
+          "ne": "सबै बेर्नाले आफ्नो ठाउँ पाए।"
+        },
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Looking down at a very muddy pair of feet.",
+          "en": "And I nearly planted my slipper!",
+          "ne": "मैले झन्डै चप्पल पनि रोपेको!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: when some are taken away, count what is left. The sign − says “take away” and = says both sides are the same amount.",
+      "ne": "एउटै कुरा: केही झिकेपछि बाँकी रहेको गन्ने। − चिह्नले झिक्ने कुरा जनाउँछ। = चिह्नले दुवैतिर उति नै छ भन्छ।"
+    },
+    "tryIt": {
+      "en": "Use up to ten beans or stones. Say a story: “Eight birds, three fly off.” Let the child move them, then say how many are left. Keep beans away from very small children.",
+      "ne": "दशसम्म सिमी वा ढुङ्गा लिनुहोस्। कथा भन्नुहोस्: “आठ वटा चरा, तीन वटा उडे।” बच्चालाई सार्न दिनुहोस् र कति बाँकी भनी सोध्नुहोस्। सिमी साना बच्चाबाट टाढा राख्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Sums in order: 5−2=3, 6−2=4, 7−3=4, then unhelped 8−2=6, 9−4=5, 10−3=7. Off screen 7−2=5.",
+    "Likely mistakes: adding instead of taking away (8, 10), giving the number taken (2, 4, 3), and stopping one short when removing (5 for 7−3, 7 for 8−2, 6 for 9−4, 8 for 10−3).",
+    "Both − and = first appear here, after two rounds with things only. The + sign is kept for chapter 10.",
+    "The pictures in seven and the alone steps show the full amount, so the child covers or imagines the part that goes.",
+    "Next lessons: taking away all and taking away none; how many more (difference); writing a sum with −; vertical form.",
+    "Check with a teacher: reading 6 − 2 = 4 aloud as छ घटाउ दुई बराबर चार (some say छबाट दुई घटाउँदा चार). Check with a fluent reader: दुवैतिर उति नै; ड्याङ for a raised vegetable bed."
+  ]
+}

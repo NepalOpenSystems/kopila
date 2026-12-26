@@ -1,0 +1,116 @@
+{
+ "grade": 3,
+ "subject": "serofero",
+ "title": {
+  "en": "Hamro Serophero (Our Surroundings)",
+  "ne": "हाम्रो सेरोफेरो"
+ },
+ "status": "check",
+ "source": "Hamro Serophero, Grade 3, 2078 BS, https://moecdc.gov.np/category/textbook--g-/?page=4",
+ "chapters": [
+  {
+   "id": "g3-serofero-01",
+   "title": {
+    "en": "My daily life",
+    "ne": "मेरो दैनिक जीवन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g3-serofero-02",
+   "title": {
+    "en": "Our community",
+    "ne": "हाम्रो समुदाय"
+   },
+   "topics": []
+  },
+  {
+   "id": "g3-serofero-03",
+   "title": {
+    "en": "Our school",
+    "ne": "हाम्रो विद्यालय"
+   },
+   "topics": []
+  },
+  {
+   "id": "g3-serofero-04",
+   "title": {
+    "en": "Living things around us",
+    "ne": "हाम्रो वरपरका सजीवहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g3-serofero-05",
+   "title": {
+    "en": "Our environment",
+    "ne": "हाम्रो वातावरण"
+   },
+   "topics": [
+    {
+     "id": "g3-serofero-05-01",
+     "title": {
+      "en": "Our natural heritage 2",
+      "ne": "हाम्रो प्राकृतिक सम्पदा २"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-serofero-06",
+   "title": {
+    "en": "My creations",
+    "ne": "मेरो सिर्जना"
+   },
+   "topics": []
+  },
+  {
+   "id": "g3-serofero-07",
+   "title": {
+    "en": "Our culture",
+    "ne": "हाम्रो संस्कृति"
+   },
+   "topics": [
+    {
+     "id": "g3-serofero-07-01",
+     "title": {
+      "en": "Our customs 1",
+      "ne": "हाम्रा संस्कार १"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-serofero-08",
+   "title": {
+    "en": "Communication technology and market",
+    "ne": "सञ्चार प्रविधि र बजार"
+   },
+   "topics": [
+    {
+     "id": "g3-serofero-08-01",
+     "title": {
+      "en": "Information and communication 1",
+      "ne": "सूचना र सञ्चार १"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g3-serofero-09",
+   "title": {
+    "en": "The world around us",
+    "ne": "हाम्रो वरपरको संसार"
+   },
+   "topics": [
+    {
+     "id": "g3-serofero-09-01",
+     "title": {
+      "en": "Weather 1",
+      "ne": "मौसम १"
+     }
+    }
+   ]
+  }
+ ]
+}

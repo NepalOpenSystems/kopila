@@ -1,0 +1,497 @@
+{
+  "format": 1,
+  "id": "g1-maths-11",
+  "chapterId": "g1-maths-11",
+  "grade": 1,
+  "subject": "maths",
+  "title": {
+    "en": "Plant before the rain",
+    "ne": "पानी पर्नुअघि रोपौँ"
+  },
+  "goal": {
+    "en": "Take some things away from a group of 11 to 20 and say how many are left.",
+    "ne": "११ देखि २० सम्म वस्तुबाट केही घटाएर कति बाँकी रह्यो भन्ने।"
+  },
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "sapling": {
+      "en": "Sapling",
+      "ne": "बिरुवा",
+      "describe": "One small tree sapling with four green leaves, its roots in a little ball of soil."
+    },
+    "bare-yard": {
+      "en": "Bare school yard",
+      "ne": "रुख नभएको चौर",
+      "describe": "A small school with a wide, bare yard and no trees at all, bright sun, grey rain clouds coming over the hills. No people, no writing."
+    }
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [
+        {
+          "thing": "bare-yard"
+        }
+      ],
+      "say": [
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Fanning the face with one hand, worn out by the heat.",
+          "en": "So hot! Our yard has no shade.",
+          "ne": "कति गर्मी! चौरमा छहारी नै छैन।"
+        },
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Setting down a heavy tray with care, pleased with the surprise.",
+          "en": "I brought saplings. They grow into trees.",
+          "ne": "मैले बिरुवा ल्याएँ। यिनै बढेर रुख हुन्छन्।"
+        },
+        {
+          "face": "urgent",
+          "act": "One eye on the dark clouds, rolling up both sleeves.",
+          "en": "Rain is coming! Let's plant them quickly.",
+          "ne": "पानी पर्न लाग्यो! छिटो छिटो रोपौँ।"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "takeaway",
+      "help": "show",
+      "thing": "sapling",
+      "groups": [
+        12
+      ],
+      "take": 3,
+      "say": [
+        {
+          "face": "warm",
+          "act": "Pointing along the tray, unhurried and clear on the number.",
+          "en": "Twelve saplings are here.",
+          "ne": "यहाँ बाह्र वटा बिरुवा छन्।"
+        },
+        {
+          "face": "glad",
+          "act": "Hands in the soil, tucking in each one, cheerful with the work.",
+          "en": "Watch! I plant three of them.",
+          "ne": "हेर है! म तीन वटा रोप्छु।"
+        }
+      ]
+    },
+    {
+      "id": "watch-sum",
+      "type": "example",
+      "help": "show",
+      "about": "watch",
+      "show": [
+        {
+          "thing": "sapling",
+          "count": 9
+        }
+      ],
+      "lines": [
+        {
+          "text": {
+            "en": "12",
+            "ne": "१२"
+          },
+          "say": {
+            "face": "warm",
+            "act": "Remembering how the tray looked at the start.",
+            "en": "There were twelve.",
+            "ne": "पहिले बाह्र वटा थिए।"
+          }
+        },
+        {
+          "text": {
+            "en": "12 − 3",
+            "ne": "१२ − ३"
+          },
+          "say": {
+            "face": "warm",
+            "act": "Brushing soil off the fingers, plain and slow on the number.",
+            "en": "I planted three.",
+            "ne": "तीन वटा माटोमा रोपेँ।"
+          }
+        },
+        {
+          "text": {
+            "en": "12 − 3 = 9",
+            "ne": "१२ − ३ = ९"
+          },
+          "say": {
+            "face": "glad",
+            "act": "Counting what is left with the eyes, then sure of it.",
+            "en": "I count the ones left. Nine!",
+            "ne": "बाँकी बिरुवा गनेँ। नौ वटा!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "plant",
+      "type": "takeaway",
+      "help": "together",
+      "thing": "sapling",
+      "groups": [
+        14
+      ],
+      "take": 4,
+      "say": [
+        {
+          "face": "glad",
+          "act": "Handing over the little spade, thrilled to have a helper.",
+          "en": "Your turn! Here are fourteen saplings.",
+          "ne": "अब तिम्रो पालो! यहाँ चौध वटा बिरुवा छन्।"
+        },
+        {
+          "face": "warm",
+          "act": "Showing the first hole, clear on the number.",
+          "en": "Touch four of them to plant them.",
+          "ne": "चार वटालाई छोएर रोप।"
+        }
+      ]
+    },
+    {
+      "id": "plant-left",
+      "type": "choose",
+      "help": "together",
+      "about": "plant",
+      "show": [
+        {
+          "thing": "sapling",
+          "count": 10
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Peering into the tray, rising at the end.",
+        "en": "How many are left to plant?",
+        "ne": "रोप्न कति वटा बाँकी छन्?"
+      },
+      "hint": {
+        "face": "hush",
+        "act": "A quiet nudge, pointing only at the tray, not at the soil.",
+        "en": "Count only the ones not planted.",
+        "ne": "नरोपेका बिरुवा मात्र गन।"
+      },
+      "options": [
+        {
+          "id": "n4",
+          "text": {
+            "en": "4",
+            "ne": "४"
+          },
+          "reply": {
+            "face": "warm",
+            "act": "Agreeing about the planted ones, then nodding at the tray.",
+            "en": "You planted four. How many are left?",
+            "ne": "चार वटा त रोप्यौ। बाँकी कति छन्?"
+          }
+        },
+        {
+          "id": "n18",
+          "text": {
+            "en": "18",
+            "ne": "१८"
+          },
+          "reply": {
+            "face": "curious",
+            "act": "Puzzled in a friendly way, looking into a tray that is getting emptier.",
+            "en": "Eighteen is more than fourteen. We planted some!",
+            "ne": "अठार त चौधभन्दा धेरै हो। हामीले त रोप्यौँ!"
+          }
+        },
+        {
+          "id": "n10",
+          "text": {
+            "en": "10",
+            "ne": "१०"
+          },
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "takeaway",
+      "help": "alone",
+      "check": true,
+      "thing": "sapling",
+      "groups": [
+        16
+      ],
+      "take": 5,
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Running up with muddy hands and a fuller tray.",
+          "en": "Ten left. I will plant those!",
+          "ne": "दश वटा बाँकी। ती म रोप्छु!"
+        },
+        "alone",
+        {
+          "face": "warm",
+          "act": "Sliding a new tray across, giving the two numbers plainly.",
+          "en": "Here are sixteen. Touch five to plant them.",
+          "ne": "यहाँ सोह्र वटा छन्। पाँच वटा छोएर रोप।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Stepping back so the friend can look alone, open and patient.",
+        "en": "How many are left now?",
+        "ne": "अब कति वटा बाँकी छन्?"
+      }
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [
+        {
+          "thing": "sapling",
+          "count": 13
+        },
+        {
+          "text": {
+            "en": "13 − 4",
+            "ne": "१३ − ४"
+          }
+        }
+      ],
+      "say": [
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "A first cool gust of wind, holding on to a hat.",
+          "en": "The wind is here! One more tray!",
+          "ne": "हावा चल्यो! अर्को पनि रोपौँ!"
+        },
+        {
+          "face": "warm",
+          "act": "Calm in the wind, looking over the tray that is still full.",
+          "en": "Thirteen are here. We will plant four.",
+          "ne": "यहाँ तेह्र वटा छन्। चार वटा रोप्छौँ।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Looking ahead, thinking it through with the friend.",
+        "en": "Then how many will be left?",
+        "ne": "अनि कति वटा बाँकी रहन्छन्?"
+      },
+      "options": [
+        {
+          "id": "n10",
+          "text": {
+            "en": "10",
+            "ne": "१०"
+          },
+          "reply": {
+            "face": "warm",
+            "act": "Close to the tray, slowing right down over each one.",
+            "en": "This is ten. Cover four, then count again.",
+            "ne": "यो दश हो। चार वटा छोपेर फेरि गन।"
+          }
+        },
+        {
+          "id": "n9",
+          "text": {
+            "en": "9",
+            "ne": "९"
+          },
+          "right": true
+        },
+        {
+          "id": "n17",
+          "text": {
+            "en": "17",
+            "ne": "१७"
+          },
+          "reply": {
+            "face": "curious",
+            "act": "Eyebrows up, imagining the tray filling itself.",
+            "en": "This is seventeen. Planting makes the tray emptier.",
+            "ne": "यो सत्र हो। रोपेपछि त बिरुवा घट्छन्।"
+          }
+        },
+        {
+          "id": "n4",
+          "text": {
+            "en": "4",
+            "ne": "४"
+          },
+          "reply": {
+            "face": "warm",
+            "act": "Agreeing about the four, then pointing to the others.",
+            "en": "We plant four. What about the others?",
+            "ne": "रोप्ने त चार वटा हो। अरू कति रहन्छन्?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [
+        {
+          "thing": "sapling",
+          "count": 18
+        },
+        {
+          "text": {
+            "en": "18 − 6",
+            "ne": "१८ − ६"
+          }
+        }
+      ],
+      "say": [
+        {
+          "by": "elder",
+          "face": "glad",
+          "act": "Carrying the last tray over with a grunt and a laugh.",
+          "en": "The last tray! Eighteen saplings.",
+          "ne": "यो अन्तिम हो! अठार वटा बिरुवा।"
+        },
+        {
+          "face": "warm",
+          "act": "Counting out the empty holes with a pointing finger.",
+          "en": "We have six holes. We plant six.",
+          "ne": "छ वटा खाल्डा छन्। छ वटा रोप्छौँ।"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Quietly keen to know, giving nothing away.",
+        "en": "How many will be left?",
+        "ne": "कति वटा बाँकी रहन्छन्?"
+      },
+      "options": [
+        {
+          "id": "n12",
+          "text": {
+            "en": "12",
+            "ne": "१२"
+          },
+          "right": true
+        },
+        {
+          "id": "n6",
+          "text": {
+            "en": "6",
+            "ne": "६"
+          },
+          "reply": {
+            "face": "warm",
+            "act": "Nodding at the holes, then across to the tray.",
+            "en": "Six go in the holes. Count the others.",
+            "ne": "छ वटा त खाल्डामा जान्छन्। अरू गन।"
+          }
+        },
+        {
+          "id": "n13",
+          "text": {
+            "en": "13",
+            "ne": "१३"
+          },
+          "reply": {
+            "face": "warm",
+            "act": "Friendly and exact, a finger on the tray.",
+            "en": "This is thirteen. Cover six, then count again.",
+            "ne": "यो तेह्र हो। छ वटा छोपेर फेरि गन।"
+          }
+        },
+        {
+          "id": "n14",
+          "text": {
+            "en": "14",
+            "ne": "१४"
+          },
+          "reply": {
+            "face": "warm",
+            "act": "Slowing down, as if touching one leaf at a time.",
+            "en": "This is fourteen. Did six really go?",
+            "ne": "यो चौध हो। छ वटै घटे त?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stones",
+      "type": "do",
+      "help": "together",
+      "materials": [
+        {
+          "en": "Fifteen small stones",
+          "ne": "पन्ध्र वटा साना ढुङ्गा"
+        }
+      ],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Clapping soil off the hands, on to a new game.",
+          "en": "Now find fifteen small stones.",
+          "ne": "अब पन्ध्र वटा साना ढुङ्गा खोज।"
+        },
+        {
+          "face": "warm",
+          "act": "Miming a closed fist, playful.",
+          "en": "Hide five in your hand.",
+          "ne": "पाँच वटा मुठीमा लुकाऊ।"
+        },
+        {
+          "face": "curious",
+          "act": "Leaning in to see, rising at the end.",
+          "en": "How many are left outside? Count them.",
+          "ne": "बाहिर कति वटा बाँकी छन्? गन त।"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        {
+          "face": "glad",
+          "act": "First fat raindrops on the face, arms wide open.",
+          "en": "Everyone planted the rest. Here comes the rain!",
+          "ne": "सबै मिलेर बाँकी पनि रोप्यौँ। पानी पनि पर्‍यो!"
+        },
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Looking at the tiny trees and seeing big ones, dreamy and content.",
+          "en": "One day we will sit in the shade.",
+          "ne": "एक दिन हामी यिनकै छहारीमा बस्नेछौँ।"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: taking away. Start with all of them, move some away, and count what is left. What is left is always fewer than before.",
+      "ne": "एउटै कुरा: घटाउ। सुरुमा सबै हुन्छन्, केही हटाउने, अनि बाँकी गन्ने। बाँकी रहेको पहिलेको भन्दा थोरै हुन्छ।"
+    },
+    "tryIt": {
+      "en": "Put out 11 to 20 beans. Ask the child to put a few in a cup. Ask, “How many are left?” and count together.",
+      "ne": "११ देखि २० वटा सिमी राख्नुहोस्। केही सिमी कपमा हाल्न लगाउनुहोस्। “कति वटा बाँकी?” भनी सोध्नुहोस् र सँगै गन्नुहोस्।"
+    }
+  },
+  "notes": [
+    "Scope: curriculum, subtraction to 20 with objects. This lesson takes the take-away meaning. Next lessons: subtracting by counting back; finding the difference between two groups; writing the sum in a column.",
+    "Checked: 12−3=9, 14−4=10, 16−5=11, 13−4=9, 18−6=12, 15−5=10.",
+    "Wrong options: adding instead (18, 17), giving the number taken (4, 6), counting on or back from the wrong place (10, 13), taking away too few (14).",
+    "alone1 is a takeaway step with an ask, so its wrong-answer replies are the shared \"count again\" lines."
+  ]
+}

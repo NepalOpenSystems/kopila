@@ -1,0 +1,270 @@
+{
+ "grade": 6,
+ "subject": "english",
+ "title": {
+  "en": "English",
+  "ne": "अङ्ग्रेजी"
+ },
+ "status": "mirror",
+ "source": "CDC English Curriculum, Grades 6-8, no year shown, https://drmathnp.com/wp-content/uploads/2023/10/Nepali-1.pdf",
+ "chapters": [
+  {
+   "id": "g6-english-01",
+   "title": {
+    "en": "Introducing others"
+   },
+   "topics": [
+    {
+     "id": "g6-english-01-01",
+     "title": {
+      "en": "Biography (T.S. Eliot)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-english-02",
+   "title": {
+    "en": "Asking for, giving and denying permission"
+   },
+   "topics": [
+    {
+     "id": "g6-english-02-01",
+     "title": {
+      "en": "Three Simple Rules"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-english-03",
+   "title": {
+    "en": "Requesting and responding"
+   },
+   "topics": [
+    {
+     "id": "g6-english-03-01",
+     "title": {
+      "en": "Beauty and the Beast"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-english-04",
+   "title": {
+    "en": "Expressing good wishes"
+   },
+   "topics": [
+    {
+     "id": "g6-english-04-01",
+     "title": {
+      "en": "Festivals of Nepal"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-english-05",
+   "title": {
+    "en": "Making suggestions"
+   },
+   "topics": [
+    {
+     "id": "g6-english-05-01",
+     "title": {
+      "en": "The Monkeys Go Fasting"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-english-06",
+   "title": {
+    "en": "Expressing intention with reasons"
+   },
+   "topics": [
+    {
+     "id": "g6-english-06-01",
+     "title": {
+      "en": "Tom Paints the Fence"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-english-07",
+   "title": {
+    "en": "Predicting"
+   },
+   "topics": [
+    {
+     "id": "g6-english-07-01",
+     "title": {
+      "en": "Human and the Environment"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-english-08",
+   "title": {
+    "en": "Describing past habits"
+   },
+   "topics": [
+    {
+     "id": "g6-english-08-01",
+     "title": {
+      "en": "Gairigaun: Then and Now"
+     }
+    },
+    {
+     "id": "g6-english-08-02",
+     "title": {
+      "en": "Anne Frank: A Short Life"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-english-09",
+   "title": {
+    "en": "Comparing"
+   },
+   "topics": [
+    {
+     "id": "g6-english-09-01",
+     "title": {
+      "en": "Rara Lake"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-english-10",
+   "title": {
+    "en": "Obligations and prohibitions"
+   },
+   "topics": [
+    {
+     "id": "g6-english-10-01",
+     "title": {
+      "en": "Rules and Safety Guidelines at Central Zoo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-english-11",
+   "title": {
+    "en": "Describing people, places and objects"
+   },
+   "topics": [
+    {
+     "id": "g6-english-11-01",
+     "title": {
+      "en": "Mobile Phones: Uses and Abuses"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-english-12",
+   "title": {
+    "en": "Apologising"
+   },
+   "topics": [
+    {
+     "id": "g6-english-12-01",
+     "title": {
+      "en": "Forgiveness of the King"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-english-13",
+   "title": {
+    "en": "Expressing ability"
+   },
+   "topics": [
+    {
+     "id": "g6-english-13-01",
+     "title": {
+      "en": "The Baby Quail"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-english-14",
+   "title": {
+    "en": "Stating units and quantities"
+   },
+   "topics": [
+    {
+     "id": "g6-english-14-01",
+     "title": {
+      "en": "Price List"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-english-15",
+   "title": {
+    "en": "Degrees of probability"
+   },
+   "topics": [
+    {
+     "id": "g6-english-15-01",
+     "title": {
+      "en": "Musicians of Ilam"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-english-16",
+   "title": {
+    "en": "Narrating a sequence of events"
+   },
+   "topics": [
+    {
+     "id": "g6-english-16-01",
+     "title": {
+      "en": "Umar in Disguise"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-english-17",
+   "title": {
+    "en": "Surprise and dismay"
+   },
+   "topics": [
+    {
+     "id": "g6-english-17-01",
+     "title": {
+      "en": "A Palm Reader"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g6-english-18",
+   "title": {
+    "en": "Asking for information and reason"
+   },
+   "topics": [
+    {
+     "id": "g6-english-18-01",
+     "title": {
+      "en": "Expenditure on Computers and Smartphones"
+     }
+    }
+   ]
+  }
+ ]
+}

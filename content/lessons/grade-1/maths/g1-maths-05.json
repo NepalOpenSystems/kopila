@@ -1,0 +1,415 @@
+{
+  "format": 1,
+  "id": "g1-maths-05",
+  "chapterId": "g1-maths-05",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "What do we write for none?", "ne": "केही नभए के लेख्ने?"},
+  "goal": {"en": "Know that zero means none, and pick the numeral 0.", "ne": "शून्य भनेको एउटा पनि नहुनु हो भन्ने बुझ्ने र ० अङ्क चिन्ने।"},
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "fruit-shop": {
+      "en": "Fruit shop",
+      "ne": "फलफूल पसल",
+      "describe": "A small roadside fruit stall with a cloth roof and four baskets of fruit on a table. A small blank slate leans against each basket. No people and no writing."
+    },
+    "guava": {"en": "Guava", "ne": "अम्बा", "describe": "One whole green guava with a leaf."},
+    "empty-basket": {
+      "en": "Empty basket",
+      "ne": "खाली डालो",
+      "describe": "One open bamboo basket seen from slightly above, so its bare inside is clearly seen to be empty."
+    },
+    "apple": {"en": "Apple", "ne": "स्याउ", "describe": "One round red apple with a short stem."},
+    "one-mango-in-basket": {
+      "en": "One mango in a basket",
+      "ne": "एउटा आँप भएको डालो",
+      "describe": "The same open basket seen from slightly above, with exactly one mango inside."
+    },
+    "three-mangoes-in-basket": {
+      "en": "Three mangoes in a basket",
+      "ne": "तीन वटा आँप भएको डालो",
+      "describe": "The same open basket seen from slightly above, with exactly three mangoes inside, none hidden."
+    },
+    "empty-plate": {"en": "Empty plate", "ne": "खाली थाल", "describe": "One clean steel plate seen from slightly above, with nothing on it."},
+    "orange": {"en": "Orange", "ne": "सुन्तला", "describe": "One round, ripe orange with a short stem and one green leaf."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "fruit-shop"}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Setting out baskets in the morning, glad of two helpers.",
+          "en": "Please write how many fruits I have.",
+          "ne": "मेरा फल गनेर सङ्ख्या लेखिदेऊ न।"
+        },
+        {
+          "face": "glad",
+          "act": "Chalk in hand, feeling very important.",
+          "en": "Yes! Then everyone who comes will know.",
+          "ne": "हुन्छ! अनि किन्न आउने सबैले थाहा पाउँछन्।"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "show": [{"thing": "guava", "count": 3}],
+      "lines": [
+        {
+          "text": {"en": "3", "ne": "३"},
+          "say": {
+            "face": "warm",
+            "act": "Counting quickly and writing the number on the slate.",
+            "en": "Three guavas. We write three.",
+            "ne": "तीन वटा अम्बा। तीन लेखौँ।"
+          }
+        },
+        {
+          "text": {"en": "2", "ne": "२"},
+          "say": {
+            "face": "warm",
+            "act": "Waving to the first buyer, rubbing out and writing again.",
+            "en": "One is sold. Two are left.",
+            "ne": "एउटा बिक्यो। दुई वटा बाँकी।"
+          }
+        },
+        {
+          "text": {"en": "1", "ne": "१"},
+          "say": {
+            "face": "glad",
+            "act": "Business is going well! Rubbing out once more.",
+            "en": "Another is sold. One is left.",
+            "ne": "अर्को पनि बिक्यो। एउटा बाँकी।"
+          }
+        },
+        {
+          "thing": "empty-basket",
+          "say": {
+            "by": "friend",
+            "face": "curious",
+            "act": "Chalk in the air, stuck, looking into the bare basket.",
+            "en": "The last one is sold! What now?",
+            "ne": "अन्तिम पनि बिक्यो! अब के लेख्ने?"
+          }
+        },
+        {
+          "text": {"en": "0", "ne": "०"},
+          "say": {
+            "face": "hush",
+            "act": "Sharing a lovely secret, slow and round on the new word.",
+            "en": "None left. We write zero.",
+            "ne": "एउटा पनि छैन। अब शून्य लेखौँ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "write-zero",
+      "type": "trace",
+      "help": "together",
+      "glyph": {"en": "0", "ne": "०"},
+      "say": [
+        {
+          "face": "warm",
+          "act": "Drawing a big slow ring in the air.",
+          "en": "Zero goes all the way round. Trace it.",
+          "ne": "शून्य गोलो हुन्छ। पूरै घुमेर पछ्याऊ।"
+        }
+      ]
+    },
+    {
+      "id": "apples",
+      "type": "takeaway",
+      "help": "together",
+      "thing": "apple",
+      "groups": [2],
+      "take": 2,
+      "say": [
+        {
+          "face": "glad",
+          "act": "Greeting two buyers at once, cheerful and busy.",
+          "en": "Two people want apples. Give one to each.",
+          "ne": "दुई जनालाई स्याउ चाहियो। एक-एक वटा देऊ।"
+        }
+      ]
+    },
+    {
+      "id": "apples-number",
+      "type": "choose",
+      "help": "together",
+      "about": "apples",
+      "show": [{"thing": "empty-basket"}],
+      "ask": {
+        "face": "curious",
+        "act": "Peering right into the basket, rising at the end.",
+        "en": "How many apples are in the basket now?",
+        "ne": "अब डालोमा कति वटा स्याउ छन्?"
+      },
+      "hint": {
+        "face": "hush",
+        "act": "Whispering toward the bare bottom of the basket.",
+        "en": "Look inside. Is even one apple there?",
+        "ne": "भित्र हेर। एउटा पनि स्याउ छ र?"
+      },
+      "options": [
+        {
+          "id": "n2",
+          "text": {"en": "2", "ne": "२"},
+          "reply": {
+            "face": "warm",
+            "act": "Agreeing about before, waving after the two buyers.",
+            "en": "There were two. Both are gone now.",
+            "ne": "पहिले दुई वटा थिए। अब दुवै गए।"
+          }
+        },
+        {
+          "id": "n1",
+          "text": {"en": "1", "ne": "१"},
+          "reply": {
+            "face": "warm",
+            "act": "Tapping the side of the basket, then looking inside it.",
+            "en": "This is one. One basket, but any apples?",
+            "ne": "यो एक हो। डालो एउटा छ, स्याउ खोइ?"
+          }
+        },
+        {"id": "n0", "text": {"en": "0", "ne": "०"}, "right": true}
+      ]
+    },
+    {
+      "id": "find-zero",
+      "type": "choose",
+      "help": "together",
+      "say": [
+        {
+          "face": "warm",
+          "act": "Holding up the slate with the new number, matching it to a basket.",
+          "en": "This slate says zero. Zero mangoes.",
+          "ne": "यो स्लेटमा शून्य छ। शून्य वटा आँप।"
+        }
+      ],
+      "show": [{"text": {"en": "0", "ne": "०"}}],
+      "ask": {"face": "curious", "act": "Looking along the row of baskets.", "en": "Which basket has zero mangoes?", "ne": "शून्य वटा आँप भएको डालो कुन हो?"},
+      "hint": {"face": "hush", "act": "A soft nudge, almost giggling at nothing at all.", "en": "Zero means none at all.", "ne": "शून्य भनेको एउटा पनि छैन।"},
+      "options": [
+        {
+          "id": "one-mango-in-basket",
+          "thing": "one-mango-in-basket",
+          "reply": {"face": "warm", "act": "Spotting the lonely mango.", "en": "I see one mango in here.", "ne": "यसमा त एउटा आँप छ।"}
+        },
+        {"id": "empty-basket", "thing": "empty-basket", "right": true},
+        {
+          "id": "three-mangoes-in-basket",
+          "thing": "three-mangoes-in-basket",
+          "reply": {
+            "face": "warm",
+            "act": "Counting the heap with small nods.",
+            "en": "One, two, three mangoes in here.",
+            "ne": "यसमा एक, दुई, तीन वटा आँप छन्।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "empty-plate"}],
+      "say": [
+        "alone",
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Wiping a sticky chin, guilty and very content.",
+          "en": "I bought three peaches. I ate them all!",
+          "ne": "मैले तीन वटा आरु किनेँ। सबै खाएँ!"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Looking at the clean plate, holding back a laugh.",
+        "en": "How many peaches are on the plate now?",
+        "ne": "अब थालमा कति वटा आरु छन्?"
+      },
+      "options": [
+        {"id": "n0", "text": {"en": "0", "ne": "०"}, "right": true},
+        {
+          "id": "n1",
+          "text": {"en": "1", "ne": "१"},
+          "reply": {
+            "face": "warm",
+            "act": "Turning the plate round, nothing falling off.",
+            "en": "This is one. One plate, but any peaches?",
+            "ne": "यो एक हो। थाल एउटा छ, आरु खोइ?"
+          }
+        },
+        {
+          "id": "n3",
+          "text": {"en": "3", "ne": "३"},
+          "reply": {
+            "face": "warm",
+            "act": "Nodding about before, then at the friend's full tummy.",
+            "en": "There were three. They are all eaten now.",
+            "ne": "पहिले तीन वटा थिए। अब सबै खाइसकियो।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "orange", "count": 4}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "Checking the last basket at midday.",
+          "en": "Many oranges are sold. Let's look.",
+          "ne": "सुन्तला पनि धेरै बिक्यो। हेरौँ त।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Chalk ready, waiting for the number.", "en": "How many oranges are left?", "ne": "कति वटा सुन्तला बाँकी छन्?"},
+      "options": [
+        {
+          "id": "n0",
+          "text": {"en": "0", "ne": "०"},
+          "reply": {
+            "face": "warm",
+            "act": "Surprised, waving a hand over the fruit.",
+            "en": "Zero means none. But I see oranges!",
+            "ne": "शून्य भनेको एउटा पनि छैन। सुन्तला त छन्!"
+          }
+        },
+        {"id": "n4", "text": {"en": "4", "ne": "४"}, "right": true},
+        {
+          "id": "n5",
+          "text": {"en": "5", "ne": "५"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the numeral, showing one slow touch.",
+            "en": "This is five. Touch each orange once.",
+            "ne": "यो पाँच हो। हरेक सुन्तला एक पटक छोऊ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "mango", "count": 3}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "urgent",
+          "act": "Hearing a rustle and jumping behind the table.",
+          "en": "Is a goat eating our mangoes?",
+          "ne": "हाम्रो आँप बाख्राले खाँदै छ कि?"
+        }
+      ],
+      "ask": {
+        "face": "curious",
+        "act": "Checking the mangoes carefully, leaning on the word for goats.",
+        "en": "How many goats do you see here?",
+        "ne": "यहाँ कति वटा बाख्रा देख्छौ?"
+      },
+      "options": [
+        {
+          "id": "n1",
+          "text": {"en": "1", "ne": "१"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the numeral, looking left and right.",
+            "en": "This is one. Can you find one goat?",
+            "ne": "यो एक हो। एउटा बाख्रा भेट्यौ र?"
+          }
+        },
+        {"id": "n0", "text": {"en": "0", "ne": "०"}, "right": true},
+        {
+          "id": "n3",
+          "text": {"en": "3", "ne": "३"},
+          "reply": {
+            "face": "warm",
+            "act": "Patting the fruit, amused at the mix-up.",
+            "en": "There are three mangoes. Look for goats.",
+            "ne": "आँप पो तीन वटा छन्। बाख्रा खोज।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stones",
+      "type": "do",
+      "help": "alone",
+      "materials": [{"en": "Three stones", "ne": "तीन वटा ढुङ्गा"}],
+      "say": [
+        {
+          "face": "glad",
+          "act": "Holding out an open palm. Pause after it.",
+          "en": "Hold three stones in your hand.",
+          "ne": "तीन वटा ढुङ्गा हातमा लेऊ।"
+        },
+        {
+          "face": "warm",
+          "act": "Slow, leaving time for each stone to go down.",
+          "en": "Put them down one by one. Count what is left.",
+          "ne": "एक-एक गरी भुइँमा राख। बाँकी गन।"
+        },
+        {
+          "face": "curious",
+          "act": "Turning both empty hands over like a magician.",
+          "en": "How many in your hand now?",
+          "ne": "अब हातमा कति वटा छन्?"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        {
+          "by": "elder",
+          "face": "glad",
+          "act": "Stacking empty baskets at sunset, tired and happy.",
+          "en": "Everything is sold! How much is left?",
+          "ne": "सबै फल बिक्यो! अब कति बाँकी?"
+        },
+        {
+          "face": "glad",
+          "act": "Holding up the slate, bursting to say the new word.",
+          "en": "Zero! Zero in every basket!",
+          "ne": "शून्य! सबै डालोमा शून्य!"
+        },
+        {"by": "friend", "face": "shy", "act": "A small wistful sigh, then a hiccup.", "en": "And zero peaches for me.", "ne": "मेरो आरु पनि शून्य।"}
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: when there is not even one, we still have a number for it. That number is zero, written 0.",
+      "ne": "एउटै कुरा: एउटा पनि नहुँदा पनि त्यसलाई जनाउने सङ्ख्या हुन्छ। त्यो शून्य हो, यसलाई ० लेखिन्छ।"
+    },
+    "tryIt": {
+      "en": "Ask silly questions with the answer zero: “How many elephants are in our kitchen?” Let the child ask you some too.",
+      "ne": "उत्तर शून्य आउने रमाइला प्रश्न सोध्नुहोस्: “हाम्रो भान्सामा कति वटा हात्ती छन्?” बच्चालाई पनि त्यस्तै प्रश्न सोध्न दिनुहोस्।"
+    }
+  },
+  "notes": [
+    "Answers in order: watch 3, 2, 1, 0; apples 2 take 2 leaves 0; then unhelped 0, 4, 0.",
+    "Likely mistakes: counting the container (1), and giving the number there was before. alone2 is not zero on purpose, so zero cannot be guessed every time.",
+    "The minus sign is not used. Subtraction comes in chapter 8.",
+    "Next lessons: zero comes before one on the number line; writing 0 freehand; adding and taking away zero.",
+    "Check with a fluent reader: शून्य वटा आँप (correct but unusual in daily speech; used to join the number to the thing), and स्लेट for the small board."
+  ]
+}

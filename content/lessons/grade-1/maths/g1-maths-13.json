@@ -1,0 +1,330 @@
+{
+  "format": 1,
+  "id": "g1-maths-13",
+  "chapterId": "g1-maths-13",
+  "grade": 1,
+  "subject": "maths",
+  "title": {"en": "Read the pickle note", "ne": "अचारको चिट पढौँ"},
+  "goal": {"en": "Read the number words one to five.", "ne": "एकदेखि पाँचसम्मका सङ्ख्या अक्षरमा पढ्ने।"},
+  "minutes": 6,
+  "listStatus": "official",
+  "review": "draft",
+  "things": {
+    "potato": {"en": "Potato", "ne": "आलु", "describe": "One round brown potato."},
+    "radish": {"en": "White radish", "ne": "मुला", "describe": "One long white radish with its green leaves on."},
+    "tomato": {"en": "Tomato", "ne": "गोलभेँडा", "describe": "One round red tomato with a small green star of leaves on top."},
+    "chilli": {"en": "Chilli", "ne": "खुर्सानी", "describe": "One thin, shiny green chilli with a short stalk."}
+  },
+  "steps": [
+    {
+      "id": "story",
+      "type": "tell",
+      "help": "show",
+      "show": [{"thing": "potato"}, {"thing": "radish"}, {"thing": "tomato"}, {"thing": "chilli"}],
+      "say": [
+        {
+          "by": "elder",
+          "face": "warm",
+          "act": "On the way out to the field, handing over a folded note.",
+          "en": "Let's make pickle. My note says how much.",
+          "ne": "आज अचार बनाऔँ। कति चाहिन्छ, चिटमा लेखेको छु।"
+        },
+        {
+          "by": "friend",
+          "face": "curious",
+          "act": "Turning the note one way, then upside down.",
+          "en": "There are no numerals. Only words!",
+          "ne": "यसमा त अङ्क छैन। अक्षर मात्र छ!"
+        },
+        {
+          "face": "glad",
+          "act": "Shoulder to shoulder over the note, eager to crack it.",
+          "en": "Numbers can be words too. Let's read!",
+          "ne": "सङ्ख्या अक्षरमा पनि लेखिन्छ। पढौँ!"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "type": "example",
+      "help": "show",
+      "say": [
+        {
+          "face": "warm",
+          "act": "Finger under the first word, inviting the friend to join in.",
+          "en": "See the number and its word. Say it.",
+          "ne": "अङ्क र शब्द हेर। मसँगै भन।"
+        }
+      ],
+      "lines": [
+        {"text": {"en": "1 one", "ne": "१ एक"}, "say": {"face": "warm", "act": "Finger under the word. Short and clear.", "en": "One.", "ne": "एक।"}},
+        {"text": {"en": "2 two", "ne": "२ दुई"}, "say": {"face": "warm", "act": "Sliding down to the next word, steady.", "en": "Two.", "ne": "दुई।"}},
+        {"text": {"en": "3 three", "ne": "३ तीन"}, "say": {"face": "warm", "act": "Third word, enjoying the rhythm.", "en": "Three.", "ne": "तीन।"}},
+        {
+          "text": {"en": "4 four", "ne": "४ चार"},
+          "say": {"face": "warm", "act": "Fourth word, a little lift as the list grows.", "en": "Four.", "ne": "चार।"}
+        },
+        {"text": {"en": "5 five", "ne": "५ पाँच"}, "say": {"face": "glad", "act": "Last word. Land on it, pleased.", "en": "Five.", "ne": "पाँच।"}}
+      ]
+    },
+    {
+      "id": "pairs",
+      "type": "match",
+      "help": "together",
+      "ask": {
+        "face": "glad",
+        "act": "Shuffling the cards playfully, then clear on the job.",
+        "en": "Put each number with its word.",
+        "ne": "अङ्कलाई आफ्नै शब्दसँग मिलाऊ।"
+      },
+      "pairs": [
+        {"id": "p1", "a": {"text": {"en": "1", "ne": "१"}}, "b": {"text": {"en": "one", "ne": "एक"}}},
+        {"id": "p2", "a": {"text": {"en": "2", "ne": "२"}}, "b": {"text": {"en": "two", "ne": "दुई"}}},
+        {"id": "p3", "a": {"text": {"en": "3", "ne": "३"}}, "b": {"text": {"en": "three", "ne": "तीन"}}}
+      ],
+      "reply": {
+        "face": "warm",
+        "act": "Finger under the start of the word, sounding it out slowly.",
+        "en": "Say the number slowly. How does it start?",
+        "ne": "सङ्ख्या बिस्तारै भन। कुन आवाजबाट सुरु हुन्छ?"
+      }
+    },
+    {
+      "id": "potatoes",
+      "type": "make",
+      "help": "together",
+      "show": [{"text": {"en": "two", "ne": "दुई"}}],
+      "thing": "potato",
+      "groups": [5],
+      "target": 2,
+      "say": [
+        {
+          "face": "warm",
+          "act": "Smoothing the note flat, pointing at the word beside the potato.",
+          "en": "This word is for potatoes. Read it.",
+          "ne": "यो शब्द आलुको हो। पढ त।"
+        },
+        {"face": "glad", "act": "Holding the basket open, ready to receive.", "en": "Put out that many potatoes.", "ne": "त्यति नै वटा आलु राख।"}
+      ],
+      "hint": {
+        "face": "hush",
+        "act": "Reading it under the breath, sharing the answer like a secret.",
+        "en": "This word says two.",
+        "ne": "यहाँ दुई लेखेको छ।"
+      }
+    },
+    {
+      "id": "five",
+      "type": "choose",
+      "help": "together",
+      "ask": {
+        "face": "curious",
+        "act": "Searching the note with a finger, saying the number clearly.",
+        "en": "Which word says five?",
+        "ne": "पाँच लेखेको शब्द कुन हो?"
+      },
+      "hint": {
+        "face": "hush",
+        "act": "Stretching the first sound so it can be heard.",
+        "en": "Fff... five. Look for an f and a v.",
+        "ne": "पाँ... पाँच। सुरुको आवाज सुन।"
+      },
+      "options": [
+        {
+          "id": "w3",
+          "text": {"en": "three", "ne": "तीन"},
+          "reply": {
+            "face": "warm",
+            "act": "Reading the touched word aloud, then sounding the one we want.",
+            "en": "This says three. Five starts with f.",
+            "ne": "यो तीन हो। पाँच त ‘पाँ’ बाट सुरु हुन्छ।"
+          }
+        },
+        {"id": "w5", "text": {"en": "five", "ne": "पाँच"}, "right": true},
+        {
+          "id": "w4",
+          "text": {"en": "four", "ne": "चार"},
+          "reply": {
+            "face": "warm",
+            "act": "Reading the touched word aloud, close and helpful.",
+            "en": "This says four. Five has a v.",
+            "ne": "यो चार हो। पाँच त ‘पाँ’ बाट सुरु हुन्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone1",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"text": {"en": "four", "ne": "चार"}}, {"thing": "radish"}],
+      "say": [
+        "alone",
+        {
+          "face": "curious",
+          "act": "Finger on the next word, careful not to read it out.",
+          "en": "This word is for radishes.",
+          "ne": "यो शब्द मुलाको हो।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Really not telling, eyebrows up.", "en": "What number does this word say?", "ne": "यहाँ कति लेखेको छ?"},
+      "options": [
+        {
+          "id": "n3",
+          "text": {"en": "3", "ne": "३"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the numeral, then going back to the end of the word.",
+            "en": "This is three. Our word ends with r.",
+            "ne": "यो तीन हो। यो शब्द त ‘चा’ बाट सुरु हुन्छ।"
+          }
+        },
+        {
+          "id": "n5",
+          "text": {"en": "5", "ne": "५"},
+          "reply": {
+            "face": "warm",
+            "act": "Naming the numeral, then a finger under the word again.",
+            "en": "This is five. Our word has no v.",
+            "ne": "यो पाँच हो। यो शब्द त ‘चा’ बाट सुरु हुन्छ।"
+          }
+        },
+        {"id": "n4", "text": {"en": "4", "ne": "४"}, "right": true}
+      ]
+    },
+    {
+      "id": "alone2",
+      "type": "choose",
+      "help": "alone",
+      "check": true,
+      "show": [{"thing": "tomato", "count": 3}],
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Pulling up radishes, already looking at the red tomatoes.",
+          "en": "Four radishes! Now the tomatoes.",
+          "ne": "चार वटा मुला! अब गोलभेँडा।"
+        },
+        {
+          "face": "warm",
+          "act": "Counting the tomatoes in the basket, clear on the number.",
+          "en": "The pickle needs three tomatoes.",
+          "ne": "अचारलाई तीन वटा गोलभेँडा चाहिन्छ।"
+        }
+      ],
+      "ask": {"face": "curious", "act": "Handing over the note, happy to wait.", "en": "Which word says three?", "ne": "तीन लेखेको शब्द कुन हो?"},
+      "options": [
+        {"id": "w3", "text": {"en": "three", "ne": "तीन"}, "right": true},
+        {
+          "id": "w2",
+          "text": {"en": "two", "ne": "दुई"},
+          "reply": {
+            "face": "warm",
+            "act": "Reading the touched word aloud, then making the starting sound.",
+            "en": "This says two. Three starts with t-h.",
+            "ne": "यो दुई हो। तीन त ‘ती’ बाट सुरु हुन्छ।"
+          }
+        },
+        {
+          "id": "w5",
+          "text": {"en": "five", "ne": "पाँच"},
+          "reply": {
+            "face": "warm",
+            "act": "Reading the touched word aloud, then pointing at the tomatoes.",
+            "en": "This says five. Three starts with t-h.",
+            "ne": "यो पाँच हो। तीन त ‘ती’ बाट सुरु हुन्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alone3",
+      "type": "make",
+      "help": "alone",
+      "check": true,
+      "show": [{"text": {"en": "one", "ne": "एक"}}],
+      "thing": "chilli",
+      "groups": [5],
+      "target": 1,
+      "say": [
+        {
+          "by": "friend",
+          "face": "glad",
+          "act": "Grabbing a whole fistful of chillies, very sure of it.",
+          "en": "Chillies! Let's put in all of these!",
+          "ne": "खुर्सानी! यी सबै हालौँ!"
+        },
+        {
+          "face": "urgent",
+          "act": "Catching the hand just in time, laughing, then pointing at the note.",
+          "en": "Wait! Read the note first.",
+          "ne": "पर्ख, पर्ख! पहिले चिट पढ।"
+        },
+        {
+          "face": "curious",
+          "act": "Holding out an open hand, giving no hint about the number.",
+          "en": "Put out that many chillies.",
+          "ne": "त्यति नै वटा खुर्सानी राख।"
+        }
+      ]
+    },
+    {
+      "id": "cards",
+      "type": "do",
+      "help": "together",
+      "materials": [{"en": "Five bits of paper, a pencil, small stones", "ne": "पाँच वटा कागजका टुक्रा, पेन्सिल, साना ढुङ्गा"}],
+      "say": [
+        {
+          "face": "warm",
+          "act": "Suggesting a game for two, drawing in the grown-up nearby.",
+          "en": "Ask someone to write these five words.",
+          "ne": "कसैलाई यी पाँच वटै शब्द कागजमा लेख्न लगाऊ।"
+        },
+        {
+          "face": "glad",
+          "act": "Rattling a few stones in the hand.",
+          "en": "Read each one. Put stones on it.",
+          "ne": "एक-एक गरेर पढ। त्यति नै ढुङ्गा राख।"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "say": [
+        {
+          "by": "elder",
+          "face": "glad",
+          "act": "Smacking the lips after a careful taste.",
+          "en": "Only one chilli. It's just right!",
+          "ne": "खुर्सानी एउटा मात्र। ठ्याक्कै मिल्यो!"
+        },
+        {
+          "by": "friend",
+          "face": "shy",
+          "act": "Looking at the fistful of chillies still in the hand, sheepish giggle.",
+          "en": "Good that we read the note!",
+          "ne": "धन्न चिट पढियो!"
+        }
+      ]
+    }
+  ],
+  "grownups": {
+    "idea": {
+      "en": "One idea: a number can be written as a numeral or as a word. The child learns to know the words one to five by sight and by their first sound.",
+      "ne": "एउटै कुरा: सङ्ख्यालाई अङ्कमा पनि, अक्षरमा पनि लेख्न सकिन्छ। बच्चाले एकदेखि पाँचसम्मका शब्द हेरेर र पहिलो आवाज सुनेर चिन्छ।"
+    },
+    "tryIt": {
+      "en": "Write the words one to five on bits of paper. Hold one up. The child reads it and claps that many times.",
+      "ne": "कागजका टुक्रामा एक, दुई, तीन, चार, पाँच लेख्नुहोस्। एउटा देखाउनुहोस्। बच्चाले पढेर त्यति नै पटक ताली बजाउँछ।"
+    }
+  },
+  "notes": [
+    "Scope: curriculum, read and write numbers in words from one to twenty. This lesson takes reading one to five. Next lessons: six to ten; eleven to fifteen; sixteen to twenty; writing the words.",
+    "The words taught change with the learner's language, so the spoken sound clues are different in English and Nepali.",
+    "The Nepali says अक्षरमा for writing a number in words, as the chapter title does, and शब्द for one single word.",
+    "potatoes is counted by make, so a wrong amount gets the shared \"more\" and \"fewer\" lines. In alone3 the first of those names the target."
+  ]
+}

@@ -1,0 +1,132 @@
+{
+ "grade": 5,
+ "subject": "maths",
+ "title": {
+  "en": "Mathematics",
+  "ne": "गणित"
+ },
+ "status": "official",
+ "source": "Mathematics, Grade 5 (CDC English edition), 2023 AD, https://moecdc.gov.np/category/textbook--g-/?page=6",
+ "chapters": [
+  {
+   "id": "g5-maths-01",
+   "title": {
+    "en": "Lines and Angles",
+    "ne": "रेखा र कोणहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-maths-02",
+   "title": {
+    "en": "Solid Objects",
+    "ne": "ठोस वस्तुहरू"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-maths-03",
+   "title": {
+    "en": "Number Sense",
+    "ne": "सङ्ख्याको ज्ञान"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-maths-04",
+   "title": {
+    "en": "Simplification",
+    "ne": "सरलीकरण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-maths-05",
+   "title": {
+    "en": "Fraction",
+    "ne": "भिन्न"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-maths-06",
+   "title": {
+    "en": "Decimal",
+    "ne": "दशमलव"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-maths-07",
+   "title": {
+    "en": "Percentage",
+    "ne": "प्रतिशत"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-maths-08",
+   "title": {
+    "en": "Time",
+    "ne": "समय"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-maths-09",
+   "title": {
+    "en": "Distance",
+    "ne": "दुरी"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-maths-10",
+   "title": {
+    "en": "Capacity",
+    "ne": "क्षमता"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-maths-11",
+   "title": {
+    "en": "Weight",
+    "ne": "तौल"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-maths-12",
+   "title": {
+    "en": "Perimeter, Area and Volume",
+    "ne": "परिमिति, क्षेत्रफल र आयतन"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-maths-13",
+   "title": {
+    "en": "Bill and Budget",
+    "ne": "बिल र बजेट"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-maths-14",
+   "title": {
+    "en": "Presentation of Data",
+    "ne": "तथ्याङ्कको प्रस्तुतीकरण"
+   },
+   "topics": []
+  },
+  {
+   "id": "g5-maths-15",
+   "title": {
+    "en": "Algebraic Expressions",
+    "ne": "बीजीय अभिव्यञ्जकहरू"
+   },
+   "topics": []
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+@ 1 english english s:en1 h=s:cu13
+U Me and My Family => 1 | |16
+L Lessons 1 to 14
+L Head and Shoulders (lesson 73)
+L I See with My Eyes (lesson 74)
+U Alphabet => 31 | |58
+L Aa to Ee (lessons 15 to 25)
+L Ff to Jj (lessons 26 to 36)
+L Kk to Oo (lessons 37 to 47)
+L Pp to Tt (lessons 48 to 58)
+L Uu to Zz (lessons 59 to 71)
+L Revision Aa to Zz (lesson 72)
+U My Daily Life => 153 | |5
+L Brush Your Teeth
+L I Can Jump
+L I'm Happy
+L It's Seven O'clock
+L Seven Days
+U My School => 165 | |5
+L Come Here
+L May I...?
+L I'm Pawan
+L Things in the Classroom
+L Let's Play
+U Our Environment => 177 | |4
+L On the Table
+L The Rainbow
+L Red Rose
+L This is a Bag
+U My Belongings => 187 | |4
+L In the Bag
+L Under the Table
+L Things at Home
+L Where Are My Socks?
+U Our Culture => 197 | |2
+L Dashain
+L Birthday
+U Communication Technology and Market => 203 | |3
+L Ramu is a Farmer
+L Rice and Curry
+L Vehicles
+U Fruits and Vegetables => 211 | |3
+L Fruits
+L A/An
+L Vegetables
+U Hobbies and Interests => 219 | |2
+L I Like Fruits
+L I Don't Like Leaves
+U Birds and Animals => 225 | |6
+L The Tiger
+L The Cock
+L Birds in the Tree
+L On/In/Under
+L Big and Small
+L My Pet
+@ 2 english english s:en2 h=s:cu13
+U Me and My Family => 9 | |20
+L Birendra's Family
+L I Love My Family
+L Uncle Shiva's Family
+L It's Me
+L My Body
+L I Take Care of My Body
+U My Daily Life => 37 | |15
+L Before School
+L At School
+L After School
+L On Saturdays
+L At the Zoo
+L At a Fair
+U My School => 64 | |15
+L Lunch Box Surprise
+L Dentist at School
+L Homework
+L Durbar High School
+L Unit Test
+L We Are at School
+U Our Environment => 91 | |20
+L My House
+L My Garden
+L My Village
+L Weather
+L Keeping Clean
+L Using Numbers
+U My Belongings => 119 | |5
+L Things I Have
+L Colours and Objects
+L My Clothes
+U Our Culture => 134 | |10
+L Our Festivals
+L Children's Day
+L Months of the Year
+U Communication Technology and Market => 150 | |5
+L Shopping
+L Talking on the Telephone
+L What's this?
+L Making a List
+U Fruits and Vegetables => 169 | |5
+L Fruits at the Market
+L Vegetables at the Market
+L Buying Fruits and Vegetables
+U Hobbies and Interests => 183 | |5
+L I Like...
+L We are on a Holiday
+L Playing Games
+U Birds and Animals => 197 | |10
+L Chicken Little
+L Helpful Animals
+L Birds and Animals
+L What do Animals Eat?
+@ 3 english english s:en3 h=s:cu13
+U Me and My Family => 6 | |15
+L My Lovely Family
+L I'm from Nepal
+L Family Chores
+L Mother's Day
+L What Do They Do?
+U My Daily Life => 36 | |15
+L Pari's Daily Routine
+L My Best Friend
+L My Breakfast
+L Summer Holiday
+L Saturday
+U My School => 71 | |15
+L Going to School
+L About My School
+L Around My School
+L In the Playground
+L School Rules
+U Our Environment => 99 | |15
+L The Magic Tree
+L How Do They Look?
+L Seasons
+L Let's Talk About Directions
+L Where Are My Friends?
+U My Belongings => 128 | |11
+L Nita's Room
+L My Classroom
+L My Clothes
+U Our Culture => 152 | |11
+L Musical Instruments
+L Our Festivals
+L Special Days
+U Communication Technology and Market => 173 | |10
+L Making a Call
+L At a Market Place
+L I Love Shopping
+U Fruits and Vegetables => 192 | |6
+L The Pumpkin in the Jar
+L Fruits and Vegetables
+U Hobbies and Interests => 207 | |6
+L My Hobbies
+L My Favourite Sport
+U Birds and Animals => 218 | |6
+L The Penguin
+L The Polar Bear
+@ 4 english english s:cu45
+# Greetings, introductions and leave-taking;9|Possession;11|Asking for information;11|Requesting and responding;10|Expressing quantity;10|Comparison;9|Describing location;9|Stating facts;10|Giving directions;11|Narrating past events;9|Giving reasons;10|Describing people and places;11|Likes and dislikes;11|Ability;11|Agreeing and disagreeing;10|Future plans;8
+@ 5 english english s:cu45
+# Introducing and leave-taking;9|Possession;9|Asking for information;9|Requesting and apologising;9|Congratulating and thanking;9|Expressing quantity;9|Comparison;9|Describing location;9|Stating facts;9|Instructions and directions;9|Narrating past events;10|Asking for and giving reasons;10|Describing people, places and things;10|Likes and dislikes;10|Ability;10|Agreeing and disagreeing;10|Future plans;10
+@ 6 english english s:cu68 
+# Introducing others;6;Biography (T.S. Eliot)|Asking for, giving and denying permission;10;Three Simple Rules|Requesting and responding;10;Beauty and the Beast|Expressing good wishes;8;Festivals of Nepal|Making suggestions;10;The Monkeys Go Fasting|Expressing intention with reasons;8;Tom Paints the Fence|Predicting;9;Human and the Environment|Describing past habits;10;Gairigaun: Then and Now~Anne Frank: A Short Life|Comparing;10;Rara Lake|Obligations and prohibitions;9;Rules and Safety Guidelines at Central Zoo|Describing people, places and objects;10;Mobile Phones: Uses and Abuses|Apologising;8;Forgiveness of the King|Expressing ability;9;The Baby Quail|Stating units and quantities;9;Price List|Degrees of probability;9;Musicians of Ilam|Narrating a sequence of events;9;Umar in Disguise|Surprise and dismay;8;A Palm Reader|Asking for information and reason;8;Expenditure on Computers and Smartphones
+@ 7 english english s:cu68
+# Introducing others in formal situations;6;Job interview|Permission;8|Requesting and responding;8;Letter to the editor|Expressing wishes;10;Festivals of Nepal|Making suggestions;10;Food Habits|Wants and needs;9;Holiday plan|Opinions and feelings;10;News article~Speech|Talking about the past;8;Autobiography|Comparison and contrast;9;Charts|Obligations and prohibitions;9;Leaflet|Describing people, places and objects;9;Biography~Description of a place|Describing appearances;8;Description|Ability with reasons;8;Sports news|Height, weight and distance;8;Description of Mt. K2~Prospectus|Degrees of probability;8;Climate change|Narrating a sequence of events;8;Narration of a party|Surprise and dismay;6|Seeking confirmation;8;Menu~Market place|Reporting facts and truths;10;Description of elephants~Operating instructions
+@ 8 english english s:cu68
+# Asking for information and repetition;9|Permission;9|Requesting and responding;9|Talking about personal experiences;9|Persuading;8|Getting things done;9|Expressing predictions;8|Talking about the past;8|Making comparison and contrast;9|Making an invitation and responding;6|Describing places, people and objects;7|Expressing likes, dislikes and preferences;8|Interpreting charts, graphs and tables;8|Expressing conditions;8|Giving explanation;8|Narrating a sequence of events;9|Making and accepting offers;8|Asking for and giving opinion;10|Reporting;10
+@ 9 english english s:cu910e
+# Travel and holidays;10;Making plans and expressing intentions|Health and hygiene;10;Suggesting, advising and warning|Family, market and public place;8;Making requests and responding|Life and death;8;Expressing condolence and sympathy|Ethics, norms and values;8;Apologising and responding to an apology|Custom and culture;8;Asking for permission|Ecology and environment;8;Making, accepting and rejecting offers|Science and technology;10;Describing people, places and objects|Work and leisure;8;Getting things done|The earth and space;9;Locating places|Gadgets and instruments;9;Giving instructions|People and places;8;Giving directions|Organization profile;9;Describing purpose and function|History and civilization;10;Narrating past events|People and lifestyle;9;Talking about past actions with present significance|Games and sports;9;Expressing ability|Global warming and climate change;10;Expressing degrees of certainty|Transportation and communication;9;Making comparisons
+@ 10 english english s:cu910e
+# Current affairs and issues;8;Reporting statements|Festivals and celebrations;8;Reporting questions|Health and wellness;8;Reporting commands|Work and leisure;9;Giving, withholding and reporting permission|Science and experiment;10;Expressing conditions|Food and cuisine;10;Asking for and giving reasons|Cyber security;8;Criticising|Hobbies and interests;9;Expressing likes, dislikes and preferences|History and culture;10;Narrating past events|Games and sports;10;Talking about past actions with present significance|Ethics and morality;8;Agreeing and disagreeing|Nature and development;10;Expressing degrees of probability and certainty|Population and migration;8;Interpreting|Travel and adventure;9;Confirming and denying|People and places;9;Describing people and places|Success and celebration;8;Congratulating|Countries and towns;10;Comparing and contrasting|Media and entertainment;8;Asking for and giving opinions
+@ 11 physics english s:ph
+# Physical Quantities;3;Precision and significant figures~Dimensions and dimensional analysis|Vectors;4;Triangle, parallelogram and polygon laws~Resolution and unit vectors~Scalar and vector products|Kinematics;5;Velocity and acceleration~Relative velocity~Equations of motion~Projectile motion|Dynamics;6;Momentum and impulse~Newton's laws~Moments, torque and equilibrium~Solid friction|Work, Energy and Power;6;Work and power~Work-energy theorem~Conservation of energy~Collisions|Circular Motion;6;Angular quantities~Centripetal force~Conical pendulum~Vertical circle~Banking|Gravitation;10;Newton's law of gravitation~Field strength and potential~Variation of g~Orbits and escape velocity~Satellites and GPS|Elasticity;5;Hooke's law~Stress and strain~Elastic moduli~Poisson's ratio|Heat and Temperature;3;Thermal equilibrium~Zeroth law~Mercury thermometer|Thermal Expansion;4;Linear, superficial and cubical expansion~Expansion of liquids~Dulong and Petit method|Quantity of Heat;6;Newton's law of cooling~Specific heat~Latent heat~Triple point|Rate of Heat Flow;5;Conduction~Convection~Radiation and black body~Stefan's law|Ideal Gas;8;Gas equation~Kinetic model~RMS speed|Reflection at Curved Mirrors;2;Real and virtual images~Mirror formula|Refraction at Plane Surfaces;4;Laws of refraction~Lateral shift~Total internal reflection|Refraction through Prisms;3;Minimum deviation~Small-angle prisms|Lenses;3;Spherical lenses~Lens maker's formula~Power of a lens|Dispersion;3;Dispersive power~Chromatic and spherical aberration~Achromatism|Electric Charges;3;Charging~Coulomb's law|Electric Field;3;Field strength and field lines~Gauss's law|Potential and Potential Energy;4;Potential~Electron volt~Equipotentials~Potential gradient|Capacitor;7;Capacitance~Parallel-plate capacitors~Combinations~Stored energy~Dielectrics|DC Circuits;10;Drift velocity~Ohm's law~Resistivity~Series and parallel resistors~EMF and internal resistance|Nuclear Physics;6;The nucleus and isotopes~Mass defect and binding energy~Fission and fusion|Solids;3;Energy bands~Intrinsic and extrinsic semiconductors|Recent Trends in Physics;6;Particles and antiparticles~Quarks and leptons~Big Bang and Hubble's law~Dark matter and black holes
+@ 12 physics english s:ph
+# Rotational Dynamics;7;Moment of inertia~Torque~Rotational kinetic energy~Angular momentum|Periodic Motion;6;Simple harmonic motion~Spring and pendulum~Damping and resonance|Fluid Statics;9;Fluid pressure and buoyancy~Surface tension and capillarity~Viscosity~Bernoulli's equation|First Law of Thermodynamics;6;Thermodynamic systems~Internal energy~Heat capacities of gases|Second Law of Thermodynamics;6;Heat engines~Otto, Diesel and Carnot cycles~Refrigerators~Entropy|Wave Motion;2;Progressive waves~Stationary waves|Mechanical Waves;4;Speed of sound~Laplace's correction|Waves in Pipes and Strings;4;Harmonics~End correction~Vibrating strings|Acoustic Phenomena;5;Characteristics of sound~Doppler effect|Nature and Propagation of Light;3;Huygens' principle~Wave theory of reflection and refraction|Interference;2;Coherent sources~Young's double-slit experiment|Diffraction;3;Single slit~Gratings~Resolving power|Polarization;3;Brewster's law~Polaroid|Electrical Circuits;6;Kirchhoff's laws~Wheatstone and metre bridges~Potentiometer~Joule's law|Thermoelectric Effects;3;Seebeck and Peltier effects~Thermocouples|Magnetic Field;9;Force on charges and conductors~Hall effect~Biot-Savart law~Ampere's law|Magnetic Properties of Materials;5;Permeability and susceptibility~Hysteresis~Dia-, para- and ferromagnetism|Electromagnetic Induction;6;Faraday's and Lenz's laws~Generators~Inductance~Transformers|Alternating Currents;6;RMS values~RC, RL and RLC circuits~Resonance~Power factor|Electrons;4;Millikan's oil drop~Electron motion in fields~Thomson's experiment|Photons;3;Photoelectric equation~Stopping potential~Planck's constant|Semiconductor Devices;6;PN junction~Rectification~Logic gates|Quantization of Energy;8;Bohr model~Spectral series~de Broglie waves~Uncertainty principle~X-rays|Radioactivity and Nuclear Reactions;6;Decay laws and half-life~Geiger-Muller tube~Carbon dating~Medical uses and hazards|Recent Trends in Physics;6;Seismology and the Gorkha earthquake~Gravitational waves~Nanotechnology~Higgs boson
+@ 11 chemistry english s:ch
+# Foundation and Fundamentals;;Atoms, molecules and radicals~Formulae and valency~Relative masses|Stoichiometry;;Gas and mass laws~Mole concept~Limiting reactant and yield|Atomic Structure;;Rutherford and Bohr models~Hydrogen spectrum~Quantum numbers~Electron configuration|Classification of Elements and Periodic Table;;Modern periodic table~Periodic trends|Chemical Bonding and Shapes of Molecules;;Ionic, covalent and coordinate bonds~Lewis structures~VSEPR~Hybridization~Hydrogen bonding|Oxidation and Reduction;;Oxidation numbers~Balancing redox equations~Faraday's laws|States of Matter;;Gas laws~Ideal and real gases~Liquids and liquid crystals~Solids and crystal lattices|Chemical Equilibrium;;Law of mass action~Kc and Kp~Le Chatelier's principle|Chemistry of Non-metals;;Hydrogen~Oxygen and ozone~Nitrogen and ammonia~Halogens~Carbon and phosphorus~Sulphur|Chemistry of Metals;;Metallurgy~Alkali metals~Alkaline earth metals|Bio-inorganic Chemistry;;Micro and macro nutrients~Metal ions in biology~Metal toxicity|Basic Concepts of Organic Chemistry;;Tetravalency and catenation~Functional groups~Homologous series~Cracking and fuel quality|Fundamental Principles;;IUPAC naming~Lassaigne's test~Isomerism~Reaction mechanisms|Hydrocarbons;;Alkanes~Alkenes~Alkynes|Aromatic Hydrocarbons;;Huckel's rule~Structure of benzene~Electrophilic substitution|Fundamentals of Applied Chemistry;;Chemical industry~Product development~Production economics
+@ 12 chemistry english s:ch
+# Volumetric Analysis;;Concentration units~Equivalent weight~Titrations|Ionic Equilibrium;;Acid-base theories~pH and pOH~Buffers~Solubility product~Salt hydrolysis|Chemical Kinetics;;Rate laws~Order and molecularity~Half-life~Arrhenius equation~Catalysis|Thermodynamics;;Internal energy and enthalpy~Hess's law~Entropy~Gibbs free energy|Electrochemistry;;Electrode potentials~Electrochemical series~Cells and batteries|Transition Metals;;Oxidation states~Complex ions~Crystal field theory|Studies of Heavy Metals;;Copper~Zinc~Mercury~Iron~Silver|Haloalkanes;;Preparation and properties~SN1 and SN2~Chloroform|Haloarenes;;Preparation~Low reactivity~Uses|Alcohols;;Classification~Preparation~Reactions~Tests for ethanol|Phenols;;Acidity~Preparation~Reactions and tests|Ethers;;Williamson synthesis~Reactions and uses|Aldehydes and Ketones;;Preparation~Addition and condensation~Distinguishing tests|Carboxylic Acids and Derivatives;;Preparation and acidity~Acid derivatives~Named reactions|Nitro Compounds;;Nitroalkanes~Nitrobenzene|Amines;;Aliphatic amines~Aromatic amines~Aniline|Organometallic Compounds;;Grignard reagents~Organolithium and organocopper|Chemistry in the Service of Mankind;;Polymers~Dyes~Drugs~Pesticides|Modern Chemical Manufactures;;Haber process~Ostwald process~Contact process~Solvay process~Fertilizers|Cement;;Raw materials~Production~Cement industry in Nepal|Paper and Pulp;;Raw materials~Production~Quality|Nuclear Chemistry and Radioactivity;;Natural and artificial radioactivity~Fission and fusion~Radiocarbon dating
+@ 11 biology english s:p3
+# Biomolecules & Cell Biology;15;Biomolecules~Prokaryotic and eukaryotic cells~Cell cycle and division|Floral Diversity;30;Classification~Fungi~Algae~Bryophytes~Pteridophytes~Gymnosperms~Angiosperms|Introductory Microbiology;5;Bacteria~Cyanobacteria~Viruses|Ecology;11;Ecosystems~Food chains and webs~Biogeochemical cycles~Adaptation|Vegetation;3;Vegetation types of Nepal~In-situ and ex-situ conservation|Introduction to Biology;2;Scope of biology|Evolutionary Biology;15;Origin of life~Evidence and theories of evolution~Human evolution|Faunal Diversity;34;Protozoa~Animal phyla~Earthworm~Frog|Biota and Environment;10;Animal adaptation~Behaviour~Migration~Pollution|Conservation Biology;3;Biodiversity~Conservation areas~IUCN categories
+@ 12 biology english s:p3
+# Plant Anatomy;8;Tissues~Dicot and monocot root, stem and leaf~Secondary growth|Plant Physiology;20;Water relations~Photosynthesis~Respiration~Plant hormones|Genetics;21;DNA and RNA~Mendelian genetics~Linkage~Mutation and polyploidy|Embryology;8;Reproduction in angiosperms~Embryo and endosperm|Biotechnology;7;Tissue culture~Plant breeding~GMOs~Bio-fertilizer|Animal Tissues;8;Epithelial~Connective~Muscular~Nervous|Developmental Biology;6;Gametogenesis~Development of frog|Human Biology;28;Digestion~Respiration~Circulation~Excretion~Nervous system~Endocrine system~Reproduction|Human Population and Health Disorders;6;Population growth~Health disorders~Substance abuse|Applied Biology;16;Transplantation and IVF~Animal farming~Microbial diseases~Vaccines
+@ 11 maths english s:p5
+# Algebra;44;Logic and sets~Real numbers~Functions~Curve sketching~Sequences and series~Matrices and determinants~Quadratic equations~Complex numbers|Trigonometry;12;Inverse circular functions~Trigonometric equations|Analytic Geometry;20;Straight lines~Pairs of straight lines~Coordinates in space|Vectors;12;Collinear and coplanar vectors~Linear combinations~Linear dependence|Statistics and Probability;12;Measures of dispersion~Skewness~Basic probability|Calculus;48;Limits and continuity~Derivatives~Anti-derivatives|Computational Methods or Mechanics;12;Numerical root-finding and integration~Statics and dynamics
+@ 12 maths english s:p5
+# Algebra;44;Permutations and combinations~Binomial theorem~Complex numbers~Sequences and series~Matrix-based linear systems|Trigonometry;12;Properties of triangles~Solving triangles|Analytic Geometry;20;Circle~Parabola~Ellipse~Hyperbola|Vectors;12;Scalar and vector products|Statistics and Probability;12;Correlation and regression~Conditional probability|Calculus;48;Derivatives and applications~Anti-derivatives~Differential equations|Computational Methods or Mechanics;12;Gauss elimination~Linear programming~Forces and Newton's laws
+@ 11 applied-maths english s:p5
+# Data Handling;23|Measurement;19;Length~Volume~Perimeter and area~Weight~Temperature|Consumer Mathematics;26;Money exchange~Loans and investment~Insurance~Taxation and VAT~Ratio and proportion~Budgeting|Selecting the Best Value/Alternative;19;Linear programming~Decision making|Selection and Arrangements;11|Probability and Prediction;11|Linear Modeling;11
+@ 12 applied-maths english s:p5
+# Data Handling;23;Correlation~Regression~Skewness|Measurement;23;Length~Volume~Area|Consumer Mathematics;30;Loans and investment~Insurance~Taxation and VAT~Stock market and dividends~Inflation~Budgeting|Selecting the Best Value/Alternative;11;Linear programming~Decision making under uncertainty|Selection and Arrangements;11|Probability and Prediction;11;Conditional probability|Linear Modeling;11
+@ 11 computer english s:cs1112
+# Computer System and Organization;16;Types and components~CPU and memory~Storage and I/O devices|Computer Software and Application;21;Types of software~Operating systems~Word processing~Spreadsheets~Presentations|Interactive Technology and Social Media;20;VR and AR~Image, audio and video editing~Social media~Digital ethics|Web Technology;28;Internet and WWW~HTML~CSS~JavaScript~Web security|Database Management System;25;Types of DBMS~ER diagrams~SQL|Cyber Security and Ethical Issues;16;Cyber threats~Safe browsing~Digital citizenship|Computational Thinking and Programming;26;Algorithms and flowcharts~Python basics~Control structures|Emerging Technology;8;AI~IoT~Cloud and big data~E-governance and e-commerce
+@ 12 computer english s:cs1112
+# Concept of Digital Logic;14;Number systems~Boolean algebra~Logic gates|Computer Network;22;Data communication~Topologies~Protocols and devices~OSI and TCP/IP models~Network security|Web Development;30;Client-server basics~PHP~MySQL~Forms, sessions and authentication|Computer Programming;36;Python functions and modules~Lists and dictionaries~File handling~NumPy, Pandas and Matplotlib|Object Oriented Programming;18;Classes and objects~Inheritance~Polymorphism|Artificial Intelligence and Application;22;Machine learning basics~Neural networks~IoT and robotics~Generative AI~AI ethics|Software Development Process;8;Waterfall and Agile~Requirements~Scheduling~Testing|Software Project;10
+@ 11 english english s:tpe11
+# Education and Humanity|Communication|Media and Society|History and Culture|Life and Love|Health and Exercise|Ecology and Development|Humour and Satire|Democracy and Human Rights|Home Life and Family Relationship|Arts and Creations|Fantasy|Career and Entrepreneurship|Power and Politics|War and Peace|Critical Thinking|Globalisation and Diaspora|Immigration and Identity|Travel and Tourism|Science and Technology|Literature: short stories;;The Selfish Giant~The Oval Portrait~God Sees the Truth but Waits~The Wish~Civil Peace~Two Little Soldiers~An Astrologer's Day|Literature: poems;;Corona Says~A Red, Red Rose~All the World's a Stage~Who are you, little i?~The Gift in Wartime|Literature: essays;;Sharing Tradition~How to Live Before You Die~What I Require from Life~What is Poverty?~Scientific Research is a Token of Humankind's Survival|Literature: one-act plays;;Trifles~A Sunny Morning~Refund
+@ 12 english english s:tpe12
+# Critical Thinking|Family|Sports|Technology|Education|Money and Economy|Humour|Human Culture|Ecology and Environment|Career Opportunities|Hobbies|Animal World|History|Human Rights|Leisure and Entertainment|Fantasy|War and Peace|Music and Creation|Migration and Diaspora|Power and Politics|Literature: short stories;;Neighbours~A Respectable Woman~A Devoted Son~The Treasure in the Forest~My Old Home~The Half-closed Eyes of the Buddha and the Slowly Sinking Sun~A Very Old Man with Enormous Wings|Literature: poems;;A Day~Every Morning I Wake~I Was My Own Route~The Awakening Age~Soft Storm|Literature: essays;;On Libraries~Marriage as a Social Institution~Knowledge and Wisdom~Humility~Human Rights and the Age of Inequality|Literature: one-act plays;;A Matter of Husbands~Facing Death~The Bull
+@ 11 business english s:tpb11
+# Introduction to Business;10|Business Idea;8|Resource Mobilization;15|Forms of Business Ownership;48|Business Ethics and Social Responsibility;9|Risk and Insurance;10|Taxation;8|Office Management;12
+@ 12 business english s:tpb12
+# Nature of Management;12|Classical Management Perspective;8;Scientific management~Administrative management|Planning and Decision Making;15|Organizing;25;Departmentalization~Authority~Centralization and decentralization~Delegation|Leading;8|Controlling;6|Other Management Functions;22;Motivation~Supervision~Communication|Contemporary Issues on Management;16;Conflict~Talent~Quality~Supply chain|Business Letter Writing;15|Business Plan;8
+@ 12 accounting english s:tpa12
+# Accounting for Companies;19;Corporate accounting~Shares~Debentures|Corporate Financial Statements;50;Financial statements~Worksheet~Cash flow statement|Cost Accounting;41;Concept of cost accounting~Materials control~Labour~Overheads~Unit or output costing~Cost reconciliation|Computer Accounting;10
+@ 12 economics english s:tpc12
+# Basic Concept of Economics and Resource Allocation;;Scarcity and choice~Opportunity cost~Production possibility curve~Economic systems|Micro Economics;;Market and revenue curves~Cost curves|Macro Economics;;Banking and monetary policy~Government finance~International trade|Development Economics;;Poverty, inequality and unemployment~Human Development Index|Nepalese Economy;;Foreign trade and employment~Development planning~Sustainable Development Goals|Quantitative Techniques in Economics;;Standard deviation and variance~Index numbers
+@ 9 tvet-computer english s:tvc
+# Programming Principles and Concept in C Language;64;Principles of Programming~Fundamentals of C~Control Flow Statements~Functions~Arrays & Strings~Structure and Union~Pointers|Fundamentals of Computer and Application;64;Introduction to Computer~Computer Components~Computer Software~Memory/Storage Unit~Internet and its Application~Multimedia~Emerging Technology|Fundamentals of Electro-System;64;Introduction to Electrostatics~Electric Fundamentals~Electric Circuit~Electrical Power and Theory~Cell and Capacitor~Magnetism and Electromagnetism~Fundamentals of Current and Phase Current|Website Design;64;Basics in Website Design~Website Design Principles~HTML Basics~HTML Elements~HTML5 Basics~Cascading Style Sheets (CSS)~JavaScript Fundamentals
+@ 10 tvet-computer english s:tvc
+# Data Structure & OOP Concept using C++;64;Basic Introduction to Data Structure~Concept of Object Oriented Programming using C++~Class and Object~Abstraction and Encapsulation~Inheritance~Polymorphism|Computer Hardware, Electronics Repair and Maintenance;64;Introduction to Electronic Devices~Introduction to Computer System~Overview on System's Core~Troubleshooting Techniques~Repair and Maintenance~Backup and Recovery|Database Management System;64;Introduction to Database System~Entity Relationship Model~Relational Model~SQL Overview~Relational Database Design~Database Transaction~Database Backup, Recovery, and Security|Digital Design & Microprocessor
+@ 9 tvet-electrical english s:tve
+# Computer Applications;64;Introduction to Computer~Computer System~Operating System~Programming Languages~Application of Software~Computer Networks and Topologies~Internet and Email|Engineering Drawing;64;Introduction of Drawing~Introduction to Geometrical Shapes~Scale~Tangent~Engineering Curves and Conic Section~Orthographic Projection~Pictorial Projection~Surface Development|Basic Electrical Engineering;64;Electrostatics~DC Electric Circuit~Capacitors~Magnetism and Electromagnetism~Fundamentals of AC and Single Phase Circuits~Three Phase Circuit|Basic Electrical Installation and Workshop Technology;64;Electrical Safety Practices~Wiring Regulation~Proper Use of Tools and Accessories~Protective Devices, Earthing and Lightning Protection~Electrical Wiring System~Installation of Wiring System~Inspection, Testing and Maintenance
+@ 10 tvet-electrical english s:tve
+# Electrical Machine;64;Electromagnetism~Transformer~DC Machines~Three Phase Induction Machines~Synchronous Machines~Single Phase Fractional Horse Power Motors|Basic Electronics;64;Passive Components~Basics of Semiconductor~Semiconductor Diode~Power Supplies~Transistors~Field Effect Transistors~Logic Gates|Industrial Installation and Maintenance|Utilization of Electrical Energy

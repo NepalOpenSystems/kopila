@@ -1,0 +1,21 @@
+{
+  "chick": {
+    "en": "Chick",
+    "ne": "चल्ला",
+    "sound": "cheep",
+    "moves": "walk"
+  },
+  "mango": {
+    "en": "Mango",
+    "ne": "आँप",
+    "sound": "knock",
+    "moves": "roll"
+  },
+  "corn": {
+    "en": "Corn cob",
+    "ne": "मकै",
+    "sound": "rustle",
+    "moves": "slide",
+    "tall": true
+  }
+}
