@@ -32,7 +32,8 @@
     "pictures": "node packages/tools/src/list-pictures.ts",
     "check:lessons": "node packages/tools/src/check-lessons.ts",
     "typecheck": "npm run typecheck --workspaces --if-present",
-    "check": "node packages/tools/src/check.ts && npm run player && npm run typecheck"
+    "check": "node packages/tools/src/check.ts && npm run progress -- --check && npm run player && npm run typecheck",
+    "progress": "node packages/tools/src/progress.ts"
   },
   "devDependencies": {
     "typescript": "~7.1.2"
