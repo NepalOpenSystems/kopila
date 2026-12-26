@@ -37,3 +37,5 @@ The scope is optional: `lessons`, `content`, `learn`, `player`, `core`, `tools` 
 GitHub fills in the description from [the template](.github/PULL_REQUEST_TEMPLATE.md). Keep each pull request to one change. It is squashed when merged, so its title becomes the commit on `main`.
 
 Do not put links to AI chat sessions in pull requests or commit messages.
+
+For Class 9, see the [production guide](docs/lesson-writing/grade-9/README.md) and [chapter tracker](docs/lesson-writing/grade-9/progress.md).
