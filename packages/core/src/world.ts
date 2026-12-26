@@ -2,13 +2,18 @@
 import type { Both, Lang, Line } from './text.ts';
 
 export type CharacterArt = {
+  /** art.ts, a drawing with parts that the player moves, or an .svg that stays still. A guide needs art.ts. */
   file: string;
   /** Width and height of the drawing. */
   size: [number, number];
+  /** The square around the face, for the round picture beside a caption: left, top and side. */
+  face?: [number, number, number];
   /** Where the arm that pulls the rope joins the body. Only a guide needs this and the next two. */
   shoulder?: [number, number];
   armLength?: number;
   ropeSide?: number;
+  /** More still pictures of the character, by name: { "a-match": "a-match.svg" }. */
+  stills?: Record<string, string>;
 };
 
 export type CharacterVoice = {
@@ -23,7 +28,17 @@ export type Character = {
   id: string;
   status: string;
   name: Both;
+  /** The names that are also everyday words, such as तारा (star). Lessons may use those words. */
+  alsoWords?: string[];
   about: string;
+  /** What they are known for, in a few words. */
+  title?: string;
+  /** The kind of learning they are good company for. */
+  skill?: string;
+  /** The first and last grade they suit. */
+  grades?: [number, number];
+  colour?: string;
+  catchphrase?: Both;
   art: CharacterArt | null;
   voice: CharacterVoice | null;
 };

@@ -2,6 +2,7 @@
   "id": "elder",
   "status": "draft",
   "name": { "en": "Grandmother", "ne": "हजुरआमा" },
+  "alsoWords": ["Grandmother", "हजुरआमा"],
   "about": "The grandmother who knows stories, seasons and how things used to be done. Not drawn or recorded yet.",
   "art": null,
   "voice": {

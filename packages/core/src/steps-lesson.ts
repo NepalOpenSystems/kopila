@@ -56,7 +56,8 @@ export function prepareStepsLesson(lesson: Lesson, world: World): Prepared {
   function addPerson(role: string): string {
     if (!people[role]) {
       const character = characterFor(role, lesson, world);
-      people[role] = { id: character.id, name: character.name, drawn: Boolean(character.art) };
+      const { id, name, art } = character;
+      people[role] = { id, name, drawn: Boolean(art), face: art?.face };
       if (!character.art) addPicture(character.id, character.name);
     }
     return role;

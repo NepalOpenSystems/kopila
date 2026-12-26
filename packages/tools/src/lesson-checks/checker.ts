@@ -8,8 +8,6 @@ const LINE_FIELDS = ['by', 'face', 'act', 'en', 'ne', 'all', 'silent', 'hidden']
 const NEPALI = /[\u0900-\u097F]/;
 /** {a}, {b}, {n} and {t} are numbers, {ac} counts people, and {A} begins a sentence. */
 const NUMBER_SLOT = /^([abnt]c?|[ABNT])$/;
-/** Names that are ordinary words too, so they may be written. */
-const PLAIN_NAMES = ['माउ', 'Grandmother', 'हजुरआमा'];
 
 type Loose = Record<string, any>;
 
@@ -22,9 +20,9 @@ export class LessonChecker {
   constructor(lesson: Lesson, world: World) {
     this.lesson = lesson;
     this.world = world;
-    this.names = Object.values(world.cast)
-      .flatMap(({ name }) => [name.en, name.ne])
-      .filter(name => !PLAIN_NAMES.includes(name));
+    this.names = Object.values(world.cast).flatMap(({ name, alsoWords = [] }) =>
+      [name.en, name.ne].filter(word => !alsoWords.includes(word)),
+    );
   }
 
   onlyFields(entry: object, allowed: string[], place: string): void {
@@ -71,7 +69,9 @@ export class LessonChecker {
       if (!this.world.roles[slot] && !isNumber) this.report.error(place, `{${slot}} means nothing here`);
     }
     for (const name of this.names) {
-      if (!new RegExp(`(^|[^\\p{L}\\p{M}])${name}`, 'u').test(text)) continue;
+      // Nepali endings join the name (टुसालाई), so only a name in Latin letters must also end there.
+      const end = NEPALI.test(name) ? '' : '(?![\\p{L}\\p{M}])';
+      if (!new RegExp(`(^|[^\\p{L}\\p{M}])${name}${end}`, 'u').test(text)) continue;
       this.report.error(place, `write the role, such as {guide}, instead of the name "${name}"`);
     }
   }

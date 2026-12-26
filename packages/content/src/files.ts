@@ -49,3 +49,10 @@ export function loadWorld(): World {
     settings: readJson(inContent('config/settings.json')),
   };
 }
+
+/** The characters with a picture who have a role, in general or in one lesson. The others are not packed into the pages. */
+export function drawnCharacters(): Character[] {
+  const { roles, cast } = loadWorld();
+  const recast = lessonFiles().flatMap(file => Object.values(readLesson(file).cast ?? {}));
+  return [...new Set([...Object.values(roles), ...recast])].map(id => cast[id]).filter(character => character?.art);
+}

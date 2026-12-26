@@ -1,7 +1,7 @@
 // Puts each player into one page that needs nothing else: its HTML, styles, script, characters and theme.
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { inContent, loadTheme, loadWorld } from '@kopila/content/files';
+import { drawnCharacters, inContent, loadTheme, loadWorld } from '@kopila/content/files';
 import type { DrawingKit } from '@kopila/core';
 import { drawingKit } from '../src/scene/svg.ts';
 import { bundle } from './bundle.ts';
@@ -21,8 +21,7 @@ export type PlayerName = keyof typeof PLAYERS;
 /** The fonts, the theme's colours, a player's own styles, and the styles that move the characters. */
 export function stylesOf(name: PlayerName): string {
   const colours = Object.entries(loadTheme()).map(([colour, value]) => `--${colour}:${value}`);
-  const characters = Object.values(loadWorld().cast)
-    .filter(character => character.art)
+  const characters = drawnCharacters()
     .map(({ id }) => inContent('cast', id, 'art.css'))
     .filter(existsSync)
     .map(file => readFileSync(file, 'utf8'));
@@ -52,7 +51,7 @@ const HIDDEN_FACES = 'jHappy|m-open|m-oh|m-shy';
 export async function guidePicture(): Promise<{ size: [number, number]; xml: string }> {
   const { roles, cast } = loadWorld();
   const { id, art } = cast[roles.guide];
-  if (!art) throw new Error(`The guide "${id}" has no drawing`);
+  if (!art?.file.endsWith('.ts')) throw new Error(`The guide "${id}" needs a drawing that can move, art.ts`);
   const drawing = (await import(inContent('cast', id, art.file))) as { default: (kit: DrawingKit) => string };
   const xml = drawing
     .default(drawingKit)

@@ -1,4 +1,5 @@
 // Draws the yard for this screen and puts the guide where there is room.
+import { STEPS } from '../config.ts';
 import { courtyard } from '../scene/courtyard.ts';
 import { leafFrame } from '../scene/leaves.ts';
 import { sunlight } from '../scene/sunlight.ts';
@@ -55,16 +56,20 @@ export class Layout extends Part {
   private greetingSpot() {
     const { w, h, wide, u, bar, wallY } = this.view;
     const height = Math.min((wallY - bar - 4 * u) / 0.6, wide ? h : 392 * u);
-    return { x: w / 2 - height * 0.262, y: wallY - height * 0.615, height };
+    const [artW, artH] = this.player.boot.guideSize;
+    return { x: w / 2 - (height * artW) / artH / 2, y: wallY - height * 0.615, height };
   }
 
   /** Beside the caption: small next to pictures, large when the board is empty. */
   private playingSpot() {
-    const { u, bar, wide } = this.view;
+    const { u, w, bar, wide } = this.view;
     const top = this.player.app.getBoundingClientRect().top;
     const foot = this.find('talk').getBoundingClientRect().bottom - top - 4 * u;
     const alone = Math.min(foot - bar - 10 * u, (wide ? 330 : 300) * u);
-    const height = this.player.board.isEmpty ? alone : (wide ? 200 : 150) * u;
+    const wanted = this.player.board.isEmpty ? alone : (wide ? 200 : 150) * u;
+    // A wide guide is drawn smaller, so that the caption keeps its room.
+    const [artW, artH] = this.player.boot.guideSize;
+    const height = Math.min(wanted, (w * STEPS.guideShare * artH) / artW);
     return { x: 8 * u, y: foot - height, height };
   }
 }

@@ -2,6 +2,7 @@
   "id": "mother-hen",
   "status": "ready",
   "name": { "en": "Mother Hen", "ne": "माउ" },
+  "alsoWords": ["माउ"],
   "about": "The chicks' mother, a russet hen. She clucks and does not speak.",
   "art": { "file": "art.ts", "size": [300, 210] },
   "voice": null

@@ -58,7 +58,9 @@ Everything here has been played in a desktop browser at phone, tablet and comput
 | How long before a nudge, how many tries, which lesson is on the front page | `packages/content/config/settings.json` | |
 | A lesson | its file in `packages/content/lessons/`, see [FORMAT.md](packages/content/FORMAT.md) | record again if spoken words changed |
 
-Lessons never name a character. They say `{guide}`, and the cast file decides who that is, in the drawing, the words and the voice. To add a character, copy `packages/content/cast/juna`, keep the class names listed at the top of its `art.ts`, and point a role at it.
+Lessons never name a character. They say `{guide}`, and the cast file decides who that is, in the drawing, the words and the voice.
+
+To add a character, copy a folder in `packages/content/cast/` and point a role at it. Its `art` names either a still `.svg`, or an `art.ts` with parts that move. The guide needs `art.ts`, with the class names listed at the top of `packages/content/cast/juna/art.ts`. Give the joints in `art.css`, under the class of that drawing.
 
 `npm run check` finds mistakes in the lessons and the code. `npm run lesson -- g1-maths-07-doko /tmp/try` makes one lesson into a page you can open through any local web server.
 
