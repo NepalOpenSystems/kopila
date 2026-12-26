@@ -2,15 +2,20 @@
 
 Start with the [Sets unit and video script](sets.md). The [production report](progress.md) counts chapters across all available subjects, including optional and technical courses. It does not describe one student's required workload.
 
-## Where work lives
+## Author in YAML
 
-- The imported [curriculum](../../../packages/content/curriculum/grade-9) owns chapter IDs, titles and provenance. Keep production edits outside this directory so a curriculum import cannot overwrite them.
-- Add one JSON file here per started chapter. Copy the [Sets plan](g9-maths-01.json). List **all** intended lesson IDs in teaching order, including unwritten lessons. Keep IDs stable through title changes. Put the detailed teaching sequence and media script in a companion Markdown file. No plan is needed to list an untouched chapter.
-- The [interactive lesson](../../../packages/content/lessons/grade-9/maths/g9-maths-01.json) owns the learner-facing words, answers and review state. Follow the [format](../../../packages/content/FORMAT.md). For Class 9 follow the teaching guide's तपाईं register. A fluent reader moves draft to checked, a teacher moves checked to approved. Playable drafts may already appear in the app.
+1. Look up the subject and chapter ID in the imported [curriculum](../../../packages/content/curriculum/grade-9). Imports own those files. For each started chapter create a folder under `packages/content/authoring/grade-9/<subject>/<chapterId>/`.
+2. Copy the [Sets chapter plan](../../../packages/content/authoring/grade-9/maths/g9-maths-01/chapter.yaml) as `chapter.yaml`. Include every planned lesson in teaching order. Keep stable IDs when titles change. Give the first lesson the chapter ID and append a descriptive suffix for subsequent lessons. Use `prerequisites: []` or a list of planned Class 9 lesson IDs. These links describe teaching order and do not lock the player.
+3. Copy the [Union lesson](../../../packages/content/authoring/grade-9/maths/g9-maths-01/g9-maths-01.yaml) to `<lessonId>.yaml` when writing starts. Preserve the first comment for editor validation with the YAML language server. Follow [FORMAT.md](../../../packages/content/FORMAT.md) for ordinary playable steps. Use तपाईं and quote numeric strings like `en: "4"`. Keep one YAML document per file and avoid aliases. Keep video scripts in the teaching guide until video playback is available.
+4. Run `npm run progress` from the repository root. It validates all sources before writing the report, editor schemas and app JSON. Commit the generated files with the YAML. If retiring a lesson, remove its generated JSON too. The compiler flags orphaned files instead of deleting them.
+5. Run `npm run check:grade-9` for read-only validation, freshness checks and tests. PRs run it automatically. Run `npm run check` for all grades and code. Preview with `npm run lesson -- g9-maths-01 /tmp/sets` after generation.
+
+## Production review
+
+- Interactive review comes from the lesson. A fluent reader moves `draft` to `checked`, a teacher moves it to `approved`. Playable drafts may appear in the app.
+- Set assessment to `pending`, `draft` or `verified`. Verify only after reviewing the independent checks and their feedback. Verification requires at least one independent interactive task.
 - Video moves from planned to scripted when narration, visuals and pause points are written. For recorded, supply an `asset` containing a stable media ID or versioned path. Keep large masters in media storage. Verified means the final cut, both language tracks and captions have been reviewed. The player still needs video support.
 - Set `qa` true only after testing the approved lesson with the verified video in both languages on a phone, including retry, replay, resume and the no-video fallback. Reset QA after content or media changes. Set `scopeReviewed` true only once a subject teacher checks the complete plan against curriculum outcomes. Reopen it when scope changes.
-
-From the repository root run `npm run progress` and commit the report with the plan. Run `npm run progress -- --check` to detect a stale report and `npm run check` to validate lessons and code. The cross-grade chapters.csv is a legacy lesson inventory. Use the generated report for Class 9 production.
 
 **Remaining** means no plan or lesson exists. **Ongoing** includes planning, drafts, production and review. **Done** requires reviewed scope, at least one planned lesson, all lesson QA passed and no unplanned drafts. Done tracks production readiness. Publication is a separate release decision.
 

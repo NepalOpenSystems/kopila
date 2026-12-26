@@ -1,5 +1,7 @@
 # Add a lesson
 
+**Class 9** uses [YAML authoring](docs/lesson-writing/grade-9/README.md). Run `npm run progress` to generate the app JSON. The direct JSON workflow below applies to other grades.
+
 A lesson is one text file. [FORMAT.md](packages/content/FORMAT.md) explains every field.
 
 Read the [teaching guide](docs/lesson-writing/teaching-guide.md) first. The [writer's brief](docs/lesson-writing/writer-brief.md) goes step by step, and [chapters.csv](docs/lesson-writing/chapters.csv) shows which chapters have no lesson yet.
@@ -37,5 +39,3 @@ The scope is optional: `lessons`, `content`, `learn`, `player`, `core`, `tools` 
 GitHub fills in the description from [the template](.github/PULL_REQUEST_TEMPLATE.md). Keep each pull request to one change. It is squashed when merged, so its title becomes the commit on `main`.
 
 Do not put links to AI chat sessions in pull requests or commit messages.
-
-For Class 9, see the [production guide](docs/lesson-writing/grade-9/README.md) and [chapter tracker](docs/lesson-writing/grade-9/progress.md).

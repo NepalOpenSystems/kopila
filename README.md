@@ -56,7 +56,7 @@ Everything here has been played in a desktop browser at phone, tablet and comput
 | The things children count | `packages/content/things/` | |
 | A stand-in picture | add the real drawing to `packages/content/things/`, or change the recipe in `packages/tools/src/stand-ins/recipes.ts` | `npm run stand-ins` |
 | How long before a nudge, how many tries, which lesson is on the front page | `packages/content/config/settings.json` | |
-| A lesson | its file in `packages/content/lessons/`, see [FORMAT.md](packages/content/FORMAT.md) | record again if spoken words changed |
+| A lesson | [YAML for Class 9](docs/lesson-writing/grade-9/README.md), otherwise its file in `packages/content/lessons/`, see [FORMAT.md](packages/content/FORMAT.md) | record again if spoken words changed |
 
 Lessons never name a character. They say `{guide}`, and the cast file decides who that is, in the drawing, the words and the voice. To add a character, copy `packages/content/cast/juna`, keep the class names listed at the top of its `art.ts`, and point a role at it.
 

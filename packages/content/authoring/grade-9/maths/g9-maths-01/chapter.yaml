@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../../schemas/chapter.schema.json
+chapterId: g9-maths-01
+scopeReviewed: false
+lessons:
+
+  - id: g9-maths-01
+    goal: List the union without repeating or dropping shared members
+    video: scripted
+    qa: false
+    prerequisites: []
+    assessment: draft
+
+  - id: g9-maths-01-intersection
+    goal: Select members that satisfy both conditions
+    video: planned
+    qa: false
+    prerequisites:
+      - g9-maths-01
+    assessment: pending
+
+  - id: g9-maths-01-difference
+    goal: Find a directed difference and explain why order matters
+    video: planned
+    qa: false
+    prerequisites:
+      - g9-maths-01-intersection
+    assessment: pending
+
+  - id: g9-maths-01-complement
+    goal: Find what is outside a set within a stated universe
+    video: planned
+    qa: false
+    prerequisites:
+      - g9-maths-01
+    assessment: pending
+
+  - id: g9-maths-01-combined
+    goal: Evaluate a grouped expression on three sets
+    video: planned
+    qa: false
+    prerequisites:
+      - g9-maths-01-difference
+      - g9-maths-01-complement
+    assessment: pending
+
+  - id: g9-maths-01-count
+    goal: Count a two-set union and justify subtracting the overlap
+    video: planned
+    qa: false
+    prerequisites:
+      - g9-maths-01
+      - g9-maths-01-intersection
+    assessment: pending
+
+  - id: g9-maths-01-survey
+    goal: Recover a missing region and check a survey total
+    video: planned
+    qa: false
+    prerequisites:
+      - g9-maths-01-count
+    assessment: pending
+
+  - id: g9-maths-01-regions
+    goal: Read a three-set diagram and justify a count
+    video: planned
+    qa: false
+    prerequisites:
+      - g9-maths-01-combined
+      - g9-maths-01-survey
+    assessment: pending
