@@ -113,4 +113,13 @@ If a line's words change, its old clip is never played: the app uses the device'
 
 ## Licence
 
-Not chosen yet, so others do not have permission to reuse this until one is added. The Baloo 2 and Anek Devanagari fonts are under the SIL Open Font License; the text for Anek Devanagari, which is embedded in `player/fonts.css`, is in `player/FONTS-LICENSE.txt`. Many stand-in pictures come from Microsoft's Fluent Emoji, under the MIT License, copyright Microsoft Corporation; the licence text is in `content/things/STAND-INS-LICENSE.txt` and must travel with them.
+- **Code:** [MIT](LICENSE).
+- **Lessons and other content:** [Creative Commons Attribution-ShareAlike 4.0](LICENSE-CONTENT) (CC BY-SA 4.0). This covers `content/`, `docs/` and `curriculum-database/`, except the scripts in them, which are MIT. You may reuse and change the lessons if you credit "Kopila contributors" and share your version under the same licence.
+
+By contributing, you agree to share your work under these licences.
+
+Some parts belong to others and keep their own licences:
+
+- The Baloo 2 and Anek Devanagari fonts are under the SIL Open Font License. The text for Anek Devanagari, which is embedded in `player/fonts.css`, is in `player/FONTS-LICENSE.txt`.
+- Many stand-in pictures come from Microsoft's Fluent Emoji, under the MIT License, copyright Microsoft Corporation. The licence text is in `content/things/STAND-INS-LICENSE.txt` and must travel with them.
+- The official textbooks and curriculum documents belong to Nepal's Curriculum Development Centre. This repository holds only their chapter and topic titles, and our licences do not cover the books.
