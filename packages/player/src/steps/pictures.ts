@@ -30,8 +30,12 @@ export class Pictures extends Part {
   }
 
   ofPerson(role: string): string {
-    const { id, drawn } = this.player.boot.people[role];
-    return drawn ? `<span class="bust">${drawCharacter(id)}</span>` : this.ofThing(id);
+    const { id, drawn, face } = this.player.boot.people[role];
+    if (!drawn) return this.ofThing(id);
+    if (!face) return `<span class="bust">${drawCharacter(id)}</span>`;
+    const [left, top, side] = face;
+    const closeUp = drawCharacter(id).replace(/viewBox="[^"]*"/, `viewBox="${left} ${top} ${side} ${side}"`);
+    return `<span class="bust face">${closeUp}</span>`;
   }
 
   guide(): string {

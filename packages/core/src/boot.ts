@@ -91,7 +91,7 @@ export type PreparedPicture = Both & {
   front?: string;
 };
 
-export type PreparedPerson = { id: string; name: Both; drawn: boolean };
+export type PreparedPerson = { id: string; name: Both; drawn: boolean; face?: [number, number, number] };
 
 export type StepsLesson = {
   id: string;

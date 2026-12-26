@@ -27,7 +27,9 @@ export class Guide extends Part {
       // Comes close to say hello, leaning on the wall.
       const height = Math.min((view.wallY - view.bar - 4 * u) / 0.6, wide ? view.h : 372 * u);
       const middle = wide ? w * 0.73 : w * 0.29 + (w - 360 * u) * 0.12;
-      return [middle - height * 0.262, view.wallY - height * 0.615, height];
+      const [artW, artH] = this.art.size;
+      const left = Math.max(0, middle - (height * artW) / artH / 2);
+      return [left, view.wallY - height * 0.615, height];
     }
     if (this.player.isLastPicture) {
       const { guideX, guideH, hen } = view.end;

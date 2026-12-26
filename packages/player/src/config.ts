@@ -46,6 +46,8 @@ export const STEPS = {
   pauseBetweenLines: 260,
   pauseBetweenTasks: 1300,
   dragStart: 9,
+  /** The widest the guide may be beside a caption, as a share of the page. */
+  guideShare: 0.35,
   /** How much of a letter must be drawn over before it counts as traced. */
   tracedEnough: 0.88,
 };

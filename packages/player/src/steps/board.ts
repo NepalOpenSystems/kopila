@@ -60,6 +60,10 @@ export class Board extends Part {
   private refit(): void {
     this.player.layout.fit();
     this.player.layout.placeGuide();
+    // A step still arranges its cards after this. When they end up as tall as the last step's, no resize is noticed.
+    requestAnimationFrame(() => {
+      if (!this.player.isGreeting) this.player.layout.placeGuide();
+    });
   }
 
   /** Makes the cards in a strip, a pool or a line of places as large as fits. */

@@ -1,5 +1,5 @@
 /* Where Juna's joints are, in the units of her drawing. */
-.jArmR { transform-origin: 139px 194px; }
-.jArmL { transform-origin: 72px 196px; }
-.jHead { transform-origin: 110px 178px; }
-.jEyes { transform-origin: 110px 116px; }
+.jn .jArmR { transform-origin: 139px 194px; }
+.jn .jArmL { transform-origin: 72px 196px; }
+.jn .jHead { transform-origin: 110px 178px; }
+.jn .jEyes { transform-origin: 110px 116px; }

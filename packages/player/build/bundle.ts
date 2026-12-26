@@ -1,18 +1,20 @@
 // Turns the TypeScript of a player into one script that runs in the web view of older phones too.
 import * as esbuild from 'esbuild';
-import { inContent, loadWorld } from '@kopila/content/files';
+import { drawnCharacters, inContent } from '@kopila/content/files';
+import type { CharacterArt } from '@kopila/core';
 
 /** Old enough for the web views of phones that the app supports. */
 const TARGET = 'es2017';
 const CHARACTERS = 'virtual:characters';
+const isStill = (art: CharacterArt) => art.file.endsWith('.svg');
 
-/** A module with the drawing of every character that has one. */
+/** A module with the drawing of every character that a lesson can show. A still picture becomes a drawing too. */
 function charactersModule(): string {
-  const drawn = Object.values(loadWorld().cast).filter(character => character.art);
+  const drawn = drawnCharacters();
   const imports = drawn.map(
     ({ id, art }, i) => `import draw${i} from ${JSON.stringify(inContent('cast', id, art!.file))};`,
   );
-  const entries = drawn.map(({ id }, i) => `${JSON.stringify(id)}: draw${i}`);
+  const entries = drawn.map(({ id, art }, i) => `${JSON.stringify(id)}: ${isStill(art!) ? `() => draw${i}` : `draw${i}`}`);
   return `${imports.join('\n')}\nexport default { ${entries.join(', ')} };`;
 }
 
@@ -39,6 +41,7 @@ export async function bundle(entry: string, options: esbuild.BuildOptions = {}):
     minifySyntax: true,
     minifyWhitespace: true,
     legalComments: 'none',
+    loader: { '.svg': 'text' },
     plugins: [charactersPlugin],
     ...options,
   });
