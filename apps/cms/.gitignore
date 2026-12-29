@@ -6,3 +6,4 @@
 *.project.json
 local.seed.json
 *.db*
+emdash-env.d.ts

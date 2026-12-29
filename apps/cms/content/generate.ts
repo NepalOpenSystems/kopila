@@ -48,6 +48,13 @@ function pilot() {
   const plan: Plan = parse(read(join(app, 'authoring', base, 'chapter.yaml')));
   const lesson = json<Lesson>(`lessons/${base}.json`);
   if (!lesson.video || lesson.chapterId !== plan.chapterId) throw Error('Expected a matching lesson with a video');
+  // An unresolved forward reference would otherwise be skipped when EmDash applies the seed.
+  const seen = new Set<string>();
+  for (const item of plan.lessons) {
+    if (item.prerequisites.some(key => !seen.has(key))) throw Error('Order prerequisites before ' + item.id);
+    seen.add(item.id);
+  }
+  if (!seen.has(lesson.id)) throw Error('No planned lesson for ' + lesson.id);
   const { asset, segments } = lesson.video;
   const { roles } = json<{ roles: Record<string, string> }>('cast/cast.json');
   const scripts = languages.map(lang => {
