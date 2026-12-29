@@ -35,6 +35,19 @@ test('manual mode is available without bindings and model IDs are server control
   for (const model of models(env)) assert.equal(await generate({ ...input, model: model.id }, env), 'Draft');
 });
 
+test('Workers AI drafts a lesson from a brief and edits the supplied field', async () => {
+  const model = '@cf/google/gemma-4-26b-a4b-it';
+  for (const task of ['lesson', 'edit']) {
+    const request = { ...input, model, task, source: task === 'lesson' ? '' : input.source };
+    const AI = { run: async (name: string, body: unknown) => {
+      assert.equal(name, model);
+      assert.deepEqual(body, { messages: messages(request), max_tokens: 2048, stream: false });
+      return { choices: [{ message: { content: ' Review me. ' }, finish_reason: 'stop' }] };
+    }};
+    assert.equal(await generate(request, { AI }), 'Review me.');
+  }
+});
+
 test('OpenAI-compatible configuration keeps credentials private and rejects truncated suggestions', async () => {
   const env = { CMS_AI_BASE_URL: 'http://127.0.0.1:11434/v1/', CMS_AI_MODEL: 'local', CMS_AI_API_KEY: 'fixture' };
   assert.ok(!JSON.stringify(models(env)).includes('fixture'));

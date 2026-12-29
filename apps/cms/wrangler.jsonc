@@ -5,5 +5,14 @@
   "compatibility_flags": ["nodejs_compat"],
   "d1_databases": [{ "binding": "DB", "database_name": "kopila-studio" }],
   "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "kopila-studio-media" }],
+  // CLOUDFLARE_ENV=studio-ai opts into remote inference only.
+  // Wrangler does not inherit bindings across named environments.
+  "env": {
+    "studio-ai": {
+      "d1_databases": [{ "binding": "DB", "database_name": "kopila-studio" }],
+      "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "kopila-studio-media" }],
+      "ai": { "binding": "AI", "remote": true }
+    }
+  },
   "triggers": { "crons": ["* * * * *"] }
 }

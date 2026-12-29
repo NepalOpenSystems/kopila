@@ -1,6 +1,10 @@
 /** Shared editorial configuration. This file is public, so never add provider credentials. */
 export const tasks = [
   { id: 'draft', label: 'Generate', brief: 'Write a new draft from the brief. Give a concrete example where helpful.' },
+  {
+    id: 'lesson', label: 'Lesson plan',
+    brief: 'Draft a lesson for the specified learners. Include a measurable goal, a prerequisite check, a short explanation, a worked example and a video pause with an interactive question. Finish with three independent checks, answers and misconception-specific feedback. Use the requested language and keep the plan concise.',
+  },
   { id: 'edit', label: 'Edit', brief: 'Revise the supplied text. Preserve facts, numbers and intended meaning.' },
   { id: 'translate', label: 'Translate', brief: 'Translate into the requested language. Retain names, cues and numbers.' },
   { id: 'script', label: 'Narration', brief: 'Draft a spoken narration using natural phrasing and short sentences.' },

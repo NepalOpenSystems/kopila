@@ -1,7 +1,7 @@
 import * as React from 'react';
 import type { ContentEditorPanelContext, ContentEditorPanelExtension } from '@emdash-cms/admin';
 import { apiFetch, parseApiResponse } from 'emdash/plugin-utils';
-import { messages, recording, tasks } from './config.ts';
+import { messages, recording, tasks, workersModels } from './config.ts';
 
 const api = '/_emdash/api/plugins/studio-ai/';
 type Model = { id: string; label: string };
@@ -16,7 +16,7 @@ function Studio({ editorDraft }: ContentEditorPanelContext) {
   const [canTranscribe, setCanTranscribe] = React.useState(false);
   const [audio, setAudio] = React.useState<File>();
   const [models, setModels] = React.useState<Model[]>([]);
-  const [model, setModel] = React.useState('');
+  const [model, setModel] = React.useState<string>();
   const [task, setTask] = React.useState(tasks[0].id);
   const [field, setField] = React.useState('');
   const [instructions, setInstructions] = React.useState('');
@@ -28,7 +28,13 @@ function Studio({ editorDraft }: ContentEditorPanelContext) {
     const abort = new AbortController();
     apiFetch(api + 'models', { signal: abort.signal })
       .then(r => parseApiResponse<{ models: Model[]; canTranscribe: boolean }>(r))
-      .then(data => { setModels(data.models); setCanTranscribe(data.canTranscribe); })
+      .then(data => {
+        if (abort.signal.aborted) return;
+        setModels(data.models);
+        setCanTranscribe(data.canTranscribe);
+        const cloud = workersModels.find(m => data.models.some(option => option.id === m.id));
+        setModel(current => current ?? cloud?.id ?? '');
+      })
       .catch(() => { if (!abort.signal.aborted) setStatus('Model list unavailable. Manual prompts still work.'); });
     return () => abort.abort();
   }, []);
@@ -44,7 +50,7 @@ function Studio({ editorDraft }: ContentEditorPanelContext) {
     const snapshot = editorDraft!.get();
     if (snapshot.readOnly) return setStatus('This entry is read only.');
     const source = String(snapshot.fields[selected] ?? '');
-    const input = { task, model, source, instructions };
+    const input = { task, model: model ?? '', source, instructions };
     const target = { revision: snapshot.revision, field: selected };
     setStatus('');
     setBusy(true);
@@ -104,7 +110,7 @@ function Studio({ editorDraft }: ContentEditorPanelContext) {
       </> : <>
       <label>Brief<textarea style={control} rows={3} maxLength={1500} value={instructions} disabled={busy}
         placeholder="Audience, language, length or changes…" onChange={e => setInstructions(e.target.value)} /></label>
-      <label>Model<select style={control} value={model} onChange={e => setModel(e.target.value)} disabled={busy}>
+      <label>Model<select style={control} value={model ?? ''} onChange={e => setModel(e.target.value)} disabled={busy}>
         <option value="">Manual prompt</option>
         {models.map(m => <option key={m.id} value={m.id}>{m.label}</option>)}
       </select></label>
