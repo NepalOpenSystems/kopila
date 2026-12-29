@@ -4,9 +4,12 @@ import { Gone } from '../shared/clock.ts';
 import { touched } from '../shared/page.ts';
 import { labelScreen } from '../shared/screen-labels.ts';
 import { KINDS } from './kinds/index.ts';
+import { Video } from './video.ts';
 import { Part } from './part.ts';
 
 export class Screens extends Part {
+  private readonly video = new Video(this.player);
+
   /** Listens to the buttons of the bar, the first screen and the last one. */
   start(): void {
     const { cue, listen, options, progress, sounds, speaker, tellHost } = this.player;
@@ -49,8 +52,10 @@ export class Screens extends Part {
       this.state.usesKeyboard = false;
     });
     listen(document, 'visibilitychange', () => {
-      if (document.hidden) speaker.voice.hush();
-      else speaker.voice.restart();
+      if (document.hidden) {
+        this.video.pause();
+        speaker.voice.hush();
+      } else speaker.voice.restart();
     });
   }
 
@@ -58,6 +63,7 @@ export class Screens extends Part {
   reset(): void {
     const { app, board, clock, cue, speaker, ties } = this.player;
     clock.cancel();
+    this.video.cancel();
     speaker.voice.stop();
     cue.forgetTurn();
     this.player.tracePad = null;
@@ -110,7 +116,12 @@ export class Screens extends Part {
     try {
       for (let i = from; i < lesson.steps.length; i++) {
         this.enterStep(i);
-        await KINDS[lesson.steps[i].type]!(this.player, lesson.steps[i]);
+        const step = lesson.steps[i];
+        const watching = this.video.play(step);
+        const watched = watching && await watching;
+        clock.guard(run);
+        // A video can replace a demonstration, never the learner's answer.
+        if (!watched || step.type === 'choose') await KINDS[step.type]!(this.player, step);
         clock.guard(run);
         cue.clear();
         if (lesson.steps[i].type === 'end') break;
@@ -146,6 +157,7 @@ export class Screens extends Part {
     const { board, boot, find, layout, panel, speaker, texts } = this.player;
     labelScreen(find, this.state.lang, texts, boot.voiceIsAI ? texts.note : texts.tryNote);
     board.relabel();
+    this.video.label();
     speaker.relabelMate();
     panel.redraw();
     layout.fit();
@@ -160,7 +172,7 @@ export class Screens extends Part {
     speaker.stopCaption();
     this.label();
     progress.rememberLang();
-    if (this.state.phase === 'open') return;
+    if (this.state.phase === 'open' || this.state.phase === 'video') return;
     speaker.sayAgain();
     cue.wait();
   }

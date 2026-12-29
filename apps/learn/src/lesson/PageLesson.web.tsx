@@ -1,4 +1,5 @@
 // The lesson player on the web: its page in a frame, with clips fetched from the site.
+import { videos } from '@kopila/content/bundled';
 import type { Speech } from '@kopila/core';
 import { Asset } from 'expo-asset';
 import { useEffect, useMemo, useRef } from 'react';
@@ -14,7 +15,11 @@ function clipAddress(speech: Speech): string | undefined {
 export function PageLesson({ lesson, lang, onLeave, onLang }: PageLessonProps) {
   const frame = useRef<HTMLIFrameElement>(null);
   // Built once for each lesson: a change of language inside the page must not load it again.
-  const html = useMemo(() => lessonPage(lesson, lang, clipAddress), [lesson]);
+  const html = useMemo(() => {
+    const file = lesson.video && videos.get(lesson.video.asset);
+    const src = file === undefined ? undefined : new URL(Asset.fromModule(file).uri, location.href).href;
+    return lessonPage(lesson, lang, clipAddress, src);
+  }, [lesson]);
 
   useEffect(() => {
     const hear = (event: MessageEvent) => {

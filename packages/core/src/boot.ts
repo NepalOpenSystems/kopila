@@ -1,5 +1,5 @@
 // The data handed to a lesson player when its page opens: everything it needs, already worked out.
-import type { ExploreSettings, StepType } from './lesson.ts';
+import type { LessonVideo, ExploreSettings, StepType } from './lesson.ts';
 import type { Both, Lang, NumberValues } from './text.ts';
 import type { ButtonTexts, CharacterArt, GrownUpTexts, Settings, Thing } from './world.ts';
 
@@ -94,6 +94,7 @@ export type PreparedPicture = Both & {
 export type PreparedPerson = { id: string; name: Both; drawn: boolean };
 
 export type StepsLesson = {
+  video?: LessonVideo & { src: string };
   id: string;
   title: Both;
   teaches: Lang | null;

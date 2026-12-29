@@ -21,7 +21,7 @@
 
 | Lesson | Goal | Interactive | Assessment | Video | QA |
 |---|---|---|---|---|---|
-| g9-maths-01 | List the union without repeating or dropping shared members | draft | draft | scripted | pending |
+| g9-maths-01 | List the union without repeating or dropping shared members | draft | draft | recorded | pending |
 | g9-maths-01-intersection | Select members that satisfy both conditions | to write | pending | planned | pending |
 | g9-maths-01-difference | Find a directed difference and explain why order matters | to write | pending | planned | pending |
 | g9-maths-01-complement | Find what is outside a set within a stated universe | to write | pending | planned | pending |

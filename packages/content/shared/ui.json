@@ -2,6 +2,10 @@
   "buttons": {
     "en": {
       "home": "Back to the start",
+      "videoPlay": "Play",
+      "videoPause": "Pause",
+      "videoReplay": "Replay",
+      "videoText": "Use text",
       "say": "Say it again",
       "toOther": "नेपालीमा सुन",
       "card": "Number {n}",
@@ -27,6 +31,10 @@
     },
     "ne": {
       "home": "सुरुमा जाऊ",
+      "videoPlay": "चलाउनुहोस्",
+      "videoPause": "रोक्नुहोस्",
+      "videoReplay": "फेरि हेर्नुहोस्",
+      "videoText": "पढ्नुहोस्",
       "say": "फेरि सुन",
       "toOther": "Hear it in English",
       "card": "सङ्ख्या {n}",

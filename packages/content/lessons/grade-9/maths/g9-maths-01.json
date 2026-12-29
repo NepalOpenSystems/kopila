@@ -1,4 +1,67 @@
 {
+  "video": {
+    "asset": "g9-union",
+    "segments": [
+      {
+        "step": "fair",
+        "start": 0,
+        "captions": [
+          {
+            "en": "At the school fair, each volunteer gets one lunch.",
+            "ne": "विद्यालयको मेलामा हरेक स्वयंसेवकले एक पोका खाजा पाउँछन्।",
+            "at": 0
+          },
+          {
+            "en": "Each stall lists a set of badge numbers. Which badge appears in both sets?",
+            "ne": "हरेक स्टलको सूचीमा ब्याज नम्बरको एउटा समूह छ। कुन नम्बर दुवै समूहमा छ?",
+            "at": 4
+          }
+        ]
+      },
+      {
+        "step": "combine",
+        "start": 10,
+        "captions": [
+          {
+            "en": "Badge 4 belongs to both groups. One volunteer, one lunch.",
+            "ne": "४ नम्बर दुवै समूहमा छ। एक जना स्वयंसेवकलाई एक पोका खाजा।",
+            "at": 10
+          },
+          {
+            "en": "Count each badge once, including the one in the overlap.",
+            "ne": "खप्टिएको भागको नम्बरसहित हरेक नम्बर एक पटक मात्र गन्नुहोस्।",
+            "at": 14
+          },
+          {
+            "en": "The union A ∪ B includes everyone in at least one set. Four lunches!",
+            "ne": "संयोजन A ∪ B मा कम्तीमा एउटा समूहमा पर्ने सबै पर्छन्। चार पोका खाजा!",
+            "at": 19
+          },
+          {
+            "en": "Try a new pair of lists. Which numbers should you add to A?",
+            "ne": "अब यी दुई सूची हेर्नुहोस्। A मा कुन नम्बर थप्नुपर्छ?",
+            "at": 24
+          }
+        ]
+      },
+      {
+        "step": "overlap",
+        "start": 30,
+        "captions": [
+          {
+            "en": "Keep 5 and 8 once. Add only 6 and 10.",
+            "ne": "५ र ८ एक पटक मात्र राख्नुहोस्। ६ र १० मात्र थप्नुहोस्।",
+            "at": 30
+          },
+          {
+            "en": "Five different badges. Now try it on your own.",
+            "ne": "पाँचवटा फरक नम्बर। अब आफैँ प्रयास गर्नुहोस्।",
+            "at": 34
+          }
+        ]
+      }
+    ]
+  },
   "format": 1,
   "grade": 9,
   "id": "g9-maths-01",

@@ -49,7 +49,14 @@ const step = z.discriminatedUnion('type', [
   z.strictObject({ ...common, type: z.literal('end'), say: z.array(ref).min(1) }),
 ]);
 
+const seconds = z.number().nonnegative();
 export const lessonSchema = z.strictObject({
+  video: z.strictObject({
+    asset: z.string().regex(/^[a-z0-9-]+$/),
+    segments: z.array(z.strictObject({
+      step: text, start: seconds, captions: z.array(both.extend({ at: seconds })).min(1),
+    })).min(1),
+  }).optional(),
   format: z.literal(1), grade: z.literal(9), id, chapterId: id, subject: text,
   topics: z.array(text).optional(), title: both, goal: both, minutes: positive,
   listStatus: z.enum(['official', 'mirror', 'check']), review: z.enum(['draft', 'checked', 'approved']),

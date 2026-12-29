@@ -20,6 +20,7 @@ import type { TracePad } from './trace-pad.ts';
 
 /** What is going on, which decides what a touch does. */
 export type Phase =
+  | 'video'
   | 'open'
   | 'say'
   | 'next'

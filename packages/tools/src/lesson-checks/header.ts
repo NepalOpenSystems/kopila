@@ -5,6 +5,7 @@ import type { LessonChecker } from './checker.ts';
 import { isSet } from './report.ts';
 
 const LESSON_FIELDS = [
+  'video',
   'format',
   'id',
   'chapterId',

@@ -2,6 +2,27 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "type": "object",
   "properties": {
+    "video": {
+      "type": "object",
+      "properties": {
+        "asset": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "segments": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/__schema0"
+          }
+        }
+      },
+      "required": [
+        "asset",
+        "segments"
+      ],
+      "additionalProperties": false
+    },
     "format": {
       "type": "number",
       "const": 1
@@ -11,10 +32,10 @@
       "const": 9
     },
     "id": {
-      "$ref": "#/definitions/__schema0"
+      "$ref": "#/definitions/__schema4"
     },
     "chapterId": {
-      "$ref": "#/definitions/__schema0"
+      "$ref": "#/definitions/__schema4"
     },
     "subject": {
       "$ref": "#/definitions/__schema1"
@@ -26,13 +47,13 @@
       }
     },
     "title": {
-      "$ref": "#/definitions/__schema2"
+      "$ref": "#/definitions/__schema5"
     },
     "goal": {
-      "$ref": "#/definitions/__schema2"
+      "$ref": "#/definitions/__schema5"
     },
     "minutes": {
-      "$ref": "#/definitions/__schema3"
+      "$ref": "#/definitions/__schema6"
     },
     "listStatus": {
       "type": "string",
@@ -72,7 +93,7 @@
         "$ref": "#/definitions/__schema1"
       },
       "additionalProperties": {
-        "$ref": "#/definitions/__schema4"
+        "$ref": "#/definitions/__schema7"
       }
     },
     "things": {
@@ -105,7 +126,7 @@
       "minItems": 1,
       "type": "array",
       "items": {
-        "$ref": "#/definitions/__schema10"
+        "$ref": "#/definitions/__schema13"
       }
     },
     "notes": {
@@ -118,15 +139,15 @@
       "type": "object",
       "properties": {
         "idea": {
-          "$ref": "#/definitions/__schema2"
+          "$ref": "#/definitions/__schema5"
         },
         "tryIt": {
-          "$ref": "#/definitions/__schema2"
+          "$ref": "#/definitions/__schema5"
         },
         "honest": {
           "type": "array",
           "items": {
-            "$ref": "#/definitions/__schema2"
+            "$ref": "#/definitions/__schema5"
           }
         }
       },
@@ -154,14 +175,62 @@
   "additionalProperties": false,
   "definitions": {
     "__schema0": {
-      "type": "string",
-      "pattern": "^g9-[a-z0-9]+(?:-[a-z0-9]+)+$"
+      "type": "object",
+      "properties": {
+        "step": {
+          "$ref": "#/definitions/__schema1"
+        },
+        "start": {
+          "$ref": "#/definitions/__schema2"
+        },
+        "captions": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/__schema3"
+          }
+        }
+      },
+      "required": [
+        "step",
+        "start",
+        "captions"
+      ],
+      "additionalProperties": false
     },
     "__schema1": {
       "type": "string",
       "pattern": "\\S"
     },
     "__schema2": {
+      "type": "number",
+      "minimum": 0
+    },
+    "__schema3": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "$ref": "#/definitions/__schema1"
+        },
+        "ne": {
+          "$ref": "#/definitions/__schema1"
+        },
+        "at": {
+          "$ref": "#/definitions/__schema2"
+        }
+      },
+      "required": [
+        "en",
+        "ne",
+        "at"
+      ],
+      "additionalProperties": false
+    },
+    "__schema4": {
+      "type": "string",
+      "pattern": "^g9-[a-z0-9]+(?:-[a-z0-9]+)+$"
+    },
+    "__schema5": {
       "type": "object",
       "properties": {
         "en": {
@@ -177,12 +246,12 @@
       ],
       "additionalProperties": false
     },
-    "__schema3": {
+    "__schema6": {
       "type": "integer",
       "exclusiveMinimum": 0,
       "maximum": 9007199254740991
     },
-    "__schema4": {
+    "__schema7": {
       "anyOf": [
         {
           "type": "object",
@@ -194,19 +263,19 @@
               "$ref": "#/definitions/__schema1"
             },
             "by": {
-              "$ref": "#/definitions/__schema5"
-            },
-            "face": {
-              "$ref": "#/definitions/__schema6"
-            },
-            "act": {
-              "$ref": "#/definitions/__schema7"
-            },
-            "silent": {
               "$ref": "#/definitions/__schema8"
             },
-            "hidden": {
+            "face": {
               "$ref": "#/definitions/__schema9"
+            },
+            "act": {
+              "$ref": "#/definitions/__schema10"
+            },
+            "silent": {
+              "$ref": "#/definitions/__schema11"
+            },
+            "hidden": {
+              "$ref": "#/definitions/__schema12"
             }
           },
           "required": [
@@ -222,19 +291,19 @@
               "$ref": "#/definitions/__schema1"
             },
             "by": {
-              "$ref": "#/definitions/__schema5"
-            },
-            "face": {
-              "$ref": "#/definitions/__schema6"
-            },
-            "act": {
-              "$ref": "#/definitions/__schema7"
-            },
-            "silent": {
               "$ref": "#/definitions/__schema8"
             },
-            "hidden": {
+            "face": {
               "$ref": "#/definitions/__schema9"
+            },
+            "act": {
+              "$ref": "#/definitions/__schema10"
+            },
+            "silent": {
+              "$ref": "#/definitions/__schema11"
+            },
+            "hidden": {
+              "$ref": "#/definitions/__schema12"
             }
           },
           "required": [
@@ -244,14 +313,14 @@
         }
       ]
     },
-    "__schema5": {
+    "__schema8": {
       "allOf": [
         {
           "$ref": "#/definitions/__schema1"
         }
       ]
     },
-    "__schema6": {
+    "__schema9": {
       "anyOf": [
         {
           "$ref": "#/definitions/__schema1"
@@ -261,20 +330,20 @@
         }
       ]
     },
-    "__schema7": {
+    "__schema10": {
       "allOf": [
         {
           "$ref": "#/definitions/__schema1"
         }
       ]
     },
-    "__schema8": {
+    "__schema11": {
       "type": "boolean"
     },
-    "__schema9": {
+    "__schema12": {
       "type": "boolean"
     },
-    "__schema10": {
+    "__schema13": {
       "oneOf": [
         {
           "type": "object",
@@ -283,25 +352,25 @@
               "$ref": "#/definitions/__schema1"
             },
             "help": {
-              "$ref": "#/definitions/__schema11"
-            },
-            "check": {
-              "$ref": "#/definitions/__schema12"
-            },
-            "about": {
-              "$ref": "#/definitions/__schema13"
-            },
-            "say": {
               "$ref": "#/definitions/__schema14"
             },
-            "ask": {
+            "check": {
+              "$ref": "#/definitions/__schema15"
+            },
+            "about": {
               "$ref": "#/definitions/__schema16"
             },
-            "hint": {
+            "say": {
               "$ref": "#/definitions/__schema17"
             },
+            "ask": {
+              "$ref": "#/definitions/__schema19"
+            },
+            "hint": {
+              "$ref": "#/definitions/__schema20"
+            },
             "show": {
-              "$ref": "#/definitions/__schema18"
+              "$ref": "#/definitions/__schema21"
             },
             "type": {
               "type": "string",
@@ -321,32 +390,32 @@
               "$ref": "#/definitions/__schema1"
             },
             "help": {
-              "$ref": "#/definitions/__schema11"
-            },
-            "check": {
-              "$ref": "#/definitions/__schema12"
-            },
-            "about": {
-              "$ref": "#/definitions/__schema13"
-            },
-            "say": {
               "$ref": "#/definitions/__schema14"
             },
-            "ask": {
+            "check": {
+              "$ref": "#/definitions/__schema15"
+            },
+            "about": {
               "$ref": "#/definitions/__schema16"
             },
-            "hint": {
+            "say": {
               "$ref": "#/definitions/__schema17"
             },
+            "ask": {
+              "$ref": "#/definitions/__schema19"
+            },
+            "hint": {
+              "$ref": "#/definitions/__schema20"
+            },
             "show": {
-              "$ref": "#/definitions/__schema18"
+              "$ref": "#/definitions/__schema21"
             },
             "type": {
               "type": "string",
               "const": "example"
             },
             "lines": {
-              "$ref": "#/definitions/__schema21"
+              "$ref": "#/definitions/__schema24"
             }
           },
           "required": [
@@ -363,32 +432,32 @@
               "$ref": "#/definitions/__schema1"
             },
             "help": {
-              "$ref": "#/definitions/__schema11"
-            },
-            "check": {
-              "$ref": "#/definitions/__schema12"
-            },
-            "about": {
-              "$ref": "#/definitions/__schema13"
-            },
-            "say": {
               "$ref": "#/definitions/__schema14"
             },
-            "ask": {
+            "check": {
               "$ref": "#/definitions/__schema15"
             },
-            "hint": {
+            "about": {
+              "$ref": "#/definitions/__schema16"
+            },
+            "say": {
               "$ref": "#/definitions/__schema17"
             },
-            "show": {
+            "ask": {
               "$ref": "#/definitions/__schema18"
+            },
+            "hint": {
+              "$ref": "#/definitions/__schema20"
+            },
+            "show": {
+              "$ref": "#/definitions/__schema21"
             },
             "type": {
               "type": "string",
               "const": "choose"
             },
             "options": {
-              "$ref": "#/definitions/__schema21"
+              "$ref": "#/definitions/__schema24"
             },
             "shuffle": {
               "type": "boolean"
@@ -409,38 +478,38 @@
               "$ref": "#/definitions/__schema1"
             },
             "help": {
-              "$ref": "#/definitions/__schema11"
-            },
-            "check": {
-              "$ref": "#/definitions/__schema12"
-            },
-            "about": {
-              "$ref": "#/definitions/__schema13"
-            },
-            "say": {
               "$ref": "#/definitions/__schema14"
             },
-            "ask": {
+            "check": {
               "$ref": "#/definitions/__schema15"
             },
-            "hint": {
+            "about": {
+              "$ref": "#/definitions/__schema16"
+            },
+            "say": {
               "$ref": "#/definitions/__schema17"
             },
-            "show": {
+            "ask": {
               "$ref": "#/definitions/__schema18"
+            },
+            "hint": {
+              "$ref": "#/definitions/__schema20"
+            },
+            "show": {
+              "$ref": "#/definitions/__schema21"
             },
             "type": {
               "type": "string",
               "const": "match"
             },
             "reply": {
-              "$ref": "#/definitions/__schema15"
+              "$ref": "#/definitions/__schema18"
             },
             "pairs": {
               "minItems": 2,
               "type": "array",
               "items": {
-                "$ref": "#/definitions/__schema22"
+                "$ref": "#/definitions/__schema25"
               }
             }
           },
@@ -460,38 +529,38 @@
               "$ref": "#/definitions/__schema1"
             },
             "help": {
-              "$ref": "#/definitions/__schema11"
-            },
-            "check": {
-              "$ref": "#/definitions/__schema12"
-            },
-            "about": {
-              "$ref": "#/definitions/__schema13"
-            },
-            "say": {
               "$ref": "#/definitions/__schema14"
             },
-            "ask": {
+            "check": {
               "$ref": "#/definitions/__schema15"
             },
-            "hint": {
+            "about": {
+              "$ref": "#/definitions/__schema16"
+            },
+            "say": {
               "$ref": "#/definitions/__schema17"
             },
-            "show": {
+            "ask": {
               "$ref": "#/definitions/__schema18"
+            },
+            "hint": {
+              "$ref": "#/definitions/__schema20"
+            },
+            "show": {
+              "$ref": "#/definitions/__schema21"
             },
             "type": {
               "type": "string",
               "const": "sort"
             },
             "reply": {
-              "$ref": "#/definitions/__schema15"
+              "$ref": "#/definitions/__schema18"
             },
             "bins": {
-              "$ref": "#/definitions/__schema21"
+              "$ref": "#/definitions/__schema24"
             },
             "items": {
-              "$ref": "#/definitions/__schema21"
+              "$ref": "#/definitions/__schema24"
             }
           },
           "required": [
@@ -511,35 +580,35 @@
               "$ref": "#/definitions/__schema1"
             },
             "help": {
-              "$ref": "#/definitions/__schema11"
-            },
-            "check": {
-              "$ref": "#/definitions/__schema12"
-            },
-            "about": {
-              "$ref": "#/definitions/__schema13"
-            },
-            "say": {
               "$ref": "#/definitions/__schema14"
             },
-            "ask": {
+            "check": {
               "$ref": "#/definitions/__schema15"
             },
-            "hint": {
+            "about": {
+              "$ref": "#/definitions/__schema16"
+            },
+            "say": {
               "$ref": "#/definitions/__schema17"
             },
-            "show": {
+            "ask": {
               "$ref": "#/definitions/__schema18"
+            },
+            "hint": {
+              "$ref": "#/definitions/__schema20"
+            },
+            "show": {
+              "$ref": "#/definitions/__schema21"
             },
             "type": {
               "type": "string",
               "const": "order"
             },
             "reply": {
-              "$ref": "#/definitions/__schema15"
+              "$ref": "#/definitions/__schema18"
             },
             "items": {
-              "$ref": "#/definitions/__schema21"
+              "$ref": "#/definitions/__schema24"
             }
           },
           "required": [
@@ -558,32 +627,32 @@
               "$ref": "#/definitions/__schema1"
             },
             "help": {
-              "$ref": "#/definitions/__schema11"
-            },
-            "check": {
-              "$ref": "#/definitions/__schema12"
-            },
-            "about": {
-              "$ref": "#/definitions/__schema13"
-            },
-            "say": {
               "$ref": "#/definitions/__schema14"
             },
-            "ask": {
+            "check": {
+              "$ref": "#/definitions/__schema15"
+            },
+            "about": {
               "$ref": "#/definitions/__schema16"
             },
-            "hint": {
+            "say": {
               "$ref": "#/definitions/__schema17"
             },
+            "ask": {
+              "$ref": "#/definitions/__schema19"
+            },
+            "hint": {
+              "$ref": "#/definitions/__schema20"
+            },
             "show": {
-              "$ref": "#/definitions/__schema18"
+              "$ref": "#/definitions/__schema21"
             },
             "type": {
               "type": "string",
               "const": "trace"
             },
             "glyph": {
-              "$ref": "#/definitions/__schema20"
+              "$ref": "#/definitions/__schema23"
             },
             "size": {
               "allOf": [
@@ -607,25 +676,25 @@
               "$ref": "#/definitions/__schema1"
             },
             "help": {
-              "$ref": "#/definitions/__schema11"
-            },
-            "check": {
-              "$ref": "#/definitions/__schema12"
-            },
-            "about": {
-              "$ref": "#/definitions/__schema13"
-            },
-            "say": {
               "$ref": "#/definitions/__schema14"
             },
-            "ask": {
+            "check": {
+              "$ref": "#/definitions/__schema15"
+            },
+            "about": {
               "$ref": "#/definitions/__schema16"
             },
-            "hint": {
+            "say": {
               "$ref": "#/definitions/__schema17"
             },
+            "ask": {
+              "$ref": "#/definitions/__schema19"
+            },
+            "hint": {
+              "$ref": "#/definitions/__schema20"
+            },
             "show": {
-              "$ref": "#/definitions/__schema18"
+              "$ref": "#/definitions/__schema21"
             },
             "type": {
               "type": "string",
@@ -635,7 +704,7 @@
               "$ref": "#/definitions/__schema1"
             },
             "groups": {
-              "$ref": "#/definitions/__schema23"
+              "$ref": "#/definitions/__schema26"
             },
             "touch": {
               "anyOf": [
@@ -663,25 +732,25 @@
               "$ref": "#/definitions/__schema1"
             },
             "help": {
-              "$ref": "#/definitions/__schema11"
-            },
-            "check": {
-              "$ref": "#/definitions/__schema12"
-            },
-            "about": {
-              "$ref": "#/definitions/__schema13"
-            },
-            "say": {
               "$ref": "#/definitions/__schema14"
             },
-            "ask": {
+            "check": {
+              "$ref": "#/definitions/__schema15"
+            },
+            "about": {
               "$ref": "#/definitions/__schema16"
             },
-            "hint": {
+            "say": {
               "$ref": "#/definitions/__schema17"
             },
+            "ask": {
+              "$ref": "#/definitions/__schema19"
+            },
+            "hint": {
+              "$ref": "#/definitions/__schema20"
+            },
             "show": {
-              "$ref": "#/definitions/__schema18"
+              "$ref": "#/definitions/__schema21"
             },
             "type": {
               "type": "string",
@@ -691,7 +760,7 @@
               "$ref": "#/definitions/__schema1"
             },
             "groups": {
-              "$ref": "#/definitions/__schema23"
+              "$ref": "#/definitions/__schema26"
             },
             "play": {
               "type": "string",
@@ -720,25 +789,25 @@
               "$ref": "#/definitions/__schema1"
             },
             "help": {
-              "$ref": "#/definitions/__schema11"
-            },
-            "check": {
-              "$ref": "#/definitions/__schema12"
-            },
-            "about": {
-              "$ref": "#/definitions/__schema13"
-            },
-            "say": {
               "$ref": "#/definitions/__schema14"
             },
-            "ask": {
+            "check": {
+              "$ref": "#/definitions/__schema15"
+            },
+            "about": {
               "$ref": "#/definitions/__schema16"
             },
-            "hint": {
+            "say": {
               "$ref": "#/definitions/__schema17"
             },
+            "ask": {
+              "$ref": "#/definitions/__schema19"
+            },
+            "hint": {
+              "$ref": "#/definitions/__schema20"
+            },
             "show": {
-              "$ref": "#/definitions/__schema18"
+              "$ref": "#/definitions/__schema21"
             },
             "type": {
               "type": "string",
@@ -748,10 +817,10 @@
               "$ref": "#/definitions/__schema1"
             },
             "groups": {
-              "$ref": "#/definitions/__schema23"
+              "$ref": "#/definitions/__schema26"
             },
             "take": {
-              "$ref": "#/definitions/__schema3"
+              "$ref": "#/definitions/__schema6"
             }
           },
           "required": [
@@ -770,25 +839,25 @@
               "$ref": "#/definitions/__schema1"
             },
             "help": {
-              "$ref": "#/definitions/__schema11"
-            },
-            "check": {
-              "$ref": "#/definitions/__schema12"
-            },
-            "about": {
-              "$ref": "#/definitions/__schema13"
-            },
-            "say": {
               "$ref": "#/definitions/__schema14"
             },
-            "ask": {
+            "check": {
+              "$ref": "#/definitions/__schema15"
+            },
+            "about": {
               "$ref": "#/definitions/__schema16"
             },
-            "hint": {
+            "say": {
               "$ref": "#/definitions/__schema17"
             },
+            "ask": {
+              "$ref": "#/definitions/__schema19"
+            },
+            "hint": {
+              "$ref": "#/definitions/__schema20"
+            },
             "show": {
-              "$ref": "#/definitions/__schema18"
+              "$ref": "#/definitions/__schema21"
             },
             "type": {
               "type": "string",
@@ -798,22 +867,22 @@
               "$ref": "#/definitions/__schema1"
             },
             "groups": {
-              "$ref": "#/definitions/__schema23"
+              "$ref": "#/definitions/__schema26"
             },
             "target": {
-              "$ref": "#/definitions/__schema3"
+              "$ref": "#/definitions/__schema6"
             },
             "more": {
               "allOf": [
                 {
-                  "$ref": "#/definitions/__schema15"
+                  "$ref": "#/definitions/__schema18"
                 }
               ]
             },
             "fewer": {
               "allOf": [
                 {
-                  "$ref": "#/definitions/__schema15"
+                  "$ref": "#/definitions/__schema18"
                 }
               ]
             }
@@ -834,25 +903,25 @@
               "$ref": "#/definitions/__schema1"
             },
             "help": {
-              "$ref": "#/definitions/__schema11"
-            },
-            "check": {
-              "$ref": "#/definitions/__schema12"
-            },
-            "about": {
-              "$ref": "#/definitions/__schema13"
-            },
-            "say": {
               "$ref": "#/definitions/__schema14"
             },
-            "ask": {
+            "check": {
               "$ref": "#/definitions/__schema15"
             },
-            "hint": {
+            "about": {
+              "$ref": "#/definitions/__schema16"
+            },
+            "say": {
               "$ref": "#/definitions/__schema17"
             },
-            "show": {
+            "ask": {
               "$ref": "#/definitions/__schema18"
+            },
+            "hint": {
+              "$ref": "#/definitions/__schema20"
+            },
+            "show": {
+              "$ref": "#/definitions/__schema21"
             },
             "type": {
               "type": "string",
@@ -872,10 +941,10 @@
                   "$ref": "#/definitions/__schema1"
                 },
                 "start": {
-                  "$ref": "#/definitions/__schema25"
+                  "$ref": "#/definitions/__schema28"
                 },
                 "goal": {
-                  "$ref": "#/definitions/__schema25"
+                  "$ref": "#/definitions/__schema28"
                 }
               },
               "required": [
@@ -889,7 +958,7 @@
             "finding": {
               "allOf": [
                 {
-                  "$ref": "#/definitions/__schema15"
+                  "$ref": "#/definitions/__schema18"
                 }
               ]
             }
@@ -909,29 +978,29 @@
               "$ref": "#/definitions/__schema1"
             },
             "help": {
-              "$ref": "#/definitions/__schema11"
+              "$ref": "#/definitions/__schema14"
             },
             "check": {
-              "$ref": "#/definitions/__schema12"
+              "$ref": "#/definitions/__schema15"
             },
             "about": {
-              "$ref": "#/definitions/__schema13"
+              "$ref": "#/definitions/__schema16"
             },
             "say": {
               "minItems": 1,
               "type": "array",
               "items": {
-                "$ref": "#/definitions/__schema15"
+                "$ref": "#/definitions/__schema18"
               }
             },
             "ask": {
-              "$ref": "#/definitions/__schema16"
+              "$ref": "#/definitions/__schema19"
             },
             "hint": {
-              "$ref": "#/definitions/__schema17"
+              "$ref": "#/definitions/__schema20"
             },
             "show": {
-              "$ref": "#/definitions/__schema18"
+              "$ref": "#/definitions/__schema21"
             },
             "type": {
               "type": "string",
@@ -940,7 +1009,7 @@
             "materials": {
               "type": "array",
               "items": {
-                "$ref": "#/definitions/__schema20"
+                "$ref": "#/definitions/__schema23"
               }
             }
           },
@@ -958,29 +1027,29 @@
               "$ref": "#/definitions/__schema1"
             },
             "help": {
-              "$ref": "#/definitions/__schema11"
+              "$ref": "#/definitions/__schema14"
             },
             "check": {
-              "$ref": "#/definitions/__schema12"
+              "$ref": "#/definitions/__schema15"
             },
             "about": {
-              "$ref": "#/definitions/__schema13"
+              "$ref": "#/definitions/__schema16"
             },
             "say": {
               "minItems": 1,
               "type": "array",
               "items": {
-                "$ref": "#/definitions/__schema15"
+                "$ref": "#/definitions/__schema18"
               }
             },
             "ask": {
-              "$ref": "#/definitions/__schema16"
+              "$ref": "#/definitions/__schema19"
             },
             "hint": {
-              "$ref": "#/definitions/__schema17"
+              "$ref": "#/definitions/__schema20"
             },
             "show": {
-              "$ref": "#/definitions/__schema18"
+              "$ref": "#/definitions/__schema21"
             },
             "type": {
               "type": "string",
@@ -996,7 +1065,7 @@
         }
       ]
     },
-    "__schema11": {
+    "__schema14": {
       "type": "string",
       "enum": [
         "show",
@@ -1004,55 +1073,55 @@
         "alone"
       ]
     },
-    "__schema12": {
+    "__schema15": {
       "type": "boolean"
     },
-    "__schema13": {
+    "__schema16": {
       "allOf": [
         {
           "$ref": "#/definitions/__schema1"
         }
       ]
     },
-    "__schema14": {
+    "__schema17": {
       "minItems": 1,
       "type": "array",
       "items": {
-        "$ref": "#/definitions/__schema15"
+        "$ref": "#/definitions/__schema18"
       }
     },
-    "__schema15": {
+    "__schema18": {
       "anyOf": [
         {
           "$ref": "#/definitions/__schema1"
         },
         {
-          "$ref": "#/definitions/__schema4"
+          "$ref": "#/definitions/__schema7"
         }
       ]
     },
-    "__schema16": {
+    "__schema19": {
       "allOf": [
         {
-          "$ref": "#/definitions/__schema15"
+          "$ref": "#/definitions/__schema18"
         }
       ]
     },
-    "__schema17": {
+    "__schema20": {
       "allOf": [
         {
-          "$ref": "#/definitions/__schema15"
+          "$ref": "#/definitions/__schema18"
         }
       ]
     },
-    "__schema18": {
+    "__schema21": {
       "minItems": 1,
       "type": "array",
       "items": {
-        "$ref": "#/definitions/__schema19"
+        "$ref": "#/definitions/__schema22"
       }
     },
-    "__schema19": {
+    "__schema22": {
       "type": "object",
       "properties": {
         "id": {
@@ -1065,7 +1134,7 @@
         "text": {
           "allOf": [
             {
-              "$ref": "#/definitions/__schema4"
+              "$ref": "#/definitions/__schema7"
             }
           ]
         },
@@ -1079,7 +1148,7 @@
         "count": {
           "allOf": [
             {
-              "$ref": "#/definitions/__schema3"
+              "$ref": "#/definitions/__schema6"
             }
           ]
         },
@@ -1093,7 +1162,7 @@
         "label": {
           "allOf": [
             {
-              "$ref": "#/definitions/__schema20"
+              "$ref": "#/definitions/__schema23"
             }
           ]
         },
@@ -1103,14 +1172,14 @@
         "reply": {
           "allOf": [
             {
-              "$ref": "#/definitions/__schema15"
+              "$ref": "#/definitions/__schema18"
             }
           ]
         },
         "say": {
           "allOf": [
             {
-              "$ref": "#/definitions/__schema15"
+              "$ref": "#/definitions/__schema18"
             }
           ]
         },
@@ -1124,10 +1193,10 @@
       },
       "additionalProperties": false
     },
-    "__schema20": {
+    "__schema23": {
       "anyOf": [
         {
-          "$ref": "#/definitions/__schema2"
+          "$ref": "#/definitions/__schema5"
         },
         {
           "type": "object",
@@ -1143,24 +1212,24 @@
         }
       ]
     },
-    "__schema21": {
+    "__schema24": {
       "minItems": 2,
       "type": "array",
       "items": {
-        "$ref": "#/definitions/__schema19"
+        "$ref": "#/definitions/__schema22"
       }
     },
-    "__schema22": {
+    "__schema25": {
       "type": "object",
       "properties": {
         "id": {
           "$ref": "#/definitions/__schema1"
         },
         "a": {
-          "$ref": "#/definitions/__schema19"
+          "$ref": "#/definitions/__schema22"
         },
         "b": {
-          "$ref": "#/definitions/__schema19"
+          "$ref": "#/definitions/__schema22"
         }
       },
       "required": [
@@ -1170,19 +1239,19 @@
       ],
       "additionalProperties": false
     },
-    "__schema23": {
+    "__schema26": {
       "minItems": 1,
       "type": "array",
       "items": {
-        "$ref": "#/definitions/__schema24"
+        "$ref": "#/definitions/__schema27"
       }
     },
-    "__schema24": {
+    "__schema27": {
       "type": "integer",
       "minimum": 0,
       "maximum": 9007199254740991
     },
-    "__schema25": {
+    "__schema28": {
       "type": "string",
       "enum": [
         "inside",

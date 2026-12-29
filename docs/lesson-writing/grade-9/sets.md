@@ -35,6 +35,8 @@ Revisit the end task without the worked example a week later. For transfer, chan
 
 ## Session 1 · Video script
 
+The [38-second pilot](../../../packages/content/videos/g9-union.mp4) uses original diagrams with bilingual captions supplied by the player. At 10 seconds it pauses for `both`. At 30 seconds it pauses for `finish`. The last eight seconds explain the second answer before `overlap`. The script below is the longer narration plan.
+
 Use original badge cards and two outlined circles. Pair each move with its spoken explanation and matching captions. Record separate language versions. Time ranges are editing estimates. Pause for input outside the video so learners can take as long as needed.
 
 | Time | Visual and handoff | English narration | नेपाली |
@@ -44,7 +46,7 @@ Use original badge cards and two outlined circles. Pair each move with its spoke
 | 30–45 s | Add 9 to the right. Trace both circles, including the middle. | One person. Now add nine. Point to each badge in either circle, including the middle. | एक जना। अब ९ थप्नुहोस्। बीचको भागसहित कम्तीमा एउटा वृत्तमा पर्ने हरेक नम्बर देखाउनुहोस्। |
 | 45–60 s | Reveal A ∪ B and four lunches. Hand off to `finish` with new numbers. | This is the union. Two, four, seven, nine. Four lunches. Your turn to finish a new list. | यो संयोजन हो। २, ४, ७, ९। जम्मा चार पोका खाजा। अब तपाईं अर्को सूची पूरा गर्नुहोस्। |
 
-When video is available, use the last three beats in place of the worked example. Retain `combine` for low bandwidth. Keep rewind and captions available. Never show an answer before the corresponding first attempt. For the three checks, listen for dropping shared members, inventing a missing number, or counting someone twice. Ask for a paper union from scratch before inferring independent understanding from multiple choice.
+The player keeps `combine` as the fallback worked example. Keep rewind and captions available. Never show an answer before the corresponding first attempt. For the three checks, listen for dropping shared members, inventing a missing number, or counting someone twice. Ask for a paper union from scratch before inferring independent understanding from multiple choice.
 
 ## Evidence and limits
 

@@ -5,7 +5,7 @@
 // `npm run lesson`.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { inContent, jsonFilesIn, lessonFiles, loadWorld, readJson, readLesson } from '@kopila/content/files';
+import { inContent, jsonFilesIn, lessonFiles, loadWorld, readJson, readLesson, videoSource } from '@kopila/content/files';
 import { bootSteps, cannotPlay, type Both } from '@kopila/core';
 import { bundle, stylesOf } from '@kopila/player/build';
 import { stop } from './command.ts';
@@ -44,7 +44,7 @@ for (const file of lessonFiles(`grade-${grade}`)) {
     leftOut.push(`${source.id} (${reason})`);
     continue;
   }
-  const { lesson, people, pics, guideSize } = bootSteps(source, world, () => undefined);
+  const { lesson, people, pics, guideSize } = bootSteps(source, world, () => undefined, { videoSrc: videoSource(source) });
   const { ui: _ui, digits: _digits, ...own } = lesson;
   Object.assign(data.pics, pics);
   data.guideSize = guideSize;

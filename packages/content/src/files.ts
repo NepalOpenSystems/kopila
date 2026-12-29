@@ -30,6 +30,13 @@ export function jsonFilesIn(folder: string): string[] {
 export const lessonFiles = (folder = '') => jsonFilesIn(inContent('lessons', folder));
 export const readLesson = (file: string) => readJson<Lesson>(file);
 
+// Standalone lesson and review exports work offline, including short lesson videos.
+export function videoSource(lesson: Lesson): string | undefined {
+  if (!lesson.video) return;
+  const file = inContent('videos', lesson.video.asset + '.mp4');
+  return fs.existsSync(file) ? 'data:video/mp4;base64,' + fs.readFileSync(file, 'base64') : undefined;
+}
+
 export const loadTheme = () => readJson<Theme>(inContent('config/theme.json'));
 export const loadVoiceSettings = () => readJson<VoiceSettings>(inContent('config/voice.json'));
 

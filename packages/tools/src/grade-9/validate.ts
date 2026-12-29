@@ -29,6 +29,12 @@ export function validatePlans(plans: Plan[], lessons: Lesson[], chapters: Set<st
       if (lesson && lesson.chapterId !== chapterId) throw Error('Chapter mismatch for ' + id);
       if (lesson && cannotPlay(lesson)) throw Error(id + ' cannot play ' + cannotPlay(lesson));
       if (['recorded', 'verified'].includes(video) && !asset) throw Error('Missing video asset ID for ' + id);
+      if (lesson?.video) {
+        if (lesson.video.asset !== asset || !['recorded', 'verified'].includes(video)) {
+          throw Error('Video must match a recorded or verified asset for ' + id);
+        }
+        validateSegments(lesson);
+      } else if (video === 'verified') throw Error('Missing playable video for ' + id);
       if (assessment === 'verified' && !lesson?.steps.some(s => s.check && s.help === 'alone' &&
           ['choose', 'match', 'sort', 'order', 'make'].includes(s.type))) {
         throw Error('Verified assessment needs an independent task for ' + id);
@@ -53,6 +59,26 @@ export function validatePlans(plans: Plan[], lessons: Lesson[], chapters: Set<st
     done.add(id);
   }
   planned.forEach(item => visit(item.id));
+}
+
+function validateSegments(lesson: Lesson) {
+  let previousStep = -1;
+  let previousTime = -1;
+  for (const segment of lesson.video!.segments) {
+    const index = lesson.steps.findIndex(step => step.id === segment.step);
+    const where = lesson.id + ' / ' + segment.step;
+    if (index <= previousStep || !['tell', 'example', 'choose'].includes(lesson.steps[index].type)) {
+      throw Error('Unknown, unsupported or out-of-order video step ' + where);
+    }
+    if ((previousStep === -1 && segment.start !== 0) || segment.captions[0].at !== segment.start) {
+      throw Error('Check first caption and segment start for ' + where);
+    }
+    for (const caption of segment.captions) {
+      if (caption.at <= previousTime) throw Error('Video timestamps must increase at ' + where);
+      previousTime = caption.at;
+    }
+    previousStep = index;
+  }
 }
 
 export function chapterState(plan?: Plan) {

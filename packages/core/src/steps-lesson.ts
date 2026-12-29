@@ -329,9 +329,11 @@ export function bootSteps(
   lesson: Lesson,
   world: World,
   clipFor: (speech: Speech) => string | undefined,
-  extras?: BootExtras,
+  extras?: BootExtras & { videoSrc?: string },
 ): StepsBoot {
   const { spoken, ...prepared } = prepareStepsLesson(lesson, world);
+  const { videoSrc, ...options } = extras ?? {};
+  if (videoSrc && lesson.video) prepared.lesson.video = { ...lesson.video, src: videoSrc };
   const found: Record<string, string> = {};
   const incomplete = new Set<string>();
   for (const speech of spoken) {
@@ -348,6 +350,6 @@ export function bootSteps(
     guideSize: characterFor('guide', lesson, world).art?.size ?? [1, 1],
     clips,
     voiceIsAI: Object.keys(clips).length > 0,
-    ...extras,
+    ...options,
   };
 }

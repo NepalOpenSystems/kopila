@@ -21,6 +21,7 @@ function filesIn<T>(folder: __MetroModuleApi.RequireContext, ending: string): Ma
 
 export const courses = [...filesIn<Course>(require.context('../curriculum', true, /\.json$/), '.json').values()];
 export const lessons = filesIn<Lesson>(require.context('../lessons', true, /grade-.*\.json$/), '.json');
+export const videos = filesIn<number>(require.context('../videos', false, /\.mp4$/), '.mp4');
 export const samples = filesIn<Sample>(require.context('../samples', true, /\.json$/), '.json');
 
 /** What each recording says, by "<character>/<home>". */

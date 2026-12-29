@@ -87,7 +87,14 @@ export type StepSource = {
 export type ExploreSettings = { thing: string; container: string; start: Place; goal: Place };
 export type Place = 'inside' | 'outside';
 
+/** Each segment starts on a lesson step and ends at the next timestamp. */
+export type LessonVideo = {
+  asset: string;
+  segments: { step: string; start: number; captions: (Both & { at: number })[] }[];
+};
+
 export type Lesson = {
+  video?: LessonVideo;
   format: 1;
   id: string;
   chapterId: string;

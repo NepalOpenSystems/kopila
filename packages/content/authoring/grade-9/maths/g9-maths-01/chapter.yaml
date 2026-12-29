@@ -5,7 +5,8 @@ lessons:
 
   - id: g9-maths-01
     goal: List the union without repeating or dropping shared members
-    video: scripted
+    video: recorded
+    asset: g9-union
     qa: false
     prerequisites: []
     assessment: draft

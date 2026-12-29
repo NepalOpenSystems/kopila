@@ -42,6 +42,9 @@ export function compile(courses: Course[]) {
           throw Error('Check lesson filename, subject and chapter ID for ' + lesson.id);
         }
         const out = inContent('lessons/grade-9', lesson.subject, name + '.json');
+        if (lesson.video && !existsSync(inContent('videos', lesson.video.asset + '.mp4'))) {
+          throw Error('Missing MP4 for ' + lesson.video.asset);
+        }
         const report = checkLesson(lesson, out, world);
         if (report.errors.length) throw Error(report.errors.join('\n'));
         lessons.push(lesson);

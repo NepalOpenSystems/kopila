@@ -12,6 +12,7 @@ One JSON file is one lesson, saved as `packages/content/lessons/grade-N/<subject
 
 | Field | What it holds |
 |---|---|
+| `video` | Optional [timed segments with bilingual captions](../../docs/lesson-writing/grade-9/README.md#add-an-interactive-video) for Class 9 |
 | `format` | `1` |
 | `id` | The file name. Starts with the chapter id: `g1-maths-07`, or `g1-maths-07-doko` when a chapter has several lessons |
 | `chapterId`, `topics` | Ids from `packages/content/curriculum`. `topics` only when the lesson covers part of a chapter |

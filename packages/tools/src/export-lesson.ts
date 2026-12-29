@@ -2,7 +2,7 @@
 //   npm run lesson -- g1-maths-07-doko <folder> [--voices voice-trials/<name>]
 import { copyFileSync, mkdirSync, writeFileSync } from 'node:fs';
 import { basename, join, resolve } from 'node:path';
-import { lessonFiles, loadWorld, readLesson } from '@kopila/content/files';
+import { lessonFiles, loadWorld, readLesson, videoSource } from '@kopila/content/files';
 import { bootDoko, bootSteps, canPlay, fillPage, findClip, type Speech } from '@kopila/core';
 import { playerPage } from '@kopila/player/build';
 import { readBooks, VOICES } from './clip-books.ts';
@@ -28,7 +28,7 @@ function clipFor(speech: Speech): string | undefined {
 }
 
 const world = loadWorld();
-const boot = lesson.scene ? bootDoko(lesson, world, clipFor) : bootSteps(lesson, world, clipFor);
+const boot = lesson.scene ? bootDoko(lesson, world, clipFor) : bootSteps(lesson, world, clipFor, { videoSrc: videoSource(lesson) });
 const page = fillPage(await playerPage(lesson.scene ?? 'steps'), boot);
 const title = `${lesson.title.en} · ${lesson.title.ne}`;
 writeFileSync(

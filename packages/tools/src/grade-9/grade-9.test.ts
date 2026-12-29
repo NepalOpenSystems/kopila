@@ -49,7 +49,7 @@ test('shared lesson validation catches missing right answers and feedback', () =
 
 test('reject unknown chapters, duplicates, orphan lessons and invalid prerequisite graphs', () => {
   const p = plan();
-  const check = () => validatePlans([p], [lesson()], chapters);
+  const check = () => validatePlans([p], [], chapters);
   assert.throws(() => validatePlans([p], [], new Set()), /Unknown chapter/);
   assert.throws(() => validatePlans([], [lesson()], chapters), /Missing chapter plan/);
   assert.throws(() => validatePlans([p], [lesson(), lesson()], chapters), /Duplicate lesson/);
@@ -67,16 +67,19 @@ test('QA requires approval, an independent check and a verified video with an as
   const data = lesson();
   data.review = 'draft';
   const check = () => validatePlans([p], [data], chapters);
+  p.lessons[0].asset = data.video!.asset;
+  p.lessons[0].video = 'recorded';
   const item = p.lessons[0];
   item.qa = true;
   assert.throws(check, /QA requires/);
   item.video = 'verified';
+  delete item.asset;
   assert.throws(check, /Missing video asset/);
-  item.asset = 'sample-cut';
+  item.asset = data.video!.asset;
   item.assessment = 'verified';
   data.review = 'approved';
   check();
-  data.steps = data.steps.filter(step => !step.check);
+  for (const step of data.steps) step.check = false;
   assert.throws(check, /independent task/);
 });
 
@@ -96,4 +99,21 @@ test('a chapter needs scope review and QA on every planned lesson', () => {
   assert.equal(chapterState(p), 'Done');
   p.lessons[1].qa = false;
   assert.equal(chapterState(p), 'Ongoing');
+});
+
+test('Union video segments match lesson order and cannot cross a question boundary', () => {
+  const data = lesson();
+  const planned = parseYaml(source('chapter'), chapterSchema);
+  const check = () => validatePlans([planned], [data], chapters);
+  check();
+  const [intro, example, recap] = data.video!.segments;
+  assert.deepEqual([intro.start, example.start, recap.start], [0, 10, 30]);
+  const original = example.step;
+  example.step = 'absent';
+  assert.throws(check, /video step/);
+  example.step = intro.step;
+  assert.throws(check, /video step/);
+  example.step = original;
+  intro.captions.at(-1)!.at = example.start;
+  assert.throws(check, /timestamps/);
 });
