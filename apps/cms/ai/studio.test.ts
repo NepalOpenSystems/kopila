@@ -41,7 +41,7 @@ test('Workers AI drafts a lesson from a brief and edits the supplied field', asy
     const request = { ...input, model, task, source: task === 'lesson' ? '' : input.source };
     const AI = { run: async (name: string, body: unknown) => {
       assert.equal(name, model);
-      assert.deepEqual(body, { messages: messages(request), max_tokens: 2048, stream: false });
+      assert.deepEqual(body, { messages: messages(request), max_tokens: 2048, stream: false, chat_template_kwargs: { enable_thinking: false } });
       return { choices: [{ message: { content: ' Review me. ' }, finish_reason: 'stop' }] };
     }};
     assert.equal(await generate(request, { AI }), 'Review me.');

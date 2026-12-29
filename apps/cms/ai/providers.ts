@@ -35,7 +35,7 @@ export async function generate(input: RequestData, env: Bindings, request = fetc
     if (!response.ok) throw Error('Generation failed.');
     result = await response.json() as Reply;
   } else {
-    result = await env.AI!.run(input.model, body);
+    result = await env.AI!.run(input.model, { ...body, chat_template_kwargs: { enable_thinking: false } });
   }
   const choice = result.choices?.[0];
   const text = choice?.message?.content ?? result.response;
