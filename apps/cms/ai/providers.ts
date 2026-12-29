@@ -1,6 +1,7 @@
-import { messages, workersModels, type RequestData } from './config.ts';
+import { Buffer } from 'node:buffer';
+import { recording, messages, workersModels, type RequestData } from './config.ts';
 
-type Reply = { response?: string; choices?: { message?: { content?: string }; finish_reason?: string }[] };
+type Reply = { text?: string; response?: string; choices?: { message?: { content?: string }; finish_reason?: string }[] };
 type Bindings = {
   AI?: { run: (name: string, body: unknown) => Promise<Reply> };
   CMS_AI_BASE_URL?: string;
@@ -39,5 +40,17 @@ export async function generate(input: RequestData, env: Bindings, request = fetc
   const choice = result.choices?.[0];
   const text = choice?.message?.content ?? result.response;
   if (choice?.finish_reason === 'length' || typeof text !== 'string' || !text.trim()) throw Error('Incomplete result.');
+  return text.trim();
+}
+
+export async function transcribe(audio: Uint8Array, env: Bindings) {
+  if (!env.AI || !(audio instanceof Uint8Array) || !audio.length || audio.length > recording.maxBytes) {
+    throw Error('Choose a short recording and enable Workers AI.');
+  }
+  const { text } = await env.AI.run(recording.model, {
+    audio: Buffer.from(audio).toString('base64'),
+    task: 'transcribe',
+  });
+  if (typeof text !== 'string' || !text.trim()) throw Error('No speech detected.');
   return text.trim();
 }

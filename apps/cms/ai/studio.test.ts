@@ -1,14 +1,14 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { messages, tasks } from './config.ts';
-import { generate, models } from './providers.ts';
+import { messages, recording, tasks } from './config.ts';
+import { generate, models, transcribe } from './providers.ts';
 import { createPlugin } from './runtime.ts';
 
 const input = { task: 'draft', source: 'One volunteer appears on two lists.', instructions: 'In plain language.', model: 'custom' };
 
-test('both routes require an authenticated editor and have no direct content writes', () => {
+test('all routes require an authenticated editor and have no direct content writes', () => {
   const plugin = createPlugin();
-  assert.deepEqual(Object.keys(plugin.routes!), ['models', 'suggest']);
+  assert.deepEqual(Object.keys(plugin.routes!), ['models', 'transcribe', 'suggest']);
   for (const route of Object.values(plugin.routes!)) {
     assert.equal(route.permission, 'content:edit_own_drafts');
     assert.ok(!route.public);
@@ -48,4 +48,23 @@ test('OpenAI-compatible configuration keeps credentials private and rejects trun
   assert.equal(result, 'My draft.');
   await assert.rejects(generate(input, env, async () =>
     Response.json({ choices: [{ message: { content: 'Only half' }, finish_reason: 'length' }] })), /Incomplete/);
+});
+
+test('Whisper receives base64 only for bounded recordings with an AI binding', async () => {
+  const route = createPlugin().routes!.transcribe!;
+  assert.deepEqual(route.request, { body: 'bytes', maxBytes: recording.maxBytes });
+  let calls = 0;
+  const AI = { run: async (model: string, body: unknown) => {
+    calls++;
+    assert.equal(model, '@cf/openai/whisper-large-v3-turbo');
+    assert.deepEqual(body, { audio: 'AAH/', task: 'transcribe' });
+    return { text: ' Hello. ' };
+  }};
+  const audio = new Uint8Array([0, 1, 255]);
+  await assert.rejects(transcribe(audio, {}));
+  await assert.rejects(transcribe(new Uint8Array(), { AI }));
+  await assert.rejects(transcribe(new Uint8Array(recording.maxBytes + 1), { AI }));
+  assert.equal(await transcribe(audio, { AI }), 'Hello.');
+  assert.equal(calls, 1);
+  await assert.rejects(transcribe(audio, { AI: { run: async () => ({ text: ' ' }) } }), /No speech/);
 });

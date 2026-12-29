@@ -15,12 +15,14 @@
     "predev": "node content/generate.ts",
     "prebuild": "node content/generate.ts",
     "typecheck": "tsc --noEmit",
-    "check": "node content/generate.ts --check && emdash seed --validate && npm run typecheck && node --test scripts/*.test.ts ai/*.test.ts"
+    "check": "node content/generate.ts --check && emdash seed --validate && npm run typecheck && node --test scripts/*.test.ts ai/*.test.ts",
+    "db:local": "wrangler d1 execute kopila-studio --local --command \"SELECT stage, count(*) AS lessons FROM ec_lessons GROUP BY stage\""
   },
   "dependencies": {
     "@astrojs/cloudflare": "^14.4.11",
     "@astrojs/react": "^7.1.11",
     "@cloudflare/workers-types": "^5.20261225.1",
+    "@emdash-cms/admin": "^1.8.0",
     "@emdash-cms/cloudflare": "^1.8.0",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
@@ -30,5 +32,8 @@
     "react-dom": "^19.3.0",
     "wrangler": "^4.177.0",
     "yaml": "^2.9.1"
+  },
+  "engines": {
+    "node": ">=22.23.4"
   }
 }

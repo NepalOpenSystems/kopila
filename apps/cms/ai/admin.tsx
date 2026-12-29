@@ -1,7 +1,7 @@
 import * as React from 'react';
 import type { ContentEditorPanelContext, ContentEditorPanelExtension } from '@emdash-cms/admin';
 import { apiFetch, parseApiResponse } from 'emdash/plugin-utils';
-import { messages, tasks } from './config.ts';
+import { messages, recording, tasks } from './config.ts';
 
 const api = '/_emdash/api/plugins/studio-ai/';
 type Model = { id: string; label: string };
@@ -13,6 +13,8 @@ const control: React.CSSProperties = {
 const button = { ...control, cursor: 'pointer', fontWeight: 600 };
 
 function Studio({ editorDraft }: ContentEditorPanelContext) {
+  const [canTranscribe, setCanTranscribe] = React.useState(false);
+  const [audio, setAudio] = React.useState<File>();
   const [models, setModels] = React.useState<Model[]>([]);
   const [model, setModel] = React.useState('');
   const [task, setTask] = React.useState(tasks[0].id);
@@ -25,8 +27,8 @@ function Studio({ editorDraft }: ContentEditorPanelContext) {
   React.useEffect(() => {
     const abort = new AbortController();
     apiFetch(api + 'models', { signal: abort.signal })
-      .then(r => parseApiResponse<{ models: Model[] }>(r))
-      .then(data => setModels(data.models))
+      .then(r => parseApiResponse<{ models: Model[]; canTranscribe: boolean }>(r))
+      .then(data => { setModels(data.models); setCanTranscribe(data.canTranscribe); })
       .catch(() => { if (!abort.signal.aborted) setStatus('Model list unavailable. Manual prompts still work.'); });
     return () => abort.abort();
   }, []);
@@ -47,6 +49,14 @@ function Studio({ editorDraft }: ContentEditorPanelContext) {
     setStatus('');
     setBusy(true);
     try {
+      if (task === 'audio') {
+        if (!audio?.size || audio.size > recording.maxBytes) return setStatus('Select a recording up to 2 MiB.');
+        const response = await apiFetch(api + 'transcribe', { method: 'POST', body: audio });
+        const { text } = await parseApiResponse<{ text: string }>(response, 'Transcription failed.');
+        setSuggestion({ ...target, text });
+        setAudio(undefined);
+        return;
+      }
       const prompt = messages(input).map(m => m.content).join('\n\n');
       if (!model) {
         setSuggestion({ ...target, prompt, text: '' });
@@ -80,9 +90,18 @@ function Studio({ editorDraft }: ContentEditorPanelContext) {
       <label>Field<select style={control} value={selected} onChange={e => setField(e.target.value)} disabled={busy}>
         {fields.map(f => <option key={f.slug} value={f.slug}>{f.label}</option>)}
       </select></label>
-      <label>Task<select style={control} value={task} onChange={e => setTask(e.target.value)} disabled={busy}>
+      <label>Task<select style={control} value={task} onChange={e => { setTask(e.target.value); setAudio(undefined); }} disabled={busy}>
+        {canTranscribe && <option value="audio">Transcribe audio</option>}
         {tasks.map(t => <option key={t.id} value={t.id}>{t.label}</option>)}
       </select></label>
+      {task === 'audio' ? <>
+        <label>Recording (up to 2 MiB)<input type="file" accept="audio/*" disabled={busy}
+          style={control} onChange={e => setAudio(e.target.files?.[0])} /></label>
+        <p>Transcribe sends just the chosen recording to Cloudflare Workers AI (Whisper).</p>
+        <button type="button" style={button} disabled={busy || !audio} onClick={suggest}>
+          {busy ? 'Transcribing…' : 'Transcribe'}
+        </button>
+      </> : <>
       <label>Brief<textarea style={control} rows={3} maxLength={1500} value={instructions} disabled={busy}
         placeholder="Audience, language, length or changes…" onChange={e => setInstructions(e.target.value)} /></label>
       <label>Model<select style={control} value={model} onChange={e => setModel(e.target.value)} disabled={busy}>
@@ -91,6 +110,7 @@ function Studio({ editorDraft }: ContentEditorPanelContext) {
       </select></label>
       <p>{model ? 'Generate sends only this field and brief to the selected provider.' : 'Copy a prompt to your AI tool. No automatic requests.'}</p>
       <button style={button} type="button" disabled={busy} onClick={suggest}>{busy ? 'Generating…' : model ? 'Generate suggestion' : 'Prepare prompt'}</button>
+      </>}
     </> : <>
       {suggestion.prompt && <label>Copy this prompt<textarea style={control} rows={5} readOnly
         onFocus={e => e.target.select()} value={suggestion.prompt} /></label>}

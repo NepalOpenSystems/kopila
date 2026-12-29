@@ -6,7 +6,7 @@ Open a **saved** entry and expand **AI studio** in the editor sidebar. For a new
 2. With **Manual prompt**, click **Prepare prompt**, copy the prompt into your preferred AI client and paste its answer into the review box. This works without any model binding. With a connected model, **Generate suggestion** sends the selected field's current text and brief to that provider. Review the provider label before sending confidential material.
 3. Edit the proposal, then **Apply to draft** or **Discard**. Applying uses EmDash’s normal editor and autosave. It never calls publish. An edit or lock acquired after generation prevents the patch. Copy any text you want to keep before refreshing.
 
-**Clean transcript** edits existing speech text. **Storyboard** drafts shot descriptions from an outline. Neither processes audio or renders video. The task prompts and Cloudflare model list are in [config.ts](config.ts).
+**Clean transcript** edits existing speech text. **Storyboard** drafts shot descriptions from an outline. To transcribe speech, enable Workers AI, open a saved script, select **Text**, then **Transcribe audio**. Choose a short local recording and click **Transcribe**. Only that button sends audio to [Whisper](https://developers.cloudflare.com/workers-ai/models/whisper-large-v3-turbo/). Review the result before applying. The private [EmDash bytes route](https://docs.emdashcms.com/plugins/creating-plugins/api-routes/) accepts up to 2 MiB and does not add a copy to the media library. Split longer recordings into separate files first. Without the binding, paste a transcript and use **Clean transcript** instead. The plugin does not render video. The task prompts and Cloudflare model list are in [config.ts](config.ts).
 
 ## Optional model connections
 

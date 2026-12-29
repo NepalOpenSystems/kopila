@@ -1,6 +1,6 @@
-import { definePlugin } from 'emdash';
-import { generate, models } from './providers.ts';
-import type { RequestData } from './config.ts';
+import { definePlugin, definePluginRoute } from 'emdash';
+import { generate, models, transcribe } from './providers.ts';
+import { recording, type RequestData } from './config.ts';
 
 async function bindings() {
   const { env } = await import('cloudflare:workers');
@@ -15,8 +15,23 @@ export function createPlugin() {
     routes: {
       models: {
         permission: 'content:edit_own_drafts',
-        handler: async () => ({ models: models(await bindings()) }),
+        handler: async () => {
+          const env = await bindings();
+          return { models: models(env), canTranscribe: !!env.AI };
+        },
       },
+      transcribe: definePluginRoute({
+        permission: 'content:edit_own_drafts',
+        request: { body: 'bytes', maxBytes: recording.maxBytes },
+        async handler({ request, input }) {
+          if (request.method !== 'POST') throw Error('Use POST to transcribe a recording.');
+          try {
+            return { text: await transcribe(input, await bindings()) };
+          } catch {
+            throw Error('Check your recording and Workers AI configuration. No transcript was applied.');
+          }
+        },
+      }),
       suggest: {
         permission: 'content:edit_own_drafts',
         async handler({ request, input }) {

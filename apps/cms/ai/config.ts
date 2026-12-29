@@ -35,3 +35,8 @@ export function messages({ task, source, instructions }: RequestData) {
     { role: 'user', content: JSON.stringify({ instructions, source }) },
   ];
 }
+
+export const recording = {
+  model: '@cf/openai/whisper-large-v3-turbo',
+  maxBytes: 2 * 1024 * 1024,
+};

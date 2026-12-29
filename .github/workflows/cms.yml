@@ -1,0 +1,26 @@
+name: Content studio
+on:
+  pull_request:
+    paths:
+      - 'apps/cms/**'
+      - 'packages/content/**'
+      - 'package*.json'
+      - '.github/workflows/cms.yml'
+permissions:
+  contents: read
+jobs:
+  studio:
+    runs-on: ubuntu-latest
+    env:
+      ASTRO_TELEMETRY_DISABLED: '1'
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm run cms:check
+      - run: npm run cms:build
+      - run: npm run wrangler -w @kopila/cms -- deploy --dry-run

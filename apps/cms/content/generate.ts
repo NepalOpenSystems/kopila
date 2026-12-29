@@ -18,6 +18,8 @@ const schemaOnly = process.argv.includes('--schema-only');
 const seed: SeedFile = {
   $schema: 'https://emdashcms.com/seed.schema.json',
   version: '1',
+  meta: { name: 'Kopila Studio', description: 'Learning content and media production' },
+  settings: { title: 'Kopila Studio' },
   collections: yaml<SeedCollection[]>('collections.yaml').map((collection, index) => ({
     routable: false,
     sortOrder: index + 1,

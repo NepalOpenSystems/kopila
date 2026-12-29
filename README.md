@@ -13,6 +13,10 @@ You need [Node.js](https://nodejs.org) 22.18 or later, which runs the TypeScript
     npm install
     npm run web
 
+## Edit content in Kopila Studio
+
+Run `npm run cms` with Node 22.23.4 or later to start the [CMS](apps/cms/README.md). Its local database and media library work without a Cloudflare account. The sample imports the Union lesson into drafts. Publishing in Studio does not update the learning app.
+
 ## Try it on a phone
 
 1. Install **Expo Go** from the Play Store or App Store.
