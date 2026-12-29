@@ -1,0 +1,34 @@
+{
+  "name": "@kopila/cms",
+  "private": true,
+  "type": "module",
+  "emdash": {
+    "seed": "content/seed.json"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "emdash": "emdash",
+    "wrangler": "wrangler",
+    "export:blood": "node scripts/export-blood.ts",
+    "predev": "node content/generate.ts",
+    "prebuild": "node content/generate.ts",
+    "typecheck": "tsc --noEmit",
+    "check": "node content/generate.ts --check && emdash seed --validate && npm run typecheck && node --test scripts/*.test.ts"
+  },
+  "dependencies": {
+    "@astrojs/cloudflare": "^14.4.11",
+    "@astrojs/react": "^7.1.11",
+    "@cloudflare/workers-types": "^5.20261225.1",
+    "@emdash-cms/cloudflare": "^1.8.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "astro": "^7.5.4",
+    "emdash": "^1.8.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "wrangler": "^4.177.0",
+    "yaml": "^2.9.1"
+  }
+}

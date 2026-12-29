@@ -1,0 +1,12 @@
+# A sample import from the learning app. This data does not define the CMS schema.
+curriculum:
+  id: nepal-class-9
+  title: Nepal · Class 9
+  audience: Class 9
+  source: Nepal Curriculum Development Centre
+  summary: A bilingual pilot using one module from the national mathematics curriculum.
+grade: 9
+subject: maths
+module: g9-maths-01
+languages: [en, ne]
+duration_seconds: 38

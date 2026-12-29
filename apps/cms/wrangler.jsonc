@@ -1,0 +1,9 @@
+{
+  "name": "kopila-studio",
+  "main": "./src/worker.ts",
+  "compatibility_date": "2026-06-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [{ "binding": "DB", "database_name": "kopila-studio" }],
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "kopila-studio-media" }],
+  "triggers": { "crons": ["* * * * *"] }
+}

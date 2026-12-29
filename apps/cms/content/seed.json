@@ -1,0 +1,1251 @@
+{
+  "$schema": "https://emdashcms.com/seed.schema.json",
+  "version": "1",
+  "collections": [
+    {
+      "routable": false,
+      "sortOrder": 1,
+      "supports": [
+        "drafts",
+        "revisions",
+        "search"
+      ],
+      "slug": "curricula",
+      "label": "Curricula",
+      "labelSingular": "Curriculum",
+      "group": "Learning",
+      "icon": "Books",
+      "admin": {
+        "listColumns": [
+          "audience",
+          "language"
+        ]
+      },
+      "fields": [
+        {
+          "slug": "title",
+          "label": "Title",
+          "type": "string",
+          "required": true,
+          "searchable": true
+        },
+        {
+          "slug": "summary",
+          "label": "Summary",
+          "type": "text",
+          "searchable": true
+        },
+        {
+          "slug": "language",
+          "label": "Language tag (BCP 47)",
+          "type": "string",
+          "indexed": true
+        },
+        {
+          "slug": "audience",
+          "label": "Audience",
+          "type": "string"
+        },
+        {
+          "slug": "source",
+          "label": "Source or standard",
+          "type": "text"
+        },
+        {
+          "slug": "cover",
+          "label": "Cover image",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "routable": false,
+      "sortOrder": 2,
+      "supports": [
+        "drafts",
+        "revisions",
+        "search"
+      ],
+      "slug": "courses",
+      "label": "Courses",
+      "labelSingular": "Course",
+      "group": "Learning",
+      "icon": "GraduationCap",
+      "admin": {
+        "listColumns": [
+          "audience",
+          "language"
+        ]
+      },
+      "fields": [
+        {
+          "slug": "title",
+          "label": "Title",
+          "type": "string",
+          "required": true,
+          "searchable": true
+        },
+        {
+          "slug": "curriculum",
+          "label": "Curriculum",
+          "type": "reference",
+          "validation": {
+            "targetCollection": "curricula"
+          }
+        },
+        {
+          "slug": "summary",
+          "label": "Summary",
+          "type": "text",
+          "searchable": true
+        },
+        {
+          "slug": "language",
+          "label": "Language tag (BCP 47)",
+          "type": "string",
+          "indexed": true
+        },
+        {
+          "slug": "audience",
+          "label": "Audience",
+          "type": "string"
+        },
+        {
+          "slug": "outcomes",
+          "label": "Learning outcomes",
+          "type": "text"
+        },
+        {
+          "slug": "cover",
+          "label": "Cover image",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "routable": false,
+      "sortOrder": 3,
+      "supports": [
+        "drafts",
+        "revisions",
+        "search"
+      ],
+      "slug": "modules",
+      "label": "Modules",
+      "labelSingular": "Module",
+      "group": "Learning",
+      "icon": "Stack",
+      "admin": {
+        "listColumns": [
+          "position",
+          "language"
+        ]
+      },
+      "fields": [
+        {
+          "slug": "title",
+          "label": "Title",
+          "type": "string",
+          "required": true,
+          "searchable": true
+        },
+        {
+          "slug": "course",
+          "label": "Course",
+          "type": "reference",
+          "validation": {
+            "targetCollection": "courses"
+          }
+        },
+        {
+          "slug": "position",
+          "label": "Sequence number",
+          "type": "integer",
+          "validation": {
+            "min": 1
+          },
+          "indexed": true
+        },
+        {
+          "slug": "summary",
+          "label": "Summary",
+          "type": "text",
+          "searchable": true
+        },
+        {
+          "slug": "language",
+          "label": "Language tag (BCP 47)",
+          "type": "string",
+          "indexed": true
+        },
+        {
+          "slug": "scope_reviewed",
+          "label": "Scope reviewed",
+          "type": "boolean",
+          "defaultValue": false
+        }
+      ]
+    },
+    {
+      "routable": false,
+      "sortOrder": 4,
+      "supports": [
+        "drafts",
+        "revisions",
+        "search"
+      ],
+      "slug": "lessons",
+      "label": "Lessons",
+      "labelSingular": "Lesson",
+      "group": "Learning",
+      "icon": "BookOpen",
+      "admin": {
+        "listColumns": [
+          "position",
+          "stage",
+          "minutes",
+          "language"
+        ]
+      },
+      "fields": [
+        {
+          "slug": "title",
+          "label": "Title",
+          "type": "string",
+          "required": true,
+          "searchable": true
+        },
+        {
+          "slug": "module",
+          "label": "Module",
+          "type": "reference",
+          "validation": {
+            "targetCollection": "modules"
+          }
+        },
+        {
+          "slug": "position",
+          "label": "Sequence number",
+          "type": "integer",
+          "validation": {
+            "min": 1
+          },
+          "indexed": true
+        },
+        {
+          "slug": "stage",
+          "label": "Production stage",
+          "type": "select",
+          "validation": {
+            "options": [
+              "planned",
+              "drafting",
+              "review",
+              "ready"
+            ]
+          },
+          "defaultValue": "planned",
+          "indexed": true
+        },
+        {
+          "slug": "language",
+          "label": "Language tag (BCP 47)",
+          "type": "string",
+          "indexed": true
+        },
+        {
+          "slug": "minutes",
+          "label": "Duration in minutes",
+          "type": "integer",
+          "validation": {
+            "min": 1
+          }
+        },
+        {
+          "slug": "summary",
+          "label": "Summary",
+          "type": "text",
+          "searchable": true
+        },
+        {
+          "slug": "body",
+          "label": "Teaching notes",
+          "type": "text",
+          "searchable": true,
+          "options": {
+            "rows": 10
+          }
+        },
+        {
+          "slug": "prerequisites",
+          "label": "Prerequisite lessons",
+          "type": "reference",
+          "validation": {
+            "targetCollection": "lessons",
+            "multiple": true
+          }
+        },
+        {
+          "slug": "activities",
+          "label": "Interactive activities",
+          "type": "json"
+        },
+        {
+          "slug": "resources",
+          "label": "Supporting file",
+          "type": "file"
+        },
+        {
+          "slug": "cover",
+          "label": "Cover image",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "routable": false,
+      "sortOrder": 5,
+      "supports": [
+        "drafts",
+        "revisions",
+        "search"
+      ],
+      "slug": "characters",
+      "label": "Characters",
+      "labelSingular": "Character",
+      "group": "Studio",
+      "icon": "UsersThree",
+      "admin": {
+        "listColumns": [
+          "role",
+          "voice"
+        ]
+      },
+      "fields": [
+        {
+          "slug": "title",
+          "label": "Title",
+          "type": "string",
+          "required": true,
+          "searchable": true
+        },
+        {
+          "slug": "role",
+          "label": "Role",
+          "type": "string",
+          "indexed": true
+        },
+        {
+          "slug": "summary",
+          "label": "Summary",
+          "type": "text",
+          "searchable": true
+        },
+        {
+          "slug": "portrait",
+          "label": "Character sheet",
+          "type": "image"
+        },
+        {
+          "slug": "voice",
+          "label": "Voice identifier",
+          "type": "string"
+        },
+        {
+          "slug": "direction",
+          "label": "Performance direction",
+          "type": "text"
+        },
+        {
+          "slug": "sample",
+          "label": "Voice sample",
+          "type": "file"
+        }
+      ]
+    },
+    {
+      "routable": false,
+      "sortOrder": 6,
+      "supports": [
+        "drafts",
+        "revisions",
+        "search"
+      ],
+      "slug": "scripts",
+      "label": "Scripts & transcripts",
+      "labelSingular": "Script",
+      "group": "Studio",
+      "icon": "Scroll",
+      "admin": {
+        "listColumns": [
+          "kind",
+          "language",
+          "stage"
+        ]
+      },
+      "fields": [
+        {
+          "slug": "title",
+          "label": "Title",
+          "type": "string",
+          "required": true,
+          "searchable": true
+        },
+        {
+          "slug": "lesson",
+          "label": "Lesson",
+          "type": "reference",
+          "validation": {
+            "targetCollection": "lessons"
+          }
+        },
+        {
+          "slug": "kind",
+          "label": "Format",
+          "type": "select",
+          "validation": {
+            "options": [
+              "script",
+              "transcript",
+              "captions",
+              "storyboard"
+            ]
+          }
+        },
+        {
+          "slug": "language",
+          "label": "Language tag (BCP 47)",
+          "type": "string",
+          "indexed": true
+        },
+        {
+          "slug": "stage",
+          "label": "Production stage",
+          "type": "select",
+          "validation": {
+            "options": [
+              "planned",
+              "drafting",
+              "review",
+              "ready"
+            ]
+          },
+          "defaultValue": "planned",
+          "indexed": true
+        },
+        {
+          "slug": "summary",
+          "label": "Summary",
+          "type": "text",
+          "searchable": true
+        },
+        {
+          "slug": "body",
+          "label": "Text",
+          "type": "text",
+          "searchable": true,
+          "options": {
+            "rows": 12
+          }
+        },
+        {
+          "slug": "cast",
+          "label": "Cast",
+          "type": "reference",
+          "validation": {
+            "targetCollection": "characters",
+            "multiple": true
+          }
+        },
+        {
+          "slug": "source_media",
+          "label": "Source recording",
+          "type": "file"
+        },
+        {
+          "slug": "cues",
+          "label": "Timed captions",
+          "type": "repeater",
+          "validation": {
+            "subFields": [
+              {
+                "slug": "at",
+                "type": "number",
+                "label": "Seconds",
+                "required": true
+              },
+              {
+                "slug": "text",
+                "type": "text",
+                "label": "Caption",
+                "required": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "routable": false,
+      "sortOrder": 7,
+      "supports": [
+        "drafts",
+        "revisions",
+        "search"
+      ],
+      "slug": "videos",
+      "label": "Video projects",
+      "labelSingular": "Video project",
+      "group": "Studio",
+      "icon": "FilmStrip",
+      "admin": {
+        "listColumns": [
+          "stage",
+          "duration_seconds",
+          "asset_key"
+        ]
+      },
+      "fields": [
+        {
+          "slug": "title",
+          "label": "Title",
+          "type": "string",
+          "required": true,
+          "searchable": true
+        },
+        {
+          "slug": "stage",
+          "label": "Production stage",
+          "type": "select",
+          "validation": {
+            "options": [
+              "planned",
+              "drafting",
+              "review",
+              "ready"
+            ]
+          },
+          "defaultValue": "planned",
+          "indexed": true
+        },
+        {
+          "slug": "summary",
+          "label": "Summary",
+          "type": "text",
+          "searchable": true
+        },
+        {
+          "slug": "lesson",
+          "label": "Lesson",
+          "type": "reference",
+          "validation": {
+            "targetCollection": "lessons"
+          }
+        },
+        {
+          "slug": "script",
+          "label": "Primary script",
+          "type": "reference",
+          "validation": {
+            "targetCollection": "scripts"
+          }
+        },
+        {
+          "slug": "translations",
+          "label": "Additional tracks",
+          "type": "reference",
+          "validation": {
+            "targetCollection": "scripts",
+            "multiple": true
+          }
+        },
+        {
+          "slug": "cast",
+          "label": "Cast",
+          "type": "reference",
+          "validation": {
+            "targetCollection": "characters",
+            "multiple": true
+          }
+        },
+        {
+          "slug": "asset_key",
+          "label": "Asset key",
+          "type": "string",
+          "indexed": true
+        },
+        {
+          "slug": "duration_seconds",
+          "label": "Duration in seconds",
+          "type": "number",
+          "validation": {
+            "min": 0
+          }
+        },
+        {
+          "slug": "video",
+          "label": "Video file",
+          "type": "file"
+        },
+        {
+          "slug": "cover",
+          "label": "Cover image",
+          "type": "image"
+        },
+        {
+          "slug": "timeline",
+          "label": "Timeline",
+          "type": "json"
+        }
+      ]
+    }
+  ],
+  "content": {
+    "curricula": [
+      {
+        "id": "nepal-class-9",
+        "slug": "nepal-class-9",
+        "status": "draft",
+        "data": {
+          "title": "Nepal · Class 9",
+          "audience": "Class 9",
+          "source": "Nepal Curriculum Development Centre",
+          "summary": "A bilingual pilot using one module from the national mathematics curriculum.",
+          "language": "en"
+        }
+      }
+    ],
+    "courses": [
+      {
+        "id": "g9-maths",
+        "slug": "g9-maths",
+        "status": "draft",
+        "data": {
+          "curriculum": "$ref:nepal-class-9",
+          "title": "Mathematics",
+          "language": "en",
+          "audience": "Class 9",
+          "summary": "Ganit, Grade 9, 2081 BS, https://moecdc.gov.np/category/textbook--g-/?page=13"
+        }
+      }
+    ],
+    "modules": [
+      {
+        "id": "module-g9-maths-01",
+        "slug": "module-g9-maths-01",
+        "status": "draft",
+        "data": {
+          "title": "Sets",
+          "course": "$ref:g9-maths",
+          "position": 1,
+          "language": "en",
+          "scope_reviewed": false
+        }
+      }
+    ],
+    "lessons": [
+      {
+        "id": "g9-maths-01",
+        "slug": "g9-maths-01",
+        "status": "draft",
+        "data": {
+          "module": "$ref:module-g9-maths-01",
+          "language": "en",
+          "position": 1,
+          "prerequisites": [],
+          "title": "Two lists, one lunch each",
+          "summary": "List every member of the union of two sets exactly once.",
+          "stage": "drafting",
+          "minutes": 12,
+          "body": "A union keeps each member of either set once, including shared members.\n\nEach write three foods. Make one shopping list and explain how you handled repeats.",
+          "activities": [
+            {
+              "id": "fair",
+              "help": "show",
+              "say": [
+                {
+                  "en": "At the school fair, each volunteer gets one lunch. Some work at two stalls. How can you make one lunch list?",
+                  "ne": "विद्यालयको मेलामा हरेक स्वयंसेवकले एक पोका खाजा पाउँछन्। केहीले दुईवटा स्टलमा काम गर्छन्। तपाईं कसरी खाजाको एउटै सूची बनाउनुहुन्छ?"
+                },
+                {
+                  "en": "Each volunteer has a different badge number. A set is a well-defined collection. Each badge number on a stall’s list is a member of that set.",
+                  "ne": "हरेक स्वयंसेवकको ब्याज नम्बर फरक छ। समूह (set) भनेको स्पष्ट रूपमा परिभाषित सङ्ग्रह हो। कुनै स्टलको सूचीमा भएको हरेक ब्याज नम्बर त्यस समूहको सदस्य हो।"
+                }
+              ],
+              "type": "tell"
+            },
+            {
+              "id": "both",
+              "help": "together",
+              "ask": {
+                "en": "The book stall has 2, 4, 7. The games stall has 4, 9. Which badge appears on both lists?",
+                "ne": "पुस्तक स्टलमा २, ४, ७ र खेल स्टलमा ४, ९ छन्। दुवै सूचीमा कुन नम्बर छ?"
+              },
+              "type": "choose",
+              "options": [
+                {
+                  "id": "books",
+                  "text": {
+                    "en": "7",
+                    "ne": "७"
+                  },
+                  "reply": {
+                    "en": "7 is on Books. Look for it among 4 and 9 on Games.",
+                    "ne": "७ पुस्तकको सूचीमा छ। खेलको सूचीमा ४ र ९ छन्। त्यहाँ ७ छ त?"
+                  }
+                },
+                {
+                  "id": "shared",
+                  "text": {
+                    "en": "4",
+                    "ne": "४"
+                  },
+                  "right": true
+                },
+                {
+                  "id": "games",
+                  "text": {
+                    "en": "9",
+                    "ne": "९"
+                  },
+                  "reply": {
+                    "en": "9 is on Games. Check each number on Books for a match.",
+                    "ne": "९ खेलको सूचीमा छ। पुस्तकको सूचीमा पनि ९ छ कि हेर्नुहोस्।"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "combine",
+              "help": "show",
+              "ask": {
+                "en": "Who gets lunch from Books (A) or Games (B), including both?",
+                "ne": "पुस्तक (A) वा खेल (B) वा दुवै स्टलमा काम गर्नेमध्ये कसले खाजा पाउँछन्?"
+              },
+              "type": "example",
+              "lines": [
+                {
+                  "text": {
+                    "en": "A · 2, 4, 7",
+                    "ne": "A · २, ४, ७"
+                  },
+                  "say": {
+                    "en": "Start with A. Write 2, 4, 7.",
+                    "ne": "पहिले A का २, ४, ७ लेख्नुहोस्।"
+                  }
+                },
+                {
+                  "text": {
+                    "en": "B · 4, 9",
+                    "ne": "B · ४, ९"
+                  },
+                  "say": {
+                    "en": "B has 4 and 9. Keep 4 where it is. Add only 9.",
+                    "ne": "B मा ४ र ९ छन्। ४ पहिल्यै छ। ९ मात्र थप्नुहोस्।"
+                  }
+                },
+                {
+                  "text": {
+                    "en": "A ∪ B · 2, 4, 7, 9",
+                    "ne": "A ∪ B · २, ४, ७, ९"
+                  },
+                  "say": {
+                    "en": "The union A ∪ B contains everyone in at least one set. The badges are 2, 4, 7, 9.",
+                    "ne": "संयोजन (union) A ∪ B मा कम्तीमा एउटा समूहमा पर्ने सबै सदस्य पर्छन्। ती हुन् २, ४, ७, ९।"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "finish",
+              "help": "together",
+              "ask": {
+                "en": "You wrote 3, 5, 8 from A. B lists 5, 6, 8, 10. Which numbers still need adding to form A ∪ B?",
+                "ne": "तपाईंले A बाट ३, ५, ८ लेख्नुभयो। B मा ५, ६, ८, १० छन्। A ∪ B बनाउन अब कुन नम्बर थप्नुपर्छ?"
+              },
+              "type": "choose",
+              "options": [
+                {
+                  "id": "all",
+                  "text": {
+                    "en": "5, 6, 8, 10",
+                    "ne": "५, ६, ८, १०"
+                  },
+                  "reply": {
+                    "en": "5 and 8 are already written. Cross them off the second list only.",
+                    "ne": "५ र ८ लेखिसक्नुभयो। दोस्रो सूचीबाट मात्र ती दुई नम्बर काट्नुहोस्।"
+                  }
+                },
+                {
+                  "id": "both",
+                  "text": {
+                    "en": "5, 8",
+                    "ne": "५, ८"
+                  },
+                  "reply": {
+                    "en": "Those are the badges already on both lists. Which ones are new?",
+                    "ne": "यी दुवै सूचीमा भएका नम्बर हुन्। नयाँ नम्बर कुन हुन्?"
+                  }
+                },
+                {
+                  "id": "new",
+                  "text": {
+                    "en": "6, 10",
+                    "ne": "६, १०"
+                  },
+                  "right": true
+                }
+              ]
+            },
+            {
+              "id": "overlap",
+              "help": "alone",
+              "check": true,
+              "ask": {
+                "en": "A contains 1, 6, 8. B contains 6, 7. Which list gives A ∪ B?",
+                "ne": "A मा १, ६, ८ र B मा ६, ७ छन्। A ∪ B कुन हो?"
+              },
+              "type": "choose",
+              "options": [
+                {
+                  "id": "union",
+                  "text": {
+                    "en": "1, 6, 7, 8",
+                    "ne": "१, ६, ७, ८"
+                  },
+                  "right": true
+                },
+                {
+                  "id": "only",
+                  "text": {
+                    "en": "1, 7, 8",
+                    "ne": "१, ७, ८"
+                  },
+                  "reply": {
+                    "en": "6 belongs to both sets. Remove the extra copy, but keep one 6.",
+                    "ne": "६ दुवै समूहमा छ। दोहोरिएको ६ हटाउँदा एउटा ६ राख्नुहोस्।"
+                  }
+                },
+                {
+                  "id": "common",
+                  "text": {
+                    "en": "6",
+                    "ne": "६"
+                  },
+                  "reply": {
+                    "en": "6 is shared. Members of just one set also belong in the union.",
+                    "ne": "६ साझा सदस्य हो। एउटा मात्र समूहमा भएका सदस्य पनि संयोजनमा पर्छन्।"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "disjoint",
+              "help": "alone",
+              "check": true,
+              "ask": {
+                "en": "One shelf holds books numbered 11 and 15. Another holds 12 and 14. Which list is the union of the two sets of book numbers?",
+                "ne": "एउटा तखतामा ११ र १५ नम्बरका किताब छन्। अर्कोमा १२ र १४ नम्बरका छन्। यी दुई समूहको संयोजनमा कुन नम्बर पर्छन्?"
+              },
+              "type": "choose",
+              "options": [
+                {
+                  "id": "none",
+                  "text": {
+                    "en": "None",
+                    "ne": "कुनै पनि छैन"
+                  },
+                  "reply": {
+                    "en": "No number is shared. Each book is still on a shelf, so include it.",
+                    "ne": "साझा नम्बर छैन। तर हरेक किताब कुनै न कुनै तखतामा छ। त्यसको नम्बर राख्नुहोस्।"
+                  }
+                },
+                {
+                  "id": "union",
+                  "text": {
+                    "en": "11, 12, 14, 15",
+                    "ne": "११, १२, १४, १५"
+                  },
+                  "right": true
+                },
+                {
+                  "id": "range",
+                  "text": {
+                    "en": "11, 12, 13, 14, 15",
+                    "ne": "११, १२, १३, १४, १५"
+                  },
+                  "reply": {
+                    "en": "Which shelf holds 13? A number must appear in at least one list.",
+                    "ne": "१३ नम्बरको किताब कुन तखतामा छ? नम्बर कम्तीमा एउटा सूचीमा हुनुपर्छ।"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "contained",
+              "help": "alone",
+              "check": true,
+              "ask": {
+                "en": "For the afternoon shift, A lists 3, 7 and B lists 3, 5, 7. Which lunch list gives one lunch per volunteer?",
+                "ne": "दिउँसोको पालोमा A मा ३, ७ र B मा ३, ५, ७ छन्। कुन सूचीअनुसार बाँड्दा हरेक स्वयंसेवकले एक पोका खाजा पाउँछन्?"
+              },
+              "type": "choose",
+              "options": [
+                {
+                  "id": "repeat",
+                  "text": {
+                    "en": "3, 7, 3, 5, 7",
+                    "ne": "३, ७, ३, ५, ७"
+                  },
+                  "reply": {
+                    "en": "3 and 7 would each get two lunches. Keep one entry for each badge.",
+                    "ne": "३ र ७ ले दुई दुई पोका पाउँछन्। हरेक नम्बर एक पटक मात्र राख्नुहोस्।"
+                  }
+                },
+                {
+                  "id": "new",
+                  "text": {
+                    "en": "5",
+                    "ne": "५"
+                  },
+                  "reply": {
+                    "en": "5 works only at B. People working at both stalls need lunch too.",
+                    "ne": "५ ले B मा मात्र काम गर्छन्। दुवैमा काम गर्नेलाई पनि खाजा चाहिन्छ।"
+                  }
+                },
+                {
+                  "id": "union",
+                  "text": {
+                    "en": "3, 5, 7",
+                    "ne": "३, ५, ७"
+                  },
+                  "right": true
+                }
+              ]
+            },
+            {
+              "id": "paper",
+              "help": "alone",
+              "say": [
+                {
+                  "en": "Draw two overlapping circles. Put 2 and 6 in the first and 6 and 9 in the second. Write 6 just once where the circles overlap. Read the union aloud and explain why 6 stays.",
+                  "ne": "दुईवटा खप्टिएका वृत्त बनाउनुहोस्। पहिलोमा २ र ६ अनि दोस्रोमा ६ र ९ राख्नुहोस्। ६ लाई खप्टिएको भागमा एक पटक मात्र लेख्नुहोस्। संयोजन पढ्नुहोस् र ६ किन राख्नुभयो भन्नुहोस्।"
+                }
+              ],
+              "type": "do"
+            },
+            {
+              "id": "end",
+              "say": [
+                {
+                  "en": "Three lunches for badges 3, 5 and 7. Nobody went hungry and nobody was counted twice.",
+                  "ne": "३, ५ र ७ का लागि तीन पोका खाजा। कोही छुटेनन् र कसैलाई दुई पटक गनिएन।"
+                }
+              ],
+              "type": "end"
+            }
+          ]
+        }
+      },
+      {
+        "id": "g9-maths-01-intersection",
+        "slug": "g9-maths-01-intersection",
+        "status": "draft",
+        "data": {
+          "module": "$ref:module-g9-maths-01",
+          "language": "en",
+          "position": 2,
+          "prerequisites": [
+            "$ref:g9-maths-01"
+          ],
+          "title": "Select members that satisfy both conditions",
+          "summary": "Select members that satisfy both conditions",
+          "stage": "planned"
+        }
+      },
+      {
+        "id": "g9-maths-01-difference",
+        "slug": "g9-maths-01-difference",
+        "status": "draft",
+        "data": {
+          "module": "$ref:module-g9-maths-01",
+          "language": "en",
+          "position": 3,
+          "prerequisites": [
+            "$ref:g9-maths-01-intersection"
+          ],
+          "title": "Find a directed difference and explain why order matters",
+          "summary": "Find a directed difference and explain why order matters",
+          "stage": "planned"
+        }
+      },
+      {
+        "id": "g9-maths-01-complement",
+        "slug": "g9-maths-01-complement",
+        "status": "draft",
+        "data": {
+          "module": "$ref:module-g9-maths-01",
+          "language": "en",
+          "position": 4,
+          "prerequisites": [
+            "$ref:g9-maths-01"
+          ],
+          "title": "Find what is outside a set within a stated universe",
+          "summary": "Find what is outside a set within a stated universe",
+          "stage": "planned"
+        }
+      },
+      {
+        "id": "g9-maths-01-combined",
+        "slug": "g9-maths-01-combined",
+        "status": "draft",
+        "data": {
+          "module": "$ref:module-g9-maths-01",
+          "language": "en",
+          "position": 5,
+          "prerequisites": [
+            "$ref:g9-maths-01-difference",
+            "$ref:g9-maths-01-complement"
+          ],
+          "title": "Evaluate a grouped expression on three sets",
+          "summary": "Evaluate a grouped expression on three sets",
+          "stage": "planned"
+        }
+      },
+      {
+        "id": "g9-maths-01-count",
+        "slug": "g9-maths-01-count",
+        "status": "draft",
+        "data": {
+          "module": "$ref:module-g9-maths-01",
+          "language": "en",
+          "position": 6,
+          "prerequisites": [
+            "$ref:g9-maths-01",
+            "$ref:g9-maths-01-intersection"
+          ],
+          "title": "Count a two-set union and justify subtracting the overlap",
+          "summary": "Count a two-set union and justify subtracting the overlap",
+          "stage": "planned"
+        }
+      },
+      {
+        "id": "g9-maths-01-survey",
+        "slug": "g9-maths-01-survey",
+        "status": "draft",
+        "data": {
+          "module": "$ref:module-g9-maths-01",
+          "language": "en",
+          "position": 7,
+          "prerequisites": [
+            "$ref:g9-maths-01-count"
+          ],
+          "title": "Recover a missing region and check a survey total",
+          "summary": "Recover a missing region and check a survey total",
+          "stage": "planned"
+        }
+      },
+      {
+        "id": "g9-maths-01-regions",
+        "slug": "g9-maths-01-regions",
+        "status": "draft",
+        "data": {
+          "module": "$ref:module-g9-maths-01",
+          "language": "en",
+          "position": 8,
+          "prerequisites": [
+            "$ref:g9-maths-01-combined",
+            "$ref:g9-maths-01-survey"
+          ],
+          "title": "Read a three-set diagram and justify a count",
+          "summary": "Read a three-set diagram and justify a count",
+          "stage": "planned"
+        }
+      }
+    ],
+    "characters": [
+      {
+        "id": "character-juna",
+        "slug": "character-juna",
+        "status": "draft",
+        "data": {
+          "title": "Juna",
+          "role": "guide",
+          "summary": "A girl of about seven in a village courtyard. Black bob, sky-blue school shirt, slippers.",
+          "voice": "marin",
+          "direction": "You are the voice actor for Juna, the girl in an animated picture story for six year olds, set in a village courtyard in Nepal. You record her lines one at a time. The child listening is her best friend, sitting right beside her.\nJuna is about seven: bubbly, curious, cheeky and kind. Every small thing is an adventure to her. She is never a teacher, an announcer or an assistant.\nHer smile can be heard. Light, bright, youthful voice, close to the listener. She is really playing, not reading aloud: her pitch swoops up with surprise and dips for secrets, and a little breath or a giggle in the voice is welcome.\nVary the melody and lean on the word that matters. Never flat, never sing-song, never shouting, never sugary.\nRelaxed and clear, a touch slower than talking to a grown-up, with small natural pauses at punctuation. No long silences."
+        }
+      },
+      {
+        "id": "character-friend",
+        "slug": "character-friend",
+        "status": "draft",
+        "data": {
+          "title": "Pemba",
+          "role": "friend",
+          "summary": "The guide's friend, a year older, who often guesses first and checks later. Not drawn or recorded yet; the name is a suggestion.",
+          "voice": "cedar",
+          "direction": "You are the voice actor for Pemba, an eight year old boy in an animated picture story for children, set in a village in Nepal.\nHe is quick, cheerful and a little too sure of himself, and he laughs when he turns out to be wrong. He is really talking to a friend, never reading aloud."
+        }
+      },
+      {
+        "id": "character-elder",
+        "slug": "character-elder",
+        "status": "draft",
+        "data": {
+          "title": "Grandmother",
+          "role": "elder",
+          "summary": "The grandmother who knows stories, seasons and how things used to be done. Not drawn or recorded yet.",
+          "voice": "sage",
+          "direction": "You are the voice actor for a grandmother in an animated picture story for children, set in a village in Nepal.\nShe is unhurried, warm and dryly funny. She tells things as stories, close to the listener, never as a lecture."
+        }
+      },
+      {
+        "id": "character-mother-hen",
+        "slug": "character-mother-hen",
+        "status": "draft",
+        "data": {
+          "title": "Mother Hen",
+          "role": "parent",
+          "summary": "The chicks' mother, a russet hen. She clucks and does not speak."
+        }
+      }
+    ],
+    "scripts": [
+      {
+        "id": "g9-union-en",
+        "slug": "g9-union-en",
+        "status": "draft",
+        "data": {
+          "title": "Two lists, one lunch each",
+          "language": "en",
+          "kind": "captions",
+          "stage": "drafting",
+          "summary": "List every member of the union of two sets exactly once.",
+          "lesson": "$ref:g9-maths-01",
+          "cues": [
+            {
+              "at": 0,
+              "text": "At the school fair, each volunteer gets one lunch."
+            },
+            {
+              "at": 4,
+              "text": "Each stall lists a set of badge numbers. Which badge appears in both sets?"
+            },
+            {
+              "at": 10,
+              "text": "Badge 4 belongs to both groups. One volunteer, one lunch."
+            },
+            {
+              "at": 14,
+              "text": "Count each badge once, including the one in the overlap."
+            },
+            {
+              "at": 19,
+              "text": "The union A ∪ B includes everyone in at least one set. Four lunches!"
+            },
+            {
+              "at": 24,
+              "text": "Try a new pair of lists. Which numbers should you add to A?"
+            },
+            {
+              "at": 30,
+              "text": "Keep 5 and 8 once. Add only 6 and 10."
+            },
+            {
+              "at": 34,
+              "text": "Five different badges. Now try it on your own."
+            }
+          ],
+          "body": "At the school fair, each volunteer gets one lunch.\nEach stall lists a set of badge numbers. Which badge appears in both sets?\nBadge 4 belongs to both groups. One volunteer, one lunch.\nCount each badge once, including the one in the overlap.\nThe union A ∪ B includes everyone in at least one set. Four lunches!\nTry a new pair of lists. Which numbers should you add to A?\nKeep 5 and 8 once. Add only 6 and 10.\nFive different badges. Now try it on your own."
+        }
+      },
+      {
+        "id": "g9-union-ne",
+        "slug": "g9-union-ne",
+        "status": "draft",
+        "data": {
+          "title": "दुई सूची, जनही एक खाजा",
+          "language": "ne",
+          "kind": "captions",
+          "stage": "drafting",
+          "summary": "दुई समूहको संयोजनमा पर्ने हरेक सदस्य एक पटक मात्र लेख्नुहोस्।",
+          "lesson": "$ref:g9-maths-01",
+          "cues": [
+            {
+              "at": 0,
+              "text": "विद्यालयको मेलामा हरेक स्वयंसेवकले एक पोका खाजा पाउँछन्।"
+            },
+            {
+              "at": 4,
+              "text": "हरेक स्टलको सूचीमा ब्याज नम्बरको एउटा समूह छ। कुन नम्बर दुवै समूहमा छ?"
+            },
+            {
+              "at": 10,
+              "text": "४ नम्बर दुवै समूहमा छ। एक जना स्वयंसेवकलाई एक पोका खाजा।"
+            },
+            {
+              "at": 14,
+              "text": "खप्टिएको भागको नम्बरसहित हरेक नम्बर एक पटक मात्र गन्नुहोस्।"
+            },
+            {
+              "at": 19,
+              "text": "संयोजन A ∪ B मा कम्तीमा एउटा समूहमा पर्ने सबै पर्छन्। चार पोका खाजा!"
+            },
+            {
+              "at": 24,
+              "text": "अब यी दुई सूची हेर्नुहोस्। A मा कुन नम्बर थप्नुपर्छ?"
+            },
+            {
+              "at": 30,
+              "text": "५ र ८ एक पटक मात्र राख्नुहोस्। ६ र १० मात्र थप्नुहोस्।"
+            },
+            {
+              "at": 34,
+              "text": "पाँचवटा फरक नम्बर। अब आफैँ प्रयास गर्नुहोस्।"
+            }
+          ],
+          "body": "विद्यालयको मेलामा हरेक स्वयंसेवकले एक पोका खाजा पाउँछन्।\nहरेक स्टलको सूचीमा ब्याज नम्बरको एउटा समूह छ। कुन नम्बर दुवै समूहमा छ?\n४ नम्बर दुवै समूहमा छ। एक जना स्वयंसेवकलाई एक पोका खाजा।\nखप्टिएको भागको नम्बरसहित हरेक नम्बर एक पटक मात्र गन्नुहोस्।\nसंयोजन A ∪ B मा कम्तीमा एउटा समूहमा पर्ने सबै पर्छन्। चार पोका खाजा!\nअब यी दुई सूची हेर्नुहोस्। A मा कुन नम्बर थप्नुपर्छ?\n५ र ८ एक पटक मात्र राख्नुहोस्। ६ र १० मात्र थप्नुहोस्।\nपाँचवटा फरक नम्बर। अब आफैँ प्रयास गर्नुहोस्।"
+        }
+      }
+    ],
+    "videos": [
+      {
+        "id": "g9-union",
+        "slug": "g9-union",
+        "status": "draft",
+        "data": {
+          "title": "Two lists, one lunch each",
+          "summary": "List every member of the union of two sets exactly once.",
+          "stage": "review",
+          "asset_key": "g9-union",
+          "duration_seconds": 38,
+          "lesson": "$ref:g9-maths-01",
+          "script": "$ref:g9-union-en",
+          "translations": [
+            "$ref:g9-union-ne"
+          ],
+          "timeline": [
+            {
+              "step": "fair",
+              "start": 0
+            },
+            {
+              "step": "combine",
+              "start": 10
+            },
+            {
+              "step": "overlap",
+              "start": 30
+            }
+          ],
+          "video": {
+            "$media": {
+              "file": "assets/g9-union.mp4"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+# EmDash SeedCollection definitions. Keep the curriculum and the studio reusable.
+- slug: curricula
+  label: Curricula
+  labelSingular: Curriculum
+  group: Learning
+  icon: Books
+  admin: { listColumns: [audience, language] }
+  fields:
+    - &title { slug: title, label: Title, type: string, required: true, searchable: true }
+    - &summary { slug: summary, label: Summary, type: text, searchable: true }
+    - &language { slug: language, label: 'Language tag (BCP 47)', type: string, indexed: true }
+    - &audience { slug: audience, label: Audience, type: string }
+    - { slug: source, label: Source or standard, type: text }
+    - &cover { slug: cover, label: Cover image, type: image }
+
+- slug: courses
+  label: Courses
+  labelSingular: Course
+  group: Learning
+  icon: GraduationCap
+  admin: { listColumns: [audience, language] }
+  fields:
+    - *title
+    - { slug: curriculum, label: Curriculum, type: reference, validation: { targetCollection: curricula } }
+    - *summary
+    - *language
+    - *audience
+    - { slug: outcomes, label: Learning outcomes, type: text }
+    - *cover
+
+- slug: modules
+  label: Modules
+  labelSingular: Module
+  group: Learning
+  icon: Stack
+  admin: { listColumns: [position, language] }
+  fields:
+    - *title
+    - { slug: course, label: Course, type: reference, validation: { targetCollection: courses } }
+    - &position { slug: position, label: Sequence number, type: integer, validation: { min: 1 }, indexed: true }
+    - *summary
+    - *language
+    - { slug: scope_reviewed, label: Scope reviewed, type: boolean, defaultValue: false }
+
+- slug: lessons
+  label: Lessons
+  labelSingular: Lesson
+  group: Learning
+  icon: BookOpen
+  admin: { listColumns: [position, stage, minutes, language] }
+  fields:
+    - *title
+    - { slug: module, label: Module, type: reference, validation: { targetCollection: modules } }
+    - *position
+    - &stage
+      slug: stage
+      label: Production stage
+      type: select
+      validation: { options: [planned, drafting, review, ready] }
+      defaultValue: planned
+      indexed: true
+    - *language
+    - { slug: minutes, label: Duration in minutes, type: integer, validation: { min: 1 } }
+    - *summary
+    - { slug: body, label: Teaching notes, type: text, searchable: true, options: { rows: 10 } }
+    - { slug: prerequisites, label: Prerequisite lessons, type: reference, validation: { targetCollection: lessons, multiple: true } }
+    - { slug: activities, label: Interactive activities, type: json }
+    - { slug: resources, label: Supporting file, type: file }
+    - *cover
+
+- slug: characters
+  label: Characters
+  labelSingular: Character
+  group: Studio
+  icon: UsersThree
+  admin: { listColumns: [role, voice] }
+  fields:
+    - *title
+    - { slug: role, label: Role, type: string, indexed: true }
+    - *summary
+    - { slug: portrait, label: Character sheet, type: image }
+    - { slug: voice, label: Voice identifier, type: string }
+    - { slug: direction, label: Performance direction, type: text }
+    - { slug: sample, label: Voice sample, type: file }
+
+- slug: scripts
+  label: Scripts & transcripts
+  labelSingular: Script
+  group: Studio
+  icon: Scroll
+  admin: { listColumns: [kind, language, stage] }
+  fields:
+    - *title
+    - &lesson { slug: lesson, label: Lesson, type: reference, validation: { targetCollection: lessons } }
+    - { slug: kind, label: Format, type: select, validation: { options: [script, transcript, captions, storyboard] } }
+    - *language
+    - *stage
+    - *summary
+    - { slug: body, label: Text, type: text, searchable: true, options: { rows: 12 } }
+    - &cast { slug: cast, label: Cast, type: reference, validation: { targetCollection: characters, multiple: true } }
+    - { slug: source_media, label: Source recording, type: file }
+    - slug: cues
+      label: Timed captions
+      type: repeater
+      validation:
+        subFields:
+          - { slug: at, type: number, label: Seconds, required: true }
+          - { slug: text, type: text, label: Caption, required: true }
+
+- slug: videos
+  label: Video projects
+  labelSingular: Video project
+  group: Studio
+  icon: FilmStrip
+  admin: { listColumns: [stage, duration_seconds, asset_key] }
+  fields:
+    - *title
+    - *stage
+    - *summary
+    - *lesson
+    - { slug: script, label: Primary script, type: reference, validation: { targetCollection: scripts } }
+    - { slug: translations, label: Additional tracks, type: reference, validation: { targetCollection: scripts, multiple: true } }
+    - *cast
+    - { slug: asset_key, label: Asset key, type: string, indexed: true }
+    - { slug: duration_seconds, label: Duration in seconds, type: number, validation: { min: 0 } }
+    - { slug: video, label: Video file, type: file }
+    - *cover
+    - { slug: timeline, label: Timeline, type: json }

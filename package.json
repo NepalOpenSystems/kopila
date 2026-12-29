@@ -34,7 +34,10 @@
     "typecheck": "npm run typecheck --workspaces --if-present",
     "check": "npm run check:grade-9 && node packages/tools/src/check.ts && npm run player && npm run typecheck",
     "progress": "node packages/tools/src/progress.ts",
-    "check:grade-9": "node packages/tools/src/progress.ts --check && node --test packages/tools/src/grade-9/grade-9.test.ts"
+    "check:grade-9": "node packages/tools/src/progress.ts --check && node --test packages/tools/src/grade-9/grade-9.test.ts",
+    "cms": "npm run dev -w @kopila/cms --",
+    "cms:build": "npm run build -w @kopila/cms",
+    "cms:check": "npm run check -w @kopila/cms"
   },
   "devDependencies": {
     "typescript": "~7.1.2"

@@ -1,0 +1,8 @@
+.astro/
+.wrangler/
+.dev.vars*
+.env*
+.emdash/
+*.project.json
+local.seed.json
+*.db*
